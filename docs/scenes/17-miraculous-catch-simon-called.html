@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 17 breakdown: Miraculous catch; Simon called</title>
+<meta name="description" content="Luke 5:1–11: after a night of empty nets, Jesus teaches from Simon's boat, sends him into the deep, and fills two boats with fish. Step through the night and the morning on the lake, compare the three kinds of net, and set Simon's confession beside Isaiah's.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a side view of the shore and the lake, night to morning. */
+#pic .sky{transition:fill .8s}
+#pic.night .sky{fill:light-dark(#c3cadd,#0d1322)}
+#pic.dawn .sky{fill:light-dark(#f2dcc2,#3a2b2a)}
+#pic.day .sky{fill:light-dark(#e2edf4,#1a2838)}
+#pic .water{fill:light-dark(#c6dfe8,#12313c)}
+#pic .surf{stroke:light-dark(#5b8fa0,#5fb3c9);stroke-width:1.5}
+#pic .ground{fill:light-dark(#e3d6b4,#2d261a);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .hull{fill:light-dark(#8a5a2b,#b98552);stroke:light-dark(#4f3216,#e0b27c);stroke-width:1.5}
+#pic .net{fill:none;stroke:currentColor;stroke-width:1.2;stroke-dasharray:3 3;opacity:.65}
+#pic .tear{fill:none;stroke:var(--red);stroke-width:2.2}
+#pic .fish{fill:light-dark(#44707f,#a9d3df)}
+#pic .load .fish{fill:light-dark(#2f5866,#cfe9f0)}
+#pic .p{stroke:light-dark(#3b2e17,#fff);stroke-width:1.2}
+#pic .jes{fill:var(--red)}
+#pic .sim{fill:var(--c2)}
+#pic .crew{fill:var(--c4)}
+#pic .crowd circle{fill:light-dark(#7d6d50,#b3a07a);transition:fill .5s}
+#pic .crowd.lit circle{fill:var(--red)}
+#pic .moon{fill:light-dark(#fff,#f1ecd2);stroke:light-dark(#9aa3bd,#f1ecd2)}
+#pic .sun{fill:light-dark(#f2b632,#f2c14e);transition:transform .8s}
+#pic .torch{fill:light-dark(#f2a33a,#ffc55c)}
+#pic .wave{fill:none;stroke:var(--red);stroke-width:1.5;opacity:.75}
+#pic .box rect{fill:light-dark(#fffaf0,#221c14);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.2}
+#pic .big{font-size:14px;font-weight:700}
+#pic .sm{font-size:11px}
+#pic .mut{opacity:.72}
+#pic .q{font:italic 600 13.5px "EB Garamond",serif}
+#pic .off{display:none}
+#pic .dim{opacity:.3}
+@media(prefers-reduced-motion:no-preference){#pic .boat{transition:transform 1s ease}}
+.nets .card{border-top:6px solid var(--k,var(--rule))}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 17 of 94</p>
+   <h1>After a night of empty nets, a fisherman meets the Lord in his own boat</h1>
+   <p class="lede">The crowd pushes Jesus to the water's edge, so he teaches from Simon's boat. Then he sends the tired crew into the deep, in daylight, against everything they know. The catch nearly sinks two boats. Simon falls at his knees: “Depart from me, for I am a sinful man, Lord.” Jesus answers with a new trade: catching people alive.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 5:1–11</dd>
+    <dt>Setting</dt><dd>The shore of the lake of Gennesaret near Capernaum; then the deep water</dd>
+    <dt>People</dt><dd>Jesus; Simon Peter and his crew; James and John, sons of Zebedee; the crowd</dd>
+    <dt>When</dt><dd>Early in the Galilean ministry, about AD 29–30; morning, after a night's fishing</dd>
+    <dt>Echoes</dt><dd>Isaiah 6:5–8, “Woe is me... a man of unclean lips”; Jeremiah 16:16, “many fishermen”</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A side view of the shore and the lake of Gennesaret, step by step from night to morning">
+    <div class="chips" id="nets" role="group" aria-label="Compare the three kinds of fishing net">
+     <button type="button" data-n="cast">Casting net</button>
+     <button type="button" data-n="seine">Drag net</button>
+     <button type="button" data-n="deep">Deep-water net</button>
+    </div>
+    <svg id="pic" class="night" viewBox="0 0 420 380" role="img" aria-label="A schematic side view. The beach slopes down from the left, where the crowd stands, into the lake. Under the water the bottom shelves gently and then drops to deep water on the right. Two fishing boats move between the shore and the deep as the steps go from night to morning."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#lake">Lake, not sea</a><a href="#culture">Culture</a><a href="#nets-sec">Nets</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>A sermon from a boat, then a lesson in the fisherman's own trade</h2>
+ <p>Simon is no stranger: Jesus has already been in his house and healed his mother-in-law (<a class="cite" data-src="web" data-line="221">4:38</a>). The scene “implies certain previous relations between Jesus and these young men” (<a class="cite" data-src="godet1" data-line="12537" data-k="previous relations">Godet</a>). Watch the two words Simon uses for Jesus: “Master” before the catch, “Lord” after it (<a class="cite" data-src="plummer" data-line="15189" data-k="change from">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>Now while the multitude pressed on him and heard the word of God, he was standing by the lake of Gennesaret. <b>2</b>He saw two boats standing by the lake, but the fishermen had gone out of them and were washing their nets. <b>3</b>He entered into one of the boats, which was Simon’s, and asked him to put out a little from the land. He sat down and taught the multitudes from the boat. <b>4</b>When he had finished speaking, he said to Simon, “Put out into the deep and let down your nets for a catch.” <b>5</b>Simon answered him, “Master, we worked all night and caught nothing; but at your word I will let down the net.” <b>6</b>When they had done this, they caught a great multitude of fish, and their net was breaking. <b>7</b>They beckoned to their partners in the other boat, that they should come and help them. They came and filled both boats, so that they began to sink. <b>8</b>But Simon Peter, when he saw it, fell down at Jesus’ knees, saying, “Depart from me, for I am a sinful man, Lord.” <b>9</b>For he was amazed, and all who were with him, at the catch of fish which they had caught; <b>10</b>and so also were James and John, sons of Zebedee, who were partners with Simon. Jesus said to Simon, “Don’t be afraid. From now on you will be catching people alive.” <b>11</b>When they had brought their boats to land, they left everything, and followed him.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="231-L241">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret, <b>2</b>And saw two ships standing by the lake: but the fishermen were gone out of them, and were washing their nets. <b>3</b>And he entered into one of the ships, which was Simon’s, and prayed him that he would thrust out a little from the land. And he sat down, and taught the people out of the ship. <b>4</b>Now when he had left speaking, he said unto Simon, Launch out into the deep, and let down your nets for a draught. <b>5</b>And Simon answering said unto him, Master, we have toiled all the night, and have taken nothing: nevertheless at thy word I will let down the net. <b>6</b>And when they had this done, they inclosed a great multitude of fishes: and their net brake. <b>7</b>And they beckoned unto their partners, which were in the other ship, that they should come and help them. And they came, and filled both the ships, so that they began to sink. <b>8</b>When Simon Peter saw it, he fell down at Jesus’ knees, saying, Depart from me; for I am a sinful man, O Lord. <b>9</b>For he was astonished, and all that were with him, at the draught of the fishes which they had taken: <b>10</b>And so was also James, and John, the sons of Zebedee, which were partners with Simon. And Jesus said unto Simon, Fear not; from henceforth thou shalt catch men. <b>11</b>And when they had brought their ships to land, they forsook all, and followed him.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="231-L241">Source text</a> · <a class="cite" data-src="grc" data-line="231-L241">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 1–3</div><h3>The pulpit</h3><p>The crowd presses Jesus to the water. The night's fishing is over and the nets are being washed. He borrows Simon's boat, puts out a little, sits and teaches.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 4–5</div><h3>The order</h3><p>“Put out into the deep.” In daylight, after a whole night of nothing. “Master... but at your word I will let down the net.”</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 6–7</div><h3>The catch</h3><p>The net begins to tear. They signal the partners' boat. Both boats fill and settle low in the water.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 8–10a</div><h3>The confession</h3><p>Simon falls at Jesus' knees: “Depart from me, for I am a sinful man, Lord.” Amazement grips everyone, James and John too.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 10b–11</div><h3>The call</h3><p>“Don't be afraid. From now on you will be catching people alive.” They bring the boats to land, leave everything, and follow.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>One morning told three ways, and a second catch three years later</h2>
+ <p>Mark and Matthew tell the call of the four fishermen briefly, with “I will make you fishers of men.” Only Luke has the sermon from the boat, the catch and Simon's confession. Robertson thinks Luke here “does not follow the chronology of Mark” and that the call came before 4:42–44 (<a class="cite" data-src="rwp" data-line="3204" data-k="chronology of Mark">Robertson</a>); Henry agrees (<a class="cite" data-src="henry" data-line="743" data-k="in order of time">Henry</a>). Calvin: the evangelists kept “no fixed and distinct order of dates” for nearby events (<a class="cite" data-src="calvin1" data-line="10271" data-k="no fixed">Calvin</a>).</p>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c3)"><h3>The same call as Mark 1 and Matthew 4</h3><p>Could Jesus twice have said “I will make you fishers of men,” and could they “have twice left all”? (<a class="cite" data-src="godet1" data-line="12408" data-k="certainly  the  same">Godet</a>; <a class="cite" data-src="godet1" data-line="12411" data-k="twice">Godet</a>). If they had been called before, they would have been “apostates” who went back to their nets (<a class="cite" data-src="calvin1" data-line="10286" data-k="apostates">Calvin</a>). Luke “alone relates the miracle” (<a class="cite" data-src="calvin1" data-line="10289" data-k="alone relates the miracle">Calvin</a>). So also <a class="cite" data-src="henry" data-line="743" data-k="more briefly related">Henry</a>, <a class="cite" data-src="rwp" data-line="3207" data-k="here assumed">Robertson</a> and Edersheim, for whom the accounts “must be carefully pieced together” (<a class="cite" data-src="elt" data-line="26037" data-k="carefully">Edersheim</a>).</p></div>
+  <div class="card" style="--k:var(--c2)"><h3>A later, further call</h3><p>JFB counts three: by the Jordan (John 1), at the nets (Matthew 4), and this, “their third and last before their appointment to the apostleship” (<a class="cite" data-src="jfb" data-line="686" data-k="Not their first call">JFB</a>). Plummer: would Peter, and Mark with him, have left out the miracle? “It is easier to believe that some of the disciples were called more than once” (<a class="cite" data-src="plummer" data-line="15298" data-k="called more than once">Plummer</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>Either may be right</h3><p>Augustine offers both readings (<a class="cite" data-src="catena" data-line="2095" data-k="Matthew and Mark here briefly">Catena</a>). Plummer in the end: “we must be content to remain in doubt” (<a class="cite" data-src="plummer" data-line="15302" data-k="content to remain in doubt">Plummer</a>). Godet explains why Mark, Peter's interpreter, might omit it: “Peter avoided giving prominence to himself” (<a class="cite" data-src="godet1" data-line="12424" data-k="Peter  avoided">Godet</a>).</p></div>
+ </div>
+ <p><b>Which the evidence favors:</b> most of the archive's writers read one morning, and the details fit: boats at the shore, two crews, nets washed and mended, all four leaving. The game can tell it as one event while noting that careful readers count two calls.</p>
+ <h3>Not the catch in John 21</h3>
+ <div class="then">
+  <div><div class="lbl">Luke 5 · the call</div><div class="s">Jesus is in Peter's boat and known at once. The fish are in deep water. The net tears. Peter says “Depart from me.”</div></div>
+  <div><div class="lbl">John 21 · the re-call, after the resurrection</div><div class="s">Jesus stands on the shore, unrecognized. The fish are near shore. The net holds. Peter jumps into the sea to reach him.</div></div>
+ </div>
+ <p class="src">Plummer lists seven differences: “nothing improbable in two miracles of a similar kind, one granted to emphasize and illustrate the call, the other the re-call, of the chief Apostle” (<a class="cite" data-src="plummer" data-line="15313" data-k="not recognized at first">Plummer</a>; <a class="cite" data-src="plummer" data-line="15322" data-k="nothing improbable">Plummer</a>). Augustine saw it first (<a class="cite" data-src="catena" data-line="2057" data-k="very different">Catena</a>). Godet: to restore Peter, Jesus placed him “in a similar situation to that in which he was when first called” (<a class="cite" data-src="godet1" data-line="12577" data-k="similar  situation">Godet</a>). Edersheim: the empty night must have recalled “the former event” (<a class="cite" data-src="elt" data-line="69293" data-k="former event">Edersheim</a>).</p>
+ <div class="two">
+  <div><h3>They had met before</h3>
+   <p>Andrew brought his brother to Jesus by the Jordan (John 1:40–42) (<a class="cite" data-src="tsk" data-line="447" data-k="Joh 1:41,42">TSK</a>). They had been at Cana and in Judea with him (<a class="cite" data-src="henry" data-line="749" data-k="John's baptism">Henry</a>), then “returned to their ordinary avocations” (<a class="cite" data-src="farrar" data-line="6664" data-k="ordinary">Farrar</a>). “Master” is “not surely a first acquaintance, but a relationship already formed” (<a class="cite" data-src="jfb" data-line="696" data-k="relationship already formed">JFB</a>).</p></div>
+  <div><h3>What “follow” meant</h3>
+   <p>“Follow Me” would be “readily understood, as implying a call to become the permanent disciple of a teacher” (<a class="cite" data-src="elt" data-line="25913" data-k="permanent disciple">Edersheim</a>). But the rabbis' disciples followed “in order to learn; they, in order to do, and to enter into fellowship with His Work” (<a class="cite" data-src="elt" data-line="25937" data-k="in order to learn">Edersheim</a>). Godet calls it the founding of “the Christian ministry” (<a class="cite" data-src="godet1" data-line="12395" data-k="Christian  ministry">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="lake" class="band"><div class="wrap">
+ <h2>Luke alone calls it a lake, because it is one</h2>
+ <p>“With characteristic accuracy Luke never calls it a sea, while the others never call it a lake” (<a class="cite" data-src="rwp" data-line="3230" data-k="characteristic accuracy">Robertson</a>, quoting <a class="cite" data-src="plummer" data-line="14998" data-k="characteristic accuracy">Plummer</a>). Outside Revelation's “lake of fire,” the word <i>limnē</i> is Luke's alone in the New Testament (<a class="cite" data-src="plummer" data-line="15000" data-k="peculiar to Lk">Plummer</a>).</p>
+ <div class="names" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+  <div class="nm" style="--k:var(--c1)"><div class="h">Sea of Chinnereth</div><div class="heb">Old Testament (Num 34:11; Josh 12:3)</div><div class="m">“Harp,” from its shape</div><p>The lake “lies, in shape, like a harp” (<a class="cite" data-src="smith" data-line="19338" data-k="like  a  harp">Smith</a>; <a class="cite" data-src="easton" data-line="7000" data-k="harp-like">Easton</a>).</p></div>
+  <div class="nm" style="--k:var(--c2)"><div class="h">Sea of Galilee</div><div class="heb">Matthew, Mark</div><div class="m">Hebrew <i>yam</i>, any water</div><p>“The Galilaean and Jewish Evangelists unconsciously follow the Hebrew idiom which applies the name <i>yam</i>, ‘sea,’ to every piece of water” (<a class="cite" data-src="farrar" data-line="6492" data-k="Hebrew idiom">Farrar</a>). “In the Hebrew tongue, any extent of water, whether it be sweet or salt, is called a sea” (<a class="cite" data-src="catena" data-line="2027" data-k="any extent of water">Theophylact</a>).</p></div>
+  <div class="nm" style="--k:var(--c3)"><div class="h">Sea of Tiberias</div><div class="heb">John 6:1; 21:1</div><div class="m">After Herod's new city</div><p>John wrote when Tiberias, “only just been founded” in Jesus' day, had grown into a flourishing town (<a class="cite" data-src="farrar" data-line="6500" data-k="Tiberias">Farrar</a>).</p></div>
+  <div class="nm" style="--k:var(--red)"><div class="h">Lake of Gennesaret</div><div class="heb">Luke 5:1 · Greek <i>limnē</i></div><div class="m">The accurate Greek word</div><p>Luke, “writing for the Greeks, accurately calls it a lake” (<a class="cite" data-src="farrar" data-line="6492" data-k="accurately calls it a lake">Farrar</a>). When he says “sea” he means the open sea (<a class="cite" data-src="plummer" data-line="15001" data-k="ordinary sense">Plummer</a>). The rabbis took “Gennesaret” as “gardens of princes” (<a class="cite" data-src="farrar" data-line="6496" data-k="gardens of princes">Farrar</a>; <a class="cite" data-src="elt" data-line="20545" data-k="Gardens of Princes">Edersheim</a>).</p></div>
+ </div>
+ <p>Calvin says the same in a phrase: Matthew and Mark speak “according to the usual custom of their language” (<a class="cite" data-src="calvin1" data-line="10301" data-k="usual custom of their language">Calvin</a>). That Luke, who sailed the Mediterranean (Acts 27), knew a real sea from a lake is <span class="flag">My observation</span>.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The lake's main trade, worked at night by family crews</h2>
+ <div class="odds">
+  <div style="--k:var(--c3)"><div class="big">Night</div><p>“Through the whole of the best time for fishing they had toiled fruitlessly” (<a class="cite" data-src="plummer" data-line="15072" data-k="time for fishing">Plummer</a>). “Fish were got at night, and near shore” (<a class="cite" data-src="bruce" data-line="5537" data-k="fish were got at night">Bruce</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">230</div><p>Fishing boats on the lake by Josephus's count, four or five men each, open and “without decks” (<a class="cite" data-src="barnes" data-line="1701" data-k="230">Barnes</a>). Farrar's “4000 vessels” counts everything afloat (<a class="cite" data-src="farrar" data-line="6538" data-k="4000">Farrar</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">37</div><p>Kinds of fish found in the lake (<a class="cite" data-src="easton" data-line="6669" data-k="thirty-seven">Easton</a>), “chiefly a kind of mullet” (<a class="cite" data-src="smith" data-line="20336" data-k="mullet">Smith</a>). Shoals “sometimes cover an acre or more” (<a class="cite" data-src="plummer" data-line="15107" data-k="density">Plummer</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>A free and profitable trade</h3>
+   <p>Fishing was “not only the most generally pursued, but perhaps the most lucrative” of the lake's industries (<a class="cite" data-src="elt" data-line="25859" data-k="most generally pursued">Edersheim</a>). It was pursued “by thousands of families,” best at the north end where streams entered, and “very profitable” (<a class="cite" data-src="smith" data-line="20324" data-k="thousands  of  families">Smith</a>). By a tradition traced to Joshua, anyone could fish the lake, but nets could not be fixed in place, so as not to block boats (<a class="cite" data-src="elt" data-line="25863" data-k="days of Joshua">Edersheim</a>; <a class="cite" data-src="elt" data-line="26051" data-k="forbidden to fix nets">Edersheim</a>).</p>
+   <p>Catches were salted at Taricheae, “pickling places,” and the fish of Galilee were known across the Roman world (<a class="cite" data-src="smith" data-line="19909" data-k="pickling places">Smith</a>). A catch like this “must have been carried to Tarichea to be cured. They could not be otherwise used in that tropical climate” (<a class="cite" data-src="smith" data-line="19974" data-k="Tarichea">Smith</a>).</p>
+   <h3>Partners in two boats</h3>
+   <p>Luke has two words: <i>metochoi</i> (verse 7), sharers in a common work, and <i>koinōnoi</i> (verse 10), business associates (<a class="cite" data-src="rwp" data-line="3313" data-k="partners">Robertson</a>; <a class="cite" data-src="plummer" data-line="15128" data-k="personal fellowship">Plummer</a>; <a class="cite" data-src="godet1" data-line="12499" data-k="associates">Godet</a>). Robertson: “the two pairs of brothers who have a business company under Simon's lead” (<a class="cite" data-src="rwp" data-line="3317" data-k="business company">Robertson</a>). Zebedee had hired servants (Mark 1:20), so his family was probably the richer (<a class="cite" data-src="farrar" data-line="6713" data-k="hired  servants">Farrar</a>); such men were “not unfrequently men of means and standing” (<a class="cite" data-src="elt" data-line="25893" data-k="men of means and standing">Edersheim</a>).</p></div>
+  <div><h3>Washing the nets</h3>
+   <p>Cleaning out “the sand and pebbles, with which such a night's work would clog them” (<a class="cite" data-src="elt" data-line="25856" data-k="sand">Edersheim</a>), then hanging them up to dry (<a class="cite" data-src="plummer" data-line="15034" data-k="hanging them up to dry">Plummer</a>). The day's work was over: they “had no intention of beginning another by daylight” (<a class="cite" data-src="godet1" data-line="12432" data-k="night  fishing  was">Godet</a>).</p>
+   <h3>Night fishing in the 1800s</h3>
+   <p>W. M. Thomson, quoted by Barnes: “With blazing torch the boat glides over the flashing sea... and often you see the tired fishermen come sullenly into harbour in the morning, having toiled all night in vain” (<a class="cite" data-src="barnes" data-line="1752" data-k="carried on at night">Barnes</a>).</p>
+   <h3>Teaching from the water</h3>
+   <p>“The smooth still water of the lake must have served excellently to convey the sounds to those who stood on the shore” (<a class="cite" data-src="clarke" data-line="1428" data-k="smooth still water">Clarke</a>). Probably “a small bay or cove,” the people round him “in the form of an amphitheatre” (<a class="cite" data-src="barnes" data-line="1711" data-k="amphitheatre">Barnes</a>); the north shore has more than seventeen such bays in six miles (<a class="cite" data-src="elt" data-line="20565" data-k="seventeen">Edersheim</a>). A cove near Tabgha, the “Bay of Parables,” has been tested for its acoustics <span class="flag">Not from the archive</span>.</p>
+   <h3>Why fishermen?</h3>
+   <p>Independent men “with no servile tempers about them,” called “not from their dreams, but from work they were contented to do from day to day” (<a class="cite" data-src="smith" data-line="20344" data-k="no  servile">Smith</a>; <a class="cite" data-src="smith" data-line="20358" data-k="not  from  their  dreams">Smith</a>). “None of the Twelve were called when idle” (<a class="cite" data-src="plummer" data-line="14981" data-k="were called when">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="nets-sec" class="band"><div class="wrap">
+ <h2>Three nets in the Gospels, and the one Luke means works in deep water</h2>
+ <p>Luke uses <i>diktyon</i>, “the most general term for nets of all kinds” (<a class="cite" data-src="plummer" data-line="15047" data-k="most general term">Plummer</a>). Use the three buttons above the picture to see each net.</p>
+ <div class="cards nets">
+  <div class="card" style="--k:var(--c1)"><h3>Casting net · <i>amphiblēstron</i></h3><p>Round, thrown by one man “from a rock or a boat at any fish that might be seen,” “like the top of a tent” (<a class="cite" data-src="easton" data-line="12836" data-k="casting-net">Easton</a>). What Simon and Andrew were throwing in Mark 1:16.</p></div>
+  <div class="card" style="--k:var(--c2)"><h3>Drag net · <i>sagēnē</i></h3><p>Large, “requiring many men to work it,” drawn to shore or into the boat (<a class="cite" data-src="easton" data-line="12832" data-k="drag-net">Easton</a>): the net of the parable in Matt 13:47. Clarke pictures it worked from the beach in a half-circle (<a class="cite" data-src="clarke" data-line="1422" data-k="semicircle">Clarke</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><h3>Deep-water net · <i>diktyon</i></h3><p>Easton: the bag-net “used for enclosing fish in deep water (Luke 5:4-9)” (<a class="cite" data-src="easton" data-line="12839" data-k="bag-net">Easton</a>). Thomson thought Simon toiled with a net that would “enclose the fish out in deep water” (<a class="cite" data-src="barnes" data-line="1741" data-k="drag-net">Barnes</a>).</p></div>
+ </div>
+ <p><b>Which is meant:</b> the text does not say, but the details point to a large net let down by a crew: Jesus sends them “into the deep,” “let down” is plural, and the fish are “enclosed.” Farrar calls the <i>diktya</i> “castingnets” (<a class="cite" data-src="farrar" data-line="6558" data-k="castingnets">Farrar</a>), but a casting net is a one-man net and does not fit. The trammel net often suggested in modern books is not in the archive <span class="flag">Not from the archive</span>.</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Six hundred and eighty feet below the sea, ringed with fishing towns</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the north and west shores of the lake of Gennesaret, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline is drawn; the line joins places along the shore. The sites of Bethsaida and Taricheae are uncertain. Coordinates are from my own knowledge, not the archive.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two">
+  <div><h3>The lake</h3>
+   <p>About 12½ miles long and 4 to 7½ broad, its surface 682 feet below the Mediterranean (<a class="cite" data-src="easton" data-line="7007" data-k="682 feet">Easton</a>). “The greater part of our Lord's ministry was accomplished at what may be truly called the bottom of a trench” (<a class="cite" data-src="smith" data-line="19228" data-k="bottom  of  a  trench">Smith</a>). “Sweet water, full of fish... at once food, drink and air” (<a class="cite" data-src="smith" data-line="19327" data-k="full  of  fish">Smith</a>). The rabbis: “Jehovah hath created seven seas, but the Sea of Gennesaret is His delight” (<a class="cite" data-src="smith" data-line="19334" data-k="seven  seas">Smith</a>).</p></div>
+  <div><h3>The climate</h3>
+   <p>Coming down from the hills you pass from Southern Europe “to the climate and scenery of the barer tropics” (<a class="cite" data-src="smith" data-line="19289" data-k="barer  tropics">Smith</a>). The air hangs still and heavy, and then “arise those sudden storms for which the region is notorious” (<a class="cite" data-src="smith" data-line="19315" data-k="sudden  storms">Smith</a>). Edersheim thinks the empty night may have been “a night of storm” (<a class="cite" data-src="elt" data-line="25853" data-k="night of storm">Edersheim</a>). In Jesus' day “nine cities” stood round it in “an almost unbroken ring of building” (<a class="cite" data-src="smith" data-line="19563" data-k="nine  cities">Smith</a>; <a class="cite" data-src="smith" data-line="19579" data-k="unbroken  ring">Smith</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>Holiness in a fishing boat: the Lord's presence shows a man himself</h2>
+ <h3>Two names for Jesus, one on each side of the catch</h3>
+ <div class="pair" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+  <div style="--k:var(--c4)"><div class="lbl">Verse 5 · before</div><div class="s">“Master” · <i>epistata</i></div><p>“One standing over”: an overseer. Only Luke uses it, always of Jesus. “This word recognizes Christ's authority” (<a class="cite" data-src="rwp" data-line="3285" data-k="Master (epistata)">Robertson</a>). Luke never uses “Rabbi,” which “would not be so intelligible to Gentiles” (<a class="cite" data-src="plummer" data-line="15066" data-k="intelligible to Gentiles">Plummer</a>).</p></div>
+  <div style="--k:var(--red)"><div class="lbl">Verse 8 · after</div><div class="s">“Lord” · <i>Kyrie</i></div><p>The “Master” whose orders must be obeyed becomes the “Lord” whose holiness “causes moral agony to the sinner” (<a class="cite" data-src="plummer" data-line="15189" data-k="change from">Plummer</a>). It is “the more religious expression” (<a class="cite" data-src="godet1" data-line="12495" data-k="more  religious  expression">Godet</a>).</p></div>
+ </div>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Isaiah saw the King on his throne; Simon saw him in his boat</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 6:5 · 8th century BC</span><q>“Woe is me! For I am undone, because I am a man of unclean lips... for my eyes have seen the King, Yahweh of Armies!”</q></div>
+  <div class="mid"><div class="arrow">→</div>Holiness seen, sin confessed, fear answered, a mission given</div>
+  <div class="end"><span class="r">Luke 5:8, 10</span><q>“Depart from me, for I am a sinful man, Lord.” “Don't be afraid. From now on you will be catching people alive.”</q></div>
+ </div>
+ <p>JFB on Luke: “Woe is me, Lord! How shall I abide this blaze of glory?... (Compare Is 6:5.)” (<a class="cite" data-src="jfb" data-line="706" data-k="Compare Is 6:5">JFB</a>). JFB on Isaiah lists Luke 5:8 among those on whom the presence of God had the same effect (<a class="cite" data-src="isa" data-line="600" data-k="Lu 5:8">JFB on Isaiah</a>); so do Farrar and the Treasury (<a class="cite" data-src="farrar" data-line="6629" data-k="vi. 5">Farrar</a>; <a class="cite" data-src="tsk" data-line="457" data-k="Isa 6:5">TSK</a>). Henry on Isaiah: “Isaiah was thus humbled, to prepare him for the honour he was now to be called to as a prophet” (<a class="cite" data-src="isa" data-line="586" data-k="thus humbled">Henry on Isaiah</a>), and then: “Here am I; send me” (<a class="cite" data-src="isa" data-line="594" data-k="Here am I; send me">Henry on Isaiah</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Step</th><th>Isaiah 6</th><th>Luke 5</th></tr></thead>
+  <tbody id="isa6"></tbody>
+ </table></div>
+ <p class="src">The step-by-step table is my own arrangement of the two texts <span class="flag">My observation</span>. The archive supports the link at the confession; Henry draws out the commission on Isaiah's side.</p>
+ <h3>All the Old Testament links</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>A prediction made here and kept at Pentecost</h3>
+ <div class="then">
+  <div><div class="lbl">Luke 5:10 · Jesus to Simon</div><div class="s">“From now on you will be catching people alive.”</div></div>
+  <div><div class="lbl">Acts 2:41 · after Peter's sermon</div><div class="s">“There were added that day about three thousand souls.”</div></div>
+ </div>
+ <p class="src">“The great Pentecost will one day prove that Christ's prophecy will come true” (<a class="cite" data-src="rwp" data-line="3348" data-k="Pentecost">Robertson</a>). “Then the type of this great draught of fishes was abundantly answered” (<a class="cite" data-src="henry" data-line="771" data-k="three thousand souls">Henry</a>; <a class="cite" data-src="farrar" data-line="6688" data-k="3000">Farrar</a>; <a class="cite" data-src="tsk" data-line="453" data-k="Ac 2:41">TSK</a>). The commission was restored after Peter's fall, at the second catch (<a class="cite" data-src="plummer" data-line="15240" data-k="second miraculous draught">Plummer</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Luke calls it the lake of Gennesaret, the accurate word: a freshwater lake about 13 miles long, 680 feet below sea level, ringed with fishing towns. The other Gospels follow the Hebrew habit of calling it a sea.</li>
+  <li>Fishing was the lake's main trade, done at night by crews in small open boats, often in family partnerships. Simon's crew and Zebedee's sons worked two boats together.</li>
+  <li>Jesus taught from Simon's boat, then told tired fishermen to fish by day in deep water, against all their experience. Simon obeyed “at your word.”</li>
+  <li>The net began to tear and both boats sank low. It was at least a miracle of knowledge: Jesus saw where the fish were.</li>
+  <li>Simon answered not with thanks but with fear of his own sin. Like Isaiah, he saw holiness, confessed, was reassured, and was sent.</li>
+  <li>“From now on you will be catching people alive.” The verb means to take alive. The promise first came true at Pentecost.</li>
+  <li>They left the biggest catch of their lives on the beach and followed him. It is probably the call Mark and Matthew tell, and a different event from the catch in John 21.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 5:1–11, especially (1) whether this is the call of Mark 1:16–20, and its relation to John 21; (2) the kind of net; (3) first-century fishing on the lake: partnerships, taxes and leases under Herod Antipas, which the archive does not cover; (4) whether Luke intends the Isaiah 6 parallel; (5) the sites of Capernaum and Bethsaida.</li>
+  <li><b>From my own knowledge, not the archive:</b> the trammel net; the acoustics of the cove near Tabgha; the first-century boat found near Magdala in 1986; the excavations at Tell Hum; all map coordinates; that Luke had sailed the Mediterranean; the four-step Isaiah table; the links to 2 Kings 5 (as obedience to a prophet's word) and 1 Kings 19:19–21.</li>
+  <li><b>Not verified:</b> the lake's depth (the archive's figures disagree); Farrar's “4000 vessels”; Josephus's numbers, since the books cited (<i>Jewish War</i> 3, <i>Life</i>) are not in the archive.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="17-miraculous-catch-simon-called.md">Scene 17 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 17. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece: side view of shore and lake ----------
+const SURF = 170;
+const beachY = x => x < 50 ? 128 + 0.16 * x : 136 + (x - 50) * 0.42;
+const person = (cls, x, y, id) => `<circle ${id ? `id="${id}" ` : ""}class="p ${cls}" cx="${x}" cy="${y}" r="5"/>`;
+const crowdPts = [];
+for (let k = 0; k < 15; k++) { const x = 6 + k * 7; crowdPts.push([x, beachY(x) - 6], [x + 3, beachY(x) - 14]); }
+const fishDots = (pts, r) => pts.map(p => `<ellipse class="fish" cx="${p[0]}" cy="${p[1]}" rx="${r}" ry="${(r * 0.55).toFixed(1)}"/>`).join("");
+const netFull = [];
+for (let row = 0; row < 6; row++) for (let k = 0; k < 6 - (row > 3 ? 1 : 0); k++) netFull.push([-17 + k * 7 + (row % 2) * 3, 14 + row * 9]);
+const load = [[-18, -11], [-10, -12], [-2, -11], [6, -12], [14, -11], [-14, -16], [-4, -16], [8, -16]];
+const boat = (id, crew) => `<g class="boat" id="${id}">
+  <g class="net off" data-net="empty"><path class="net" d="M-20 4 L-28 82 L28 82 L20 4"/><path class="net" d="M-24 43 L24 43 M-6 4 L-8 82 M6 4 L8 82"/></g>
+  <g class="off" data-net="full"><path class="net" d="M-20 4 L-28 70 Q0 86 28 70 L20 4"/>${fishDots(netFull, 3.2)}<path class="tear" d="M24 30 l5 4 l-5 4 l5 4 l-5 4"/></g>
+  <circle class="torch off" cx="27" cy="-14" r="3.5"/>
+  <g class="load off">${fishDots(load, 3.4)}</g>
+  ${crew}
+  <path class="hull" d="M-30 -8 L30 -8 L22 4 L-22 4 Z"/></g>`;
+$("pic").innerHTML = `
+ <rect class="sky" x="0" y="0" width="420" height="${SURF}"/>
+ <circle class="moon" id="moon" cx="352" cy="38" r="13"/>
+ <circle class="sun off" id="sun" cx="370" cy="40" r="14"/>
+ <rect class="water" x="0" y="${SURF}" width="420" height="${380 - SURF}"/>
+ <line class="surf" x1="120" y1="${SURF}" x2="420" y2="${SURF}"/>
+ <path class="ground" d="M0 128 L50 136 Q100 150 130 ${SURF} Q172 196 202 232 Q246 300 420 326 L420 380 L0 380 Z"/>
+ <text class="sm mut" x="150" y="214">shallow shelf</text>
+ <text class="sm mut" x="404" y="300" text-anchor="end">the deep</text>
+ <text class="sm mut" x="6" y="152">shore</text>
+ <g class="off" id="shoal">${fishDots([[300,262],[312,258],[324,264],[306,272],[318,270],[330,274],[296,276],[342,268],[336,282],[310,284]], 3.4)}<text class="sm" x="318" y="300" text-anchor="middle">a shoal in the deep</text></g>
+ <g class="crowd off" id="crowd">${crowdPts.map(p => `<circle cx="${p[0]}" cy="${p[1].toFixed(1)}" r="3.4"/>`).join("")}</g>
+ <g class="off" id="washers">${person("crew", 108, beachY(108) - 6)}${person("sim", 118, beachY(118) - 6)}<path class="net" d="M98 ${beachY(98) + 1} q6 -6 12 0 q6 -6 12 0 q6 -6 12 0"/><text class="sm" x="60" y="190">washing the nets</text></g>
+ <g class="off" id="voice"><path class="wave" d="M150 140 q-10 10 0 20"/><path class="wave" d="M136 130 q-16 20 0 40"/><path class="wave" d="M122 120 q-22 30 0 60"/></g>
+ ${boat("boatA", `${person("sim", -12, -14, "simon")}${person("crew", 2, -14)}<g id="jesus" class="off">${person("jes", 16, -14)}</g>`)}
+ ${boat("boatB", `<g id="crewB">${person("crew", -8, -14)}${person("crew", 8, -14)}</g>`)}
+ <g class="off" id="beckon"><path class="wave" d="M262 120 q8 -8 16 0"/><path class="wave" d="M258 110 q12 -12 24 0"/></g>
+ <g class="off" id="walkers">${person("jes", 34, beachY(34) - 6)}${person("sim", 48, beachY(48) - 6)}${person("crew", 60, beachY(60) - 6)}${person("crew", 72, beachY(72) - 6)}<path class="wave" d="M28 112 L4 112 M10 106 L4 112 L10 118"/><text class="sm" x="8" y="102">followed him</text></g>
+ <g class="off box" id="isabox"><rect x="10" y="10" width="300" height="72" rx="6"/>
+  <text class="sm mut" x="20" y="28">Isaiah 6:5</text><text class="q" x="20" y="44">“Woe is me!... a man of unclean lips”</text>
+  <text class="sm mut" x="20" y="60">Luke 5:8</text><text class="q" x="20" y="75">“Depart from me, for I am a sinful man, Lord”</text></g>
+ <g class="off box" id="zbox"><rect x="10" y="10" width="270" height="52" rx="6"/>
+  <text class="q" x="20" y="31">“catching people alive”</text><text class="sm mut" x="20" y="50">zōgrōn: taken alive, for life</text></g>
+ <text class="big" id="cap" x="12" y="30"></text>
+ <g class="off" id="demo"></g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+const at = (id, x, sunk) => { $(id).style.transform = `translate(${x}px,${SURF + (sunk ? 6 : 0)}px)`; };
+const part = (id, sel, on) => $(id).querySelectorAll(sel).forEach(e => e.classList.toggle("off", !on));
+// steps: [time, A x, B x, A net, sunk, B sunk]
+const LAYOUT = [
+ ["night", 296, 372, "empty", 0, 0], ["dawn", 152, 196, "", 0, 0], ["day", 182, 148, "", 0, 0],
+ ["day", 300, 148, "empty", 0, 0], ["day", 300, 236, "full", 0, 0], ["day", 292, 352, "", 1, 1],
+ ["day", 292, 352, "", 1, 1], ["day", 292, 352, "", 1, 1], ["day", 150, 194, "", 1, 1]
+];
+const CAPS = ["all night: nothing", "morning", "a little out from the land", "into the deep", "", "", "", "", ""];
+
+function scene(i) {
+ const L = LAYOUT[i];
+ $("pic").setAttribute("class", L[0]);
+ show("demo", false);
+ document.querySelectorAll("#nets button").forEach(b => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
+ show("moon", L[0] === "night"); show("sun", L[0] !== "night");
+ $("sun").setAttribute("cy", L[0] === "dawn" ? 150 : 40);
+ show("boatA", true); show("boatB", true);
+ at("boatA", L[1], L[4]); at("boatB", L[2], L[5]);
+ part("boatA", "[data-net=empty]", L[3] === "empty"); part("boatA", "[data-net=full]", L[3] === "full");
+ part("boatB", "[data-net=empty]", i === 0); part("boatB", "[data-net=full]", false);
+ part("boatA", ".torch", i === 0); part("boatB", ".torch", i === 0);
+ part("boatA", ".load", i >= 5); part("boatB", ".load", i >= 5);
+ $("boatA").querySelectorAll(".load").forEach(e => e.classList.toggle("dim", i === 7));
+ $("boatB").querySelectorAll(".load").forEach(e => e.classList.toggle("dim", i === 7));
+ show("jesus", i >= 2 && i <= 7);
+ $("simon").setAttribute("cy", i === 6 ? -6 : -14);
+ $("simon").setAttribute("cx", i === 6 ? 10 : -12);
+ part("boatA", ".crew", i !== 1 && i !== 8);
+ $("simon").classList.toggle("off", i === 1 || i === 8);
+ show("crewB", i !== 1 && i !== 8 && i !== 2);
+ show("washers", i === 1);
+ show("crowd", i >= 1);
+ $("crowd").classList.toggle("lit", i === 7);
+ show("voice", i === 2);
+ show("shoal", i === 3);
+ show("beckon", i === 4);
+ show("isabox", i === 6);
+ show("zbox", i === 7);
+ show("walkers", i === 8);
+ $("cap").textContent = CAPS[i];
+}
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 5", h:"All night on the lake, and nothing", p:"Two crews work through the dark, the best time for fishing, letting down the net and hauling it up empty. Fishermen on this lake were still fishing by torchlight in the 1800s, and still coming in “sullenly into harbour in the morning, having toiled all night in vain.”", s:c("Plummer","plummer",15072,"time for fishing") + " · " + c("JFB","jfb",698,"usual time of fishing") + " · " + c("Barnes","barnes",1752,"carried on at night")},
+ {t:"Verses 1–2", h:"Morning: washing the nets as the crowd arrives", p:"The boats lie close to the beach. The fishermen are cleaning sand and pebbles out of the nets before hanging them to dry: the day's work is over. A crowd presses down the slope “to hear the word of God,” pushing Jesus to the water's edge.", s:c("Edersheim","elt",25856,"sand") + " · " + c("Plummer","plummer",15034,"hanging them up to dry") + " · " + c("Robertson","rwp",3214,"eager")},
+ {t:"Verse 3", h:"Simon's boat becomes a pulpit", p:"Jesus steps into Simon's boat and asks him to put out “a little”: “just far enough to give command of the audience.” He sits, as teachers did, and speaks across the still water to the people on the sloping shore, “in the form of an amphitheatre.”", s:c("Bruce","bruce",5427,"command of the audience") + " · " + c("Clarke","clarke",1428,"smooth still water") + " · " + c("Barnes","barnes",1711,"amphitheatre") + " · " + c("Plummer","plummer",15054,"pulpit")},
+ {t:"Verses 4–5", h:"“Put out into the deep”: in daylight, past the shelf", p:"“Success was doubly improbable: it was day, and in deep water.” The order to steer is to Simon alone; “let down” is to the whole crew. “Master, we worked all night and caught nothing; but at your word I will let down the net.” Edersheim: the miracle was that Jesus “had seen through those waters down where the multitude of fishes was.”", s:c("Bruce","bruce",5537,"fish were got at night") + " · " + c("Robertson","rwp",3271,"master of the") + " · " + c("Plummer","plummer",15081,"relying upon") + " · " + c("Edersheim","elt",26006,"seen through those waters")},
+ {t:"Verses 6–7", h:"The net begins to tear; signs to the other boat", p:"The net “was breaking”: beginning to tear. There is no time to shout, or they are too stunned to call, so they signal the partners' boat. “The instinct of work prevails at first over the sense that a miraculous power has been exerted.”", s:c("Plummer","plummer",15104,"beginning to break") + " · " + c("Plummer","plummer",15118,"too") + " · " + c("Bruce","bruce",5555,"needful stillness") + " · " + c("Farrar","farrar",6606,"inimitable")},
+ {t:"Verse 7", h:"Two boats loaded to the gunwale", p:"Both boats fill “so that they began to sink”: low in the water, not going under. Henry tries to imagine it: if each boat carried five or six tons, “what a vast quantity of fish” it took to overload them both.", s:c("Robertson","rwp",3329,"began to sink") + " · " + c("Farrar","farrar",6617,"gunwale") + " · " + c("Henry","henry",761,"five or six tons")},
+ {t:"Verses 8–10a", h:"“Depart from me, for I am a sinful man, Lord”", p:"Simon falls at Jesus' knees in his own boat. He has stopped saying “Master” and says “Lord.” It is the cry of Isaiah in the Temple: holiness seen, and a man suddenly aware of himself. “A wonder held him round,” and James and John too.", s:c("Plummer","plummer",15174,"so intense") + " · " + c("JFB","jfb",706,"Compare Is 6:5") + " · " + c("Robertson","rwp",3341,"wonder held him round")},
+ {t:"Verse 10b", h:"“Don't be afraid. You will be catching people alive”", p:"The fish in the boats are caught to die. The verb Jesus uses, <i>zōgrōn</i>, was used of sparing prisoners' lives: people are to be caught “alive and for life, not dead and for death.” The crowd on the shore is the new catch.", s:c("Robertson","rwp",3347,"not dead and for death") + " · " + c("Plummer","plummer",15254,"sparing the lives") + " · " + c("Farrar","farrar",6682,"glittering")},
+ {t:"Verse 11", h:"Two full boats left on the beach", p:"They bring the boats to land and leave everything, at the moment their trade “prospered in their hands more than ever it had done.” Luke alone adds the word “everything.”", s:c("Henry","henry",773,"calling prospered") + " · " + c("Plummer","plummer",15291,"favourite") + " · " + c("Barnes","barnes",1789,"couple of small boats")}
+], scene, {unit:"Moment", next:"Next moment"});
+
+// Net comparison overlay
+const NETS = {
+ cast: [`<rect class="water" x="124" y="172" width="296" height="206"/><path class="ground" d="M124 196 Q200 214 250 250 Q300 300 420 326 L420 380 L124 380 Z"/>
+  <g transform="translate(210,${SURF})"><path class="hull" d="M-30 -8 L30 -8 L22 4 L-22 4 Z"/>${person("crew", 4, -14)}</g>
+  <path class="net" d="M214 156 L178 214 M214 156 L196 222 M214 156 L232 222 M214 156 L250 214"/><path class="net" d="M178 214 Q214 236 250 214"/>
+  <text class="sm" x="270" y="200">one man throws it</text><text class="sm" x="270" y="214">over fish he can see</text>`,
+  "Casting net · amphiblēstron", "A round net with weights on its edge, thrown by one man from a rock or a boat “at any fish that might be seen,” and pulled closed. This is what Simon and Andrew were throwing in Mark 1:16. It is not a net for a whole crew in deep water. " + c("Easton","easton",12836,"casting-net")],
+ seine: [`<rect class="water" x="124" y="172" width="296" height="206"/><path class="ground" d="M124 196 Q200 214 250 250 Q300 300 420 326 L420 380 L124 380 Z"/>
+  <g transform="translate(360,${SURF})"><path class="hull" d="M-30 -8 L30 -8 L22 4 L-22 4 Z"/>${person("crew", -6, -14)}${person("crew", 8, -14)}</g>
+  <path class="net" d="M132 172 L340 172 M132 172 L150 206 M180 172 L196 220 M230 172 L244 258 M280 172 L290 300 M330 172 L336 318"/><path class="net" d="M150 206 Q240 270 336 318"/>
+  <text class="sm" x="134" y="160">one end held on shore</text><text class="sm" x="270" y="360">swept round and hauled in</text>`,
+  "Drag net · sagēnē", "A long wall of net with floats on top and weights below, “requiring many men to work it.” Clarke describes the shore seine: one end held on the beach, the boat rows out in a half-circle, and the whole net is hauled to land. Jesus' parable of the net (Matt 13:47) uses this word. " + c("Easton","easton",12832,"drag-net") + " · " + c("Clarke","clarke",1422,"semicircle")],
+ deep: [`<rect class="water" x="124" y="172" width="296" height="206"/><path class="ground" d="M124 196 Q200 214 250 250 Q300 300 420 326 L420 380 L124 380 Z"/>
+  <g transform="translate(300,${SURF})"><path class="hull" d="M-30 -8 L30 -8 L22 4 L-22 4 Z"/>${person("sim", -12, -14)}${person("crew", 2, -14)}${person("crew", 16, -14)}<path class="net" d="M-20 4 L-28 70 Q0 86 28 70 L20 4"/>${fishDots(netFull, 3.2)}</g>
+  <text class="sm" x="134" y="200">let down by a crew</text><text class="sm" x="134" y="214">in deep water</text>`,
+  "Deep-water net · diktyon", "Luke's word is the general one for any net. Easton takes it here as a bag-net “used for enclosing fish in deep water (Luke 5:4-9),” and Thomson thought Simon had toiled all night with such a net. The details fit: “into the deep,” a crew letting it down, fish “enclosed.” " + c("Easton","easton",12839,"bag-net") + " · " + c("Plummer","plummer",15047,"most general term") + " · " + c("Barnes","barnes",1741,"drag-net")]
+};
+for (const b of document.querySelectorAll("#nets button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => {
+  const n = NETS[b.dataset.n];
+  document.querySelectorAll("#nets button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+  $("demo").innerHTML = n[0];
+  show("demo", true);
+  steps.custom("Which net?", n[1], n[2] + " <span class='src'>Press Next moment to return to the story.</span>");
+ });
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["1", "“pressed on him”", "<i>epikeisthai</i>", "To lie upon, as a stone on a tomb. It “vividly pictures the eager crowds.” " + c("Robertson","rwp",3214,"eager")],
+ ["1", "“lake”", "<i>limnē</i>", "Only Luke uses it in the New Testament, apart from Revelation's “lake of fire.” " + c("Plummer","plummer",15000,"peculiar to Lk")],
+ ["2", "“the fishermen”", "<i>hoi halieis</i>", "An old Homeric word, “sea-folk.” " + c("Robertson","rwp",3242,"fishermen") + "; " + c("Plummer","plummer",15031,"sea-folk")],
+ ["3", "“put out a little”", "<i>epanagagein oligon</i>", "A sailor's term for putting out to sea. " + c("Robertson","rwp",3260,"nautical term")],
+ ["4", "“Put out into the deep”", "<i>epanagage eis to bathos</i>", "Singular, to Simon at the helm; “let down” is plural, to the crew. " + c("Robertson","rwp",3271,"master of the") + "; " + c("Plummer","plummer",15058,"probably steering")],
+ ["5", "“Master”", "<i>epistata</i>", "“One standing over.” Luke's word for Jesus, used only by him and only in addresses to Christ. " + c("Robertson","rwp",3285,"Master (epistata)") + "; " + c("Farrar","farrar",6574,"Gentiles  would  not  have  understood")],
+ ["5", "“at your word”", "<i>epi tō rhēmati sou</i>", "“On the strength of” it. Robertson: obedience “with no confidence whatsoever in the wisdom of this particular command.” " + c("Plummer","plummer",15081,"relying upon") + "; " + c("Robertson","rwp",3298,"no confidence whatsoever")],
+ ["6", "“was breaking”", "<i>dierrēsseto</i>", "Beginning to tear. Had it broken, “they could have caught no fish.” " + c("Clarke","clarke",1444,"began to break") + "; " + c("Robertson","rwp",3307,"actually tearing")],
+ ["7", "“partners”", "<i>metochoi</i>", "Sharers in a common work; verse 10 has <i>koinōnoi</i>, business associates. " + c("Plummer","plummer",15128,"personal fellowship")],
+ ["8", "“a sinful man”", "<i>anēr hamartōlos</i>", "<i>Anēr</i>, a man as an individual: “Peter's confession is individual, not general.” " + c("Farrar","farrar",6655,"individual")],
+ ["9", "“he was amazed”", "<i>thambos periesche</i>", "“A wonder held him round.” " + c("Robertson","rwp",3341,"wonder held him round")],
+ ["10", "“catching people alive”", "<i>esē zōgrōn</i>", "From “alive” and “catch.” Used of sparing prisoners in battle. The tense marks a lasting occupation. " + c("Robertson","rwp",3344,"catch men") + "; " + c("Plummer","plummer",15254,"sparing the lives") + "; " + c("Godet","godet1",12530,"permanence")],
+ ["11", "“left everything”", "<i>aphentes panta</i>", "Luke alone adds his favorite word “everything.” " + c("Plummer","plummer",15291,"favourite")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Tiberias", lon:35.531, lat:32.794, r:"Herod Antipas's new capital, built a few years before Jesus' ministry; it gave the lake its name in John. " + c("Smith","smith",19615,"five  or  six  years") + "; " + c("Farrar","farrar",6500,"Tiberias"), o:[-10,4,"end"]},
+ {n:"Magdala", lon:35.517, lat:32.825, r:"On the Plain of Gennesaret. A first-century fishing boat was found in the mud nearby in 1986 <span class='flag'>Not from the archive</span>. " + c("Smith","smith",19969,"Magdala"), o:[-10,4,"end"]},
+ {n:"Plain of Gennesaret", lon:35.515, lat:32.853, r:"The fertile plain, “the ambition of Nature,” about four miles broad, that gave the lake Luke's name for it. " + c("Smith","smith",19374,"four  miles") + "; " + c("Easton","easton",7145,"garden of riches"), o:[-10,4,"end"]},
+ {n:"Tabgha", lon:35.549, lat:32.873, r:"Springs and coves west of Capernaum, traditionally the place of this scene <span class='flag'>Not from the archive</span>. Smith notes tanneries and potteries here. " + c("Smith","smith",20238,"Tabighah"), o:[-8,-10,"end"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Simon's home town in Mark and Luke (4:38); the scene follows straight on from it. Smith favored Khan Minyeh; tradition and later excavation, Tell Hum. " + c("Edersheim","elt",20547,"north-western shore") + "; " + c("Smith","smith",20003,"Tell-Hum"), o:[6,-10,"start"]},
+ {n:"Bethsaida (site uncertain)", lon:35.630, lat:32.910, r:"“Fisher-town.” John says Peter and Andrew came from Bethsaida; Edersheim thinks a western Bethsaida was “the fishing quarter” of Capernaum. " + c("Edersheim","elt",37046,"fishing quarter") + "; " + c("Smith","smith",20063,"Fisher-Home"), o:[-6,-10,"end"]},
+ {n:"Taricheae (site uncertain)", lon:35.572, lat:32.717, r:"“Pickling places,” where catches were salted for the Roman world. Never named in the Gospels. " + c("Smith","smith",19909,"pickling places") + "; " + c("Smith","smith",19952,"never  be  mentioned"), o:[10,4,"start"]}
+], {route:["Taricheae (site uncertain)", "Tiberias", "Magdala", "Plain of Gennesaret", "Tabgha", "Capernaum", "Bethsaida (site uncertain)"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The word first, then the work.", "“After discharging the office of teaching, he exhibited a proof of his divine power by a miracle.” " + c("Calvin","calvin1",10314,"office of teaching") + " The catch confirmed “the doctrine he had just now preached out of Peter's ship.” " + c("Henry","henry",763,"confirm the doctrine")],
+ ["Obedience against experience.", "“At your word” is trust before sight: “a remarkable instance of faith.” " + c("Barnes","barnes",1727,"remarkable instance of faith") + " Edersheim: it “marks the new trust, and the new work as springing from that trust.” " + c("Edersheim","elt",25994,"new trust")],
+ ["Lord of the sea as well as the land.", "Christ showed “his dominion in the seas as well as on the dry land” (Ps 8:8). " + c("Henry","henry",763,"dominion in the seas") + " “The voice of the Word is the voice of power,” as at creation. " + c("Gregory of Nyssa","catena",2085,"voice of power")],
+ ["At least a miracle of knowledge.", "“Not a miracle of creation, but at least of knowledge.” " + c("Plummer","plummer",15092,"Not a miracle of creation") + " A shoal in one spot “was not strange”; Jesus saw through the water, and through Peter. " + c("Edersheim","elt",26005,"not strange") + " What proved it was the empty night, the sudden multitude, the full boats. " + c("Calvin","calvin1",10316,"one successful throw")],
+ ["Holiness makes a sinner aware of himself.", "“Any one inventing the scene would have made Peter kneel in thankfulness,” but would have missed “the sense of sin painfully educed by the revealed presence of divine holiness.” " + c("Farrar","farrar",6621,"stamp") + " “It is natural to all men to tremble at the presence of God.” " + c("Calvin","calvin1",10372,"natural to all men to tremble") + " He had learned “to distinguish between what is defiled and holy.” " + c("Cyril","catena",2083,"defiled and holy")],
+ ["What Peter feared.", "Clarke: the old belief that no one sees God and lives. " + c("Clarke","clarke",1458,"speedily die") + " Plummer: not danger but contrast, “so intense as to be intolerable.” " + c("Plummer","plummer",15174,"so intense") + " He did not really want Jesus to go: “How shall I abide this blaze of glory?” " + c("JFB","jfb",706,"blaze of glory") + " It was the opposite of the Gadarenes, who meant it (8:37). " + c("Farrar","farrar",6632,"agonised")],
+ ["Fear answered with a commission.", "“Christ sinks his own people in the grave, that he may afterwards raise them to life.” " + c("Calvin","calvin1",10377,"sinks his own people") + " Those he would bring closest “he first makes sensible that they deserve to be set at the greatest distance from him.” " + c("Henry","henry",769,"most intimate acquaintance") + " “Confess your sin, and the Lord will pardon you.” " + c("Ambrose","catena",2089,"Confess your sin")],
+ ["Catching alive.", "The apostles' nets “kill not the fish that are caught, but keep them safe.” " + c("Ambrose","catena",2059,"kill not the fish") + " People “stray and wander in the world, as in a great and troubled sea, till they are gathered by the Gospel.” " + c("Calvin","calvin1",10426,"troubled sea")],
+ ["A call in the language of their trade.", "“He called the wise men by a star, the fishermen by their art of fishing.” " + c("Chrysostom","catena",2049,"art of fishing") + " “The speech of the fishermen of her lake... have become the language and symbolism of the world's religion.” " + c("Smith","smith",20363,"speech  of  the  fishermen")],
+ ["Leaving at the high point.", "They left all “when their calling prospered in their hands more than ever it had done.” " + c("Henry","henry",773,"calling prospered") + " Peter will say it later: “We have left everything and followed you” (" + c("18:28","web",878) + ")."],
+ ["A special call, not a rule for all.", "“All are not commanded to leave their parents and their former occupation”; this is “a special call to a particular office.” " + c("Calvin","calvin1",10385,"special call to a particular office") + " The Fathers read the two boats as the Church, Israel and the Gentiles, a devotional tradition; Calvin warns against “minute investigation” of the metaphor. " + c("Catena","catena",2067,"other ship is Judea") + "; " + c("Calvin","calvin1",10423,"minute investigation")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why does Luke say “lake” when the others say “sea”?", "Hebrew uses one word for any body of water. Luke, writing for Greek readers, uses the accurate Greek word for a freshwater lake.", c("Farrar","farrar",6492,"Hebrew idiom") + "; " + c("Plummer","plummer",14998,"characteristic accuracy") + "; " + c("Theophylact","catena",2027,"any extent of water")],
+ ["Why fish at night?", "Fish were taken at night and near the shore. Daytime and deep water were the worst conditions, which is why the order surprised Simon.", c("Bruce","bruce",5537,"fish were got at night") + "; " + c("Godet","godet1",12458,"most  favourable  time") + "; " + c("JFB","jfb",698,"usual time of fishing")],
+ ["Why did Jesus teach from a boat?", "The crowd was crushing him on the beach. A little way out on still water, seated, he could be seen and heard by people on the sloping shore.", c("Clarke","clarke",1428,"smooth still water") + "; " + c("Barnes","barnes",1711,"amphitheatre") + "; " + c("Bruce","bruce",5427,"command of the audience")],
+ ["Did the net actually break?", "It “was breaking,” beginning to tear. The partners arrived in time and nothing was lost.", c("Plummer","plummer",15104,"beginning to break") + "; " + c("Barnes","barnes",1733,"about to break") + "; " + c("Theophylact","catena",2065,"fish escape not")],
+ ["Did Jesus create the fish?", "The commentators think not: he knew where the shoal was and sent them to it. That is still a miracle, of knowledge if not of creation.", c("Plummer","plummer",15092,"Not a miracle of creation") + "; " + c("Godet","godet1",12477,"miracle  of  knowledge")],
+ ["Why did Peter tell Jesus to go away?", "He suddenly saw who was in his boat, and who he himself was. It was humility, not rejection.", c("JFB","jfb",706,"blaze of glory") + "; " + c("Barnes","barnes",1777,"involuntary") + "; " + c("Farrar","farrar",6632,"agonised")],
+ ["Did he mean “get out of my boat”?", "Clarke and Farrar think so; Plummer calls that “too definite”: he meant “go away from me.”", c("Clarke","clarke",1458,"from my boat") + "; " + c("Farrar","farrar",6621,"exelthe") + "; " + c("Plummer","plummer",15154,"too definite")],
+ ["Hadn't Peter already seen Jesus heal?", "Yes, at his own house (4:38). But one experience often “touches the heart, after many that were similar to it have failed”; and this one was in Peter's own trade.", c("Plummer","plummer",15179,"baseless") + "; " + c("Plummer","plummer",15183,"physician") + "; " + c("Godet","godet1",12489,"leaves  the  region")],
+ ["Where was Andrew?", "Probably in Simon's boat. Mark names him; Luke does not.", c("Augustine","catena",2087,"Andrew by name") + "; " + c("Plummer","plummer",14970,"Andrew is not mentioned")],
+ ["Is this the same as the catch in John 21?", "No. Almost every detail differs, and that one is after the resurrection. Jesus seems to repeat the scene to restore Peter.", c("Plummer","plummer",15313,"not recognized at first") + "; " + c("Godet","godet1",12577,"similar  situation")],
+ ["What happened to all those fish?", "Luke does not say. Henry notes they did not go to market; Smith says a catch like this would normally go to Taricheae to be salted.", c("Henry","henry",773,"seek for a market") + "; " + c("Smith","smith",19974,"Tarichea")],
+ ["Did they ever fish again?", "Yes: after the resurrection Peter goes fishing (John 21:3). Their trade was not forbidden; their life's work had changed.", c("JFB","jfb",718,"at their boats once more") + "; " + c("Plummer","plummer",15300,"going a fishing")]
+]);
+
+// ---------- Isaiah 6 / Luke 5 ----------
+Scene.rows("isa6", [
+ ["Holiness revealed", "The seraphim cry “Holy”; Isaiah sees “the King” " + c("Isaiah","isa",557,"Isaiah 6:5"), "The catch; Simon now says “Lord”"],
+ ["Confession", "“Woe is me! For I am undone... a man of unclean lips”", "“Depart from me, for I am a sinful man”"],
+ ["Reassurance", "A coal touches his lips: “your iniquity is taken away” " + c("Henry on Isaiah","isa",588,"silencing"), "“Don't be afraid”"],
+ ["Sending", "“Whom shall I send?” “Here I am. Send me!” " + c("Henry on Isaiah","isa",594,"Here am I; send me"), "“From now on you will be catching people alive”"]
+]);
+
+// ---------- Callbacks ----------
+const ot = (name, key, line, k) => "<br><span class='src'>" + c(name, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["5:8–10", "Isaiah 6:5–8" + ot("Isaiah","isa",557,"Isaiah 6:5"), "A man who sees God's holiness confesses, is reassured, and is sent. " + c("JFB","jfb",706,"Compare Is 6:5") + "; " + c("Clarke on Isaiah","isa",614,"They are holy"), "Pattern (in the index)"],
+ ["5:10", "Jeremiah 16:16" + ot("Jeremiah","jer",518,"Jeremiah 16:16"), "“I will send for many fishermen.” JFB on Jeremiah applies it to “catching men” for life; but in Jeremiah the fishers are probably enemies sent in judgment, and Farrar reads Jesus' saying as a reversal. " + c("JFB on Jeremiah","jer",561,"catching men") + "; " + c("Clarke on Jeremiah","jer",569,"raise up enemies") + "; " + c("Farrar","farrar",6678,"draw out men to death"), "Questioned: an echo with a reversal, not a quotation"],
+ ["5:8", "1 Kings 17:18" + ot("1 Kings","kgs1",511,"1 Kings 17:8-18:1"), "The widow to Elijah: “You have come to me to bring my sin to memory.” " + c("Farrar","farrar",6629,"Zarephath") + "; " + c("TSK","tsk",457,"1Ki 17:18"), "Pattern. Not yet in the index for this verse"],
+ ["5:5", "2 Kings 5:10–14" + ot("2 Kings","kgs2",748,"2 Kings 4:42-5:15"), "Naaman obeys Elisha's word against his own judgment. The Treasury's reference for “at your word.” " + c("TSK","tsk",451,"2Ki 5:10-14") + " Reading it as obedience to a prophet's word is <span class='flag'>My observation</span>", "Pattern. Not yet in the index"],
+ ["5:6–9", "Psalm 8:6–8", "Dominion over “the fish of the sea,” lost by Adam, shown in Christ. " + c("Henry","henry",763,"Ps. viii. 8") + "; " + c("Plummer","plummer",15193,"Ps. viii. 8") + "; " + c("TSK","tsk",459,"Ps 8:6,8"), "Theme. Not yet in the index; not in the archive's Old Testament files"],
+ ["5:10", "Ezekiel 47:9–10", "Fishermen spreading nets by a sea made alive, with fish “exceedingly many.” " + c("TSK","tsk",461,"Eze 47:9,10") + "; " + c("Smith","smith",22438,"swarm  with  fish"), "Echo. Not yet in the index; not in the archive's Old Testament files"],
+ ["5:8", "Job 42:5–6; Judges 6:22; 13:22; Exodus 33:20", "Others undone by seeing God. Plummer prefers Job; Clarke cites the rest. " + c("Plummer","plummer",15178,"Job (xlii. 5, 6)") + "; " + c("Clarke","clarke",1458,"Exo 33:20"), "Pattern. Not yet in the index"],
+ ["5:11", "1 Kings 19:19–21" + ot("1 Kings","kgs1",961,"1 Kings 19:19-21"), "Elisha leaves his oxen and follows Elijah. No commentator links it here. <span class='flag'>My observation</span>", "Pattern, for the Elijah–Elisha thread. Not yet in the index"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The empty night", "Start in the dark on the water: lowering the net, hauling it up empty, again and again, the other boat's lamp nearby. The player feels the tiredness before morning comes."],
+ ["Washing nets", "Morning chores on the beach: picking out weed and pebbles, hanging nets to dry. The crowd arrives while the player works, and someone asks to borrow the boat."],
+ ["Hearing from the water", "A small puzzle in placing the boat: too close and the crowd presses in, too far and the voice is lost."],
+ ["At your word", "A choice the player cannot fully refuse: every instinct says this is the wrong time and the wrong water. The crew's doubt shows in their faces."],
+ ["The breaking net", "A short action moment: the net tears, there is no time to shout, and the player must signal the other boat with gestures."],
+ ["Master, then Lord", "The player hears Simon say “Master” at the start and “Lord” at the end, and can open what each word means."],
+ ["Isaiah's vision", "At Simon's confession a callback card opens Isaiah 6 beside Luke 5, step by step: holiness, confession, reassurance, sending."],
+ ["Catching alive", "Contrast the heaps of dead fish with the living crowd on the shore. A journal entry tracks “catching people” through Luke into Acts 2."],
+ ["The second morning", "Bookmark the scene so that the player recognizes it when the same lake, another empty night and another full net bring Peter back (John 21)."]
+]);
+
+// ---------- Sources ----------
+Scene.sources("srcs", {
+ web:"The passage; 4:38, 18:28", kjv:"The passage", grc:"The passage in Greek",
+ rwp:"Greek words; “lake”; <i>zōgrōn</i>; the order of events",
+ plummer:"“Lake”; <i>epistata</i> and <i>Kyrie</i>; nets; Peter's confession; Mark and John 21",
+ godet1:"Same event as Mark; night fishing; previous acquaintance; John 21",
+ farrar:"Why “lake”; nets; the sense of sin; Jeremiah 16:16 reversed",
+ bruce:"Day and deep water; signs; command of the audience",
+ calvin1:"Same event; terror at God's presence; a special call",
+ henry:"Order of events; the catch; leaving at the high point",
+ jfb:"Three calls; Isaiah 6:5; “blaze of glory”",
+ clarke:"Boats and nets; preaching from the water; seeing God and dying",
+ barnes:"Boats; Thomson on night fishing and nets",
+ catena:"Theophylact on “sea”; Augustine on Mark and John 21; Ambrose, Cyril, Chrysostom",
+ tsk:"Cross-references",
+ elt:"The fishing trade; the morning; “Follow Me”; Bethsaida; John 21",
+ smith:"The lake's shape, depth, climate, towns, fish and industries; why fishermen",
+ easton:"Net, Fish, Galilee (Sea of), Gennesaret, Zebedee",
+ isa:"Isaiah 6:5–8", jer:"Jeremiah 16:16", kgs1:"1 Kings 17:18; 19:19–21", kgs2:"2 Kings 5:10–14"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

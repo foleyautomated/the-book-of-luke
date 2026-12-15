@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 16 breakdown: Simon's mother-in-law; evening healings</title>
+<meta name="description" content="Luke 4:38–44: Jesus heals Simon's mother-in-law of a great fever, heals the whole town at sunset when the Sabbath ends, silences the demons, and leaves at daybreak for the other cities. Follow the day by the sun.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: one Sabbath day in Capernaum, told by the sun. */
+#pic .sky{fill:var(--c4);opacity:.07;transition:fill .6s,opacity .6s}
+#pic.dusk .sky{fill:var(--red);opacity:.16}
+#pic.night .sky{fill:var(--purple);opacity:.3}
+#pic.dawn .sky{fill:var(--c4);opacity:.15}
+#pic .star{fill:var(--c4);opacity:0;transition:opacity .6s}
+#pic.night .star{opacity:.9}
+#pic .sun{fill:var(--c4);stroke:var(--red);stroke-width:1.5;transition:transform .8s,opacity .5s}
+#pic.night .sun{opacity:0}
+#pic .gnd{stroke:currentColor;stroke-width:1.2;opacity:.5}
+#pic .bld{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:1.4}
+#pic .thin{stroke:currentColor;stroke-width:1.1;fill:none;opacity:.55}
+#pic .hill{fill:currentColor;opacity:.12}
+#pic .fig path,#pic .fig rect{stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+#pic .fig circle{fill:currentColor}
+#pic #jes{transition:transform .8s}
+#pic #jes path{stroke:var(--red)}
+#pic #jes circle{fill:var(--red)}
+#pic .wave{stroke:var(--c3);stroke-width:1.6;fill:none;opacity:.7}
+#pic .lab{font-size:10.5px;opacity:.75}
+#pic .c1{font-weight:700;font-size:12.5px}
+#pic .c2{font-size:11px;opacity:.8}
+#pic .opt{opacity:0;transition:opacity .5s}
+#pic.heat .o-heat,#pic.lie .o-lie,#pic.stand .o-stand,#pic.chart .o-chart,#pic.crowd .o-crowd,#pic.dem .o-dem,#pic.seek .o-seek,#pic.cities .o-cities{opacity:1}
+#pic .o-heat path{stroke:var(--red);stroke-width:1.4;fill:none}
+#pic .o-dem path{stroke:var(--purple);stroke-width:1.6;fill:none}
+#pic.night .o-dem path{stroke:light-dark(#4b1d4f,#d58bdb)}
+#pic .panel{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:1}
+#pic .bar{fill:currentColor;opacity:.35}
+#pic .bar.big{fill:var(--red);opacity:1}
+#pic .road{stroke:var(--c3);stroke-width:2;fill:none;stroke-dasharray:5 4}
+#pic.touch .o-crowd .p circle{animation:touch 4.2s infinite;animation-delay:var(--d)}
+@keyframes touch{0%,12%{fill:var(--red)}20%,100%{fill:currentColor}}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.1;stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .sky,#pic .sun,#pic #jes,#pic .opt,#pic .star{transition:none}#pic.touch .o-crowd .p circle{animation:none;fill:var(--red)}}
+.rebukes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:14px}
+.rebukes>div{background:var(--panel);border-radius:6px;padding:14px 16px;border-top:6px solid var(--k)}
+.rebukes .v{font:700 12px Inter,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:.05em}
+.rebukes .s{font-family:"EB Garamond",serif;font-size:20px;margin:4px 0}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 16 of 94</p>
+   <h1>A word for one woman, hands for a whole town, and then the road</h1>
+   <p class="lede">On the same Sabbath as the synagogue healing, Jesus rebukes a “great fever” in Simon's house. At sunset, when the Sabbath ends and the sick may be carried, the whole town comes to the door, and he lays his hands on every one. At daybreak he leaves: “I must preach the good news of God's Kingdom to the other cities also.”</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 4:38–44</dd>
+    <dt>Setting</dt><dd>Capernaum: Simon's house, its door at sunset, a lonely place at daybreak</dd>
+    <dt>People</dt><dd>Jesus; Simon and his household; Simon's mother-in-law; the townspeople and their sick; demons; the crowds</dd>
+    <dt>When</dt><dd>One Sabbath afternoon to the next morning, early in the Galilean ministry (about AD 29, or 26–27)</dd>
+    <dt>Echoes</dt><dd>Isaiah 53:4 (“he has borne our sickness”), quoted here by Matthew; Isaiah 61:1 (“sent… to preach good news”)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="One Sabbath day in Capernaum in nine steps, with the sun moving across the sky">
+    <svg id="pic" viewBox="0 0 360 300" role="group" aria-label="A schematic of Capernaum: a synagogue and Simon's house on the left, a street, a hill on the right, and the lake below. The sun moves across the sky as the steps go from afternoon to sunset, night and daybreak. Select a building or place to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#three">Three accounts</a><a href="#physician">Luke the physician</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>This is Luke's first mention of Simon Peter, a chapter before Jesus calls him at the lake. Luke “treats him as a person too well known to need introduction” (<a class="cite" data-src="plummer" data-line="14671" data-k="too well known to need">Plummer</a>). The KJV's “desert place” (verse 42) means a place empty of people, not sand.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>38</b>He rose up from the synagogue and entered into Simon’s house. Simon’s mother-in-law was afflicted with a great fever, and they begged him to help her. <b>39</b>He stood over her and rebuked the fever, and it left her. Immediately she rose up and served them. <b>40</b>When the sun was setting, all those who had any sick with various diseases brought them to him; and he laid his hands on every one of them, and healed them. <b>41</b>Demons also came out of many, crying out and saying, “You are the Christ, the Son of God!” Rebuking them, he didn’t allow them to speak, because they knew that he was the Christ. <b>42</b>When it was day, he departed and went into an uninhabited place and the multitudes looked for him, and came to him, and held on to him, so that he wouldn’t go away from them. <b>43</b>But he said to them, “I must preach the good news of God’s Kingdom to the other cities also. For this reason I have been sent.” <b>44</b>He was preaching in the synagogues of Galilee.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="221-L227">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>38</b>And he arose out of the synagogue, and entered into Simon’s house. And Simon’s wife’s mother was taken with a great fever; and they besought him for her. <b>39</b>And he stood over her, and rebuked the fever; and it left her: and immediately she arose and ministered unto them. <b>40</b>Now when the sun was setting, all they that had any sick with divers diseases brought them unto him; and he laid his hands on every one of them, and healed them. <b>41</b>And devils also came out of many, crying out, and saying, Thou art Christ the Son of God. And he rebuking them suffered them not to speak: for they knew that he was Christ. <b>42</b>And when it was day, he departed and went into a desert place: and the people sought him, and came unto him, and stayed him, that he should not depart from them. <b>43</b>And he said unto them, I must preach the kingdom of God to other cities also: for therefore am I sent. <b>44</b>And he preached in the synagogues of Galilee.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="221-L227">Source text</a> · <a class="cite" data-src="grc" data-line="221-L227">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>Two small text questions. The words “the Christ” in the demons' cry (verse 41) are missing from the oldest manuscripts (<a class="cite" data-src="farrar" data-line="6417" data-k="should  be  omitted">Farrar</a>). And in verse 44 the oldest manuscripts read “synagogues of <i>Judea</i>” (see <a href="#geography">Geography</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 38–39</div><h3>In the house</h3><p>A “great fever.” He stands over her and rebukes it. She gets up at once and serves them.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 40</div><h3>At the door, at sunset</h3><p>The Sabbath ends. The town brings every sick person, and he lays his hands on each.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 41</div><h3>The demons silenced</h3><p>They cry, “You are the Son of God!” He will not let them speak.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 42–44</div><h3>At daybreak, away</h3><p>The crowds try to keep him. “I must preach… to the other cities also. For this reason I have been sent.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>One Sabbath in Capernaum, and a fisherman who already knew him</h2>
+ <div class="two">
+  <div><h3>From synagogue to sunrise</h3>
+   <p>Luke 4:31–44 is one day and the next morning: the synagogue (Scene 15), the house, the door at sunset, the lonely place. “So ended that Sabbath in Capernaum: a Sabbath of healing, joy, and true rest” (<a class="cite" data-src="elt" data-line="26480" data-k="So ended that Sabbath">Edersheim</a>). Verse 44 is “a conclusion to the section” that began at 4:14 (<a class="cite" data-src="plummer" data-line="14935" data-k="conclusion to the section">Plummer</a>).</p>
+   <p>It was a high point. Godet: “one of those periods when the miraculous power of Jesus was most abundantly displayed,” like Peter's at Jerusalem and Paul's at Ephesus later (<a class="cite" data-src="godet1" data-line="12102" data-k="Here  we  have  one  of  those  periods">Godet</a>). Edersheim calls it “this autumn evening” (<a class="cite" data-src="elt" data-line="26432" data-k="autumn evening">Edersheim</a>); Luke gives no season.</p></div>
+  <div><h3>Simon, before his call</h3>
+   <p>Luke tells this before Simon's call at the lake (5:1–11); Mark tells it after; Matthew much later (<a class="cite" data-src="godet1" data-line="12082" data-k="position  of  this  narrative">Godet</a>; <a class="cite" data-src="calvin1" data-line="10722" data-k="order: for Mark expressly states">Calvin</a>). Henry thinks the catch of fish “fell, in order of time, before” these miracles (<a class="cite" data-src="henry" data-line="743" data-k="fell, in order of time">Henry</a>); Edersheim calls Luke's arrangement “historical grouping” (<a class="cite" data-src="elt" data-line="26681" data-k="historical grouping">Edersheim</a>).</p>
+   <p>Either way Simon already knew Jesus. Andrew had brought him at the Jordan (John 1:40–42), and Godet takes that “prior connection” as the explanation (<a class="cite" data-src="godet1" data-line="12052" data-k="prior  connection">Godet</a>). Simon was married: “That Peter was married is clear from 1 Cor. ix. 5” (<a class="cite" data-src="plummer" data-line="14664" data-k="That Peter">Plummer</a>; <a class="cite" data-src="rwp" data-line="3062" data-k="pertinent">Robertson</a>; <a class="cite" data-src="easton" data-line="13650" data-k="married before he became an">Easton</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="three" class="band"><div class="wrap">
+ <h2>Matthew and Mark tell it too; only Luke gives the doctor's details</h2>
+ <p>Calvin's <i>Harmony</i> prints all three accounts side by side, and the wording of Matthew and Mark below is from his translation (<a class="cite" data-src="calvin1" data-line="10668" data-k="MATTHEW 8:14-18; MARK 1:29-39; LUKE 4:38-44">Calvin</a>). Godet hears Peter's own voice behind Mark: “we fancy we hear Peter telling the story himself” (<a class="cite" data-src="godet1" data-line="12241" data-k="Peter  telling  the  story">Godet</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 8:14–17</th><th>Mark 1:29–39</th><th>Luke 4:38–44</th></tr></thead>
+  <tbody id="threerows"></tbody>
+ </table></div>
+ <p class="src" id="threesrc"></p>
+</div></section>
+
+<section id="physician" class="band"><div class="wrap">
+ <h2>A “great fever”: the passage that made the case for Luke the physician</h2>
+ <div class="two">
+  <div><h3>What Hobart says</h3>
+   <p><b>Great and small.</b> “Galen states that it was usual with the ancient physicians to distinguish fevers by the terms” great (<i>megas</i>) and small (<i>mikros</i>). Hobart quotes Galen's book on the differences of fevers and other medical writers using the phrase (<a class="cite" data-src="hobart" data-line="2327" data-k="Galen states that it was usual">Hobart</a>).</p>
+   <p><b>“Held fast.”</b> <i>Synechesthai</i> “is used nine times by St. Luke, and three times in the rest of the N.T.,” and is used “by the medical writers as in this passage” (<a class="cite" data-src="hobart" data-line="2302" data-k="is used nine times by St. Luke">Hobart</a>). Luke joins it with fever again in Acts 28:8, one of the matches that point to “the identity of authorship of the Gospel and Acts of the Apostles, as well to the hand of a physician as the author” (<a class="cite" data-src="hobart" data-line="4328" data-k="identity of authorship">Hobart</a>).</p>
+   <p><b>The method of cure.</b> “Rebuked the fever” is a detail Matthew and Mark omit, which “would more naturally come from a medical writer.” “A physician would, as is usual with the medical writers, state the method of treatment which effected the cure; and that method, in this case, so entirely differing from all he had seen or practised, would impress itself forcibly on his mind” (<a class="cite" data-src="hobart" data-line="2336" data-k="There is a detail mentioned by St. Luke">Hobart</a>; <a class="cite" data-src="hobart" data-line="2342" data-k="state the method of treatment">Hobart</a>).</p>
+   <p><b>Hands on each.</b> “St. Luke alone tells the mode of cure.” What would strike a physician “would be the simplicity of our Lord's treatment of disease, and that one and the same mode of treatment was effectual in the most varied and distinct forms of disease” (<a class="cite" data-src="hobart" data-line="2357" data-k="St. Luke alone tells the mode of cure">Hobart</a>; <a class="cite" data-src="hobart" data-line="2370" data-k="one and the same mode">Hobart</a>).</p>
+   <p><b>Two more doctor's words.</b> <i>Parachrēma</i>, “immediately”: of its nineteen New Testament uses, seventeen are Luke's, “no less than thirteen” at a healing or a death (<a class="cite" data-src="hobart" data-line="7197" data-k="is used nineteen times">Hobart</a>). And “brought them to him”: only Luke uses this verb for bringing the sick to Jesus, a medical term for “bringing sick to a physician” (<a class="cite" data-src="hobart" data-line="3427" data-k="never applied by them to the bringing">Hobart</a>; <a class="cite" data-src="hobart" data-line="3440" data-k="bringing sick to a physician">Hobart</a>).</p></div>
+  <div><h3>Who agrees, and who doubts</h3>
+   <p><b>Agreeing.</b> Farrar: “St Luke, being a physician, uses the technical medical distinction of the ancients, which divided fevers into ‘great’ and ‘little’ (Galen)” (<a class="cite" data-src="farrar" data-line="6369" data-k="being  a  physician">Farrar</a>). Plummer: “Perhaps all three words are medical,” and the rebuke “would interest and impress a physician” (<a class="cite" data-src="plummer" data-line="14688" data-k="Perhaps all three words are medical">Plummer</a>; <a class="cite" data-src="plummer" data-line="14701" data-k="unusual mode of">Plummer</a>). Easton: “an instance of Luke's professional exactitude in describing disease” (<a class="cite" data-src="easton" data-line="6472" data-k="professional">Easton</a>). Schaff gives it as his first example of Luke's medical vocabulary (<a class="cite" data-src="schaff" data-line="6722" data-k="great fever">Schaff</a>). Robertson points to Hobart's page (<a class="cite" data-src="rwp" data-line="3084" data-k="Hobart (Medical">Robertson</a>).</p>
+   <p><b>Doubting.</b> Godet: the phrase “does not appear to be used here in the technical sense which it has in ancient books of medicine” (<a class="cite" data-src="godet1" data-line="12057" data-k="technical  sense">Godet</a>). Bruce leaves it open, but either way Luke is “taking pains to exclude the idea of a minor feverish attack” (<a class="cite" data-src="bruce" data-line="5079" data-k="technical term (fevers">Bruce</a>).</p>
+   <p><b>What the evidence favors.</b> Most of the sources take “great fever” as the doctor's term, and all agree it was serious. The stronger argument is the pattern: a doctor's words (<i>synechesthai</i>, <i>parachrēma</i>, “brought to”) and a doctor's interest in <i>how</i> Jesus healed. <span class="flag">My observation</span> Later scholarship (Cadbury) challenged Hobart's method; that debate is not in the archive and should be checked against IVP.</p>
+   <h3>Recovered at once</h3>
+   <p>“Recovery from fever is commonly attended by great weakness” (<a class="cite" data-src="plummer" data-line="14708" data-k="completeness of the cure">Plummer</a>). “She rose up immediately, though a long high fever usually leaves one very weak. The cure was instantaneous and complete” (<a class="cite" data-src="rwp" data-line="3105" data-k="instantaneous and complete">Robertson</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The town waited for the sun to go down</h2>
+ <div class="two">
+  <div><h3>Why sunset</h3>
+   <p>The Jewish day ran “from sunset to sunset” (<a class="cite" data-src="easton" data-line="4761" data-k="sunset to sunset">Easton</a>). The Sabbath forbade work (<a class="cite" data-src="exod" data-line="2784" data-k="Exodus 20:9-10">Exodus 20:9–10</a>), and carrying a load counted as work. So the sick had to wait.</p>
+   <p>Godet: the phrase “shows that this time had been waited for. And that not ‘because it was the cool hour,’ as many have thought, but because it was the end of the Sabbath, and carrying a sick person was regarded as work” (<a class="cite" data-src="godet1" data-line="12116" data-k="waited  for">Godet</a>). Farrar: sunset let them carry their sick “on beds and pallets” without breaking the many “primary and subordinate rules of sabbatic strictness” (<a class="cite" data-src="farrar" data-line="6387" data-k="Sunset  ended  the  Sabbath">Farrar</a>). Plummer: “the very moment the sabbath was over they began to move the sick” (<a class="cite" data-src="plummer" data-line="14753" data-k="very moment the">Plummer</a>). Robertson adds that it was cooler too (<a class="cite" data-src="rwp" data-line="3114" data-k="end of the sabbath">Robertson</a>).</p>
+   <p>Healing itself was restricted. Edersheim's summary of the Mishnah: a plaster might be worn to keep a wound from getting worse, “not to heal it, for that would have been a work”; “Bones might not be set” (<a class="cite" data-src="elt" data-line="77446" data-k="not to heal it, for that would have been a work">Edersheim</a>; <a class="cite" data-src="elt" data-line="77693" data-k="Bones might not be set">Edersheim</a>). Origen, in the Catena, thinks they waited “because they thought that it was not lawful to heal on the sabbath” (<a class="cite" data-src="catena" data-line="1989" data-k="not lawful to heal on the sabbath">Origen in the Catena</a>). <span class="flag">My observation</span> Jesus had already healed in the synagogue that morning, on the Sabbath. Luke's open Sabbath disputes come later (6:6–11; 13:10–17; 14:1–6).</p></div>
+  <div><h3>A charm for fever, and a word</h3>
+   <p>Edersheim: the Talmud names this illness “burning fever” and prescribes a magic cure: tie an iron knife to a thornbush with a braid of hair and repeat verses of Exodus 3 on successive days. “How different from this, alike in its sublime simplicity and in the majestic bearing of Him Who healed, is the Evangelic narrative” (<a class="cite" data-src="elt" data-line="26398" data-k="Talmud gives this disease">Edersheim</a>; <a class="cite" data-src="elt" data-line="26401" data-k="tie a knife">Edersheim</a>). Such fever, he adds, “is even now common in that district” (<a class="cite" data-src="elt" data-line="26395" data-k="violent burning fever">Edersheim</a>; compare <a class="cite" data-src="smith" data-line="19679" data-k="Tiberias  is  very  feverish">Smith</a>).</p>
+   <h3>She served them</h3>
+   <p>“The first use which the sick woman makes of her recovered strength was to serve up a repast for her guests” (<a class="cite" data-src="godet1" data-line="12071" data-k="serve  up">Godet</a>). Edersheim calls it “the first Diaconate… of woman in the Church” (<i>diakonia</i>, “service,” the word behind “deacon”) (<a class="cite" data-src="elt" data-line="26415" data-k="first Diaconate">Edersheim</a>). Luke uses the same verb for the women who later served Jesus “from their possessions” (<a class="cite" data-src="web" data-line="380">8:3</a>).</p>
+   <h3>A man, then a woman</h3>
+   <p>Ambrose: “Luke having first introduced a man delivered from an evil spirit, goes on to relate the healing of a woman. For our Lord had come to heal each sex” (<a class="cite" data-src="catena" data-line="1963" data-k="Luke having first introduced">Ambrose in the Catena</a>). Scenes 15 and 16 are one of Luke's man-and-woman pairs.</p>
+   <h3>How big was the house?</h3>
+   <p>Cyril pictures “the house of a poor man” (<a class="cite" data-src="catena" data-line="1967" data-k="house of a poor man">Cyril in the Catena</a>). Edersheim disagrees: it had room “for Peter and his wife, for Peter's mother-in-law, and for Jesus as the honoured guest” (<a class="cite" data-src="elt" data-line="27220" data-k="accommodation for Peter and his wife">Edersheim</a>; <a class="cite" data-src="easton" data-line="13657" data-k="house was large enough">Easton</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Capernaum by the lake, and a house that may still be there</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, its rival site Khan Minyeh, Bethsaida, Chorazin, Tiberias and Nazareth, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn; the lake lies between Capernaum, Tiberias and Bethsaida. <span class="flag">Not from the archive</span> The coordinates, which are approximate. Bethsaida and the lonely place are uncertain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Peter's house: what archaeology has found</h3>
+   <p>G. A. Smith calls the house in Capernaum “the birthplace of the Gospel” (<a class="cite" data-src="smith" data-line="20017" data-k="birthplace  of  the  Gospel">Smith</a>). He favored Khan Minyeh as the site, while noting the “strong Christian tradition from the sixth century onward” for Tell Hum (<a class="cite" data-src="smith" data-line="20023" data-k="strong  Chris">Smith</a>).</p>
+   <p><span class="flag">Not from the archive</span> Since Smith wrote, excavation has settled the site for most scholars at Tell Hum. Franciscan digs from 1968 found, a short walk south of the synagogue, a modest first-century house of basalt rooms around courtyards. One room was later plastered and set apart for worship, with Christian graffiti on its walls, and in the fifth century an eight-sided church was built exactly over it. A pilgrim of the late fourth century (Egeria) reported that Peter's house had been made into a church. Many think this is the house of this scene; it cannot be proved. Check against IVP before the game uses it.</p></div>
+  <div><h3>Galilee or Judea? A copyist's question</h3>
+   <p>The WEB and KJV read “synagogues of Galilee.” The oldest manuscripts read “of Judea.” Plummer thinks “Judea” is original, changed later “on account of its difficulty,” but that it “may here mean the whole country of the Jews, Palestine. Lk. often uses Ioudaia in this sense” (<a class="cite" data-src="plummer" data-line="14944" data-k="on account of its difficulty">Plummer</a>; <a class="cite" data-src="plummer" data-line="14947" data-k="whole country of the Jews">Plummer</a>). Farrar: if so, it is a sign that the first three Gospels “assume and imply that Judaean ministry which St John alone narrates” (<a class="cite" data-src="farrar" data-line="6476" data-k="of  Judaea.&quot;">Farrar</a>). Godet calls it “the absurd reading” (<a class="cite" data-src="godet1" data-line="12268" data-k="absurd">Godet</a>).</p>
+   <p>Luke does use the word broadly. Herod is “king of Judea” though he ruled Galilee too (<a class="cite" data-src="web" data-line="9">1:5</a>; <a class="cite" data-src="farrar" data-line="2299" data-k="Besides  Judaea,  Samaria,  and  Galilee">Farrar</a>); news from Nain in Galilee spreads “in the whole of Judea” (<a class="cite" data-src="web" data-line="341">7:17</a>). Easton: “sometimes used for Palestine generally” (<a class="cite" data-src="easton" data-line="10279" data-k="Palestine generally">Easton</a>). Calvin, here, says Christ had to travel “throughout Judea” (<a class="cite" data-src="calvin1" data-line="10813" data-k="throughout Judea">Calvin</a>). <b>The evidence favors</b> Plummer: whichever Luke wrote, the tour is in Galilee, as Mark says (“in all Galilee”: <a class="cite" data-src="calvin1" data-line="10701" data-k="preached in their synagogues in all Galilee">Calvin</a>). Nothing in the history is at stake.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <h3>One word, three rebukes</h3>
+ <p>In one chapter Luke uses the same verb, “rebuke,” for a demon, a fever and a crowd of demons, and later for a storm. Robertson: “Jesus bade the fever leave her as he spoke to the wind and the waves” (<a class="cite" data-src="rwp" data-line="3100" data-k="wind and the waves">Robertson</a>).</p>
+ <div class="rebukes" id="rebukes"></div>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Matthew saw Isaiah's Servant in this evening; Luke shows him at work</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:4 · c. 700 BC</span><q>“Surely he has borne our sickness and carried our suffering.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Matthew 8:17 says this evening fulfilled it. Luke does not quote it, but shows one man touching each sick person.</div>
+  <div class="end"><span class="r">Luke 4:40</span><q>“He laid his hands on every one of them, and healed them.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="isa" data-line="3870" data-k="Surely he has borne our sickness">Isaiah 53:4</a> · <a class="cite" data-src="calvin1" data-line="10682" data-k="He hath taken our diseases">Matthew 8:17 in Calvin</a> · <a class="cite" data-src="farrar" data-line="6411" data-k="Is.  liii.  4">Farrar</a> · <a class="cite" data-src="web" data-line="223">Luke 4:40</a></p>
+ <div class="two">
+  <div><h3>How does a verse about the cross fit a night of healing?</h3>
+   <p>Calvin admits the quotation “has the appearance of being inappropriate,” since Isaiah speaks “of the death of Christ.” His answer is the purpose of the healings: “He gave sight to the blind, in order to show that he is ‘the light of the world’”; he was sent “to relieve us from all evils and miseries” (<a class="cite" data-src="calvin1" data-line="10759" data-k="Matthew 8:17. That it might">Calvin</a>; <a class="cite" data-src="calvin1" data-line="10778" data-k="relieve us from all evils">Calvin</a>).</p>
+   <p>Edersheim: “Never was prophecy more truly fulfilled than, on that evening,” though “as yet only initial.” He refuses to limit Isaiah 53:4 to either spiritual or bodily sickness: “Because He took upon Himself our infirmities, therefore He bore our sicknesses” (<a class="cite" data-src="elt" data-line="26460" data-k="Never was prophecy">Edersheim</a>; <a class="cite" data-src="elt" data-line="26587" data-k="limit Is. liii. 4">Edersheim</a>). JFB on Isaiah: “Matthew's quotation is not a mere accommodation” (<a class="cite" data-src="isa" data-line="4108" data-k="So Mt 8:17 quotes it">JFB on Isaiah</a>).</p></div>
+  <div><h3>“Sent… to preach good news”</h3>
+   <p>“For this reason I have been sent” echoes what Jesus read at Nazareth days before: “he has anointed me to preach good news… He has sent me” (<a class="cite" data-src="web" data-line="201">4:18</a>; <a class="cite" data-src="isa" data-line="4796" data-k="Isaiah 61:1-3">Isaiah 61:1</a>). Plummer sends the reader back to that verse (<a class="cite" data-src="plummer" data-line="14928" data-k="see on ver. 18">Plummer</a>), and TSK lists Isaiah 61 here (<a class="cite" data-src="tsk" data-line="437" data-k="61:1-3">TSK</a>). Isaiah 52:7, the messenger who “brings good news” and says “Your God reigns!”, matches the theme of good news and God's kingdom (<a class="cite" data-src="isa" data-line="3721" data-k="Isaiah 52:7">Isaiah 52:7</a>).</p></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> The index marks Isaiah 53:4 at Luke 4:40 as “fulfil”; it is Matthew who says so, and the label should say “as Matthew records.” Isaiah 52:7 at 4:43 has no commentary support in the archive; Isaiah 61:1 is closer to Luke's wording. <b>Predictions made in this scene:</b> none. “I must preach… to the other cities” is a purpose, kept at once (4:44) and again at <a class="cite" data-src="web" data-line="378">8:1</a>.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>On the Sabbath Jesus healed Simon's mother-in-law of a “great fever” with a word. She got up at once and served her guests: the cure was complete.</li>
+  <li>Luke writes like a doctor here: the kind of fever, the way Jesus cured it, and his hands on each sick person are details only Luke gives.</li>
+  <li>The town waited for sunset because the Sabbath ended then, and carrying the sick was forbidden work until it did.</li>
+  <li>Jesus laid his hands on every one of them. Matthew saw in that evening Isaiah's Servant who “bore our sicknesses.”</li>
+  <li>Demons cried out that he was the Son of God, and he silenced them. He would not take that title from them, or before the time.</li>
+  <li>At daybreak he said, “I must preach the good news of God's Kingdom to the other cities also. For this reason I have been sent.” It is Luke's first mention of the kingdom of God.</li>
+  <li>Simon appears here before his call. He already knew Jesus, and Jesus was staying under his roof.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 4:38–44, especially how much weight to give Hobart and the “great fever” today (Cadbury's challenge to Hobart is not in the archive); the meaning of “rebuked the fever”; the “Judea”/“Galilee” reading in 4:44; the Capernaum excavations and the house venerated as Peter's; and whether Isaiah 52:7 or 61:1 is the better background for 4:43. Evidence Unseen may have pages on Peter's marriage or Luke as a physician; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the modern identification of Capernaum with Tell Hum and the excavation of the house under the octagonal church, with Egeria's report; the map coordinates; that Luke's first human confession of “the Christ” is Peter's at 9:20, and that Luke records later Sabbath-healing disputes (both from Luke's own text).</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Bruce's remarks that Luke's account is “secondary” to Mark's are left out, as are the commentators' theories of literary dependence.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="16-simons-mother-in-law-evening-healings.md">Scene 16 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 16. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece: the day by the sun ----------
+const pic = Scene.$("pic");
+const wave = y => `<path class="wave" d="M0 ${y} q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>`;
+const stars = [[30,30],[70,60],[118,24],[160,70],[208,30],[250,58],[296,26],[338,64],[96,104],[188,112],[280,100]];
+const crowd = [[118,234,0],[132,244,1],[148,230,0],[160,250,0],[174,240,1],[188,252,0],[224,238,0],[240,250,1],[252,232,0],[266,244,0],[142,258,0],[232,262,0],[176,262,1],[262,260,0]];
+const person = ([x, y, s], i) => s
+ ? `<g class="p fig" style="--d:${(i * 0.3).toFixed(1)}s" transform="translate(${x},${y})"><rect x="-9" y="-3" width="18" height="3" rx="1"/><circle cx="-6" cy="-6.5" r="3"/></g>`
+ : `<g class="p fig" style="--d:${(i * 0.3).toFixed(1)}s" transform="translate(${x},${y})"><circle cy="-14" r="3.2"/><path d="M0 -10 V0"/></g>`;
+const zig = (x, y) => `<path d="M${x - 5} ${y} l3 -5 l3 5 l3 -5 l3 5"/>`;
+pic.innerHTML =
+ `<rect class="sky" x="0" y="0" width="360" height="200"/>` +
+ stars.map(([x, y]) => `<circle class="star" cx="${x}" cy="${y}" r="1.6"/>`).join("") +
+ `<circle id="sun" class="sun" cx="0" cy="0" r="11"/>` +
+ `<text class="c1" id="chip1" x="8" y="18"></text><text class="c2" id="chip2" x="8" y="33"></text>` +
+ // fever chart
+ `<g class="opt o-chart"><rect class="panel" x="222" y="62" width="132" height="54" rx="4"/><text class="c2" x="230" y="76">Galen: two kinds of fever</text><text class="lab" x="230" y="92">small</text><rect class="bar" x="266" y="85" width="24" height="7" rx="2"/><text class="lab" x="230" y="108">great</text><rect class="bar big" x="266" y="101" width="80" height="7" rx="2"/></g>` +
+ // hill and the lonely place
+ `<g class="pick" data-i="7" tabindex="0" role="button" aria-label="The lonely place outside the town at daybreak"><rect class="hl" x="236" y="142" width="122" height="62" rx="5"/><polygon class="hill" points="238,200 270,170 300,152 330,158 358,174 358,200"/><text class="lab" x="300" y="214" text-anchor="middle">a lonely place</text></g>` +
+ // synagogue
+ `<g class="pick" data-i="0" tabindex="0" role="button" aria-label="The synagogue, where the day began"><rect class="hl" x="8" y="132" width="84" height="72" rx="5"/><rect class="bld" x="14" y="152" width="72" height="48"/><path class="thin" d="M26 160 V200 M40 160 V200 M54 160 V200 M68 160 V200 M14 152 L50 140 L86 152"/><text class="lab" x="50" y="216" text-anchor="middle">synagogue</text></g>` +
+ // house
+ `<g class="pick" data-i="2" tabindex="0" role="button" aria-label="Simon's house: the fever rebuked"><rect class="hl" x="114" y="126" width="98" height="78" rx="5"/><rect class="bld" x="120" y="144" width="88" height="56"/><path class="thin" d="M116 144 H212"/><rect class="thin" x="190" y="176" width="12" height="24"/><rect class="thin" x="126" y="191" width="30" height="5"/><text class="lab" x="164" y="138" text-anchor="middle">Simon's house</text>` +
+ `<g class="opt o-lie fig"><circle cx="131" cy="187" r="3.4"/><path d="M136 188 H152"/></g>` +
+ `<g class="opt o-heat"><path d="M134 180 q2 -4 0 -8 q-2 -4 0 -8 M142 180 q2 -4 0 -8 q-2 -4 0 -8 M150 180 q2 -4 0 -8 q-2 -4 0 -8"/></g>` +
+ `<g class="opt o-stand fig"><circle cx="180" cy="170" r="3.6"/><path d="M180 174 V198 M180 182 L187 180"/><path d="M185 179 h6" style="stroke-width:3"/></g></g>` +
+ // street and crowd
+ `<g class="pick" data-i="5" tabindex="0" role="button" aria-label="The street at the door: hands laid on every one"><rect class="hl" x="104" y="208" width="176" height="62" rx="5"/>` +
+ `<g class="opt o-crowd">${crowd.map(person).join("")}</g>` +
+ `<g class="opt o-dem">${zig(148, 208)}${zig(240, 230)}${zig(266, 222)}<text class="c2" x="108" y="282">“You are the Son of God!” · silenced</text></g></g>` +
+ `<g class="opt o-seek fig">${[[256,208],[266,214],[276,206]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3"/>`).join("")}</g>` +
+ `<g class="opt o-cities"><path class="road" d="M318 150 C 300 120, 280 100, 262 92 M318 150 C 316 120, 306 96, 300 82 M318 150 C 330 128, 340 112, 344 98"/>${[[262,88],[300,78],[344,94]].map(([x, y]) => `<rect class="bld" x="${x - 6}" y="${y - 8}" width="12" height="9"/>`).join("")}<text class="c2" x="300" y="64" text-anchor="middle">the other cities</text></g>` +
+ `<path class="gnd" d="M0 200 H360"/>` +
+ `<text class="lab" x="4" y="196">west</text><text class="lab" x="356" y="196" text-anchor="end">east</text>` +
+ wave(286) + wave(296) +
+ `<g id="jes" class="fig"><circle cy="-26" r="5"/><path d="M0 -21 V0 M0 -14 L-6 -6 M0 -14 L6 -6"/></g>`;
+
+const SUN = [[300,42],[270,46],[242,52],[212,60],[102,198],[102,198],[102,198],[346,150],[200,62]];
+const JES = [[100,200],[196,200],[162,199],[162,199],[206,228],[206,228],[206,228],[318,152],[318,152]];
+const CHIP = [
+ ["Sabbath · after the synagogue", "Carrying the sick counts as work"],
+ ["Sabbath · Simon's house", "“A great fever”"],
+ ["Sabbath · Simon's house", "He stands over her"],
+ ["Sabbath · late afternoon", "She gets up and serves"],
+ ["Sunset · the Sabbath ends", "Now the sick can be carried"],
+ ["Evening · the stars come out", "The whole town at the door"],
+ ["Night", "The demons cry out"],
+ ["Daybreak", "The crowds come looking"],
+ ["Morning", "On to the other cities"],
+];
+const moments = [
+ {t:"Verse 38 · midday", h:"From the synagogue to Simon's house",
+  p:"The same Sabbath as the healing in the synagogue (Scene 15). Jesus goes to the home of a fisherman he already knows. It is Luke's first mention of Simon, a chapter before his call. Simon was married; the house held his wife's mother too.",
+  s: c("Robertson","rwp",3055,"He rose up (anastas)") + " · " + c("Plummer","plummer",14671,"too well known to need") + " · " + c("Godet","godet1",12052,"prior  connection") + " · " + c("Plummer","plummer",14664,"That Peter")},
+ {t:"Verse 38 · Luke the physician", h:"“A great fever”",
+  p:"Ancient doctors sorted fevers into “great” and “small.” Luke uses the doctor's term, and a doctor's verb: she was “held fast” by it. “They begged him to help her”: they only had to ask once.",
+  s: c("Hobart","hobart",2327,"Galen states that it was usual") + " · " + c("Hobart","hobart",2302,"is used nine times by St. Luke") + " · " + c("Farrar","farrar",6369,"being  a  physician") + " · " + c("Farrar","farrar",6375,"only  had  to  ask  Him  once")},
+ {t:"Verse 39 · only in Luke", h:"He stood over her and rebuked the fever",
+  p:"“The attitude of Jesus is precisely that of any kindly sympathetic physician.” But his treatment is a word of command, the same word he used to the demon that morning. Hobart: a doctor would note the method of cure, “so entirely differing from all he had seen or practised.”",
+  s: c("Robertson","rwp",3097,"kindly sympathetic") + " · " + c("Robertson","rwp",3099,"Rebuked") + " · " + c("Hobart","hobart",2342,"state the method of treatment") + " · " + c("Edersheim","elt",26411,"Bending over the sufferer")},
+ {t:"Verse 39 · immediately", h:"She got up and served them",
+  p:"A high fever leaves a person weak for days. She rose “immediately” and waited on her guests: the proof that the cure was complete. Edersheim calls it “the first Diaconate… of woman in the Church.”",
+  s: c("Plummer","plummer",14708,"completeness of the cure") + " · " + c("Hobart","hobart",7197,"is used nineteen times") + " · " + c("Chrysostom in the Catena","catena",1975,"all took place at once") + " · " + c("Edersheim","elt",26415,"first Diaconate")},
+ {t:"Verse 40 · sunset", h:"The Sabbath ends, and the town comes",
+  p:"The Jewish day ended at sunset. Carrying a sick person was Sabbath work, so the town waited. The moment the sun went down, they came with their sick, and “the whole city was assembled at the door” (Mark).",
+  s: c("Godet","godet1",12116,"waited  for") + " · " + c("Robertson","rwp",3114,"end of the sabbath") + " · " + c("Easton","easton",4761,"sunset to sunset") + " · " + c("Mark 1:33 in Calvin","calvin1",10692,"whole city was")},
+ {t:"Verse 40 · only in Luke", h:"He laid his hands on every one of them",
+  p:"Not a wave over the crowd: one by one. “Jesus did not heal en masse, but one by one, tender sympathy going out from Him in each case.” Matthew saw this evening as Isaiah 53:4 fulfilled: “He hath taken our diseases.”",
+  s: c("Robertson","rwp",3128,"tender touch") + " · " + c("Bruce","bruce",5216,"did not heal en masse") + " · " + c("Hobart","hobart",2357,"St. Luke alone tells the mode of cure") + " · " + c("Matthew 8:17 in Calvin","calvin1",10682,"He hath taken our diseases")},
+ {t:"Verse 41 · night", h:"The demons cry out, and he silences them",
+  p:"They name him rightly, “the Son of God.” He will not take that title from them: “He and they would thus seem to be one interest.” And the time had not yet come, while the people's ideas of the Messiah were wrong.",
+  s: c("Robertson","rwp",3142,"More definite") + " · " + c("JFB","jfb",669,"refused testimony from devils") + " · " + c("Plummer","plummer",14825,"national ideas respecting") + " · " + c("Calvin","calvin1",10780,"There might be two")},
+ {t:"Verse 42 · daybreak", h:"A lonely place, and a crowd that tries to keep him",
+  p:"He leaves before the town is up; Mark adds that he prayed. The crowds find him and try to hold him back. “Save in the recorded hours of our Lord's praying, the history of Galilee has no intervals of silence and loneliness.”",
+  s: c("Plummer","plummer",14835,"still like") + " · " + c("Robertson","rwp",3169,"tried to hinder") + " · " + c("Smith","smith",18523,"Save  in  the  recorded  hours") + " · " + c("Edersheim","elt",26668,"baptized his work with prayer")},
+ {t:"Verses 43–44 · the road", h:"“I must… to the other cities also”",
+  p:"The divine “must,” Luke's first “kingdom of God,” and a mission from the Father: “For this reason I have been sent.” He came for all, “not to a favoured few,” and goes on to preach in the synagogues of Galilee.",
+  s: c("Plummer","plummer",14905,"For the second time (ii. 49)") + " · " + c("Plummer","plummer",14911,"first use of this frequent") + " · " + c("Plummer","plummer",14902,"favoured few") + " · " + c("Robertson","rwp",3186,"felt the urge")},
+];
+const sun = Scene.$("sun"), jes = Scene.$("jes");
+const picks = [...pic.querySelectorAll(".pick")];
+const steps = Scene.stepper("steps", moments, i => {
+ const [sx, sy] = SUN[i], [jx, jy] = JES[i];
+ sun.style.transform = `translate(${sx}px,${sy}px)`;
+ jes.style.transform = `translate(${jx}px,${jy}px)`;
+ Scene.$("chip1").textContent = CHIP[i][0];
+ Scene.$("chip2").textContent = CHIP[i][1];
+ const on = {dusk: i === 4, night: i === 5 || i === 6, dawn: i === 7, heat: i <= 2, lie: i <= 2, stand: i >= 3 && i <= 6, chart: i === 1, crowd: i >= 4 && i <= 6, touch: i === 5, dem: i === 6, seek: i >= 7, cities: i === 8};
+ for (const k in on) pic.classList.toggle(k, on[k]);
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Three accounts ----------
+Scene.rows("threerows", [
+ ["<b>Who goes to the house</b>", "Jesus", "Jesus with James and John, to “the house of Simon and Andrew”", "Jesus"],
+ ["<b>The illness</b>", "“Afflicted with fever”", "“Afflicted with fever”", "“A <b>great</b> fever”"],
+ ["<b>How he heals her</b>", "Touches her hand", "Takes her hand and raises her", "<b>Stands over her and rebukes the fever</b>"],
+ ["<b>Evening</b>", "“When the evening had approached”", "“When the sun had set”; “the whole city was assembled at the door”", "“When the sun was setting”"],
+ ["<b>How he heals the crowd</b>", "Casts out spirits “by his word”; heals all", "Heals many", "<b>Lays his hands on every one</b>"],
+ ["<b>Demons</b>", "—", "Not allowed to say they knew him", "<b>Cry out “You are the Son of God”</b>; silenced"],
+ ["<b>Scripture</b>", "<b>Isaiah 53:4</b>: “He hath taken our diseases”", "—", "—"],
+ ["<b>Morning</b>", "—", "“While it was still very dark… and there prayed”; Simon and those with him follow", "“When it was day”; the crowds come"],
+ ["<b>His word</b>", "—", "“Let us go into the adjoining villages… for on this account I came out”", "“I must preach the good news of God's Kingdom… for this reason I have been sent”"],
+]);
+Scene.$("threesrc").innerHTML = "Sources: " + [c("Calvin (Matthew)","calvin1",10676,"14. And when Jesus had come into Peter"), c("Calvin (Matthew 8:17)","calvin1",10682,"He hath taken our diseases"), c("Calvin (Mark)","calvin1",10686,"29. And immediately going out"), c("Calvin (Mark)","calvin1",10691,"when the sun had set"), c("Calvin (Mark)","calvin1",10695,"while it was still very"), c("Calvin (Mark)","calvin1",10699,"adjoining"), c("Robertson","rwp",3088,"Only in Luke"), c("Plummer","plummer",14756,"Lk. alone preserves this"), c("Plummer","plummer",14801,"He alone mentions the"), c("Bruce","bruce",5225,"despairing cry")].join(" · ");
+
+// ---------- Rebukes ----------
+Scene.$("rebukes").innerHTML = [
+ ["--c1", "4:35 · the synagogue", "“Be silent and come out of him!”", "The demon of Scene 15. " + c("Luke 4:35","web",218)],
+ ["--c2", "4:39 · the house", "“He rebuked the fever.”", "Only Luke says so. " + c("Robertson","rwp",3099,"Rebuked")],
+ ["--c3", "4:41 · the door", "“Rebuking them, he didn't allow them to speak.”", "The demons at night. " + c("Luke 4:41","web",224)],
+ ["--c4", "8:24 · the lake", "He “rebuked the wind and the raging of the water.”", "Still to come. " + c("Luke 8:24","web",401)],
+].map(([k, v, s, n]) => `<div style="--k:var(${k})"><div class="v">${v}</div><div class="s">${s}</div><p class="src">${n}</p></div>`).join("");
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Capernaum (Tell Hum)", lon:35.575, lat:32.881, r:"Simon's house; the synagogue; the door at sunset. Jesus' “own city.” Easton gives Tell Hum, “about two miles south-west of where the Jordan flows into the lake.” " + c("Easton","easton",3058,"Tell Hum") + " · " + c("Easton","easton",3047,"own city"), o:[10,-8,"start"]},
+ {n:"Khan Minyeh?", lon:35.540, lat:32.866, r:"The rival site, on the north edge of the plain of Gennesaret. Smith thought “the evidence is greatly in favour” of it; most now favor Tell Hum. " + c("Smith","smith",20003,"Capernaum  has  been  assigned") + " · " + c("Easton","easton",3065,"Khan Minyeh"), o:[-10,16,"end"]},
+ {n:"Bethsaida?", lon:35.630, lat:32.910, r:"Peter and Andrew's home town (John 1:44). Smith's “Fisher-Home” east of the Jordan's mouth; there may have been two places of the name. <b>Uncertain.</b> " + c("Smith","smith",20063,"Fisher-Home") + " · " + c("Godet","godet1",12036,"seems  to  have  lived  at  Capernaum"), o:[10,-8,"start"]},
+ {n:"Chorazin", lon:35.564, lat:32.911, r:"One of the nearby towns; for orientation. " + c("Smith","smith",19995,"Chorazin"), o:[-10,-8,"end"]},
+ {n:"Vale of Doves?", lon:35.495, lat:32.835, r:"Farrar's guess for a lonely place “at no great distance.” <b>A guess.</b> " + c("Farrar","farrar",6433,"Vale  of  Doves"), o:[-10,16,"end"]},
+ {n:"Tiberias", lon:35.531, lat:32.795, r:"Herod Antipas' city on the lake; Smith: “Tiberias is very feverish.” " + c("Smith","smith",19679,"Tiberias  is  very  feverish"), o:[10,14,"start"]},
+ {n:"Nazareth", lon:35.303, lat:32.702, r:"The town that drove him out days before (Scene 14). Henry: Nazareth drove him away; Capernaum would not let him go. " + c("Henry","henry",732,"mother-church"), o:[10,-8,"start"]},
+], {route:["Nazareth", "Capernaum (Tell Hum)"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He speaks to sickness as its master.", "The sources read “rebuked” three ways. A figure of speech for a command (Origen; Robertson: not “the exorcist's position”; Plummer: not necessarily “a personal agent”). Disease as an enemy tied to sin and the devil (Godet; Edersheim). Or God's messenger called back: fevers are “God's heralds,” and he “restrains and recalls them whenever he pleases” (Calvin). All agree on the point: he commands, and the fever goes. " + c("Origen in the Catena","catena",1973,"Here Luke speaks figuratively") + " · " + c("Robertson","rwp",3089,"Surely we are not to take") + " · " + c("Plummer","plummer",14699,"personal agent") + " · " + c("Godet","godet1",12067,"rebuked  the  fever ;") + " · " + c("Calvin","calvin1",10743,"To a person not well acquainted")],
+ ["He heals each one by touch, though a word would do.", "“He could heal by an act of will.” The hands show care for each person and make “a personal tie between the sick person and Himself.” Laying on hands meant passing something on: a blessing, an office. Calvin: he “recommended them to the Father.” Henry: “not lifting up his hands for them, for he healed as having authority.” " + c("Plummer","plummer",14771,"He could heal by an act of will") + " · " + c("Godet","godet1",12155,"personal  tie") + " · " + c("Plummer","plummer",14762,"symbol of transmission") + " · " + c("Calvin","calvin1",10756,"recommended them to the Father") + " · " + c("Henry","henry",724,"healed as having authority")],
+ ["The demons know, but they are not his witnesses.", "Their cry repeats the Father's word at the baptism. He silences it: the testimony of “his ministers” he had refused in the wilderness, and the time had not come. " + c("Plummer","plummer",14823,"wilderness") + " · " + c("Godet","godet1",12205,"impure  homage") + " · " + c("Henry","henry",726,"confession upon the rack") + " <span class='flag'>My observation</span> In Luke the first human to call him “the Christ” is Peter, whose house this is (9:20)."],
+ ["Prayer before the crowd.", "“The more a servant of God exerts himself in outward activity, the more need there is that he should renew his inward strength.” Luke does not mention the prayer here (Mark does); he will at 5:16. " + c("Godet","godet1",12207,"renew  his  inward  strength") + " · " + c("Plummer","plummer",14838,"Mk. adds") + " · " + c("Luke 5:16","web",246)],
+ ["The divine “must.”", "“Jesus often uses dei (must) about his work”: “I must be in my Father's house” (2:49), “I must preach” (4:43), “The Son of Man must suffer” (9:22), and at the end “must be fulfilled” (24:44). His work and sufferings are “ordered by Divine decree.” " + c("Robertson","rwp",1896,"Jesus often uses") + " · " + c("Plummer","plummer",14905,"For the second time (ii. 49)") + " · " + c("2:49","web",136) + " · " + c("9:22","web",458) + " · " + c("24:44","web",1215)],
+ ["The kingdom of God, preached and shown.", "Luke's first use of the phrase. Is healing secondary? Clarke: “only an emblematical and secondary work.” Plummer: the healings were “an essential part” of his ministry, and “His miracles were parables.” Luke's text favors Plummer: he sends the Twelve “to preach God's Kingdom and to heal the sick.” " + c("Plummer","plummer",14911,"first use of this frequent") + " · " + c("Clarke","clarke",1396,"emblematical and secondary") + " · " + c("Plummer","plummer",14885,"miracles were parables") + " · " + c("9:2","web",438) + " · " + c("Easton","easton",10559,"mediatorial authority")],
+ ["Sent, and for everyone.", "“Christ is the great Apostle of God to men.” Plummer: the crowd is rebuked “for wishing to monopolize Him.” Godet: “The message ceases to be news when the preacher remains in the same place.” Chrysostom: an example to seek the lost, “as the shepherd his lost sheep.” " + c("Robertson","rwp",3189,"For therefore was I sent") + " · " + c("Plummer","plummer",14877,"monopolize") + " · " + c("Godet","godet1",12253,"ceases  to  be  news") + " · " + c("Chrysostom in the Catena","catena",2013,"as the shepherd his lost sheep") + " · " + c("Bruce","bruce",5260,"Divine mission")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did everyone wait until sunset?", "The Sabbath ended at sunset. Carrying a sick person through the streets counted as work, which the Sabbath forbade. So they waited, and came the moment the day was over.", c("Godet","godet1",12116,"waited  for") + " · " + c("Farrar","farrar",6387,"Sunset  ended  the  Sabbath") + " · " + c("Clarke","clarke",1382,"consequently the Sabbath ended") + " · " + c("Bruce","bruce",5208,"With sunset the Sabbath closed")],
+ ["Peter was married?", "Yes. “Mother-in-law” means his wife's mother, and Paul later says Peter traveled with his wife (1 Corinthians 9:5). Clement of Alexandria, as Plummer reports, said Peter's wife helped him minister to women.", c("Plummer","plummer",14664,"That Peter") + " · " + c("Plummer","plummer",14665,"Clement of Alexandria says") + " · " + c("Godet","godet1",12047,"was  married") + " · " + c("Easton","easton",13650,"married before he became an")],
+ ["How could Jesus stay with Simon before calling him?", "Simon already knew him: Andrew brought him to Jesus at the Jordan (John 1). The call to leave everything comes in the next scene. Luke may also be grouping events by theme rather than strict time.", c("Godet","godet1",12052,"prior  connection") + " · " + c("Henry","henry",743,"fell, in order of time") + " · " + c("Robertson","rwp",3205,"chronology of Mark")],
+ ["What is a “great fever”?", "Ancient doctors sorted fevers into “great” and “small” (Galen). Luke, a physician, uses the doctor's term. Godet doubts it is technical here, but all agree it was serious.", c("Hobart","hobart",2327,"Galen states that it was usual") + " · " + c("Godet","godet1",12057,"technical  sense") + " · " + c("Bruce","bruce",5084,"minor feverish attack")],
+ ["Was the fever a demon?", "Luke uses the same word as for the demon and the storm, but most sources read it as a command spoken with authority, not an exorcism. Godet and Edersheim see disease as an enemy tied to sin; Calvin as God's messenger recalled.", c("Robertson","rwp",3089,"Surely we are not to take") + " · " + c("Plummer","plummer",14699,"personal agent") + " · " + c("Calvin","calvin1",10746,"God's heralds")],
+ ["Why did she get up and serve? Shouldn't she rest?", "Because she was fully well at once. A high fever leaves a person weak for days; she rose “immediately” and waited on her guests. The serving proves the cure.", c("Plummer","plummer",14708,"completeness of the cure") + " · " + c("Robertson","rwp",3105,"instantaneous and complete") + " · " + c("Godet","godet1",12071,"serve  up")],
+ ["Why touch every single person?", "He could have healed by a word. The touch shows care for each one, “one by one,” and a personal tie with the healer.", c("Bruce","bruce",5216,"did not heal en masse") + " · " + c("Godet","godet1",12149,"gesture  of  tenderness") + " · " + c("Plummer","plummer",14757,"laborious solicitude")],
+ ["The demons told the truth. Why silence them?", "He would not take that title from the devil's servants, and not yet: the people's idea of the Messiah was still wrong.", c("JFB","jfb",669,"refused testimony from devils") + " · " + c("Chrysostom in the Catena","catena",1995,"usurp the glory") + " · " + c("Plummer","plummer",14825,"national ideas respecting")],
+ ["Why leave a town that loved him?", "“I must preach… to the other cities also.” He was sent to all, “not to a favoured few.” Nazareth had driven him out; Capernaum tried to keep him; he belonged to neither alone.", c("Plummer","plummer",14902,"favoured few") + " · " + c("Henry","henry",732,"mother-church") + " · " + c("JFB","jfb",675,"What a contrast to the Gadarenes")],
+ ["My Bible's footnote says “Judea,” not “Galilee.” Which is right?", "The oldest manuscripts read “Judea”; most later ones “Galilee.” Plummer thinks “Judea” is original but means the whole Jewish land, as Luke uses it elsewhere. Godet rejects it. The tour itself was in Galilee. See <a href='#geography'>Geography</a>.", c("Plummer","plummer",14947,"whole country of the Jews") + " · " + c("Godet","godet1",12268,"absurd") + " · " + c("Easton","easton",10279,"Palestine generally")],
+ ["Is Peter's house still there?", "Possibly. <span class='flag'>Not from the archive</span> A first-century house under a fifth-century church at Capernaum (Tell Hum) has been honored as Peter's since early times. It cannot be proved.", c("Smith","smith",20017,"birthplace  of  the  Gospel")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["4:40", "Isaiah 53:4<br><span class='src'>" + c("Isaiah 52:13–54:1","isa",3840,"Isaiah 52:13-54:1") + " · c. 700 BC</span>", "“Surely he has borne our sickness.” Matthew 8:17 says this evening fulfilled it; Luke does not quote it. The Greek Old Testament reads “He bears our sins”; Matthew follows the Hebrew's “sicknesses.” " + c("Greek Old Testament","isa",3889,"He bears our sins") + " · " + c("JFB on Isaiah","isa",4110,"carried ... sorrows") + " · " + c("TSK on Isaiah","isa",4487,"Mt 8:17") + " · " + c("Edersheim","elt",26474,"initial, fulfilment"), "Fulfilled (as Matthew records)"],
+ ["4:43", "Isaiah 52:7<br><span class='src'>" + c("Isaiah 52:7","isa",3721,"Isaiah 52:7") + " · c. 700 BC</span>", "The messenger who “brings good news” and says “Your God reigns!”: good news and God's reign together. JFB on Isaiah: “Fully, and antitypically, the Gospel.” No Luke commentary makes the link here. " + c("Greek Old Testament","isa",3734,"preaching glad tidings of peace") + " · " + c("JFB on Isaiah","isa",3757,"Fully, and antitypically"), "Possible allusion"],
+]);
+Scene.rows("extra", [
+ ["4:43", "Isaiah 61:1<br><span class='src'>" + c("Isaiah 61:1–3","isa",4796,"Isaiah 61:1-3") + "</span>", "“He has sent me to preach glad tidings.” Same two verbs as “preach the good news… I have been sent.” TSK lists it; Plummer refers back to 4:18. " + c("Greek Old Testament","isa",4812,"he has sent me to preach glad tidings") + " · " + c("TSK","tsk",437,"61:1-3") + " · " + c("Plummer","plummer",14928,"see on ver. 18")],
+ ["4:40", "Exodus 20:9–10<br><span class='src'>" + c("Exodus 20:9–10","exod",2784,"Exodus 20:9-10") + "</span>", "Law or custom: “You shall not do any work” on the Sabbath, which is why the sick came at sunset. " + c("Godet","godet1",12116,"waited  for") + " · " + c("Farrar","farrar",6387,"Sunset  ended  the  Sabbath")],
+ ["4:44", "Isaiah 9:1–2<br><span class='src'>" + c("Isaiah 9:2","isa",857,"Isaiah 9:2") + "</span>", "TSK: Jewish tradition, “in accordance with Isa 9:1, 2,” held that the Messiah would first appear in Galilee. " + c("TSK","tsk",439,"Isa 9:1")],
+ ["4:40", "Malachi 4:2<br><span class='src'>" + c("Malachi 4:1–2","mal",385,"Malachi 4:1-2") + "</span>", "Edersheim's image for this sunset: “a new Sun had risen on them, with healing in His wings.” A writer's echo, not Luke's. " + c("Edersheim","elt",26439,"Truly, a new Sun")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The sun as the clock", "Let the scene run on the sun: noon at the synagogue, afternoon in the house, the long wait, then sunset and the street filling with stretchers. The player learns why the crowd waited without being told."],
+ ["Great or small?", "A physician's chart with two boxes, “small fever” and “great fever.” Luke ticks one. The player can collect Luke's other medical words in later scenes."],
+ ["Three rebukes", "The same word for a demon, a fever and (later) a storm. A collectible thread: what Jesus speaks to, and what obeys."],
+ ["One by one", "At the door, Jesus goes to each person in turn. The time it takes is the point."],
+ ["The silenced voice", "A demon shouts the truth; Jesus stops it. Hold the title back until Peter says it (9:20), and let the player notice who is allowed to say it."],
+ ["The divine “must”", "A thread of every “I must” in Luke, from 2:49 to 24:44. The player watches the plan unfold."],
+ ["Galilee or Judea?", "An optional manuscript puzzle: two readings of 4:44, why old copies differ, and why nothing hangs on it."],
+ ["A man, then a woman", "Pair Scenes 15 and 16, as Ambrose did: one delivered in the synagogue, one healed in the house."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; “only in Luke”; the sunset; dei",
+ hobart:"Great and small fevers; synechesthai; the rebuke and the hands as a physician's details; parachrēma",
+ plummer:"Exegesis only: mother-in-law, medical words, the sunset, the hands, the demons, the “must,” the kingdom, the Judea reading",
+ godet1:"Exegesis only: Simon's household, doubt about the technical sense, the rebuke, the sunset, the hands",
+ farrar:"Exegesis only: the physician's term, Sabbath rules, Isaiah 53:4, the Vale of Doves, the Judea reading",
+ bruce:"Fever; one by one; the demons' cry; “sent”",
+ calvin1:"Matthew's and Mark's text; the rebuke; the hands; Isaiah 53:4; silencing demons",
+ catena:"Ambrose, Chrysostom, Cyril, Origen and a Greek interpreter",
+ henry:"The fever, the hands, the demons, Nazareth and Capernaum",
+ jfb:"Silencing the demons; the Gadarenes",
+ clarke:"The Sabbath at sunset; preaching and healing",
+ tsk:"Cross-references",
+ elt:"The Talmud's fever charm, the rebuke, the first “diaconate,” Isaiah 53:4, Sabbath rules, Peter's house",
+ easton:"Fever, Capernaum, Peter, Day, Kingdom of God, Judea",
+ smith:"Capernaum's site, fever by the lake, Bethsaida, Galilee's towns",
+ schaff:"Luke's medical vocabulary",
+ isa:"Isaiah 53:4, 52:7, 61:1, 9:2", exod:"Exodus 20:9–10", mal:"Malachi 4:2",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

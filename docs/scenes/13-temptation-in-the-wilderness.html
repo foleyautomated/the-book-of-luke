@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 13 breakdown: The temptation in the wilderness</title>
+<meta name="description" content="Luke 4:1–13: led by the Spirit, Jesus is tested for forty days and answers the devil three times from Deuteronomy. Step through the three tests, compare Luke's order with Matthew's, and see what the devil cut from Psalm 91.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: three stations (wilderness, mountain, Temple), the route in Luke's or Matthew's order, and the three answers from Deuteronomy. */
+#pic .st{opacity:.4;transition:opacity .3s}
+#pic .st.on,#pic.s4 .st{opacity:1}
+#pic.s0 .st.w{opacity:1}
+#pic .land{fill:light-dark(#dcc9a1,#4a3c27);stroke:currentColor;stroke-width:1.2;stroke-linejoin:round}
+#pic .wall{fill:light-dark(#efe4cc,#3a3022);stroke:currentColor;stroke-width:1.2}
+#pic .ln{stroke:currentColor;stroke-width:1.3;fill:none}
+#pic .drop{stroke:var(--red);stroke-width:1.4;stroke-dasharray:3 3;fill:none}
+#pic .king{fill:var(--c4);opacity:.75}
+#pic .stone{fill:light-dark(#b9a47a,#8a7752);stroke:currentColor;stroke-width:1}
+#pic .route{stroke:var(--red);stroke-width:1.8;stroke-dasharray:5 4;fill:none;transition:d .4s}
+#pic .badge circle{fill:var(--red)}
+#pic .badge text{fill:#fff;font-weight:700;font-size:13px}
+#pic .lab{font-size:11px}
+#pic .sm{font-size:10px;opacity:.8}
+#pic .ttl{font-weight:700;font-size:12px}
+#pic .card .bg{fill:light-dark(#fffaf0,#2b2318);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1}
+#pic .card{opacity:.55;transition:opacity .3s}
+#pic .card.on,#pic.s4 .card{opacity:1}
+#pic .card.on .bg{stroke:var(--red);stroke-width:2}
+#pic .card .bar{fill:var(--k)}
+#pic .note{opacity:0;transition:opacity .4s}
+#pic.s0 .note.n0,#pic.s4 .note.n4{opacity:1}
+#pic .pick .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.06}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .st,#pic .card,#pic .note,#pic .route{transition:none}}
+.ps{font-family:"EB Garamond",serif;font-size:21px;line-height:1.5;background:var(--panel);border-radius:6px;padding:16px 18px}
+.ps .cut{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--mute)}
+.ps .left{border-bottom:2px dashed var(--red)}
+.ps small{font:13px Inter,sans-serif;color:var(--mute);display:block;margin-top:6px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 2 · Scene 13 of 94</p>
+   <h1>Tested where Adam fell and Israel failed, the Son answers from Israel's own book</h1>
+   <p class="lede">Full of the Spirit who has just come on him, Jesus is led into the wilderness for forty days. The devil offers three shortcuts: bread on demand, the world's kingdoms for one bow, a miracle at the Temple. Each time Jesus answers with a line from Deuteronomy 6–8, Moses' words about Israel's forty years of testing. The devil leaves, but only “until another time.”</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 4:1–13</dd>
+    <dt>Setting</dt><dd>The wilderness (the traditional site is above Jericho; uncertain); an unnamed height; the “pinnacle” of the Temple in Jerusalem</dd>
+    <dt>People</dt><dd>Jesus, “full of the Holy Spirit”; the devil. No one else</dd>
+    <dt>When</dt><dd>Straight after the baptism, at the start of his public work: about AD 29 (or AD 26–27)</dd>
+    <dt>Quotes</dt><dd>Deuteronomy 8:3, 6:13, 6:16 (Jesus); Psalm 91:11–12 (the devil). Echoes: Israel's forty years; Moses' and Elijah's forty days; Adam's temptation</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The three tests in Luke's order, with the route between them and Jesus' three answers from Deuteronomy">
+    <div class="chips" id="order" role="group" aria-label="Order of the tests">
+     <button type="button" class="on" data-o="luke" aria-pressed="true">Luke's order</button>
+     <button type="button" data-o="matt" aria-pressed="false">Matthew's order</button>
+    </div>
+    <svg id="pic" viewBox="0 0 360 300" role="group" aria-label="A schematic of the scene. Three places stand in a row: the wilderness with a stone, a high mountain with kingdoms shown above it, and the Temple with its high corner over a valley. Numbered badges and a dashed route show the order of the tests. Below each place is Jesus' answer from Deuteronomy and the wilderness failure of Israel it recalls. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#tests">Three tests</a><a href="#order-why">Luke's order</a><a href="#psalm">The devil's Bible</a><a href="#forty">Forty days</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The scene is tied to the baptism by its first words: “full of the Holy Spirit” and “returned from the Jordan.” The genealogy in between is “a parenthesis” (<a class="cite" data-src="bruce" data-line="4225" data-k="as a parenthesis">Bruce</a>; <a class="cite" data-src="godet1" data-line="10180" data-k="intercalated">Godet</a>). Three phrases in the WEB and KJV are missing from the oldest manuscripts: “but by every word of God” (v. 4), “on a high mountain” (v. 5) and “Get behind me, Satan” (v. 8). Plummer, Godet, Farrar and Bruce think they came in from Matthew (<a class="cite" data-src="plummer" data-line="13080" data-k="best authorities">Plummer</a>; <a class="cite" data-src="farrar" data-line="5742" data-k="should here be omitted">Farrar</a>; <a class="cite" data-src="bruce" data-line="4449" data-k="no part of the true text">Bruce</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness <b>2</b>for forty days, being tempted by the devil. He ate nothing in those days. Afterward, when they were completed, he was hungry. <b>3</b>The devil said to him, “If you are the Son of God, command this stone to become bread.” <b>4</b>Jesus answered him, saying, “It is written, ‘Man shall not live by bread alone, but by every word of God.’” <b>5</b>The devil, leading him up on a high mountain, showed him all the kingdoms of the world in a moment of time. <b>6</b>The devil said to him, “I will give you all this authority and their glory, for it has been delivered to me, and I give it to whomever I want. <b>7</b>If you therefore will worship before me, it will all be yours.” <b>8</b>Jesus answered him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’” <b>9</b>He led him to Jerusalem and set him on the pinnacle of the temple, and said to him, “If you are the Son of God, cast yourself down from here, <b>10</b>for it is written, ‘He will put his angels in charge of you, to guard you;’ <b>11</b>and, ‘On their hands they will bear you up, lest perhaps you dash your foot against a stone.’” <b>12</b>Jesus answering, said to him, “It has been said, ‘You shall not tempt the Lord your God.’” <b>13</b>When the devil had completed every temptation, he departed from him until another time.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="184-L196">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And Jesus being full of the Holy Ghost returned from Jordan, and was led by the Spirit into the wilderness, <b>2</b>Being forty days tempted of the devil. And in those days he did eat nothing: and when they were ended, he afterward hungered. <b>3</b>And the devil said unto him, If thou be the Son of God, command this stone that it be made bread. <b>4</b>And Jesus answered him, saying, It is written, That man shall not live by bread alone, but by every word of God. <b>5</b>And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time. <b>6</b>And the devil said unto him, All this power will I give thee, and the glory of them: for that is delivered unto me; and to whomsoever I will I give it. <b>7</b>If thou therefore wilt worship me, all shall be thine. <b>8</b>And Jesus answered and said unto him, Get thee behind me, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve. <b>9</b>And he brought him to Jerusalem, and set him on a pinnacle of the temple, and said unto him, If thou be the Son of God, cast thyself down from hence: <b>10</b>For it is written, He shall give his angels charge over thee, to keep thee: <b>11</b>And in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone. <b>12</b>And Jesus answering said unto him, It is said, Thou shalt not tempt the Lord thy God. <b>13</b>And when the devil had ended all the temptation, he departed from him for a season.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="184-L196">Source text</a> · <a class="cite" data-src="grc" data-line="184-L196">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>No one else was there, so the account “could come ultimately only from Christ himself” (<a class="cite" data-src="rwp" data-line="2434" data-k="only from Christ himself">Robertson</a>; <a class="cite" data-src="plummer" data-line="12858" data-k="from Christ Himself">Plummer</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 1–2</div><h3>Led by the Spirit</h3><p>Forty days in the wilderness, tested all the while, eating nothing. Then hunger.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 3–4</div><h3>Stone to bread</h3><p>“If you are the Son of God...” Answer: “Man shall not live by bread alone” (Deut 8:3).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 5–8</div><h3>The kingdoms</h3><p>All the world's authority for one act of homage. Answer: “You shall worship the Lord your God” (Deut 6:13).</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 9–12</div><h3>The pinnacle</h3><p>“Cast yourself down,” with Psalm 91 as the guarantee. Answer: “You shall not tempt the Lord your God” (Deut 6:16).</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 13</div><h3>Until another time</h3><p>Every kind of test is used up. The devil leaves, to return at the end (22:3).</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The last step of the preparation, and nothing anyone had expected of the Messiah</h2>
+ <div class="two">
+  <div><h3>Straight from the Jordan</h3>
+   <p>Matthew, Mark and Luke all put the testing immediately after the baptism (<a class="cite" data-src="godet1" data-line="10123" data-k="immediately after His baptism">Godet</a>). The project's dating places the start of the ministry about AD 29, or AD 26–27 on the earlier count; TSK's margin has “A.D. 27” (<a class="cite" data-src="tsk" data-line="353" data-k="A.D. 27">TSK</a>). Luke gives no season.</p>
+   <p>Godet calls the temptation “the negative preparation of Jesus for His ministry, as the baptism was His positive preparation” (<a class="cite" data-src="godet1" data-line="10940" data-k="negative preparation">Godet</a>). Calvin: before so high an office he had to “undergo an apprenticeship” (<a class="cite" data-src="calvin1" data-line="9014" data-k="apprenticeship">Calvin</a>). It closes Arc 2; the next verse sends him back to Galilee “in the power of the Spirit” (<a class="cite" data-src="web" data-line="197">4:14</a>).</p></div>
+  <div><h3>A real event, with no Jewish script behind it</h3>
+   <p>Plummer: “not a dream, nor a vision, nor a myth, nor a parable... but an historical fact” (<a class="cite" data-src="plummer" data-line="13343" data-k="not a dream">Plummer</a>). Edersheim: “a real assualt [sic] by a real Satan, really under these three forms” (<a class="cite" data-src="elt" data-line="16994" data-k="real assualt">Edersheim</a>). Easton: “not internal, but by a real, active, subtle being” (<a class="cite" data-src="easton" data-line="17344" data-k="not internal">Easton</a>).</p>
+   <p>Nothing in Jewish expectation prepared for it: “in reference to the Messiah there is not a hint of any temptation or assault by Satan” (<a class="cite" data-src="elt" data-line="16812" data-k="not a hint of any temptation">Edersheim</a>). “Nor is there any prophecy that the Messiah would have to endure temptation” (<a class="cite" data-src="plummer" data-line="12853" data-k="Nor is there any prophecy">Plummer</a>).</p></div>
+ </div>
+ <h3>Matthew and Luke side by side</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 4:1–11</th><th>Luke 4:1–13</th></tr></thead>
+  <tbody id="mtlk"></tbody>
+ </table></div>
+ <p class="src" id="mtlksrc"></p>
+</div></section>
+
+<section id="tests" class="band"><div class="wrap">
+ <h2>Three tests, three answers, all from Moses' speech about the wilderness</h2>
+ <p>“It is remarkable that the three quotations with which our Lord met the tempter are all taken from the 6th and 8th chapters of this book” (<a class="cite" data-src="farrar" data-line="5814" data-k="remarkable that the three quotations">Farrar</a>). Plummer: a book “so full of the trials of Israel in the wilderness may suggest a parallel between the forty days and the forty years” (<a class="cite" data-src="plummer" data-line="13075" data-k="parallel between the forty">Plummer</a>). Israel, God's son, was led forty years “to test you, to know what was in your heart” (<a class="cite" data-src="deut" data-line="223" data-k="Deuteronomy 8:2-3">Deut 8:2</a>). Jesus, God's Son, is led forty days and passes the same tests.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>The test</th><th>The devil</th><th>Jesus</th><th>In Deuteronomy</th><th>Israel in the wilderness</th></tr></thead>
+  <tbody id="testrows"></tbody>
+ </table></div>
+ <p><span class="flag">My observation</span> The golden calf as Israel's failure to worship God only is my addition; no source in the archive makes that link at Luke 4:8. Calling Jesus “the true Israel” is a summary of what Plummer, Godet and Edersheim say, not their phrase.</p>
+</div></section>
+
+<section id="order-why" class="band"><div class="wrap">
+ <h2>Luke ends at the Temple: why the order differs from Matthew's</h2>
+ <p>Matthew has bread, Temple, mountain. Luke has bread, mountain, Temple. Use the buttons above the picture at the top of the page to see both routes. The sources give six views.</p>
+ <div class="cards" id="orderviews"></div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>What the evidence favors</h3>
+   <p>Augustine's and Calvin's caution: the order of time cannot be known, and neither Gospel claims to give it (<a class="cite" data-src="catena" data-line="1777" data-k="It matters little">Augustine</a>; <a class="cite" data-src="calvin1" data-line="9391" data-k="exact order of time">Calvin</a>; <a class="cite" data-src="plummer" data-line="13090" data-k="chronological order">Plummer</a>). That makes Luke's own arrangement the thing to notice.</p></div>
+  <div><h3>Jerusalem, Luke's goal city</h3>
+   <p><span class="flag">My observation</span> Luke's Gospel begins and ends in the Temple (<a class="cite" data-src="plummer" data-line="2635" data-k="begins and ends">Plummer</a>). Jesus later “set his face to go to Jerusalem” (<a class="cite" data-src="web" data-line="487">9:51</a>), because “it can't be that a prophet would perish outside of Jerusalem” (<a class="cite" data-src="web" data-line="698">13:33</a>). Ending the testing on the Temple's height puts the last test where the last battle will be fought. Robertson's “geographical” order and Bruce's “last word” view fit this; no source states it as the reason.</p></div>
+ </div>
+</div></section>
+
+<section id="psalm" class="band"><div class="wrap">
+ <h2>The devil quotes the Bible accurately and uses it falsely</h2>
+ <p>Answered twice with “It is written,” the devil tries Scripture himself; Henry: “he would show that he could quote scripture as well as he” (<a class="cite" data-src="henry" data-line="626" data-k="quote scripture as well as he">Henry</a>). Here is Psalm 91 with what he quoted underlined and what he left out struck through.</p>
+ <div class="two">
+  <div><div class="ps">
+   <b>91:11</b> For he will put his angels in charge of you, <span class="left">to guard you</span> <span class="cut">in all your ways.</span><br>
+   <b>91:12</b> <span class="left">They will bear you up in their hands, so that you won't dash your foot against a stone.</span><br>
+   <b>91:13</b> <span class="cut">You will tread on the lion and cobra. You will trample the young lion and the serpent underfoot.</span>
+   <small>World English Bible. Dashed underline: quoted at Luke 4:10–11. Struck through: left out. <a class="cite" data-src="ps" data-line="2748" data-k="Psalm 91:11-13">Psalm 91:11–13</a></small></div></div>
+  <div>
+   <p><b>“In all your ways.”</b> Farrar: the tempter omits it because it “would have defeated his object, since the ‘ways’ referred to are only the ways of him ‘who dwelleth under the defence of the Most High’” (<a class="cite" data-src="farrar" data-line="5803" data-k="to keep thee">Farrar</a>). Calvin: “wickedly corrupted and mutilated” (<a class="cite" data-src="calvin1" data-line="9478" data-k="wickedly corrupted and mutilated">Calvin</a>). Plummer: “To fling oneself down from a height is not going ‘in one's ways,’ but out of them,” but “we are not sure that the omission... has this significance” (<a class="cite" data-src="plummer" data-line="13272" data-k="in one’s ways">Plummer</a>). Matthew's devil omits it too.</p>
+   <p><b>The verse he stopped before.</b> Origen: “why are you silent as to what follows... except that you are the basilisk, you are the dragon and the lion?” (<a class="cite" data-src="catena" data-line="1755" data-k="why are you silent">Origen</a>). Farrar: Christ “trod upon the lion and adder” of Satanic temptation (<a class="cite" data-src="farrar" data-line="5807" data-k="trod upon the lion and adder">Farrar</a>). Jesus later gives his followers “authority to tread on serpents” (<a class="cite" data-src="web" data-line="520">10:19</a>, Scene 40).</p>
+   <p><b>The verdict.</b> Robertson: “Satan does not misquote this Psalm, but he misapplies it and makes it mean presumptuous reliance on God” (<a class="cite" data-src="rwp" data-line="2566" data-k="Satan does not misquote">Robertson</a>). The promise is for one walking in God's ways; he turns it into a dare to leave them. Jesus answers Scripture with Scripture (<a class="cite" data-src="elt" data-line="17513" data-k="Scriptura per Scripturam">Edersheim, citing Bengel</a>): “testing God is not trusting God” (<a class="cite" data-src="rwp" data-line="2579" data-k="testing God is not trusting">Robertson</a>).</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="forty" class="band"><div class="wrap">
+ <h2>Forty days: Moses and Elijah fasted as long, but neither faced the devil</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Moses</th><th>Elijah</th><th>Israel</th><th>Jesus</th></tr></thead>
+  <tbody id="fortyrows"></tbody>
+ </table></div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>The likeness</h3>
+   <p>“Moses fasted forty days (Ex. 24:18; 34:28), and so also did Elijah (1 Kings 19:8)” (<a class="cite" data-src="easton" data-line="6338" data-k="Moses fasted forty days">Easton</a>). Clarke on Elijah: “So he fasted just the same time as Moses did at Horeb, and as Christ did in the wilderness” (<a class="cite" data-src="kgs1" data-line="955" data-k="as Christ did in the wilderness">Clarke on 1 Kings</a>). The number was tied “with notions of seclusion, and revelation, and peril” (<a class="cite" data-src="farrar" data-line="5503" data-k="seclusion, and revelation, and peril">Farrar</a>). Edersheim: “Moses was its giver, Elijah its restorer, the Messiah its renewer and perfecter” of the covenant (<a class="cite" data-src="elt" data-line="16861" data-k="Moses was its giver">Edersheim</a>).</p></div>
+  <div><h3>The difference</h3>
+   <p>“Moses failed after his forty days' fast, when in indignation he cast the Tables of the Law from him; Elijah failed before his forty days' fast; Jesus was assailed for forty days and endured the trial. Moses was angry against Israel; Elijah despaired of Israel; Jesus overcame for Israel” (<a class="cite" data-src="elt" data-line="16870" data-k="Moses failed">Edersheim</a>).</p>
+   <p><b>Should Christians copy it?</b> Augustine, in the Catena, sees the forty-day fast consecrated by Law, Prophets and Gospel (<a class="cite" data-src="catena" data-line="1683" data-k="sacrament of our time">Augustine</a>). Calvin: “mere folly, therefore, to appoint a forty days' fast... in imitation of Christ,” though he wished fasting in general were more practiced (<a class="cite" data-src="calvin1" data-line="9039" data-k="mere folly">Calvin</a>; <a class="cite" data-src="calvin1" data-line="9081" data-k="could wish were more general">Calvin</a>). Gregory Nazianzen: “we regulate our fasting according to our strength” (<a class="cite" data-src="catena" data-line="1675" data-k="according to our strength">Gregory</a>). Luke records the fast without telling anyone to copy it.</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A Messiah on the Temple roof was a Jewish hope; here it is the devil's idea</h2>
+ <div class="two">
+  <div><h3>What people hoped for</h3>
+   <p>Edersheim quotes a rabbinic commentary: “In the hour when King Messiah cometh, He standeth upon the roof of the Sanctuary, and proclaims to Israel, saying, Ye poor (suffering), the time of your redemption draweth nigh” (<a class="cite" data-src="elt" data-line="16828" data-k="In the hour when King">Edersheim</a>). He names “the two great expectations of His own people, that the Messiah was to head Israel from the Sanctuary of the Temple, and that all kingdoms of the world were to become subject to Him” (<a class="cite" data-src="elt" data-line="17176" data-k="two great expectations">Edersheim</a>). The devil offers both. “Thus the Messiah of Judaism is the Anti-Christ of the Gospels” (<a class="cite" data-src="elt" data-line="16853" data-k="Anti-Christ">Edersheim</a>). Some of the rabbinic texts he uses are later than the Gospels.</p>
+   <p><b>A priest on the height at dawn.</b> Each morning a priest was told to “ascend some pinnacle” and asked, “Is the sky lit up as far as Hebron?” before the morning lamb was killed (<a class="cite" data-src="etemple" data-line="4177" data-k="pinnacle,' and see">Edersheim, The Temple</a>).</p>
+   <p><b>The rabbis, too, forbade testing God.</b> They “frequently insist on the duty of not exposing oneself to danger, in presumptuous expectation of miraculous deliverance” (<a class="cite" data-src="elt" data-line="17514" data-k="presumptuous expectation">Edersheim</a>).</p></div>
+  <div><h3>What bowing meant, and whose ground the desert was</h3>
+   <p>“In the East, prostration is an acknowledgment of authority, not necessarily of personal merit. The temptation, therefore, seems to be that of admitting Satan's authority and accepting promotion from him” (<a class="cite" data-src="plummer" data-line="13189" data-k="acknowledgment of authority">Plummer</a>). Robertson: “just bow the knee once up here in my presence” (<a class="cite" data-src="rwp" data-line="2532" data-k="bow the knee once">Robertson</a>).</p>
+   <p>“The Jews placed in the wilderness one of the mouths of Gehenna, and there evil spirits were supposed to have most power” (<a class="cite" data-src="farrar" data-line="5511" data-k="mouths">Farrar</a>). Basil: “the devil delights in the wilderness” (<a class="cite" data-src="catena" data-line="1661" data-k="delights in the wilderness">Basil</a>).</p>
+   <p><b>Loaf-shaped stones.</b> Travelers called certain limestone lumps “Elijah's melons” (<a class="cite" data-src="rwp" data-line="2474" data-k="Elijah’s melons">Robertson</a>; <a class="cite" data-src="farrar" data-line="5587" data-k="septaria">Farrar</a>). The devil says “this stone,” singular: “A single loaf is all that He need produce” (<a class="cite" data-src="plummer" data-line="13050" data-k="similarity between lumps of stone">Plummer</a>).</p>
+   <p><b>The world's real ruler, then.</b> The man who held the world's throne at that moment, Tiberius, was “the most miserable and most degraded of men” (<a class="cite" data-src="farrar" data-line="5737" data-k="Emperor Tiberius">Farrar</a>).</p>
+   <p><b>Luke the physician.</b> Hobart has no note on these verses.</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>A wilderness, a height and a Temple corner: all three places are uncertain</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jerusalem, Jericho, the traditional site of Quarantania, the Judean wilderness, Mount Nebo and the ford near Beisan, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Not from the archive</span> The coordinates, which are approximate. The Judean wilderness is a region, shown by one dot at its middle.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>“Jeshimon, the wilderness of Judaea”</h3>
+   <p>G. A. Smith rode across it: “Jeshimon, a word meaning devastation... It covers some thirty-five miles by fifteen”; “the sand, the crumbling limestone, and scattered shingle,” until it “tumbled and broke, down 1200 feet of limestone, flint and marl... to the broad beach of the water” (<a class="cite" data-src="smith" data-line="13979" data-k="Jeshimon">Smith</a>; <a class="cite" data-src="smith" data-line="14022" data-k="1200 feet of limestone">Smith</a>). It reaches “to the roots of the Mount of Olives,” giving “the sense of living next door to doom” (<a class="cite" data-src="smith" data-line="14036" data-k="Mount of">Smith</a>; <a class="cite" data-src="smith" data-line="14048" data-k="next door to doom">Smith</a>).</p>
+   <p>The mountain is not named. “From no mountain could ‘all the kingdoms of the world’ be visible” (<a class="cite" data-src="plummer" data-line="13116" data-k="From no mountain">Plummer</a>). Henry mentions the guess of Pisgah, where God showed Moses the land (<a class="cite" data-src="henry" data-line="614" data-k="top of Pisgah">Henry</a>; <a class="cite" data-src="deut" data-line="2263" data-k="Deuteronomy 34:1-6">Deut 34:1–6</a>). Smith: such a vision “was as possible from this village [Nazareth] as from the mount of temptation” (<a class="cite" data-src="smith" data-line="19157" data-k="mount of temptation">Smith</a>).</p></div>
+  <div><h3>The “pinnacle”: a high corner of the outer walls, probably</h3>
+   <p>The Greek <i>pterygion</i> means “a little wing” (<a class="cite" data-src="easton" data-line="14088" data-k="A little wing">Easton</a>). It belongs to the <i>hieron</i>, the whole Temple complex, not the <i>naos</i>, the sanctuary building, which tells against the sanctuary roof (<a class="cite" data-src="godet1" data-line="10616" data-k="would have been required">Godet</a>; <a class="cite" data-src="plummer" data-line="13242" data-k="James the Just">Plummer</a>). Plummer lists three candidates: the Royal Porch on the south, Solomon's Porch on the east, the sanctuary roof (<a class="cite" data-src="plummer" data-line="13239" data-k="three points conjectured">Plummer</a>).</p>
+   <p>The usual answer is the southeast corner, where the two porches met above the Kidron. Edersheim: “From this height yawned the Kedron valley 450 feet beneath” (<a class="cite" data-src="elt" data-line="14259" data-k="pinnacle' of the history">Edersheim</a>); Easton: “probably 350 feet or more above the valley” (<a class="cite" data-src="easton" data-line="14090" data-k="south-eastern corner">Easton</a>). Josephus: a man looking down from the Royal Cloister “would be giddy” (<a class="cite" data-src="jos" data-line="5157" data-k="giddy">Josephus</a>). Yet Edersheim's own footnote: “It cannot be regarded as certain” (<a class="cite" data-src="elt" data-line="17497" data-k="cannot be regarded as certain">Edersheim</a>). The heights quoted differ; “a dizzying drop” is safe.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>“It has been delivered to me”: how true was the devil's claim?</h3>
+ <div class="cards" id="claim"></div>
+ <p><b>What the evidence favors:</b> the devil holds real but delegated power over a world that has turned from God; Jesus himself later calls him its “ruler.” It was “delivered” by permission, not by right, and “to whomever I want” was the lie. That is the reading of Robertson, Plummer and Edersheim, and it fits Jesus' reply: he does not argue about the power, only about worship.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Four quotations, Israel's forty years, and a thread left open until the Passover</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 4:13 · the wilderness</span><q>“He departed from him until another time.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Not a prediction by anyone, but a thread the narrator leaves open</div>
+  <div class="end"><span class="r">Luke 22:3 · Jerusalem, before the Passover</span><q>“Satan entered into Judas.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="196">Luke 4:13</a> · <a class="cite" data-src="web" data-line="1041">Luke 22:3</a> · <a class="cite" data-src="rwp" data-line="11450" data-k="Satan entered into Judas">Robertson</a> · <a class="cite" data-src="plummer" data-line="13317" data-k="when Judas">Plummer</a>. Also <a class="cite" data-src="web" data-line="1069">22:31</a> (“Satan asked to have all of you”) and <a class="cite" data-src="web" data-line="1091">22:53</a> (“this is your hour, and the power of darkness”).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> Deuteronomy 34:1–4 is in the index as an allusion with no supporting source listed; Henry and Edersheim both compare Moses' view from Pisgah, so keep it, marked “possible.” The four quotations are rightly “quote”: they are commands and a promise applied, not prophecies fulfilled. <b>Earlier words picked up here:</b> “You are my beloved Son” (<a class="cite" data-src="web" data-line="164">3:22</a>, Scene 11) and “the son of God” (<a class="cite" data-src="web" data-line="180">3:38</a>, Scene 12) are what the devil's “if” tests.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The Holy Spirit, who had just come on Jesus at the Jordan, led him into the wilderness. The test was God's plan, not the devil's victory.</li>
+  <li>Jesus was tested where Adam fell and where Israel failed. Adam had a garden and fell; Israel had manna and grumbled; Jesus had nothing for forty days and stayed faithful.</li>
+  <li>Every answer came from Deuteronomy 6–8, the lessons Israel was meant to learn in its forty years. Jesus lived out what Israel was taught.</li>
+  <li>“If you are the Son of God” was not doubt but bait: prove it your way. Jesus never argued the “if.” He kept trusting the Father who had already said it.</li>
+  <li>The three offers were shortcuts: food without waiting on God, a kingdom without the cross, a miracle without obedience. He refused all three.</li>
+  <li>The devil can quote the Bible. Jesus answered Scripture with Scripture, in its true sense.</li>
+  <li>The devil's claim to the world's kingdoms was half true and wholly a trap. Worship belongs to God alone.</li>
+  <li>Luke ends the testing at the Temple in Jerusalem, where his story is heading. The devil left “until another time,” and came back when Satan entered Judas.</li>
+  <li>No one knows exactly where the wilderness, the mountain or the “pinnacle” were.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 4:1–13, especially (a) how strongly to present Jesus as the true Israel and second Adam, and whether each answer should be matched to one wilderness failure (the golden calf for 6:13 is mine); (b) the reasons for Luke's order, and whether the Jerusalem theme is a recognized explanation; (c) the meaning and limits of “it has been delivered to me”; (d) the pinnacle; (e) the textual questions in vv. 4, 5 and 8; (f) where the wilderness was. No Evidence Unseen page has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of Matthew 4 in the comparison table; the Jerusalem-centered reading of Luke's order; the golden calf as Israel's worship failure; Deut 8:5's “son” as a link to Jesus' sonship; pairing the devil's “if” with the “if... save yourself” taunts at Luke's cross; the contrast between God showing Moses the land and the devil showing Jesus the kingdoms; the c. 1406 BC date for Deuteronomy (from the project's Exodus date); the map coordinates. Plummer, Godet and Farrar are used for exegesis only, and their source theories are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="13-temptation-in-the-wilderness.md">Scene 13 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 13. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const X = [60, 180, 300];             // station centres: wilderness, mountain, Temple
+const card = (i, x, k, ref, quote, isr, src) => `<g class="pick card" data-i="${i + 1}" tabindex="0" role="button" aria-label="${ref}: ${quote}. Israel: ${isr}" style="--k:var(${k})"><rect class="bg" x="${x}" y="206" width="112" height="84" rx="5"/><rect class="bar" x="${x}" y="206" width="112" height="5" rx="2"/><text class="ttl" x="${x + 8}" y="226">${ref}</text><text class="lab" x="${x + 8}" y="242">${quote}</text><text class="sm" x="${x + 8}" y="262">Israel: ${isr}</text><text class="sm" x="${x + 8}" y="278">${src}</text><rect class="hl" x="${x - 2}" y="204" width="116" height="88" rx="6"/></g>`;
+pic.innerHTML =
+ `<text class="lab" x="6" y="14">Luke 4:1–13 · three tests</text>` +
+ `<g class="pick" data-i="4" tabindex="0" role="button" aria-label="Verse 13: the devil departs until another time"><rect class="hl" x="226" y="2" width="132" height="18" rx="4"/><text class="sm" x="354" y="15" text-anchor="end">“until another time” → 22:3</text></g>` +
+ `<path class="route" id="route" d=""/>` +
+ // wilderness
+ `<g class="pick st w" data-i="1" tabindex="0" role="button" aria-label="The wilderness: command this stone to become bread"><rect class="hl" x="4" y="40" width="112" height="140" rx="6"/>` +
+ `<polygon class="land" points="6,150 18,118 30,128 44,104 58,122 72,110 88,126 100,112 114,150"/>` +
+ `<ellipse class="stone" cx="62" cy="144" rx="9" ry="6"/><text class="lab" x="60" y="168" text-anchor="middle">Wilderness</text><text class="sm" x="60" y="180" text-anchor="middle">stone → bread?</text></g>` +
+ // mountain
+ `<g class="pick st m" data-i="2" tabindex="0" role="button" aria-label="A high place: all the kingdoms of the world in a moment of time"><rect class="hl" x="122" y="40" width="116" height="140" rx="6"/>` +
+ `<polygon class="land" points="128,150 166,84 180,70 194,86 232,150"/>` +
+ `<rect class="king" x="140" y="50" width="12" height="8"/><rect class="king" x="160" y="44" width="10" height="7"/><rect class="king" x="190" y="44" width="10" height="7"/><rect class="king" x="208" y="50" width="12" height="8"/>` +
+ `<text class="lab" x="180" y="168" text-anchor="middle">A high place</text><text class="sm" x="180" y="180" text-anchor="middle">kingdoms for a bow?</text></g>` +
+ // Temple
+ `<g class="pick st t" data-i="3" tabindex="0" role="button" aria-label="The pinnacle of the Temple in Jerusalem: cast yourself down"><rect class="hl" x="242" y="40" width="116" height="140" rx="6"/>` +
+ `<rect class="wall" x="248" y="112" width="96" height="38"/><rect class="wall" x="286" y="92" width="22" height="20"/><rect class="wall" x="334" y="96" width="12" height="16"/>` +
+ `<path class="drop" d="M346 112 V150 M346 150 l-4 -6 M346 150 l4 -6"/><text class="sm" x="340" y="90" text-anchor="end">pinnacle?</text>` +
+ `<text class="lab" x="296" y="168" text-anchor="middle">Temple, Jerusalem</text><text class="sm" x="296" y="180" text-anchor="middle">jump, and be caught?</text></g>` +
+ `<line class="ln" x1="4" y1="150" x2="356" y2="150" opacity=".35"/>` +
+ `<text class="sm note n0" x="180" y="112" text-anchor="middle">led by the Spirit · forty days · ate nothing</text>` +
+ `<text class="sm" x="6" y="200">Every answer: Deuteronomy 6–8, Israel's forty years</text>` +
+ card(0, 4, "--c2", "Deut 8:3", "“Not by bread alone”", "hungry; manna", "Exod 16") +
+ card(1, 124, "--c3", "Deut 6:13", "“Worship God only”", "other gods", "Deut 6:13–14") +
+ card(2, 244, "--c4", "Deut 6:16", "“Do not test God”", "Massah", "Exod 17:1–7") +
+ [0, 1, 2].map(i => `<g class="badge" id="b${i}"><circle cx="${X[i]}" cy="34" r="11"/><text x="${X[i]}" y="38.5" text-anchor="middle">${i + 1}</text></g>`).join("");
+
+const ORDERS = {luke: [0, 1, 2], matt: [0, 2, 1]};     // station visited 1st, 2nd, 3rd
+let order = "luke";
+function drawOrder() {
+ const seq = ORDERS[order];
+ seq.forEach((st, n) => { Scene.$("b" + st).querySelector("text").textContent = n + 1; });
+ const p = seq.map(s => X[s]);
+ Scene.$("route").setAttribute("d", order === "luke" ? `M${p[0]} 34 L${p[1]} 34 L${p[2]} 34` : `M${p[0]} 34 Q180 2 ${p[1]} 34 Q240 64 ${p[2]} 34`);
+}
+
+const moments = [
+ {t:"Verses 1–2", h:"Full of the Spirit, led into the wilderness for forty days",
+  p:"Straight from the Jordan, the Spirit who came down at the baptism leads him on: the imperfect tense means he was “continuously” under the Spirit's guidance. He is tested the whole time and eats nothing. Forty recalls Israel's forty years (Deut 8:2) and the forty-day fasts of Moses and Elijah. Only at the end is he hungry.",
+  s: c("Robertson","rwp",2400,"continuously under the guidance") + " · " + c("Robertson","rwp",2405,"Deut. 8:2, forty years") + " · " + c("Easton","easton",6338,"Moses fasted forty days") + " · " + c("Luke 4:1–2","web","184-L185")},
+ {t:"Verses 3–4 · first test", h:"“If you are the Son of God, command this stone to become bread”",
+  p:"God has just called him Son; the devil says, prove it. Calvin: not a test of gluttony but “a direct attack on the faith of Christ”: provide for yourself what God has not given. Jesus answers as a man trusting God, from Deut 8:3, where Israel was “allowed to be hungry” and fed with manna “that he might teach you that man does not live by bread only.”",
+  s: c("Robertson","rwp",2468,"Manifest reference") + " · " + c("Calvin","calvin1",9184,"direct attack on the faith") + " · " + c("Deut 8:2–3","deut",223,"Deuteronomy 8:2-3") + " · " + c("Plummer","plummer",13071,"verdatim")},
+ {t:"Verses 5–8 · second test in Luke", h:"All the kingdoms, “in a moment of time,” for one act of homage",
+  p:"“It has been delivered to me, and I give it to whomever I want.” Bowing in the East meant accepting someone's authority. The offer was a kingdom without the cross: Plummer, “all the pain and suffering... might be evaded.” Jesus answers from Deut 6:13: worship and serve God only. In the Greek Old Testament the word “only” is there.",
+  s: c("Robertson","rwp",2490,"tick of the clock") + " · " + c("Plummer","plummer",13189,"acknowledgment of authority") + " · " + c("Plummer","plummer",13180,"pain and suffering, which") + " · " + c("Deut 6:13","deut",153,"Deuteronomy 6:13")},
+ {t:"Verses 9–12 · third test in Luke", h:"On the Temple's height: “Cast yourself down from here”",
+  p:"Now the devil quotes Scripture, Psalm 91, leaving out “in all your ways.” The promise is for one walking in God's ways; he makes it a dare to leave them. Jesus answers from Deut 6:16, which goes on: “as you tempted him in Massah,” where Israel demanded proof, “Is Yahweh among us, or not?” Robertson: “testing God is not trusting God.”",
+  s: c("Psalm 91:11–13","ps",2748,"Psalm 91:11-13") + " · " + c("Farrar","farrar",5803,"to keep thee") + " · " + c("Deut 6:16","deut",189,"Deuteronomy 6:16") + " · " + c("Exodus 17:7","exod",2150,"Massah") + " · " + c("Robertson","rwp",2579,"testing God is not trusting")},
+ {t:"Verse 13", h:"“He departed from him until another time”",
+  p:"Every kind of test has been tried. The Greek means “until an opportune time,” and the time comes at the end: “Satan entered into Judas” (22:3). Plummer: in the wilderness the devil used “painless glory and success; in the garden he tried the dread of suffering and failure.”",
+  s: c("Plummer","plummer",13313,"convenient season") + " · " + c("Plummer","plummer",13329,"accumulated attacks") + " · " + c("Robertson","rwp",11452,"suspended temporarily") + " · " + c("Luke 22:3","web",1041)},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const steps = Scene.stepper("steps", moments, i => {
+ for (let k = 0; k < 5; k++) pic.classList.toggle("s" + k, k === i);
+ pic.querySelectorAll(".st").forEach((g, k) => g.classList.toggle("on", k + 1 === i));
+ pic.querySelectorAll(".card").forEach((g, k) => g.classList.toggle("on", k + 1 === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+const orderNotes = {
+ luke: ["Luke's order", "Wilderness, mountain, Jerusalem", "Robertson: “Luke's order is geographical (wilderness, mountain, Jerusalem).” The last word is “You shall not tempt the Lord your God,” spoken at the Temple. Bruce thinks Luke wanted that to stand last. " + c("Robertson","rwp",2496,"Luke’s order is geographical") + " · " + c("Bruce","bruce",4466,"interdict against")],
+ matt: ["Matthew's order", "Wilderness, Temple, mountain", "Matthew ends with the kingdoms and “Get thee hence, Satan,” then angels come. Farrar thinks Matthew's is the order of time; Godet thinks Luke's is. Augustine: “It matters little... as long as it is clear that they all took place.” " + c("Farrar","farrar",5675,"actual order is that of St Matthew") + " · " + c("Godet","godet1",10706,"Luke's order is preferable") + " · " + c("Augustine","catena",1777,"It matters little")],
+};
+Scene.$("order").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+ order = b.dataset.o;
+ Scene.$("order").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+ drawOrder();
+ steps.custom(...orderNotes[order]);
+}));
+drawOrder();
+
+// ---------- Matthew and Luke ----------
+Scene.rows("mtlk", [
+ ["<b>The order</b>", "Bread; Temple; mountain", "Bread; mountain; <b>Temple</b>"],
+ ["<b>The fast</b>", "“He fasted”", "“He ate nothing”"],
+ ["<b>The kingdoms</b>", "Shown from “a very high mountain”", "“<b>in a moment of time</b>”"],
+ ["<b>The devil's claim</b>", "“All these things will I give you”", "“<b>for it has been delivered to me, and I give it to whomever I want</b>”"],
+ ["<b>The Temple</b>", "“the holy city”", "“Jerusalem”; “cast yourself down <b>from here</b>”"],
+ ["<b>Jesus' last answer</b>", "“It is written”", "“It has been said”"],
+ ["<b>The end</b>", "“Get thee hence, Satan”; angels come and minister", "The devil leaves “<b>until another time</b>”; no angels"],
+]);
+Scene.$("mtlksrc").innerHTML = "Sources: " + [c("Robertson","rwp",2487,"Only in Luke"), c("Robertson","rwp",2507,"Luke’s report is more spe"), c("Robertson","rwp",2575,"Matt. 4:7"), c("Bruce","bruce",4453,"Mt.’s"), c("Bruce","bruce",4366,"not in Mt."), c("Plummer","plummer",13337,"ministration of Angels"), c("Edersheim","elt",17079,"To St. Matthew we owe the notice")].join(" · ") + ". <span class='flag'>Not from the archive</span> Matthew's wording is from Matthew directly; the archive has it only as the commentators quote it.";
+
+// ---------- Three tests ----------
+Scene.rows("testrows", [
+ ["<b>Bread</b> (vv. 3–4)", "“If you are the Son of God, command this stone to become bread.”", "“Man shall not live by bread alone” " + c("Deut 8:3","deut",223,"Deuteronomy 8:2-3"), "God “allowed you to be hungry, and fed you with manna... that he might teach you that man does not live by bread only.”", "Hungry, they grumbled; the manna itself was a test, “whether they will walk in my law or not.” " + c("Exodus 16","exod",2111,"16:4") + " · " + c("Henry on Deut","deut",253,"trees of the gar")],
+ ["<b>Kingdoms</b> (vv. 5–8)", "“I will give you all this authority... If you therefore will worship before me, it will all be yours.”", "“You shall worship the Lord your God, and you shall serve him only” " + c("Deut 6:13","deut",153,"Deuteronomy 6:13"), "“You shall fear Yahweh your God; and you shall serve him.” Henry: “Swear by him only, and not by an idol.” " + c("Henry on Deut","deut",131,"not by an idol"), "<span class='flag'>My observation</span> The golden calf (Exodus 32)."],
+ ["<b>Pinnacle</b> (vv. 9–12)", "“Cast yourself down from here, for it is written, ‘He will put his angels in charge of you.’”", "“You shall not tempt the Lord your God” " + c("Deut 6:16","deut",189,"Deuteronomy 6:16"), "“...as you tempted him in Massah.”", "At Massah they demanded water and asked, “Is Yahweh among us, or not?” " + c("Exodus 17:7","exod",2150,"Massah") + " · " + c("Henry on Exodus","exod",2320,"Massah, temptation")],
+]);
+
+// ---------- Order views ----------
+Scene.cards("orderviews", [
+ ["Unknowable, and it does not matter", "Augustine: “It is uncertain therefore which took place first.” Calvin: “not of great importance.” Plummer: the reasons given either way “are subjective and unconvincing.” Robertson: “There is no way to tell the actual order.” " + c("Augustine","catena",1777,"It matters little") + " · " + c("Calvin","calvin1",9388,"not of great importance") + " · " + c("Plummer","plummer",13088,"subjective and unconvincing") + " · " + c("Robertson","rwp",2504,"no way to tell the actual")],
+ ["Matthew's is the order of time", "Matthew uses “then” and “again,” and his last answer, “Get thee hence,” ends the contest (Farrar). Clarke: Luke tells it “not in the order in which they took place.” Henry agrees it “should seem” so. " + c("Farrar","farrar",5675,"actual order is that of St Matthew") + " · " + c("Bruce","bruce",4477,"connecting particles") + " · " + c("Clarke","clarke",1242,"not in the order") + " · " + c("Henry","henry",610,"really the last")],
+ ["Luke's is the order of time", "Godet, against most scholars of his day: “there can be no doubt that Luke's order is preferable,” because it climbs: “The man who is no longer man, the Christ who is no longer Christ, the Son who is no longer Son.” " + c("Godet","godet1",10706,"Luke's order is preferable") + " · " + c("Godet","godet1",10708,"three degrees")],
+ ["Arranged by place", "Robertson: “Luke's order is geographical (wilderness, mountain, Jerusalem)... There is a climax in Luke's order also (sense, man, God).” Godet: taken up “into the air,” then set down on the Temple: “This order is natural.” " + c("Robertson","rwp",2496,"Luke’s order is geographical") + " · " + c("Godet","godet1",10453,"This order is natural")],
+ ["Arranged by weight", "Farrar: Luke perhaps thought spiritual pride “keener and subtler” than ambition. Edersheim: for Gentile readers it was “the true gradation of temptation.” Henry thinks Luke hurried to the kingdoms as “the blackest,” and that his order follows Eve's: food, then the eyes. " + c("Farrar","farrar",5671,"spiritual pride") + " · " + c("Edersheim","elt",17077,"Gentile") + " · " + c("Henry","henry",610,"blackest and most violent")],
+ ["The last word must stand last", "Bruce: Luke “judged it fitting that this should be the last word, construing it as an interdict against tempting Jesus the Lord.” Godet hears it too: “Desist, therefore, now from tempting me, thy God.” " + c("Bruce","bruce",4466,"interdict against") + " · " + c("Godet","godet1",10700,"Desist, therefore")],
+]);
+
+// ---------- Forty ----------
+Scene.rows("fortyrows", [
+ ["<b>Where</b>", "On Sinai, with God", "Walking to Horeb", "The wilderness", "The wilderness"],
+ ["<b>How long</b>", "“forty days and forty nights”", "“forty days and forty nights”", "“these forty years”", "“forty days”"],
+ ["<b>Food</b>", "“neither ate bread, nor drank water”", "“in the strength of that food”", "Manna", "“He ate nothing”"],
+ ["<b>The enemy</b>", "None", "None; Elijah in despair", "Their own hearts", "The devil"],
+ ["<b>Source</b>", c("Exod 34:28","exod",3766,"Exodus 34:28-35") + " · " + c("Exod 24:18","exod",3304,"Exodus 24:15-18"), c("1 Kings 19:8","kgs1",918,"1 Kings 19:8"), c("Deut 8:2–3","deut",223,"Deuteronomy 8:2-3"), c("Luke 4:2","web",185) + " · " + c("Edersheim","elt",16866,"Moses fasted in the middle")],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The Temple and its “pinnacle,” the third test in Luke. Matthew calls it “the holy city.” " + c("Bruce","bruce",4453,"instead of Mt.’s"), o:[-10,4,"end"]},
+ {n:"Judean wilderness", lon:35.33, lat:31.55, r:"Jeshimon, “devastation”: about thirty-five miles by fifteen, from the hills down to the Dead Sea. Robertson places the temptation in “the wilderness of Judea.” " + c("Smith","smith",13979,"Jeshimon") + " · " + c("Robertson","rwp",2608,"wilderness of Judea"), o:[10,16,"start"]},
+ {n:"Jericho", lon:35.444, lat:31.857, r:"The town below the traditional site.", o:[10,14,"start"]},
+ {n:"Quarantania?", lon:35.43, lat:31.872, r:"The traditional site: a cliff “1,200 or 1,500 feet above the plain,” full of caves. Farrar: “The tradition is not ancient.” Godet: “We are ignorant whether this tradition rests upon any historical fact.” Plummer: tradition “not likely to be of any value.” <b>Uncertain.</b> " + c("Easton","easton",17350,"Quarantania") + " · " + c("Farrar","farrar",5492,"tradition is") + " · " + c("Godet","godet1",10240,"We are ignorant whether") + " · " + c("Plummer","plummer",12896,"not likely to be"), o:[-10,-8,"end"]},
+ {n:"Mount Nebo (Pisgah)", lon:35.725, lat:31.768, r:"Where God showed Moses the land. Henry mentions the guess that the devil took Jesus here; Edersheim compares the two views. <b>A guess only.</b> " + c("Henry","henry",614,"top of Pisgah") + " · " + c("Deut 34:1–6","deut",2263,"Deuteronomy 34:1-6") + " · " + c("Edersheim","elt",16960,"Moses from Pisgah"), o:[-10,18,"end"]},
+ {n:"Ford near Beisan?", lon:35.57, lat:32.54, r:"Edersheim's Bethabara, the northern site he favored for the baptism. He thinks the wilderness of the temptation “must have been near Bethabara,” not at Quarantania. Plummer also prefers a region “farther north.” <b>Uncertain.</b> " + c("Edersheim","elt",17468,"place of the Temptation") + " · " + c("Plummer","plummer",12898,"farther north is more probable"), o:[-10,-8,"end"]},
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The Spirit leads him into the test.", "Luke names the Spirit twice in one sentence. “Each of the evangelists attributes this to the Holy Ghost, not to Satan” (Clarke). It “was not self-sought. It was submitted to as an act of obedience” (Easton). Henry: “Those are well armed against the strongest temptations that are full of the Holy Ghost.” He comes out “in the power of the Spirit” (4:14), “not weakened by temptation, rather strengthened” (Bruce). " + c("Robertson","rwp",2401,"mentions the Spirit") + " · " + c("Clarke","clarke",1236,"carried about") + " · " + c("Easton","easton",17345,"not self-sought") + " · " + c("Henry","henry",594,"well armed") + " · " + c("Bruce","bruce",4491,"Spiritual power not weakened")],
+ ["He is the second Adam.", "The genealogy just ended with Adam. Henry: the seed of the woman now baffles the devil “who by one temptation had baffled and foiled our first parents... and conquered the conqueror.” Ambrose: he went to the wilderness “to deliver that Adam from exile.” Plummer hears the serpent's “Yea, hath God said?” in the devil's “if.” Edersheim: tempted like the first Adam, but “in the wilderness, not in Eden.” " + c("Henry","henry",588,"conquered the conqueror") + " · " + c("Ambrose","catena",1663,"deliver that Adam from exile") + " · " + c("Plummer","plummer",13003,"inspire doubt in Jesus") + " · " + c("Edersheim","elt",17108,"Second Adam") + " · " + c("Robertson","rwp",2428,"won with Adam and Eve")],
+ ["He is the true Israel in the wilderness.", "Israel, the son God disciplined (Deut 8:5), was tested forty years and failed; the Son is tested forty days and answers from the same chapters. Edersheim: “Jesus overcame for Israel.” Godet: Deuteronomy “had perhaps been the special subject of Jesus' meditations.” <span class='flag'>My observation</span> The phrase “true Israel” is a summary, not the sources' own. " + c("Henry on Deut 8","deut",247,"as a man chasteneth his son") + " · " + c("Edersheim","elt",16873,"Jesus overcame for") + " · " + c("Godet","godet1",10686,"again from Deuteronomy") + " · " + c("Plummer","plummer",13075,"parallel between the forty")],
+ ["“If you are the Son of God” is bait, not doubt.", "Robertson: “The devil assumes that Jesus is Son of God.” Godet: the “if” has “almost the force of since.” Edersheim: “rather a taunt than a doubt.” Jesus never answers the “if”: “He will not say ‘I am the Son of God’” (Farrar). <span class='flag'>My observation</span> In Luke the same taunt returns at the cross: “If you are... save yourself” (23:35, 37, 39). " + c("Robertson","rwp",2470,"assumes that Jesus is Son of God") + " · " + c("Godet","godet1",10340,"almost the force of since") + " · " + c("Edersheim","elt",17487,"rather a taunt than a doubt") + " · " + c("Farrar","farrar",5620,"He will not say") + " · " + c("Luke 23:37","web",1149)],
+ ["Each test is a shortcut around trust.", "Bread without waiting on the Father; a crown without the cross; a miracle on demand. Edersheim: to make bread at will would have turned miracle into “the heathen conception of magic.” Godet: refusing the kingdoms, he “renounced all power founded upon material means... Death inevitably awaited Him in this path.” Calvin: whoever experiments with God's power “when there is no necessity for it, tempts God.” " + c("Edersheim","elt",17196,"heathen conception of magic") + " · " + c("Godet","godet1",10541,"renounced") + " · " + c("Calvin","calvin1",9497,"tempts God") + " · " + c("Edersheim","elt",17164,"essence of His last three")],
+ ["The temptations were real, and he did not sin.", "Plummer: the temptations “were real,” he “remained absolutely unstained,” and they assure us “of His sympathy.” A sinless man feels the pull more, not less: “in every case He felt the full force of temptation.” Edersheim: “a peccable Nature, yet an impeccable Person.” " + c("Plummer","plummer",12831,"Three points") + " · " + c("Plummer","plummer",12840,"force of a temptation depends") + " · " + c("Edersheim","elt",17055,"peccable Nature") + " · " + c("Calvin","calvin1",9139,"nature of Adam")],
+ ["He fought as one of us, for us.", "Calvin: he “fought, as it were, in single combat with the devil, that, by his victory, he might obtain a triumph for us.” Ambrose: he did not use his power as God, “but as man He summons to Himself a common aid,” the word of Scripture. Edersheim: “in whatever Jesus overcame, we can overcome.” " + c("Calvin","calvin1",9103,"single combat") + " · " + c("Ambrose","catena",1705,"He does not exert His power as God") + " · " + c("Edersheim","elt",16883,"in whatever Jesus") + " · " + c("Calvin","calvin1",9211,"uses Scripture as his shield")],
+ ["The enemy withdraws, not for good.", "“Until a convenient season” (Plummer), “until a favourable time” (Godet). The tests went on: “you are those who have continued with me in my trials” (22:28). The devil returns through Judas (22:3), and Jesus names the arrest “your hour, and the power of darkness” (22:53). " + c("Plummer","plummer",13313,"convenient season") + " · " + c("Godet","godet1",10733,"until a favourable time") + " · " + c("Luke 22:28","web",1066) + " · " + c("Luke 22:53","web",1091) + " · " + c("Henry","henry",636,"power of darkness")],
+]);
+Scene.cards("claim", [
+ ["Real power, borrowed", "Robertson: “Satan here claims possession of world power and Jesus does not deny it. It may be due to man's sin and by God's permission.” Jesus calls him “the ruler of this world” (John 12:31). Plummer: he “mixes truth with falsehood.” Edersheim: the possession was “only temporary.” Henry: delivered “not by the Lord, but by the kings and people.” " + c("Robertson","rwp",2512,"Satan here claims") + " · " + c("Plummer","plummer",13167,"mixes truth with falsehood") + " · " + c("Edersheim","elt",17294,"only temporary") + " · " + c("Henry","henry",616,"not by the Lord")],
+ ["More than that?", "Godet suggests Satan, “as an archangel,” may once have been given the earth to rule, so that “he uttered no falsehood.” Plummer calls that idea “a gratuitous conjecture.” " + c("Godet","godet1",10481,"as an archangel") + " · " + c("Plummer","plummer",13163,"gratuitous conjecture")],
+ ["A lie", "Titus of Bostra: “He lied in two respects. For he neither had to give nor could he give that which he had not.” Farrar: “the exaggeration of the father of lies.” Calvin: “robbing God of the government of the world.” " + c("Titus","catena",1721,"He lied in two respects") + " · " + c("Farrar","farrar",5711,"father of lies") + " · " + c("Calvin","calvin1",9511,"daring insolence")],
+ ["The boast admits a giver", "“Delivered to me” concedes that someone gave it. Farrar: by Satan's own admission “all Manicheeism is excluded” (no second, equal god). Bruce: Luke kept the clause “to guard against the notion of a rival God.” And the nations were already promised to the Son (Ps 2:8; Henry). " + c("Farrar","farrar",5706,"Manicheeism") + " · " + c("Bruce","bruce",4369,"rival God") + " · " + c("Henry","henry",616,"heathen for his inheritance")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why would the Holy Spirit lead Jesus to be tempted?", "To prove him before his work began. The Spirit leads; the devil only tests. Calvin: Christ had to “undergo an apprenticeship” and fight in the name of his people. Godet: the baptism was his positive preparation, the temptation his negative one: he learned every wrong road. It was obedience, not self-seeking.", c("Calvin","calvin1",9014,"apprenticeship") + " · " + c("Godet","godet1",10940,"negative preparation") + " · " + c("Easton","easton",17345,"not self-sought") + " · " + c("Plummer","plummer",12884,"obedience to the Spirit")],
+ ["Could Jesus have sinned? If not, how was it a real temptation?", "The sources hold both: the temptation was real and he felt its full force, and he was without sin. Plummer: the one who never gives in feels the pull more keenly than one who gives way early. Edersheim: a human nature able to sin, in a person who could not.", c("Plummer","plummer",12840,"force of a temptation depends") + " · " + c("Robertson","rwp",2479,"felt the force of each") + " · " + c("Edersheim","elt",17055,"peccable Nature")],
+ ["Was it wrong to turn a stone into bread? He fed thousands later.", "Food is not wrong. Doing it on the devil's dare, to prove what God had already said, would have been distrust. Plummer: “a test of His own.” Henry: he made wine for his friends but would not make bread for himself.", c("Plummer","plummer",13029,"test of His own") + " · " + c("Calvin","calvin1",9184,"direct attack on the faith") + " · " + c("Henry","henry",606,"turn water into wine")],
+ ["Did the devil appear in a body and carry Jesus through the air?", "Luke does not say. Plummer: “Nowhere in Scripture is Satan said to have appeared in a visible form,” and the move to the height may have been “in thought.” Theophylact held the kingdoms were shown “in visible form.” Calvin chose to “suspend my judgment.” All agree the attack was real.", c("Plummer","plummer",12991,"Nowhere in Scripture is Satan said") + " · " + c("Plummer","plummer",13121,"im thought") + " · " + c("Theophylact","catena",1715,"visible form") + " · " + c("Calvin","calvin1",9413,"suspend my") + " · " + c("Edersheim","elt",16994,"real assualt")],
+ ["How could he see all the kingdoms of the world from one mountain?", "Not by eyesight. Luke says “in a moment of time,” a word for an instant, which points to something shown rather than a view. Edersheim compares Moses on Pisgah, whose view of “all the land” no one takes with absolute literalness.", c("Plummer","plummer",13116,"From no mountain") + " · " + c("Robertson","rwp",2490,"tick of the clock") + " · " + c("Edersheim","elt",16960,"Moses from Pisgah")],
+ ["The devil quoted the Bible. Did he quote it wrong?", "The words are right; the use is wrong. He left out “in all your ways” and stopped before the verse about trampling the serpent. Robertson: he “misapplies it.” See “The devil's Bible” above.", c("Robertson","rwp",2566,"Satan does not misquote") + " · " + c("Farrar","farrar",5803,"to keep thee") + " · " + c("Origen","catena",1755,"why are you silent")],
+ ["Why is the order different in Matthew?", "No one can know the order of time, and neither writer claims to give it. Luke's order runs wilderness, mountain, Jerusalem, and ends with “You shall not tempt the Lord your God.” See “Luke's order” above.", c("Augustine","catena",1777,"It matters little") + " · " + c("Robertson","rwp",2496,"Luke’s order is geographical") + " · " + c("Bruce","bruce",4466,"interdict against")],
+ ["Why does my Bible have “Get behind me, Satan” here and another doesn't?", "The Majority text behind the KJV and WEB has it; the oldest manuscripts do not, and Plummer, Godet, Farrar and Bruce think it came in from Matthew, where it fits the last test. The same goes for “but by every word of God” (v. 4) and “on a high mountain” (v. 5).", c("Farrar","farrar",5742,"should here be omitted") + " · " + c("Godet","godet1",10571,"are taken from Matthew") + " · " + c("Plummer","plummer",13080,"best authorities")],
+ ["Deuteronomy says “fear the Lord.” Why does Jesus say “worship”?", "The Greek Old Testament adds “him only”; “worship” picks up the devil's own word, and Jesus “turns it against him.” Godet: “this word serve includes adoration.”", c("Deut 6:13","deut",153,"Deuteronomy 6:13") + " · " + c("Clarke on Deut","deut",181,"Our blessed Lord") + " · " + c("Robertson","rwp",2554,"turns it against him") + " · " + c("Godet","godet1",10567,"Hebrew text and the LXX")],
+ ["Why do Matthew and Mark have angels at the end, and Luke doesn't?", "Luke ends with the devil leaving “until another time.” Plummer: not because Luke doubts angels; he records them often, and an angel strengthens Jesus in Gethsemane (22:43).", c("Plummer","plummer",13337,"ministration of Angels") + " · " + c("Luke 22:43","web",1081) + " · " + c("Calvin","calvin1",9572,"angels waited on him")],
+ ["Did the devil come back?", "Yes. “Satan entered into Judas” (22:3), and at the arrest Jesus says, “this is your hour, and the power of darkness” (22:53). Edersheim hears echoes of all three tests later: his brothers urging him to show himself, the crowd wanting to make him king, and Pilate's “Art Thou then a King?”", c("Robertson","rwp",11452,"suspended temporarily") + " · " + c("Plummer","plummer",13317,"when Judas") + " · " + c("Godet","godet1",10744,"other than that of Gethsemane") + " · " + c("Edersheim","elt",17336,"echoes of them")],
+]);
+
+// ---------- Prophecy ----------
+const R = (txt, k) => `${txt}<br><span class='src'>${k}</span>`;
+Scene.rows("callbacks", [
+ ["4:4", R("Deut 8:3 · Moses, c. 1406 BC", c("Deuteronomy 8:2–3","deut",223,"Deuteronomy 8:2-3")), "“Man does not live by bread only.” Said of the manna. Verbatim from the Greek Old Testament. " + c("Plummer","plummer",13071,"verdatim"), "Quotation"],
+ ["4:8", R("Deut 6:13", c("Deuteronomy 6:13","deut",153,"Deuteronomy 6:13")), "“Him only shalt thou serve” (Greek Old Testament). " + c("Clarke on Deut","deut",181,"Our blessed Lord"), "Quotation"],
+ ["4:10–11", R("Ps 91:11–12 · titled “by David” in the Greek Old Testament", c("Psalm 91:11–13","ps",2748,"Psalm 91:11-13") + " · " + c("Greek OT","ps",2765,"Praise of a Song, by David")), "Quoted by the devil, without “in all your ways.” " + c("Robertson","rwp",2566,"Satan does not misquote"), "Quotation (misapplied)"],
+ ["4:12", R("Deut 6:16", c("Deuteronomy 6:16","deut",189,"Deuteronomy 6:16")), "“...as you tempted him in Massah.” " + c("Clarke on Deut","deut",217,"As ye tempted him in Massah"), "Quotation"],
+ ["4:1–2", R("Deut 8:2", c("Deuteronomy 8:2–3","deut",223,"Deuteronomy 8:2-3")), "Israel tested forty years in the wilderness; Jesus forty days. " + c("Robertson","rwp",2405,"Deut. 8:2, forty years") + " · " + c("Plummer","plummer",13075,"parallel between the forty"), "Pattern, type"],
+ ["4:2", R("Exod 34:28; 24:18", c("Exodus 34:28–35","exod",3766,"Exodus 34:28-35")), "Moses forty days without bread or water. " + c("Easton","easton",6338,"Moses fasted forty days"), "Pattern"],
+ ["4:2", R("1 Kgs 19:8", c("1 Kings 19:8","kgs1",918,"1 Kings 19:8")), "Elijah forty days to Horeb. The Elijah thread. " + c("Clarke on 1 Kings","kgs1",955,"as Christ did in the wilderness"), "Pattern"],
+ ["4:12", R("Exod 17:1–7", c("Exodus 16:1–17:7","exod",2098,"Exodus 16:1-17:7")), "Massah, where Israel tested God. " + c("Henry on Exodus","exod",2320,"Massah, temptation"), "Event named"],
+ ["4:5", R("Deut 34:1–4", c("Deuteronomy 34:1–6","deut",2263,"Deuteronomy 34:1-6")), "God showed Moses all the land from Pisgah. Possible. " + c("Henry","henry",614,"top of Pisgah") + " · " + c("Edersheim","elt",16960,"Moses from Pisgah"), "Allusion (possible)"],
+]);
+Scene.rows("extra", [
+ ["4:1–13", R("Gen 3:1–6, 3:15 · the serpent tempts Adam; the woman's offspring will bruise its head", c("Genesis 3:15","gen",320,"Genesis 3:15")), c("Henry","henry",588,"seed of the woman") + " · " + c("Henry","henry",636,"bruise his heel") + " · " + c("Plummer","plummer",13005,"Yea, hath God said") + " · " + c("Ambrose","catena",1687,"already conquered") + ". Strongly recommended: it carries the second-Adam thread from Scene 12."],
+ ["4:3–4", R("Exod 16:4 · manna sent “that I may test them”", c("Exodus 16:1–17:7","exod",2098,"Exodus 16:1-17:7")), c("Godet","godet1",10401,"manna and quails") + " · " + c("Edersheim","elt",17202,"supported Israel by the manna") + " · " + c("Theophylact","catena",1697,"gathered manna")],
+ ["4:3", R("Deut 8:5 · “as a man chastens his son”", c("Henry on Deut","deut",247,"as a man chasteneth his son")), "<span class='flag'>My observation</span> No Luke commentary makes the link; Israel the son and Jesus the Son face the same test."],
+ ["4:10–11", R("Ps 91:13 · the serpent underfoot, the verse the devil left out", c("Psalm 91:11–13","ps",2748,"Psalm 91:11-13")), c("Origen","catena",1755,"why are you silent") + " · " + c("Farrar","farrar",5807,"trod upon the lion and adder") + ". The index has it only at 10:19."],
+ ["4:6", R("Ps 2:8 · the nations promised to the Son", c("Psalm 2:7","ps",227,"Psalm 2:7")), c("Henry","henry",616,"heathen for his inheritance") + " · " + c("Godet","godet1",10536,"established by God in Zion")],
+ ["4:2", R("Gen 7:4, 12 · forty days of rain", c("Genesis 6:5–7:23","gen",836,"Genesis 6:5-7:23")), c("Plummer","plummer",13032,"Deluge lasted forty days") + " · " + c("Ambrose","catena",1681,"mystical number of days") + ". A weak link."],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Three doors, one book", "Each test is a choice the player cannot take; the way forward is the right line of Deuteronomy. The back of each answer scroll shows Israel's failure at the same test."],
+ ["The missing words", "Show Psalm 91:11–13 and let the player find what the devil cut (“in all your ways”) and where he stopped (the serpent underfoot)."],
+ ["Two routes", "Toggle Matthew's and Luke's order on a map and watch the route change: Luke's ends in Jerusalem."],
+ ["The forty thread", "Collect the forties: Noah's rain, Moses on Sinai, Israel's years, Elijah's walk, Jesus' fast, and later the forty days before the Ascension (Acts 1:3)."],
+ ["An open marker", "“Until another time” leaves a marker that closes only at 22:3, when Satan enters Judas. The player should feel the enemy has not gone."],
+ ["The Son thread", "Line up “You are my beloved Son” (Scene 11), “the son of God” (Scene 12), “If you are the Son of God” (here), and the taunts at the cross."],
+ ["The high corner", "A schematic of the Temple's southeast corner over the Kidron, labeled “probable, not certain.”"],
+ ["The wilderness itself", "Smith's description (crumbling limestone, heat, a sudden view of the Dead Sea) is a ready environment brief. Mark Quarantania as the traditional site only."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; the order “geographical”; Psalm 91 “misapplied”; 22:3",
+ plummer:"Exegesis only: real temptation, the “if,” Deuteronomy and the forty years, the claim to the kingdoms, the pinnacle, textual notes",
+ godet1:"Exegesis only: the Spirit, Quarantania, the three degrees, Luke's order, the Psalm 91 omission",
+ farrar:"Exegesis only: the Deuteronomy quotations, forty, the order, the pinnacle, textual notes",
+ bruce:"Luke's details; the “last word” reason for the order",
+ calvin1:"Why Christ was tempted; faith, not gluttony; Psalm 91; the fast not for imitation",
+ catena:"The Fathers: Ambrose, Origen, Augustine, Theophylact, Titus of Bostra, Gregory, Basil",
+ henry:"Seed of the woman; the order; Pisgah; Ps 2:8; “until a season”",
+ elt:"The Temptation chapter: no Jewish precedent, Moses and Elijah, second Adam, the Messiah on the Temple roof, the pinnacle",
+ etemple:"The priest's watch at dawn",
+ jos:"The drop from the Royal Cloister",
+ easton:"Pinnacle, Temptation, Quarantania, Fast",
+ smith:"The wilderness of Judea",
+ tsk:"Date",
+ clarke:"“Led by the Spirit”; the order",
+ deut:"Deut 6:13, 6:16, 8:2–3, 34:1–6",
+ ps:"Psalm 91:11–13; 2:7",
+ exod:"Exodus 16–17, 24, 34",
+ kgs1:"1 Kings 19:8",
+ gen:"Genesis 3:15; 6–7",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 18 breakdown: A leper cleansed</title>
+<meta name="description" content="Luke 5:12–16: Jesus touches a man full of leprosy and sends him to do what Moses commanded. Walk through the two-stage cleansing rite of Leviticus 14, from the two birds to the eighth day at the Temple gate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the leper's road from outside the town to the Temple gate, Leviticus 14 step by step. */
+#pic .zone{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-opacity:.25}
+#pic .zone.here{stroke:var(--red);stroke-opacity:.9;stroke-width:1.6}
+#pic .zl{font-weight:700;font-size:11.5px}
+#pic .sub{font-size:10.5px;opacity:.8}
+#pic .day rect{fill:none;stroke:currentColor;stroke-opacity:.3}
+#pic .day text{font-size:10.5px}
+#pic .day.on rect{fill:var(--red);fill-opacity:.18;stroke:var(--red);stroke-opacity:1}
+#pic .fig{stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+#pic .hd{fill:currentColor}
+#pic #man{transition:transform .7s ease}
+#pic .spot{fill:var(--red)}
+#pic .spots{transition:opacity .6s}
+#pic.clean .spots{opacity:0}
+#pic .sx{opacity:0;transition:opacity .45s;pointer-events:none}
+#pic .sx.on{opacity:1}
+#pic .say{font-family:"EB Garamond",serif;font-size:13px;font-style:italic}
+#pic .water{stroke:var(--c3);stroke-width:1.6;fill:none}
+#pic .bowl{fill:light-dark(#d9b98a,#7a5a36);stroke:currentColor;stroke-width:1}
+#pic .bird{fill:light-dark(#fffaf0,#efe2c2);stroke:currentColor;stroke-width:1.1}
+#pic .bird.slain{fill:var(--red);fill-opacity:.55}
+#pic .drop{fill:var(--red)}
+#pic .oil{fill:var(--c4)}
+#pic .lamb{fill:light-dark(#fffaf0,#efe2c2);stroke:currentColor;stroke-width:1.1}
+#pic .cedar{stroke:light-dark(#7a4b1e,#c08a52);stroke-width:3;stroke-linecap:round}
+#pic .hyssop{stroke:var(--c3);stroke-width:2;fill:none}
+#pic .scarlet{stroke:var(--red);stroke-width:2;fill:none}
+#pic .gate{fill:none;stroke:currentColor;stroke-width:3}
+#pic .fly{transition:transform 1.2s ease}
+#pic .sx.on .fly{transform:translate(-34px,-46px)}
+#pic .pick{pointer-events:all}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .zone{stroke:var(--red);stroke-dasharray:4 3;stroke-opacity:1}
+@media (prefers-reduced-motion:reduce){#pic #man,#pic .sx,#pic .fly,#pic .spots{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 18 of 94</p>
+   <h1>Jesus touches the untouchable, then sends him to do what Moses commanded</h1>
+   <p class="lede">A man covered with leprosy, who by law had to live apart and cry “Unclean!”, falls on his face before Jesus: “If you want to, you can make me clean.” Jesus touches him and says, “I want to.” Then he sends the man to the priest, through a cleansing rite that took eight days and ended at the Temple gate.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 5:12–16</dd>
+    <dt>Setting</dt><dd>“One of the cities” of Galilee (unnamed); then lonely places where Jesus prays</dd>
+    <dt>People</dt><dd>Jesus; a man “full of leprosy”; the crowds. The priest is named but not seen</dd>
+    <dt>When</dt><dd>Early in the Galilean ministry, about AD 29–30</dd>
+    <dt>Old Testament</dt><dd>Leviticus 13:45–46 (the leper's life apart); Leviticus 14 (the cleansing rite); 2 Kings 5 (Naaman: only God heals leprosy)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The healed man's road from outside the town to the Temple gate, in ten steps">
+    <svg id="pic" viewBox="0 0 400 300" role="group" aria-label="A schematic in three zones: outside the town, in the town, and the Temple in Jerusalem. A strip across the top counts the days of the cleansing rite. A figure moves from zone to zone as the steps of Leviticus 14 are carried out. Select a zone to jump to its first step."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#culture">Culture</a><a href="#touch">The touch</a><a href="#rite">The rite</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The man appears without warning: “behold, a man,” with no verb in Greek, “as if the presence of the leper were a surprise” (<a class="cite" data-src="plummer" data-line="15376" data-k="surprise">Plummer</a>). The plea and the two-word answer, “I want to. Be made clean,” are the same in Matthew, Mark and Luke (<a class="cite" data-src="plummer" data-line="15397" data-k="without variation">Plummer</a>). Only Luke says he was “full of” leprosy and that Jesus prayed afterward.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>12</b>While he was in one of the cities, behold, there was a man full of leprosy. When he saw Jesus, he fell on his face and begged him, saying, “Lord, if you want to, you can make me clean.” <b>13</b>He stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately the leprosy left him. <b>14</b>He commanded him to tell no one, “But go your way and show yourself to the priest, and offer for your cleansing according to what Moses commanded, for a testimony to them.” <b>15</b>But the report concerning him spread much more, and great multitudes came together to hear and to be healed by him of their infirmities. <b>16</b>But he withdrew himself into the desert and prayed.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="242-L246">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>12</b>And it came to pass, when he was in a certain city, behold a man full of leprosy: who seeing Jesus fell on his face, and besought him, saying, Lord, if thou wilt, thou canst make me clean. <b>13</b>And he put forth his hand, and touched him, saying, I will: be thou clean. And immediately the leprosy departed from him. <b>14</b>And he charged him to tell no man: but go, and shew thyself to the priest, and offer for thy cleansing, according as Moses commanded, for a testimony unto them. <b>15</b>But so much the more went there a fame abroad of him: and great multitudes came together to hear, and to be healed by him of their infirmities. <b>16</b>And he withdrew himself into the wilderness, and prayed.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="242-L246">Source text</a> · <a class="cite" data-src="grc" data-line="242-L246">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>“If you want to” (KJV “if thou wilt”) and “I want to” (“I will”) are the same Greek verb, <i>thelō</i>, “to will, to want.” The man's whole request turned on Jesus' will, “who at once asserts his will (thelo) and cleanses him” (<a class="cite" data-src="rwp" data-line="3378" data-k="will">Robertson</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 12</div><h3>The plea</h3><p>A man “full of leprosy” falls on his face: “Lord, if you want to, you can make me clean.”</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 13</div><h3>The touch and the word</h3><p>Jesus stretches out his hand, touches him, and says, “I want to. Be made clean.” The leprosy leaves at once.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 14</div><h3>The command</h3><p>Tell no one. Go to the priest, and offer what Moses commanded, “for a testimony to them.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 15–16</div><h3>Crowds, and a quiet place</h3><p>The news spreads all the more; crowds gather. Jesus keeps slipping away to lonely places to pray.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>No one in Israel expected a leper to be healed, except by God</h2>
+ <div class="two">
+  <div><h3>A disease the rabbis left alone</h3>
+   <p>Rabbinic writings list remedies for many diseases, but “leprosy is not included in the catalogue.” “Rabbinism confessed itself powerless in presence of this living death,” and any cure was “in every instance traced to the direct agency of God” (<a class="cite" data-src="elt" data-line="26702" data-k="leprosy is not included">Edersheim</a>; <a class="cite" data-src="elt" data-line="26725" data-k="confessed itself powerless">Edersheim</a>). Plummer: it was “the stroke” of God, “believed to be incurable by human means” (<a class="cite" data-src="plummer" data-line="15400" data-k="incurable by human means">Plummer</a>). Cyril: the man “knew that leprosy yields not to the skill of physicians” (<a class="cite" data-src="catena" data-line="2115" data-k="skill of physicians">Cyril in the Catena</a>).</p>
+   <p>When Naaman's letter asked the king of Israel to heal him, the king tore his clothes: “Am I God, to kill and to make alive?” (<a class="cite" data-src="kgs2" data-line="768" data-k="Am I God">2 Kings 5:7</a>). Clarke: “God alone could cure the leprosy; which, indeed, was universally acknowledged” (<a class="cite" data-src="kgs2" data-line="1023" data-k="God alone could cure">Clarke on 2 Kings</a>).</p></div>
+  <div><h3>Counted as dead</h3>
+   <p>“Even a Rabbinical saying ranks lepers with those who may be regarded as dead,” along with the blind, the poor and the childless (<a class="cite" data-src="etemple" data-line="9785" data-k="regarded as dead">Edersheim, Temple</a>; <a class="cite" data-src="etemple" data-line="10067" data-k="blind, the poor">Edersheim, Temple</a>). Josephus says they were “differing in nothing from a dead man” (quoted by <a class="cite" data-src="farrar" data-line="6751" data-k="differing in nothing">Farrar</a>). <span class="flag">Not from the archive</span> A saying often quoted, that healing a leper was as hard as raising the dead, could not be found in the archive. What the archive does give, the “kill and make alive” of 2 Kings 5:7 and the saying that counts lepers as dead, points the same way.</p>
+   <p><b>Where it falls.</b> After the call of Simon and just before the first clash with the Pharisees (Scene 19). Plummer counts verse 16 as prayer “before His first collision with the hierarchy” (<a class="cite" data-src="plummer" data-line="2613" data-k="(v. 16)">Plummer</a>), and Edersheim notes that right after this the scribes “now for the first time appear on the scene of His ministry” (<a class="cite" data-src="elt" data-line="26919" data-k="now for the first time appear">Edersheim</a>).</p></div>
+ </div>
+ <h3>Three Gospels tell it; Luke adds “full of” and the prayer</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 8:2–4</th><th>Mark 1:40–45</th><th>Luke 5:12–16</th></tr></thead>
+  <tbody id="synrows"></tbody>
+ </table></div>
+ <p class="src" id="synsrc"></p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The Law made him a mourner at his own funeral</h2>
+ <div class="two">
+  <div><h3>What the Law required</h3>
+   <p class="quote">“The leper in whom the plague is shall wear torn clothes, and the hair of his head shall hang loose. He shall cover his upper lip, and shall cry, ‘Unclean! Unclean!’ All the days in which the plague is in him he shall be unclean. He is unclean. He shall dwell alone. His dwelling shall be outside of the camp.”</p>
+   <p class="src"><a class="cite" data-src="lev" data-line="341" data-k="Leviticus 13:45-46">Leviticus 13:45–46</a></p>
+   <p>Torn clothes and an uncovered head “were common signs of mourning” (<a class="cite" data-src="lev" data-line="384" data-k="common signs of mourning">JFB on Leviticus</a>). Edersheim: “it was as one going to death who reads his own burial-service” (<a class="cite" data-src="elt" data-line="26707" data-k="burial-service">Edersheim</a>). He could not “receive or return a salutation” (<a class="cite" data-src="easton" data-line="10848" data-k="salutation">Easton</a>). Henry: it “put a full stop to his business in the world, cut him off from conversation with his friends and relations” (<a class="cite" data-src="lev" data-line="374" data-k="full stop to his business">Henry on Leviticus</a>).</p></div>
+  <div><h3>How it was enforced in Jesus' day</h3>
+   <p>“The camp” was read as any walled town; lepers might live in open villages, but going beyond their bounds earned forty stripes (<a class="cite" data-src="elt" data-line="26715" data-k="any walled city">Edersheim</a>; <a class="cite" data-src="etemple" data-line="9790" data-k="forty stripes">Edersheim, Temple</a>; <a class="cite" data-src="easton" data-line="10841" data-k="walled town">Easton</a>). They lived in bands, with food left for them (<a class="cite" data-src="godet1" data-line="12631" data-k="lived in bands">Godet</a>). In the synagogue they sat behind a railing, first in and last out (<a class="cite" data-src="etemple" data-line="9792" data-k="railed off">Edersheim, Temple</a>). A leper's entering a house made everything in it unclean, “to the beams of the roof” (<a class="cite" data-src="elt" data-line="26784" data-k="fathers of uncleanness">Edersheim</a>).</p>
+   <p>Some rabbis went further: four cubits' distance, a hundred if the wind blew from him; “Rabbi Meir would not eat an egg purchased in a street where there was a leper. Another Rabbi boasted, that he always threw stones at them” (<a class="cite" data-src="elt" data-line="26821" data-k="four cubits">Edersheim</a>). “He would have fled from a Rabbi; he came in lowliest attitude of entreaty to Jesus” (<a class="cite" data-src="elt" data-line="26833" data-k="fled from a Rabbi">Edersheim</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Biblical “leprosy” was not one modern disease</h3>
+   <p>The Hebrew <i>tsara'at</i> means “a ‘smiting,’ a ‘stroke,’ because the disease was regarded as a direct providential infliction”; Greek <i>lepra</i> was named “from its scaliness” (<a class="cite" data-src="easton" data-line="10819" data-k="smiting">Easton</a>). Leviticus 13–14 also speaks of “leprosy” in clothes and houses (<a class="cite" data-src="elt" data-line="26762" data-k="leprosy of clothes">Edersheim</a>). Hobart notes it had “three different forms” already in Hippocrates' day (<a class="cite" data-src="hobart" data-line="2396" data-k="time of Hippocrates">Hobart</a>), and Calvin says it “was a different kind of disease from elephantiasis” (<a class="cite" data-src="calvin1" data-line="15727" data-k="elephantiasis">Calvin</a>). <span class="flag">Not from the archive</span> “Elephantiasis” is the old name for Hansen's disease, today's leprosy; most modern scholars take <i>tsara'at</i> as a range of skin diseases. Check against IVP.</p></div>
+  <div><h3>Contagion, or uncleanness?</h3>
+   <p>Godet calls it “excessively contagious,” though his translator adds it was probably only “regarded as contagious in popular apprehension” (<a class="cite" data-src="godet1" data-line="12627" data-k="contagious">Godet</a>; <a class="cite" data-src="godet1" data-line="12709" data-k="popular apprehension">Godet</a>). Easton: “not contagious,” as “is evident from the regulations” (<a class="cite" data-src="easton" data-line="10851" data-k="not contagious">Easton</a>). Edersheim gives the evidence: the Law took “primarily a moral, or rather a ritual, and only secondarily a sanitary, view.” The rules did not apply to non-Jews, and examination was put off during a wedding week or a feast, just when infection would spread most (<a class="cite" data-src="elt" data-line="26711" data-k="secondarily a sanitary">Edersheim</a>; <a class="cite" data-src="elt" data-line="26721" data-k="marriage-week">Edersheim</a>). The evidence favors Edersheim and Easton: the barrier was mainly ritual.</p></div>
+ </div>
+ <h3>“Full of leprosy”: Luke the physician, and a puzzle in Leviticus</h3>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Luke's medical phrase</div>
+   <div class="s">Mark and Matthew: “a leper.” Luke: “a man full of leprosy.”</div>
+   <p>Hobart: the word “full” in this sense is “peculiar to St. Luke” and “frequently thus used in the medical writers” (<a class="cite" data-src="hobart" data-line="2402" data-k="in this connexion peculiar">Hobart</a>). Robertson: “a bad case full of sores and far advanced as Luke the physician notes” (<a class="cite" data-src="rwp" data-line="3370" data-k="Luke the physician">Robertson</a>). Plummer: his face and hands “would be covered with ulcers and sores” (<a class="cite" data-src="plummer" data-line="15381" data-k="beloved">Plummer</a>). Hobart suggests Luke's two terms, here and at 17:12, mark two degrees or kinds of the disease (<a class="cite" data-src="hobart" data-line="2390" data-k="It would seem that St. Luke">Hobart</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Leviticus 13:12–13: covered from head to foot, “he is clean”?</div>
+   <div class="s">Two readings of a strange rule</div>
+   <p>Plummer, Robertson and Farrar read it as full-blown leprosy declared clean, which might explain how the man could walk into a crowd (<a class="cite" data-src="plummer" data-line="15384" data-k="venturing into the multitude">Plummer</a>; <a class="cite" data-src="rwp" data-line="3371" data-k="curiously treated">Robertson</a>; <a class="cite" data-src="farrar" data-line="6734" data-k="allowed to mingle">Farrar</a>). Edersheim calls this “a very curious mistake”: the priest “would have had to declare what was simply untrue!” The verses describe a rash that is “not that of true leprosy at all” (<a class="cite" data-src="etemple" data-line="9823" data-k="curious mistake">Edersheim, Temple</a>; <a class="cite" data-src="etemple" data-line="9841" data-k="not that of true leprosy">Edersheim, Temple</a>). <span class="flag">My observation</span> Luke's story treats the man as unclean (he asks to be cleansed and is sent for the rite), which fits Edersheim's reading.</p></div>
+ </div>
+</div></section>
+
+<section id="touch" class="band"><div class="wrap">
+ <h2>The clean one touches the unclean, and the uncleanness runs the other way</h2>
+ <div class="two">
+  <div><h3>“He stretched out his hand and touched him”</h3>
+   <p>By the Law, touching him made you unclean. Farrar: “a distinct violation of the letter, but not of course of the spirit” (<a class="cite" data-src="farrar" data-line="6747" data-k="distinct violation">Farrar</a>). Calvin: “as Christ possesses such purity as to repel all filth and defilement, he does not, by touching, either pollute himself with leprosy, or become a transgressor of the law” (<a class="cite" data-src="calvin1" data-line="15771" data-k="touch of a leper was infectious">Calvin</a>). Ambrose: “He could not be contaminated Who delivered others from the pollution”; the touch “which was wont to contaminate him that touched” now expelled the leprosy (<a class="cite" data-src="catena" data-line="2119" data-k="Lord of the law">Ambrose in the Catena</a>). Farrar: “Jesus was not polluted by the touch, but the leper was cleansed” (<a class="cite" data-src="farrar" data-line="6787" data-k="not polluted">Farrar</a>).</p>
+   <p>Why touch at all? “By his word alone he might have healed the leper; but he applied, at the same time, the touch of his hand, to express the feeling of compassion” (<a class="cite" data-src="calvin1" data-line="15781" data-k="feeling of compassion">Calvin</a>). Bruce: “the touch the practical proof of the will and the sympathy. No shrinking from the loathsome disease” (<a class="cite" data-src="bruce" data-line="5672" data-k="practical proof">Bruce</a>). Farrar sees a picture of the Incarnation: touching the leper “yet remaining clean, is a type of His taking our humanity upon Him, remaining undefiled” (<a class="cite" data-src="farrar" data-line="6773" data-k="type of His taking">Farrar</a>).</p></div>
+  <div><h3>“I want to”: healing by his own will</h3>
+   <p>The man “has more trust in His power than in His goodness. He doubts the will to heal” (<a class="cite" data-src="plummer" data-line="15408" data-k="power than in His goodness">Plummer</a>). Ambrose reads it more gently: he doubted “not from distrust of His mercy, but checked by the consciousness of his own unworthiness” (<a class="cite" data-src="catena" data-line="2113" data-k="unworthiness">Ambrose in the Catena</a>). Edersheim: “It is not a prayer, but the ground-tone of all prayer” (<a class="cite" data-src="elt" data-line="26843" data-k="ground-tone of all prayer">Edersheim</a>).</p>
+   <p>Jesus' answer claims a power that belongs to God. Calvin: by saying “I am willing, he shows that he claimed more for himself than belongs to man” (<a class="cite" data-src="calvin1" data-line="15749" data-k="I am willing">Calvin</a>). Plummer: “Contrast the commands of Christ with the prayers of Moses, Elijah, and Elisha, when they healed” (<a class="cite" data-src="plummer" data-line="15421" data-k="Contrast the commands">Plummer</a>). Cyril: “when Moses could not rid his sister of the leprosy, he prayed the Lord to deliver her. But the Savior, in His divine power, declared, I will, be you clean” (<a class="cite" data-src="catena" data-line="2143" data-k="sister of the leprosy">Cyril in the Catena</a>). Elisha would not even come out to Naaman; “It was even more fitting that Jesus should surprise the Jewish leper by touching, ere by His Word He cleansed him” (<a class="cite" data-src="elt" data-line="26847" data-k="Naaman's expectancy">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="rite" class="band"><div class="wrap">
+ <h2>What Moses commanded: eight days, two stages, from the town's edge to the Temple gate</h2>
+ <p>“The rites are, in fact, twofold”: “the first (Lev 14:1-9), to restore him to fellowship with the congregation; the other to introduce him anew to communion with God (Lev 14:10-20). In both respects he had been dead, and was alive again” (<a class="cite" data-src="etemple" data-line="9846" data-k="twofold">Edersheim, Temple</a>). The first stage “might take place anywhere, but the latter required the attendance of the purified leper in the sanctuary” (<a class="cite" data-src="etemple" data-line="9877" data-k="might take place anywhere">Edersheim, Temple</a>). Leviticus gives the law; the Mishnah, as Edersheim reports it, gives how it was done in Jesus' day.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>When</th><th>What happens</th><th>Leviticus 14</th><th>In practice (Mishnah, via Edersheim)</th></tr></thead>
+  <tbody id="riterows"></tbody>
+ </table></div>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Leviticus 14:10 · the full offering</div>
+   <div class="s">Two male lambs, one year-old ewe lamb, three tenths of an ephah of fine flour mixed with oil, one log of oil</div>
+   <p>A trespass offering, a sin offering, a burnt offering and a meal offering (<a class="cite" data-src="lev" data-line="421" data-k="eighth day">Leviticus 14:10</a>; <a class="cite" data-src="lev" data-line="678" data-k="Two he-lambs">Clarke on Leviticus</a>). Plummer: “rather expensive offerings”; Farrar: “how heavy an expense” (<a class="cite" data-src="plummer" data-line="15494" data-k="expensive offerings">Plummer</a>; <a class="cite" data-src="farrar" data-line="6844" data-k="heavy an expense">Farrar</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Leviticus 14:21–22 · if he is poor</div>
+   <div class="s">One male lamb, one tenth of an ephah of flour, the log of oil, and two turtledoves or two young pigeons</div>
+   <p>“They were as publicly and completely cleansed as those who brought a costlier offering” (<a class="cite" data-src="lev" data-line="618" data-k="kind and considerate provision">JFB on Leviticus</a>). Yet “There could be no cleansing without a sacrifice” (<a class="cite" data-src="lev" data-line="698" data-k="no cleansing without a sacrifice">Clarke on Leviticus</a>). Mary brought the poor's birds to the same gate (Scene 8).</p></div>
+ </div>
+ <h3>What did the two birds mean?</h3>
+ <p>Leviticus does not say. Older interpreters saw in “the slain bird and the bird let loose... the one the death, and the other the resurrection of Christ” (<a class="cite" data-src="lev" data-line="582" data-k="slain bird and the bird let loose">JFB on Leviticus</a>; <a class="cite" data-src="lev" data-line="492" data-k="Christ rising again">Henry on Leviticus</a>). Edersheim sets the living bird beside the scapegoat and the red heifer, rites finished “outside the sanctuary,” so that “every case of leprosy... was a call for His advent” (<a class="cite" data-src="etemple" data-line="9622" data-k="living death">Edersheim, Temple</a>; <a class="cite" data-src="etemple" data-line="9631" data-k="call for His advent">Edersheim, Temple</a>). The blood and oil on ear, thumb and toe repeat “the very same ceremony that was used in the consecration of the priests” (<a class="cite" data-src="lev" data-line="514" data-k="consecration of the priests">Henry on Leviticus</a>). These are readings, not Luke's words.</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>A town Luke does not name, and a long walk to the priest in Jerusalem</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, Chorazin, Bethsaida and the Horns of Hattin in Galilee, and Jerusalem far to the south, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The line shows only that the eighth-day offerings meant a journey to Jerusalem; the road is not drawn. <span class="flag">Not from the archive</span> The coordinates, which are approximate. None of the Galilee sites is known to be the town of this scene.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p>Luke's “one of the cities” is “as vague” as his note of time at 5:17 (<a class="cite" data-src="bruce" data-line="5698" data-k="as vague">Bruce</a>). Ambrose reads the silence as a sign: “not one people of any particular city, but all nations were healed” (<a class="cite" data-src="catena" data-line="2109" data-k="no definite place">Ambrose in the Catena</a>). Plummer quotes Tristram: every place where Jesus is said to meet lepers is in “the central districts of Samaria and Galilee” (<a class="cite" data-src="plummer" data-line="15512" data-k="central districts">Plummer</a>).</p>
+   <p><b>“The desert”</b> is plural in Greek, “the deserts”: lonely places, not sand dunes. The Hebrew word behind “wilderness” means “pasture-ground; an open tract” (<a class="cite" data-src="easton" data-line="4997" data-k="pasture-ground">Easton</a>; <a class="cite" data-src="plummer" data-line="15546" data-k="plur.">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>“Tell no one”: the reasons the sources give</h3>
+ <div class="cards" id="why"></div>
+ <p>Godet's general reason has the most support, since Jesus gives the same order after other healings (8:56 and elsewhere). Plummer's first reason fits this case in particular, because the silence comes together with “show yourself to the priest.” The result is in verse 15: the more he was told to be quiet, the more the crowds came.</p>
+ <h3>“For a testimony to them”: to whom, and of what?</h3>
+ <div class="cards" id="testimony"></div>
+ <p>These overlap. The plainest is Plummer's and Godet's: “It is the sacrifice which is the” testimony, and what it shows is that Jesus has not come to set Moses aside. The priests are also left holding the evidence of a cure only God could do.</p>
+ <h3>He withdrew and prayed: the second of Luke's prayer notes</h3>
+ <p>Literally, “he himself was withdrawing in the desert places and praying,” a habit, not one trip. “The more the crowds came as a result of the leper's story, the more Jesus turned away from them to the desert regions and prayed with the Father... The wild enthusiasm of the crowds was running ahead of their comprehension of Christ” (<a class="cite" data-src="rwp" data-line="3413" data-k="drawing in the desert">Robertson</a>; <a class="cite" data-src="rwp" data-line="3415" data-k="turned away from them">Robertson</a>). Only Luke adds the prayer (<a class="cite" data-src="bruce" data-line="5693" data-k="Lk. adds prayer">Bruce</a>), and both Plummer and Farrar list it among the occasions only Luke records (<a class="cite" data-src="plummer" data-line="2611" data-k="seven occasions">Plummer</a>; <a class="cite" data-src="farrar" data-line="1048" data-k="cleansing the leper">Farrar</a>). Godet: “As Son of man, He had, in common with us all, to draw from God the strength He needed for His hours of activity” (<a class="cite" data-src="godet1" data-line="12848" data-k="meditation and prayer">Godet</a>). The full list of Luke's prayer notes is in <a href="11-baptism-of-jesus.html#prayer">Scene 11</a>.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The king asked “Am I God?”; Jesus answers “I want to”</h2>
+ <p>No prophecy is fulfilled here in the strict sense. The scene obeys two laws of Leviticus and repeats the pattern of Naaman, whom Jesus had just named at Nazareth (<a class="cite" data-src="web" data-line="210">Luke 4:27</a>, Scene 14).</p>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Kings 5:7 · the king of Israel, c. 850 BC</span><q>“Am I God, to kill and to make alive, that this man sends to me to heal a man of his leprosy?”</q></div>
+  <div class="mid"><div class="arrow">→</div>What only God can do, Jesus does by his own will</div>
+  <div class="end"><span class="r">Luke 5:13 · Jesus</span><q>“I want to. Be made clean.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="kgs2" data-line="748" data-k="2 Kings 4:42-5:15">2 Kings 4:42–5:15</a> · <a class="cite" data-src="web" data-line="243">Luke 5:13</a> · <a class="cite" data-src="elt" data-line="26847" data-k="Naaman's expectancy">Edersheim</a> · <a class="cite" data-src="barnes" data-line="1803" data-k="2Kgs 5:10,14">Barnes</a>. <span class="flag">Not from the archive</span> The date for Elisha, which is approximate. No prediction is made in this scene.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> 2 Kings 5:7 has only chapter-level support in the check file; keep it, since the verse states the belief the scene depends on. Barnes and TSK point to 2 Kings 5:10, 14 (the washing), so the row might read 2 Kings 5:7–14. For Leviticus 13, the commentators actually cite 13:2–3 and 13:12–13 at these verses, alongside 13:45–46.</p>
+ <p><b>Later in Luke.</b> “The lepers are cleansed” is part of Jesus' answer to John (<a class="cite" data-src="web" data-line="346">7:22</a>, Scene 26). Ten lepers are told, “Go and show yourselves to the priests,” and one, a Samaritan, returns to give thanks (<a class="cite" data-src="web" data-line="822-L829">17:12–19</a>, Scene 59). Plummer counts the two as one of Luke's pairs (<a class="cite" data-src="plummer" data-line="1532" data-k="cleansing lepers">Plummer</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Biblical “leprosy” was a feared skin disease that made a person ritually unclean. The leper lived apart, dressed like a mourner and cried “Unclean!” People counted him as good as dead.</li>
+  <li>Only God was believed able to cure it: “Am I God, to kill and to make alive?”</li>
+  <li>The man was sure Jesus could heal him and asked only if he was willing. Jesus answered, “I want to.”</li>
+  <li>Jesus touched him. By the Law that should have made Jesus unclean; instead the man was made clean.</li>
+  <li>Jesus sent him to do everything Moses commanded: two birds outside the town, then on the eighth day lambs, blood and oil at the Temple gate. Jesus kept the Law, and the priests were given the proof.</li>
+  <li>He told the man to keep quiet. The news spread anyway, and Jesus withdrew to lonely places to pray.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 5:12–16, especially what biblical <i>tsara'at</i> was and how it relates to Hansen's disease; the reading of Leviticus 13:12–13; the purpose of “tell no one”; who “them” is in “for a testimony to them”; and whether first-century Jews said healing a leper was as hard as raising the dead, with the source. Evidence Unseen may have a page on Jesus' healings; none was fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> that “elephantiasis” is the old name for Hansen's disease, and the modern view of <i>tsara'at</i>; the wording of Numbers 12:12; the comparison-table wording of Matthew 8 and Mark 1 beyond what the commentators quote; the date for Elisha; and the map coordinates.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Remarks on which Gospel copied which are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="18-leper-cleansed.md">Scene 18 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 18. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const fig = (x, y, extra) => `<circle class="hd" cx="${x}" cy="${y - 34}" r="6"/><path class="fig" d="M${x} ${y - 27} V${y - 6} M${x} ${y - 6} L${x - 7} ${y + 12} M${x} ${y - 6} L${x + 7} ${y + 12} ${extra || `M${x} ${y - 20} L${x - 9} ${y - 10} M${x} ${y - 20} L${x + 9} ${y - 10}`}"/>`;
+const bird = (x, y, cls) => `<g class="${cls || ""}"><path class="bird ${cls || ""}" d="M${x} ${y} q-9 -9 -16 -3 q7 1 11 7z"/><path class="bird ${cls || ""}" d="M${x} ${y} q9 -9 16 -3 q-7 1 -11 7z"/><ellipse class="bird ${cls || ""}" cx="${x}" cy="${y + 2}" rx="6" ry="3.5"/></g>`;
+const lamb = (x, y) => `<ellipse class="lamb" cx="${x}" cy="${y}" rx="9" ry="6"/><circle class="lamb" cx="${x + 9}" cy="${y - 4}" r="3.5"/>`;
+const sx = (steps, body) => `<g class="sx" data-s="${steps}">${body}</g>`;
+const days = [1, 2, 3, 4, 5, 6, 7, 8].map((d, i) => `<g class="day" data-d="${d}"><rect x="${70 + i * 40}" y="6" width="36" height="20" rx="3"/><text x="${88 + i * 40}" y="20" text-anchor="middle">${d}</text></g>`).join("");
+const zone = (x, i, l1, l2) => `<g class="pick" data-go="${i}" tabindex="0" role="button" aria-label="${l1}: go to step ${i + 1}"><rect class="zone" x="${x}" y="34" width="126" height="226" rx="6"/><text class="zl" x="${x + 8}" y="50">${l1}</text><text class="sub" x="${x + 8}" y="63">${l2}</text></g>`;
+pic.innerHTML =
+ `<text class="sub" x="4" y="20">Day of rite</text>` + days +
+ zone(4, 0, "Outside the town", "where lepers lived") + zone(137, 5, "In the town", "but not in his house") + zone(270, 7, "The Temple", "in Jerusalem") +
+ // step 0: the cry
+ sx("0", `<text class="say" x="14" y="92">“Unclean! Unclean!”</text><text class="sub" x="14" y="244">Torn clothes, hair</text><text class="sub" x="14" y="256">loose, lip covered</text>`) +
+ // step 1: Jesus touches
+ sx("1", fig(104, 200, "M104 180 L84 186 M104 180 L113 190") + `<text class="sub" x="94" y="226" text-anchor="middle">Jesus</text><text class="say" x="14" y="92">“I want to.</text><text class="say" x="14" y="108">Be made clean.”</text>`) +
+ // steps 2-4: the priest outside
+ sx("2,3,4", `<rect x="96" y="152" width="16" height="6" rx="2" fill="currentColor"/>` + fig(104, 200) + `<text class="sub" x="104" y="226" text-anchor="middle">priest</text>`) +
+ sx("2", `<text class="say" x="14" y="92">The priest goes out</text><text class="say" x="14" y="108">and examines him.</text>`) +
+ // step 3: bowl and two birds
+ sx("3,4", `<path class="bowl" d="M62 238 h36 q-4 14 -18 14 q-14 0 -18 -14z"/><path class="water" d="M66 242 q4 -3 8 0 t8 0 t8 0 t4 0"/>`) +
+ sx("3", bird(80, 234, "slain") + bird(114, 246) + `<text class="say" x="14" y="92">One bird is killed</text><text class="say" x="14" y="108">over running water.</text>`) +
+ // step 4: bundle, sprinkling, the living bird flies
+ sx("4", `<line class="cedar" x1="14" y1="246" x2="28" y2="216"/><path class="hyssop" d="M28 216 l-4 -8 M28 216 l2 -9 M28 216 l7 -5"/><path class="scarlet" d="M18 238 q8 -4 10 -14"/>` +
+   [0, 1, 2, 3, 4, 5, 6].map(k => `<circle class="drop" cx="${50 + 6 * Math.cos(k * 0.9) * 3}" cy="${150 + 6 * Math.sin(k * 0.9) * 3}" r="2"/>`).join("") +
+   `<g class="fly">${bird(114, 246)}</g><text class="say" x="14" y="92">Sprinkled seven</text><text class="say" x="14" y="108">times; the living</text><text class="say" x="14" y="124">bird flies free.</text>`) +
+ // steps 5-6: in the town, outside his house
+ sx("5,6", `<path class="fig" d="M222 176 h30 v34 h-30z M218 178 l19 -16 l19 16"/><rect x="232" y="192" width="10" height="18" fill="none" stroke="currentColor" stroke-width="1.5"/><text class="sub" x="237" y="226" text-anchor="middle">his house</text>`) +
+ sx("5", `<path class="water" d="M150 232 q5 -4 10 0 t10 0 t10 0"/><text class="say" x="147" y="92">Washed and shaved;</text><text class="say" x="147" y="108">back in town, but</text><text class="say" x="147" y="124">not in his house.</text>`) +
+ sx("6", `<text class="say" x="147" y="92">Day seven: shaved</text><text class="say" x="147" y="108">again, even his</text><text class="say" x="147" y="124">eyebrows.</text>`) +
+ // steps 7-9: the Temple
+ sx("7,8,9", `<path class="gate" d="M352 214 V140 M386 214 V140 M348 140 H390"/><text class="sub" x="369" y="232" text-anchor="middle">gate</text>`) +
+ sx("7", lamb(288, 240) + lamb(310, 240) + lamb(332, 240) + `<text class="sub" x="282" y="256">3 lambs, flour, oil</text><text class="say" x="280" y="92">Day eight: the</text><text class="say" x="280" y="108">offerings Moses</text><text class="say" x="280" y="124">commanded.</text>`) +
+ sx("8", `<circle class="drop" cx="337" cy="162" r="3"/><circle class="drop" cx="345" cy="190" r="3"/><circle class="drop" cx="343" cy="212" r="3"/><circle class="oil" cx="336" cy="157" r="3"/><text class="say" x="280" y="92">Blood, then oil,</text><text class="say" x="280" y="108">on ear, thumb, toe;</text><text class="say" x="280" y="124">oil on his head.</text>`) +
+ sx("9", `<text class="say" x="280" y="92">“He shall be clean.”</text><text class="say" x="280" y="108">A testimony</text><text class="say" x="280" y="124">to them.</text>`) +
+ // the man, moved by transform
+ `<g id="man">` + fig(0, 200) + `<g class="spots"><circle class="spot" cx="-3" cy="168" r="1.8"/><circle class="spot" cx="3" cy="183" r="1.8"/><circle class="spot" cx="-6" cy="196" r="1.8"/><circle class="spot" cx="5" cy="204" r="1.8"/><circle class="spot" cx="-4" cy="210" r="1.8"/></g><text class="sub" x="0" y="226" text-anchor="middle">the man</text></g>`;
+
+const pos = [[56], [62], [56], [50], [50], [196], [196], [308], [338], [308]];
+const dayOn = [[], [], [1], [1], [1], [1, 2, 3, 4, 5, 6, 7], [7], [8], [8], [8]];
+const zoneOf = [0, 0, 0, 0, 0, 1, 1, 2, 2, 2];
+const moments = [
+ {t:"Before · Leviticus 13:45–46", h:"Outside the camp, crying “Unclean!”",
+  p:"The Law made him live alone, “outside of the camp,” in torn clothes, hair loose, upper lip covered, crying “Unclean! Unclean!” These were a mourner's signs: “as one going to death who reads his own burial-service.” In Jesus' day he was barred from walled towns.",
+  s: c("Leviticus 13:45–46","lev",341,"Leviticus 13:45-46") + " · " + c("JFB on Leviticus","lev",384,"common signs of mourning") + " · " + c("Edersheim","elt",26707,"burial-service") + " · " + c("Edersheim","elt",26715,"any walled city")},
+ {t:"Luke 5:12–13", h:"“If you want to, you can make me clean.” “I want to.”",
+  p:"He falls on his face. Jesus stretches out his hand, touches him, and the leprosy leaves at once. Calvin: Christ “possesses such purity as to repel all filth and defilement”; the touch was “to express the feeling of compassion.”",
+  s: c("Luke 5:12–13","web","242-L243") + " · " + c("Calvin","calvin1",15771,"touch of a leper was infectious") + " · " + c("Calvin","calvin1",15781,"feeling of compassion") + " · " + c("Plummer","plummer",15440,"at once by His touch")},
+ {t:"Day 1 · Leviticus 14:2–3", h:"Shown to the priest",
+  p:"“He shall be brought to the priest, and the priest shall go out of the camp. The priest shall examine him.” Only a descendant of Aaron could pronounce him clean; the examining priest could not be weak-sighted or judge his own relatives.",
+  s: c("Leviticus 14:2–3","lev",413,"the law of the leper") + " · " + c("Henry on Leviticus","lev",490,"go out of the camp to the leper") + " · " + c("Edersheim","elt",26750,"descendant of Aaron") + " · " + c("Edersheim, Temple","etemple",9815,"blind of an eye")},
+ {t:"Day 1 · Leviticus 14:4–5", h:"Two birds, and one killed over running water",
+  p:"Two clean live birds (the rabbis said sparrows, matched in “colour, size, and value”), cedar, scarlet and hyssop. One bird is killed over an earthen bowl of spring water, about a quarter of a log, so its blood falls into the water.",
+  s: c("Leviticus 14:4–5","lev",415,"two living clean birds") + " · " + c("Edersheim, Temple","etemple",9856,"quarter of a log") + " · " + c("Edersheim, Temple","etemple",9891,"same colour, size, and value") + " · " + c("Clarke on Leviticus","lev",660,"spring water")},
+ {t:"Day 1 · Leviticus 14:6–7", h:"Sprinkled seven times; the living bird flies free",
+  p:"Cedar, hyssop and scarlet wool are tied together and dipped with the living bird into the blood and water. The man is sprinkled seven times, “denoting a complete purification,” and declared clean. The living bird is let go “towards the fields.”",
+  s: c("Leviticus 14:6–7","lev",417,"living bird") + " · " + c("Edersheim, Temple","etemple",9862,"cedar-wood, hyssop, and scarlet wool") + " · " + c("Edersheim, Temple","etemple",9868,"towards the fields") + " · " + c("JFB on Leviticus","lev",582,"complete purification")},
+ {t:"Days 1–7 · Leviticus 14:8", h:"Back in the town, but not yet home",
+  p:"He washes his clothes, shaves off all his hair and bathes. Now he may come “into the camp, but shall dwell outside his tent seven days.” Stage one has restored him to the community.",
+  s: c("Leviticus 14:8","lev",419,"outside his tent seven days") + " · " + c("Edersheim, Temple","etemple",9869,"shorn with a razor") + " · " + c("Edersheim, Temple","etemple",9846,"twofold")},
+ {t:"Day 7 · Leviticus 14:9", h:"Shaved again, head to foot",
+  p:"“His head and his beard and his eyebrows.” Only lepers, Nazirites and Levites at their consecration had this complete shaving, “to mark that their new life was higher than the old.”",
+  s: c("Leviticus 14:9","lev",420,"seventh day") + " · " + c("Edersheim, Temple","etemple",9882,"lepers, Nazarites, and the Levites")},
+ {t:"Day 8 · Leviticus 14:10–13, 21–22", h:"At the Temple with the offerings",
+  p:"Two male lambs, a ewe lamb, fine flour and a log of oil; if poor, one lamb and two doves or pigeons. He bathes first in the lepers' chamber at the corner of the Court of the Women. This is the journey that made the man Jesus' “embassy” to Jerusalem.",
+  s: c("Leviticus 14:10","lev",421,"eighth day") + " · " + c("Leviticus 14:21–22","lev",432,"If he is poor") + " · " + c("Edersheim, Temple","etemple",951,"purified lepers washed") + " · " + c("Edersheim","elt",26931,"embassy the healed leper")},
+ {t:"Day 8 · Leviticus 14:14–18", h:"At the Gate of Nicanor: blood, then oil",
+  p:"Not yet allowed into the inner court, he “thrusts in his head,” then his hand, then his foot. The priest puts the blood of the trespass offering on his right ear, thumb and big toe, then oil on the same places, and the rest of the oil on his head: the same rite as the priests' consecration.",
+  s: c("Edersheim, Temple","etemple",9906,"gate of Nicanor") + " · " + c("Leviticus 14:14","lev",425,"tip of the right ear") + " · " + c("Henry on Leviticus","lev",514,"consecration of the priests")},
+ {t:"Day 8 · Leviticus 14:19–20", h:"“He shall be clean”: a testimony to them",
+  p:"Sin offering, burnt offering and meal offering complete the rite. “In both respects he had been dead, and was alive again.” The offering itself was the testimony: Jesus had not set Moses aside, and the priests now held the proof of a cure only God could do.",
+  s: c("Leviticus 14:19–20","lev",430,"sin offering") + " · " + c("Edersheim, Temple","etemple",9848,"had been dead") + " · " + c("Plummer","plummer",15508,"sacrifice which is the") + " · " + c("Godet","godet1",12762,"testimony respects Jesus")},
+];
+const man = Scene.$("man");
+const groups = [...pic.querySelectorAll(".sx")], dayEls = [...pic.querySelectorAll(".day")], zones = [...pic.querySelectorAll(".pick")];
+const steps = Scene.stepper("steps", moments, i => {
+ man.style.transform = `translate(${pos[i][0]}px,0)`;
+ pic.classList.toggle("clean", i >= 1);
+ groups.forEach(g => g.classList.toggle("on", g.dataset.s.split(",").includes(String(i))));
+ dayEls.forEach(g => g.classList.toggle("on", dayOn[i].includes(+g.dataset.d)));
+ zones.forEach((g, z) => g.querySelector(".zone").classList.toggle("here", zoneOf[i] === z));
+}, {unit:"Step", next:"Next"});
+zones.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.go));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.go); } });
+});
+
+// ---------- Three accounts ----------
+Scene.rows("synrows", [
+ ["<b>When and where</b>", "Coming down from the Sermon on the Mount", "On a preaching tour", "“In one of the cities,” on a preaching tour"],
+ ["<b>The man</b>", "“A leper”", "“A leper”", "“A man <b>full of</b> leprosy”"],
+ ["<b>His posture</b>", "Worshipped", "Kneeling", "<b>Fell on his face</b>"],
+ ["<b>Jesus' feeling</b>", "—", "Moved with compassion", "—"],
+ ["<b>Plea, touch, answer</b>", "Same words", "Same words", "Same words"],
+ ["<b>The charge</b>", "Tell no one; go to the priest", "Sternly charged; “sent him out”", "Tell no one; go to the priest"],
+ ["<b>Afterward</b>", "—", "The man spreads the news; Jesus stays in desert places", "The report spreads; Jesus <b>withdraws and prays</b>"],
+]);
+Scene.$("synsrc").innerHTML = "Sources: " + [c("Plummer","plummer",15361,"Healing of a Leper"), c("Robertson","rwp",3374,"kneeling"), c("Godet","godet1",12659,"falling on his face"), c("Godet","godet1",12688,"takes pleasure in portraying"), c("Godet","godet1",12728,"omit the threat"), c("Edersheim","elt",26863,"cast him out"), c("Farrar","farrar",6859,"blazoned abroad"), c("Bruce","bruce",5693,"Lk. adds prayer")].join(" · ") + ". John's Gospel has no account of a leper. <span class='flag'>Not from the archive</span> The table's wording for Matthew and Mark beyond what these commentators quote.";
+
+// ---------- The rite ----------
+Scene.rows("riterows", [
+ ["<b>Day 1</b><br>outside", "Examined by the priest, who comes out to him", c("14:2–3","lev",413,"the law of the leper"), "Any knowledgeable person could inspect; only a priest could pronounce. Not on the Sabbath, not on a cloudy day. " + c("Edersheim, Temple","etemple",9805,"belonged to the priest")],
+ ["<b>Day 1</b>", "Two clean birds, cedar wood, scarlet, hyssop", c("14:4","lev",415,"two living clean birds"), "Two sparrows of the same “colour, size, and value”; cedar a cubit long; a shekel's weight of scarlet wool. " + c("Edersheim, Temple","etemple",9859,"sparrows") + " · " + c("Edersheim, Temple","etemple",9894,"one cubit long")],
+ ["<b>Day 1</b>", "One bird killed over running water in an earthen vessel", c("14:5","lev",416,"earthen vessel"), "A quarter log of spring water; even the Jordan was not pure enough. " + c("Edersheim","elt",27104,"pure, flowing spring") + " · " + c("Edersheim","elt",27108,"Jordan was not deemed")],
+ ["<b>Day 1</b>", "Living bird and bundle dipped; man sprinkled seven times; pronounced clean; bird set free", c("14:6–7","lev",417,"living bird"), "The bird held by wing-tips and tail; sprinkled on the back of the hand or the forehead; released “towards the fields.” " + c("Edersheim, Temple","etemple",9864,"tips of his wings") + " · " + c("Edersheim, Temple","etemple",9868,"towards the fields")],
+ ["<b>Days 1–7</b><br>in town", "Washes clothes, shaves all hair, bathes; may enter the town but stays outside his house seven days", c("14:8","lev",419,"outside his tent seven days"), c("Edersheim, Temple","etemple",9871,"seven days")],
+ ["<b>Day 7</b>", "Shaves head, beard, eyebrows, all hair; washes; bathes", c("14:9","lev",420,"seventh day"), "Only lepers, Nazirites and Levites had this full shaving. " + c("Edersheim, Temple","etemple",9882,"lepers, Nazarites, and the Levites")],
+ ["<b>Day 8</b><br>Temple", "Brings two male lambs, a ewe lamb, flour and a log of oil (if poor: one lamb, two birds)", c("14:10, 21–22","lev",421,"eighth day"), "Bathes first in the lepers' chamber in the Court of the Women. " + c("Edersheim, Temple","etemple",951,"purified lepers washed")],
+ ["<b>Day 8</b>", "Trespass offering killed; blood on right ear, thumb, big toe", c("14:12–14","lev",425,"tip of the right ear"), "He stands in the Gate of Nicanor and “thrusts in his head,” hand, foot. Two priests catch the blood. " + c("Edersheim, Temple","etemple",9902,"Two priests") + " · " + c("Edersheim, Temple","etemple",9907,"thrusts in his head")],
+ ["<b>Day 8</b>", "Oil sprinkled seven times before the LORD, put on the same places, the rest on his head", c("14:15–18","lev",426,"left hand"), "Sprinkled “towards the Holy of Holies.” " + c("Edersheim, Temple","etemple",9918,"Holy of Holies") + " · " + c("Henry on Leviticus","lev",514,"token of forgiveness")],
+ ["<b>Day 8</b>", "Sin offering, burnt offering, meal offering: “he shall be clean”", c("14:19–20","lev",430,"sin offering"), c("JFB on Leviticus","lev",594,"emblem of healing")],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Henry's guess for the town; he thinks Luke left it unnamed because a leper “was suffered to be in it.” " + c("Henry","henry",780,"it was in Capernaum"), o:[10,14,"start"]},
+ {n:"Chorazin", lon:35.564, lat:32.912, r:"Clarke: “probably Chorazin or Bethsaida.” " + c("Clarke","clarke",1476,"Chorazin or Bethsaida"), o:[-10,-6,"end"]},
+ {n:"Bethsaida", lon:35.63, lat:32.91, r:"Clarke's other guess. The site itself is uncertain. " + c("Clarke","clarke",1476,"Chorazin or Bethsaida"), o:[10,-6,"start"]},
+ {n:"Hattin", lon:35.45, lat:32.80, r:"Farrar: “probably the village of Hattin,” because Matthew sets the miracle as Jesus came down from the mount. " + c("Farrar","farrar",6719,"Hattin"), o:[-10,14,"end"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The Temple, where the eighth-day offerings had to be made at the Gate of Nicanor. Bruce: the first inspection could be by “the priest in the province.” " + c("Edersheim, Temple","etemple",9877,"might take place anywhere") + " · " + c("Bruce","bruce",5684,"priest in the province"), o:[10,4,"start"]},
+], {route:["Capernaum", "Jerusalem"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Only God heals leprosy, and Jesus does it by his own will.", "“Am I God, to kill and to make alive?” Calvin: “He who, by the mere expression of his will, restores health to men, must possess supreme authority.” Cyril: “it is of God so to will that all things are done accordingly, but of man to stretch forth the hand.” " + c("2 Kings 5:7","kgs2",768,"Am I God") + " · " + c("Calvin","calvin1",15751,"mere expression of his will") + " · " + c("Cyril in the Catena","catena",2125,"royal command")],
+ ["Holiness spreads; uncleanness does not.", "Under the Law, touching a leper made you unclean. Here the touch made the leper clean. Theophylact: his flesh “has a healing, and life-giving power.” See <a href='#touch'>The touch</a>. " + c("Ambrose in the Catena","catena",2119,"Lord of the law") + " · " + c("Theophylact in the Catena","catena",2121,"life-giving power")],
+ ["He sees the person, not only the disease.", "No one greeted a leper. Jesus touched him before he spoke the word that healed him. Henry: “His touching the leper was wonderful condescension.” " + c("Edersheim","elt",26850,"surprise the Jewish leper") + " · " + c("Henry","henry",784,"wonderful condescension") + " · " + c("Easton","easton",10848,"salutation")],
+ ["Jesus keeps the Law of Moses.", "“The Lord shows that He does not abrogate the law, but fulfill it.” Calvin: “As the ceremonies of the law had not yet been repealed, Christ did not wish that they should be despised or neglected.” Godet: during his earthly life Jesus “never dispensed His people from the obligation to obey the prescriptions of the law.” " + c("Ambrose in the Catena","catena",2137,"does not abrogate the law") + " · " + c("Calvin","calvin1",15810,"Show thyself to the priest") + " · " + c("Godet","godet1",12769,"never dispensed")],
+ ["He does not want fame built on wonders.", "Edersheim: the Kingdom was not to be advanced “thronged by eager multitudes of sight-seers, or aspirants for temporal benefits”; “It would have been the way of a Jewish Messiah.” Plummer: the order shows “that Jesus did not regard miracles as His chief credentials.” " + c("Edersheim","elt",26866,"shrank from the fame") + " · " + c("Plummer","plummer",15482,"chief credentials")],
+ ["Leprosy pictures sin, and the cure pictures forgiveness.", "Farrar: “the Gospel type of Sin.” Edersheim: the healing “was recorded as typical,” and Luke follows it at once with the forgiveness of sins (5:20) and the call of a tax collector (5:27). But leprosy “was not itself a sin”: the man was not sick because he had sinned. " + c("Farrar","farrar",6732,"type of Sin") + " · " + c("Edersheim","elt",27134,"recorded as typical") + " · " + c("Henry on Leviticus","lev",374,"not itself a sin")],
+]);
+Scene.cards("why", [
+ ["Declared clean first", "Plummer's “chief reason”: so the man would not mix with others “before being pronounced clean by proper authority.” " + c("Plummer","plummer",15455,"proper authority") + " · " + c("Plummer","plummer",15472,"chief reason")],
+ ["No crowds of wonder-seekers", "Godet: he wanted “not give a useless impetus to the popular excitement produced by the report of His miracles,” and the same order recurs elsewhere. " + c("Godet","godet1",12733,"diminish its fame") + " · " + c("Calvin","calvin1",15867,"reason why Christ")],
+ ["The quiet Servant", "Farrar: he did not wish his ministry “accompanied by excitement and tumult, in accordance with the prophecy of Is. xlii.” " + c("Farrar","farrar",6797,"excitement and tumult")],
+ ["Humility", "Ambrose: “our good deeds are not to be made public.” Henry: he “must not tell it to his own honour.” " + c("Ambrose in the Catena","catena",2131,"not to be made public") + " · " + c("Henry","henry",786,"excludes boasting")],
+ ["To spare himself purification", "Farrar thinks Jesus wished to avoid the Levitical rites the Pharisees might force on him for touching a leper. Plummer: “Least probable of all.” " + c("Farrar","farrar",6810,"Levitical rites") + " · " + c("Plummer","plummer",15469,"Least probable")],
+]);
+Scene.cards("testimony", [
+ ["That Jesus honors the Law", "Plummer: “It is the sacrifice which is the” testimony. Godet: it is to the priests, and “the testimony respects Jesus Himself, and His sentiments in regard to the law.” " + c("Plummer","plummer",15508,"sacrifice which is the") + " · " + c("Godet","godet1",12762,"testimony respects Jesus") + " · " + c("Chrysostom in the Catena","catena",2145,"testimony against them")],
+ ["That the cure is real", "Farrar: “that the priests may assure themselves that the miracle is real.” Ambrose: that he was cured “by the grace of God above the law.” " + c("Farrar","farrar",6846,"assure themselves") + " · " + c("Ambrose in the Catena","catena",2137,"grace of God above the law")],
+ ["A witness that could stand against them", "Calvin: if they refused Christ, it “would render them inexcusable.” Edersheim: as Jerusalem sent scribes “to watch, oppose, and arrest Him,” Jesus sent the healed man as “His embassy.” " + c("Calvin","calvin1",15859,"inexcusable") + " · " + c("Edersheim","elt",26929,"to watch, oppose")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Was this the leprosy we know today?", "Not exactly. The Hebrew word means “a stroke” and covered several skin conditions, and even marks on clothes and houses. Calvin already said it was different from “elephantiasis,” the old name for what we now call leprosy. Check the modern view against IVP.", c("Easton","easton",10819,"smiting") + " · " + c("Calvin","calvin1",15727,"elephantiasis") + " · " + c("Edersheim","elt",26762,"leprosy of clothes")],
+ ["Why does he say “make me clean,” not “heal me”?", "In the Old Testament the words for leprosy are “clean” and “unclean,” not “sick” and “healed.” He needed healing and also permission to rejoin God's people.", c("Plummer","plummer",15411,"pollution") + " · " + c("Godet","godet1",12665,"cleanse instead of heal")],
+ ["How did a leper get so close to Jesus in a town?", "Luke doesn't say. Plummer wonders if he broke the law or if the crowd came on him suddenly. Godet thinks he came “by stealth,” so his appearance had “all the effect of an apparition.”", c("Plummer","plummer",15377,"disregarded the law") + " · " + c("Godet","godet1",12645,"apparition") + " · " + c("Godet","godet1",12648,"by stealth")],
+ ["Didn't touching him make Jesus unclean?", "The sources say no. The leprosy left the man; nothing passed to Jesus. Calvin: Christ's purity repels “all filth and defilement.”", c("Calvin","calvin1",15771,"touch of a leper was infectious") + " · " + c("Farrar","farrar",6787,"not polluted")],
+ ["Why send him to a priest if he was already healed?", "Only a priest could declare him clean and let him back into the community and the Temple. And the offering showed that Jesus kept the Law of Moses.", c("Farrar","farrar",6819,"priest alone") + " · " + c("Calvin","calvin1",15815,"attest the benefit") + " · " + c("Chrysostom in the Catena","catena",2135,"inspection of the Priest")],
+ ["Had anyone been healed of leprosy before?", "Rarely, and only by God: Miriam, after Moses prayed (Numbers 12), and Naaman, through Elisha. Farrar: “but one instance of a leper cleansed by miracle.” Jesus heals with a word and a touch.", c("Farrar","farrar",6744,"but one instance") + " · " + c("Cyril in the Catena","catena",2143,"sister of the leprosy") + " · " + c("Luke 4:27","web",210)],
+ ["Did the man obey?", "Luke doesn't say. Mark says he spread the news. Calvin thinks he should “be condemned for not obeying”; Farrar calls it “natural, and perhaps venial; but certainly not commendable.”", c("Calvin","calvin1",15799,"deserving praise") + " · " + c("Farrar","farrar",6851,"disobeyed")],
+ ["Where was the town?", "Luke doesn't name it. Henry guesses Capernaum; Clarke, Chorazin or Bethsaida; Farrar, Hattin. All are guesses.", c("Henry","henry",780,"it was in Capernaum") + " · " + c("Clarke","clarke",1476,"Chorazin or Bethsaida") + " · " + c("Farrar","farrar",6719,"Hattin")],
+ ["Why did Jesus go off alone when everyone wanted him?", "To pray. The crowds came for cures faster than they understood him; he drew strength from the Father. Gregory: he “performs His miracles by day, and passes the night in prayer.”", c("Robertson","rwp",3418,"wild enthusiasm") + " · " + c("Godet","godet1",12848,"meditation and prayer") + " · " + c("Gregory in the Catena","catena",2149,"passes the night in prayer")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["5:12–14", "Leviticus 13:45–46<br><span class='src'>" + c("Leviticus 13:45–46","lev",341,"Leviticus 13:45-46") + "</span>", "The leper's life apart: torn clothes, “Unclean! Unclean!”, “outside of the camp.” It explains the plea to be made clean, the shock of the touch, and the need to be declared clean. " + c("Henry on Leviticus","lev",376,"dwell alone") + " · " + c("JFB on Leviticus","lev",388,"lazaretto") + " · " + c("TSK","tsk",465,"Le 13:1-14:57"), "Law"],
+ ["5:14", "Leviticus 14:2–32<br><span class='src'>" + c("Leviticus 14:2–32","lev",404,"Leviticus 14:2-32") + "</span>", "“What Moses commanded”: the two-stage cleansing rite. See <a href='#rite'>The rite</a> and the step-through above. " + c("Plummer","plummer",15494,"expensive offerings") + " · " + c("Robertson","rwp",3391,"14:2-32") + " · " + c("Barnes","barnes",1809,"Lev 14:4") + " · " + c("TSK on Leviticus","lev",702,"Lu 5:12-14"), "Law"],
+ ["5:12–13", "2 Kings 5:7<br><span class='src'>" + c("2 Kings 4:42–5:15","kgs2",748,"2 Kings 4:42-5:15") + "</span>", "Naaman. “Am I God, to kill and to make alive?” Only God heals leprosy. Barnes and TSK set “I will; be thou clean” beside Naaman's washing (5:10, 14). Edersheim: Elisha would not touch; Jesus did. " + c("2 Kings 5:7","kgs2",768,"Am I God") + " · " + c("TSK","tsk",467,"2Ki 5:10,14") + " · " + c("Edersheim","elt",26847,"Naaman's expectancy"), "Pattern"],
+]);
+Scene.rows("extra", [
+ ["5:12–13", "Numbers 12:10–15", "Miriam struck with leprosy; Moses prays; she is shut out seven days. Cyril contrasts Moses' prayer with Jesus' “I will.” Not in the archive's Numbers file. " + c("Cyril in the Catena","catena",2143,"sister of the leprosy") + " · " + c("TSK","tsk",465,"Nu 12:10-12") + " · " + c("Easton","easton",10824,"Num. 12:10-15")],
+ ["5:12", "Leviticus 13:12–13", "Covered head to foot, “he is clean”: read as true leprosy by Plummer and Robertson, denied by Edersheim. " + c("Plummer","plummer",15386,"strange provision") + " · " + c("Edersheim, Temple","etemple",9824,"Leviticus 13:12, 13")],
+ ["5:13", "Numbers 5:2", "Lepers put out of the camp. " + c("Farrar","farrar",6748,"Numb.") + " · " + c("Easton","easton",10831,"Num.")],
+ ["5:14–16", "Isaiah 42:1–3<br><span class='src'>" + c("Isaiah 42:1","isa",3021,"Isaiah 42:1") + "</span>", "The Servant who will not cry in the street: Farrar's reason for “tell no one.” Edersheim closes his chapter with it. " + c("Farrar","farrar",6797,"excitement and tumult") + " · " + c("Edersheim","elt",26934,"bruised reed")],
+ ["5:12", "Isaiah 53:4", "A rabbinic title for the Messiah was “the Leprous,” relieving all disease “in fulfilment of Is. liii. 4.” " + c("Edersheim","elt",26743,"the Leprous")],
+ ["5:14", "Leviticus 8:23–24", "Blood on ear, thumb and toe at the priests' consecration: the same rite. " + c("Henry on Leviticus","lev",514,"consecration of the priests") + " · " + c("JFB on Leviticus","lev",594,"consecration of the priests")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The cry", "Let the player hear “Unclean! Unclean!” before seeing who is calling, and watch the crowd pull back."],
+ ["A touch, not a word", "Make the touch the turning point: a moment where the player expects Jesus to keep his distance."],
+ ["Walk the rite", "Play the healed man's eight days: the priest at the town's edge, the two birds, the bird flying free, a week outside his own house, then the walk to Jerusalem and the Gate of Nicanor."],
+ ["The poor man's offering", "A choice at the Temple: three lambs, or one lamb and two birds. Both make him equally clean. A quiet echo of Mary's birds in Scene 8."],
+ ["The silence that fails", "After “tell no one,” show the news spreading town to town and the crowds growing, then Jesus slipping away to pray."],
+ ["Elisha's shelf", "Add this scene to the Elijah and Elisha thread beside Naaman (Scene 14): Elisha did not come out to Naaman; Jesus touched."],
+ ["The prayer thread", "The second mark on the prayer counter begun in Scene 11."],
+ ["Forward link", "Leave a marker for the ten lepers (Scene 59), who are also sent to the priests."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; “full of leprosy”; thelō; the imperfects in verse 16",
+ plummer:"Exegesis only: clean and unclean, reasons for silence, “for a testimony,” Leviticus 13:12–13, the prayer list",
+ godet1:"Exegesis only: the disease, the approach, the touch, the testimony to the priests, prayer",
+ farrar:"Exegesis only: the touch, “I will,” reasons for silence, the cost, Hattin",
+ bruce:"The touch as proof of will; the priest in the province; Luke adds prayer",
+ calvin1:"Leprosy and elephantiasis; the will; the touch; the priest; the testimony",
+ catena:"Ambrose, Cyril, Gregory of Nyssa, Theophylact, Chrysostom, Gregory the Great",
+ henry:"The town; condescension; humility",
+ clarke:"The town",
+ barnes:"Cross-references only",
+ tsk:"Cross-references",
+ elt:"Rabbinic treatment of lepers; no cure expected; the touch; silence; the embassy to Jerusalem",
+ etemple:"The cleansing rite in the Mishnah; Leviticus 13:12–13; the Gate of Nicanor; lepers counted as dead",
+ easton:"Leprosy; Desert",
+ hobart:"“Full of leprosy” as a medical expression",
+ lev:"Leviticus 13:45–46 and 14:2–32, with Henry, JFB, Clarke and TSK",
+ kgs2:"2 Kings 5: Naaman", isa:"Isaiah 42:1",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 15 breakdown: A demon cast out in the synagogue</title>
+<meta name="description" content="Luke 4:31–37: in the synagogue at Capernaum a demon names Jesus “the Holy One of God,” and Jesus muzzles it and sets the man free with a word. Walk down from Nazareth and step through the Sabbath scene on a schematic synagogue plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the descent to the lake, and a schematic synagogue plan with the scene in eight steps. */
+#pic .lab{font-size:11px;opacity:.8}
+#pic .big{font-weight:700;font-size:12.5px}
+#pic .prof{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#pic .sea{stroke:currentColor;stroke-width:1;stroke-dasharray:3 4;opacity:.45}
+#pic .water{fill:var(--c3);opacity:.35}
+#pic .wave{stroke:var(--c3);stroke-width:2;fill:none;opacity:.7}
+#pic .wall{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:2}
+#pic .bench{fill:currentColor;opacity:.16}
+#pic .col{fill:currentColor;opacity:.45}
+#pic .ark,#pic .desk{fill:var(--c4);opacity:.75}
+#pic .crowd circle{fill:currentColor;opacity:.42;transition:opacity .3s,fill .3s}
+#pic.s6 .crowd circle{fill:var(--c1);opacity:.95}
+#pic .jesus circle{fill:var(--red)}
+#pic .jesus path,#pic .fig path{stroke:currentColor;stroke-width:2.6;stroke-linecap:round;fill:none}
+#pic .jesus path{stroke:var(--red)}
+#pic .fig circle{fill:currentColor}
+#pic .fig.hot circle{fill:var(--purple)}
+#pic .fig.hot path{stroke:var(--purple)}
+#pic .fig.free circle{fill:var(--c3)}
+#pic .fig.free path{stroke:var(--c3)}
+#pic .cmd{stroke:var(--red);stroke-width:2;stroke-dasharray:5 4;fill:none}
+#pic .wisp{stroke:var(--purple);stroke-width:1.6;stroke-dasharray:2 4;fill:none}
+#pic .cry{font:700 13px Inter,sans-serif;fill:var(--purple)}
+#pic .say{font:700 11.5px Inter,sans-serif;fill:var(--red)}
+#pic .ask{font:700 11.5px Inter,sans-serif;fill:var(--c1)}
+#pic .ring{fill:none;stroke:var(--c1);stroke-width:2;opacity:.55}
+#pic .opt{opacity:0;transition:opacity .45s}
+#pic .opt.vis{opacity:1}
+#pic .opt:not(.vis){pointer-events:none}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.12;stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+#pic.s7 .ring{animation:echo 2.4s ease-out infinite}
+#pic .ring:nth-of-type(2){animation-delay:.6s}
+#pic .ring:nth-of-type(3){animation-delay:1.2s}
+@keyframes echo{from{opacity:.75}to{opacity:.08}}
+@media (prefers-reduced-motion:reduce){#pic .opt,#pic .crowd circle{transition:none}#pic.s7 .ring{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 15 of 94</p>
+   <h1>A demon is the first to name him, and Jesus muzzles it</h1>
+   <p class="lede">Thrown out of Nazareth, Jesus goes down to Capernaum on the lake. On the Sabbath his teaching astonishes the synagogue: it has authority. Then a man with an unclean demon screams, “I know who you are: the Holy One of God!” Jesus says two words, “Be muzzled, and come out,” and the man is free and unhurt. No spells, no roots, no names: the same word that taught them commands the spirits.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 4:31–37 (parallel: Mark 1:21–28)</dd>
+    <dt>Setting</dt><dd>The synagogue at Capernaum, on the north shore of the Lake of Galilee; a Sabbath</dd>
+    <dt>People</dt><dd>Jesus; a man with “a spirit of an unclean demon”; the congregation</dd>
+    <dt>When</dt><dd>Early in the Galilean ministry, right after Nazareth; ministry begins about AD 29 (or AD 26–27)</dd>
+    <dt>Echoes</dt><dd>1 Kings 17:18, “What have I to do with you?” (the widow to Elijah). No prophecy is fulfilled here.</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene in eight steps: the descent from Nazareth, then a schematic synagogue plan">
+    <svg id="pic" viewBox="0 0 360 312" role="group" aria-label="At the top, a side view of the road falling from Nazareth in the hills to the lake below sea level. Below, a schematic synagogue beside the lake: benches round the walls, columns, a reading desk in the middle where Jesus teaches, the ark at the end toward Jerusalem, and the congregation. A man among them cries out, is thrown down in the middle, and stands up free. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#mark">Luke and Mark</a><a href="#culture">Culture</a><a href="#exorcists">Exorcists</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The scene is framed by one word. In verse 32 “his word was with authority”; in verse 36 the people ask, “What is this word?” The teaching and the command are one authority (<a class="cite" data-src="godet1" data-line="11997" data-k="The authority with which He taught">Godet</a>). The KJV's “Let us alone” translates the cry <i>Ea</i>, which many take as a plain “Ah!” or “Ha!” (<a class="cite" data-src="plummer" data-line="14465" data-k="Probably not the imperative">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>31</b>He came down to Capernaum, a city of Galilee. He was teaching them on the Sabbath day, <b>32</b>and they were astonished at his teaching, for his word was with authority. <b>33</b>In the synagogue there was a man who had a spirit of an unclean demon; and he cried out with a loud voice, <b>34</b>saying, “Ah! what have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are: the Holy One of God!” <b>35</b>Jesus rebuked him, saying, “Be silent and come out of him!” When the demon had thrown him down in the middle of them, he came out of him, having done him no harm. <b>36</b>Amazement came on all and they spoke together, one with another, saying, “What is this word? For with authority and power he commands the unclean spirits, and they come out!” <b>37</b>News about him went out into every place of the surrounding region.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="214-L220">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>31</b>And came down to Capernaum, a city of Galilee, and taught them on the sabbath days. <b>32</b>And they were astonished at his doctrine: for his word was with power. <b>33</b>And in the synagogue there was a man, which had a spirit of an unclean devil, and cried out with a loud voice, <b>34</b>Saying, Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art; the Holy One of God. <b>35</b>And Jesus rebuked him, saying, Hold thy peace, and come out of him. And when the devil had thrown him in the midst, he came out of him, and hurt him not. <b>36</b>And they were all amazed, and spake among themselves, saying, What a word is this! for with authority and power he commandeth the unclean spirits, and they come out. <b>37</b>And the fame of him went out into every place of the country round about.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="214-L220">Source text</a> · <a class="cite" data-src="grc" data-line="214-L220">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>This is the first miracle Luke tells, as it is in Mark (<a class="cite" data-src="rwp" data-line="2984" data-k="which they give">Robertson</a>; <a class="cite" data-src="farrar" data-line="6314" data-k="earliest of our Lord">Farrar</a>). Plummer suggests both put it first “as being typical of Christ's whole work” (<a class="cite" data-src="plummer" data-line="2718" data-k="placed first as being">Plummer</a>). Matthew does not tell it (<a class="cite" data-src="godet1" data-line="12005" data-k="omitted by Matthew">Godet</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 31–32</div><h3>Down to the lake, teaching</h3><p>He comes down from the hills to Capernaum. On the Sabbath his teaching astonishes them: “his word was with authority.”</p></div>
+  <div class="step" style="--k:var(--purple)"><div class="v">Verses 33–34</div><h3>The scream</h3><p>A man with an unclean demon cries out: “What have we to do with you?... I know who you are: the Holy One of God!”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 35</div><h3>Two words</h3><p>“Be muzzled, and come out!” The demon throws the man down in the middle of them and leaves, doing him no harm.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 36–37</div><h3>“What is this word?”</h3><p>Amazement: “with authority and power he commands the unclean spirits.” The news goes out like an echo.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Rejected in the hills, Jesus makes a busy lake town his base</h2>
+ <div class="two">
+  <div><h3>“His own city”</h3>
+   <p>After Nazareth, Capernaum “became his ‘own city’” (<a class="cite" data-src="easton" data-line="3046" data-k="own city">Easton</a>). Calvin: “in order to avoid danger, he now bade a final adieu” to Nazareth (<a class="cite" data-src="calvin1" data-line="10129" data-k="final adieu">Calvin</a>). Edersheim: “the first and the chief home of Jesus, when He had entered on His active work” (<a class="cite" data-src="elt" data-line="20580" data-k="first and the chief home">Edersheim</a>). Luke has already hinted that things had happened there: at Nazareth they said, “Whatever we have heard done at Capernaum, do also here” (<a class="cite" data-src="web" data-line="206">4:23</a>).</p>
+   <p>“A city of Galilee”: Luke explains where it is because this is its first appearance in his own story, a sign “that he is writing for those who are not familiar with the geography of Palestine” (<a class="cite" data-src="plummer" data-line="14351" data-k="Lk. adds this">Plummer</a>; <a class="cite" data-src="farrar" data-line="6224" data-k="These little descriptions">Farrar</a>).</p></div>
+  <div><h3>A town on the roads of the world</h3>
+   <p>“It was the chief Jewish town, as Tiberias was the chief Roman town, of the neighbourhood,” where “traders from all parts frequently met” (<a class="cite" data-src="plummer" data-line="14331" data-k="chief Jewish">Plummer</a>). It had a garrison and “one of the principal custom-houses” (<a class="cite" data-src="elt" data-line="20537" data-k="station of a garrison">Edersheim</a>). Farrar: “a bright and populous little town,” at “the nucleus of roads,” “fitted to be the centre of a far-reaching ministry of which even Gentiles would hear” (<a class="cite" data-src="farrar" data-line="6195" data-k="bright and populous little">Farrar</a>; <a class="cite" data-src="farrar" data-line="6201" data-k="far-reaching ministry">Farrar</a>). “Jesus left the seclusion of the mountains for a busy mercantile centre by the lake” (<a class="cite" data-src="plummer" data-line="14348" data-k="busy mercantile centre">Plummer</a>).</p>
+   <p><b>One full Sabbath.</b> “Here begins that description of one complete Sabbath-day in the life of Jesus, from morning till night” (<a class="cite" data-src="farrar" data-line="6254" data-k="complete Sabbath-day">Farrar</a>). Edersheim calls it “A Sabbath in Capernaum” and notes that “as yet there were no watchful enemies in waiting” (<a class="cite" data-src="elt" data-line="26110" data-k="A SABBATH IN CAPERNAUM">Edersheim</a>; <a class="cite" data-src="elt" data-line="26122" data-k="watchful enemies">Edersheim</a>). The day continues at Simon's house (Scene 16).</p></div>
+ </div>
+</div></section>
+
+<section id="mark" class="band"><div class="wrap">
+ <h2>Luke tells Mark's story with a physician's details</h2>
+ <p>Robertson thinks Luke “manifestly uses” Mark here (<a class="cite" data-src="rwp" data-line="2984" data-k="manifestly uses">Robertson</a>). Comparing the two shows what Luke chose to add.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Mark 1:21–28</th><th>Luke 4:31–37</th></tr></thead>
+  <tbody id="markrows"></tbody>
+ </table></div>
+ <p class="src" id="marksrc"></p>
+ <p><span class="flag">Not from the archive</span> Mark's wording in the table is as the commentators quote it; the archive does not hold Mark's text.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A Sabbath service, a teacher who cites no one, and an unclean spirit</h2>
+ <div class="two">
+  <div><h3>The synagogue</h3>
+   <p>The service had prayer, set readings from Scripture, and their exposition (<a class="cite" data-src="easton" data-line="16911" data-k="eighteen prayers">Easton</a>). There was a reading desk in the centre, the closed ark for the scrolls “on the side of the building nearest to Jerusalem,” and seats round the walls so that “the eyes of all” were on the speaker (<a class="cite" data-src="easton" data-line="16897" data-k="desk in the centre">Easton</a>; <a class="cite" data-src="easton" data-line="16901" data-k="carefully closed ark">Easton</a>). Buildings were “simply rectangular or round... with a single or double colonnade” (<a class="cite" data-src="esocial" data-line="6904" data-k="rectangular or round">Edersheim</a>). Capernaum seems to have had one synagogue, “the synagogue” the centurion built (Luke 7:5) (<a class="cite" data-src="esocial" data-line="6912" data-k="but one synagogue">Edersheim</a>; <a class="cite" data-src="plummer" data-line="14412" data-k="only one which Capernaum possessed">Plummer</a>).</p>
+   <p><b>White stone on black.</b> At Tell Hum the ruins of a synagogue stand “close by the shore... built of white limestone on dark basalt foundation,” with a pot of manna carved on the lintel (<a class="cite" data-src="elt" data-line="20563" data-k="white limestone">Edersheim</a>; <a class="cite" data-src="elt" data-line="20574" data-k="pot of manna">Edersheim</a>). Edersheim and Farrar took it to be Herodian, perhaps the centurion's gift (<a class="cite" data-src="esocial" data-line="6923" data-k="Herodian period">Edersheim</a>; <a class="cite" data-src="farrar" data-line="8659" data-k="age of the Herods">Farrar</a>). <span class="flag">Not from the archive</span> Later excavation dated the white building centuries after Jesus and found black basalt walls beneath it that may be the synagogue of his day. To be checked.</p></div>
+  <div><h3>Authority, not authorities</h3>
+   <p>Mark adds “and not as the scribes”; Luke leaves it out (<a class="cite" data-src="plummer" data-line="14399" data-k="Lk. omits the comparison">Plummer</a>). The sources explain the contrast. Farrar: the scribes' teaching “had already begun to be the second-hand repetition of minute precedents supported by endless authorities” (“Rabbi Zeira says on the authority of Rabbi Jose bar Rabbi Chanina...”). “But Christ referred to no precedents; quoted no ‘authorities’” (<a class="cite" data-src="farrar" data-line="6237" data-k="second-hand">Farrar</a>; <a class="cite" data-src="farrar" data-line="6243" data-k="referred to no precedents">Farrar</a>). Edersheim: “no appeal to human authority, other than that of the conscience” (<a class="cite" data-src="elt" data-line="26150" data-k="no appeal to human authority">Edersheim</a>). Godet: “He spoke as a legislator, not as a lawyer” (<a class="cite" data-src="godet1" data-line="11790" data-k="not as a lawyer">Godet</a>). Cyril: he did not say, “Thus said the Lord” (<a class="cite" data-src="catena" data-line="1927" data-k="Thus said the Lord">Cyril in the Catena</a>).</p>
+   <h3>“Unclean demon”</h3>
+   <p>In Greek a <i>daimonion</i> could be a neutral or even good spirit, so “unclean” says what kind this is (<a class="cite" data-src="clarke" data-line="1358" data-k="both in a good and bad sense">Clarke</a>; <a class="cite" data-src="farrar" data-line="6252" data-k="capable of a good sense">Farrar</a>). Farrar calls the word “peculiar to St Luke, who writes for Gentiles.” Plummer corrects him: Mark uses it more often. But “the two Evangelists who wrote for Gentiles” do add such a word far more than Matthew, and both add it the first time they mention demons (<a class="cite" data-src="farrar" data-line="6249" data-k="peculiar to">Farrar</a>; <a class="cite" data-src="plummer" data-line="14445" data-k="wrote for Gentiles">Plummer</a>; <a class="cite" data-src="plummer" data-line="14449" data-k="the very first time">Plummer</a>). Jews called such beings “unclean spirits,” <i>ruach tumeah</i> (<a class="cite" data-src="elt" data-line="76875" data-k="unclean">Edersheim</a>). Godet hears a contrast: “unclean” against “the Holy One” (<a class="cite" data-src="godet1" data-line="11936" data-k="epithet unclean">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="exorcists" class="band"><div class="wrap">
+ <h2>Exorcists used rings, roots and spells; Jesus used a sentence</h2>
+ <div class="pair">
+  <div style="--k:var(--purple)"><div class="lbl">How others did it</div>
+   <ul>
+    <li>Prevention by “avoidance of certain places, times, numbers... amulets”; magical cures; “direct exorcism (either by certain outward means, or else by formulas of incantation)” (<a class="cite" data-src="elt" data-line="26258" data-k="magical means">Edersheim</a>).</li>
+    <li>Josephus' Eleazar, before Vespasian: “a ring that held a root” held to a man's nostrils, Solomon's name, Solomon's incantations, and a basin of water knocked over as proof (<a class="cite" data-src="elt" data-line="76846" data-k="ring that held a root">Edersheim</a>; <a class="cite" data-src="farrar" data-line="6311" data-k="Eleazar">Farrar</a>).</li>
+    <li>The root Baaras, deadly to pull up, which “quickly drives away those called demons” (<a class="cite" data-src="war" data-line="14487" data-k="drives away those called demons">Josephus, War 7.6.3</a>).</li>
+    <li>A later Rabbinic formula: “Burst, curst, dashed, banned be Bar-Tit, Bar-Tema...” (<a class="cite" data-src="elt" data-line="77147" data-k="Burst, curst, dashed">Edersheim</a>).</li>
+    <li>Professional exorcists “abounded,” and many thought miracles could be done “by invoking the divine name” (<a class="cite" data-src="easton" data-line="6027" data-k="professional exorcist abounded">Easton</a>).</li>
+   </ul></div>
+  <div style="--k:var(--red)"><div class="lbl">How Jesus did it</div>
+   <div class="s">“Be muzzled, and come out of him.”</div>
+   <p>“A single word sufficed for Him, whereas the exorcists used incantations, charms, and much superstitious ceremonial” (<a class="cite" data-src="plummer" data-line="14575" data-k="single word sufficed for Him">Plummer</a>). Edersheim: it was “always the same... always in the Word of Power which Jesus spake.” “There is here not only difference, but contrariety” (<a class="cite" data-src="elt" data-line="26266" data-k="This was always the same">Edersheim</a>; <a class="cite" data-src="elt" data-line="26269" data-k="not only difference, but contrariety">Edersheim</a>). Henry: they “did it with abundance of charms and spells... but Christ commanded them with authority and power” (<a class="cite" data-src="henry" data-line="718" data-k="charms and spells">Henry</a>). Godet: “His cures differed from theirs, just as His teaching did from that of the scribes” (<a class="cite" data-src="godet1" data-line="12000" data-k="prescriptions and pretences of the exorcists">Godet</a>). When Christ gave this power to his followers, “this power was never spoken of as exorcism” (<a class="cite" data-src="easton" data-line="6040" data-k="never spoken of as exorcism">Easton</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Down from the hills to a lake below sea level; the town itself was hard to find</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth and the north-west shore of the Lake of Galilee, with the two proposed sites of Capernaum, Tell Hum and Khan Minyeh, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Not from the archive</span> The coordinates, which are approximate.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>“He came down”</h3>
+   <p>“Nazareth is on higher ground than Capernaum, which was on the shore of the lake” (<a class="cite" data-src="plummer" data-line="14321" data-k="Nazareth is on higher ground than Capernaum">Plummer</a>). Nazareth is “about 14 miles from the Sea of Galilee” (<a class="cite" data-src="easton" data-line="12711" data-k="14 miles from the Sea">Easton</a>); the lake lies “680 feet below the level of the sea” (<a class="cite" data-src="smith" data-line="19228" data-k="680 feet below the level of the sea">Smith</a>). Smith on “the road which our Lord Himself traversed between Nazareth and Capernaum”: limestone moors “broken by dykes of basalt, and strewn with lava and pumice-stone,” down to “the bottom of a trench” (<a class="cite" data-src="smith" data-line="19229" data-k="road which our Lord Himself">Smith</a>; <a class="cite" data-src="smith" data-line="19235" data-k="dykes of basalt">Smith</a>). <span class="flag">Not from the archive</span> Nazareth is about 1,100–1,300 feet above sea level, so the road drops some 1,800–2,000 feet.</p>
+   <p>Smith counts “nine cities round the Lake, each said to have had not less than 15,000 inhabitants,” in “an almost unbroken ring of building” (<a class="cite" data-src="smith" data-line="19563" data-k="nine cities round the Lake">Smith</a>; <a class="cite" data-src="smith" data-line="19579" data-k="unbroken ring of building">Smith</a>).</p></div>
+  <div><h3>Tell Hum or Khan Minyeh?</h3>
+   <p><b>Tell Hum</b>, on the shore about two miles from the Jordan's mouth, with the synagogue ruins: favored by Robertson, Farrar (“convinced on the spot”), Edersheim (“most modern writers are agreed”) and Easton, and by Christian tradition “from the sixth century onward” (<a class="cite" data-src="rwp" data-line="2981" data-k="headquarters">Robertson</a>; <a class="cite" data-src="farrar" data-line="8653" data-k="became convinced on the spot">Farrar</a>; <a class="cite" data-src="elt" data-line="20935" data-k="most modern writers are agreed">Edersheim</a>; <a class="cite" data-src="easton" data-line="3058" data-k="Tell Hum">Easton</a>; <a class="cite" data-src="smith" data-line="20023" data-k="sixth century">Smith</a>).</p>
+   <p><b>Khan Minyeh</b>, about three miles south: favored by Robinson, Keim and Conder, and by G. A. Smith, for whom “the evidence is greatly in favour of the latter site”: Tell Hum has “no such fountain as Josephus describes,” and its name is “an impossible contraction from Kephar-Nahum” (<a class="cite" data-src="plummer" data-line="14342" data-k="Khan Minyeh, which is three miles to the south">Plummer</a>; <a class="cite" data-src="smith" data-line="20011" data-k="greatly in favour">Smith</a>; <a class="cite" data-src="smith" data-line="20034" data-k="no such fountain">Smith</a>; <a class="cite" data-src="smith" data-line="20027" data-k="Tell-Hum is an impossible">Smith</a>).</p>
+   <p>Plummer: “possible, but not certain.” Smith: “where exactly, who can tell?” (<a class="cite" data-src="plummer" data-line="14340" data-k="possible">Plummer</a>; <a class="cite" data-src="smith" data-line="19574" data-k="who can tell">Smith</a>). Most of the sources lean to Tell Hum. <span class="flag">Not from the archive</span> Twentieth-century excavation settled most scholars on Tell Hum. Both note the irony: the doubt about the site shows how fully the woe on Capernaum came true (<a class="cite" data-src="plummer" data-line="14346" data-k="doubts about the site">Plummer</a>; <a class="cite" data-src="smith" data-line="20131" data-k="well-nigh complete obliteration">Smith</a>; <a class="cite" data-src="web" data-line="516">Luke 10:15</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>The demon told the truth. Why silence it?</h3>
+ <div class="cards" id="why"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>No prophecy fulfilled, but an old idiom and an old title on a demon's lips</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 1:35 · Gabriel to Mary</span><q>“The holy one who is born from you will be called the Son of God.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The first to give him the title to his face in the ministry is his enemy</div>
+  <div class="end"><span class="r">Luke 4:34 · the demon in the synagogue</span><q>“I know who you are: the Holy One of God!”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="39">Luke 1:35</a> · <a class="cite" data-src="web" data-line="217">Luke 4:34</a> · <a class="cite" data-src="tsk" data-line="419" data-k="1:35">TSK</a>. <span class="flag">My observation</span> That no one names him earlier in the ministry is from reading Luke's text. No prediction is made in this scene.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> 1 Kings 17:18 is in the index as an allusion. The words are a common Hebrew idiom (Plummer lists five Old Testament uses), and no Luke commentary in the archive says Luke echoes the widow on purpose. Keep it, marked “shared idiom; possible echo,” since Luke has just named her (4:26).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>After Nazareth rejects him, Jesus makes Capernaum, a busy lakeside town, his base. He “came down” from the hills to a lake far below sea level.</li>
+  <li>People were astonished at his teaching because it had authority: he did not lean on earlier rabbis.</li>
+  <li>A man with an “unclean demon” screams in the synagogue. The demon knows him: “the Holy One of God.”</li>
+  <li>Jesus refuses the demon's testimony. He muzzles it and commands it out with no spells, roots or names.</li>
+  <li>The demon throws the man down but cannot hurt him. Luke, a doctor, notes it.</li>
+  <li>The authority in his teaching is the same authority that commands the spirits.</li>
+  <li>This is the first miracle Luke tells: the one who announced “release to the captives” begins by setting a captive free.</li>
+  <li>Even the site of Capernaum was uncertain to the sources; they weighed two places.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 4:31–37, especially the identification of Capernaum with Tell Hum and the dating of its synagogue ruins (white limestone over basalt); why Jesus silences the demons; the meaning and background of “the Holy One of God”; whether 1 Kings 17:18 is a deliberate echo; and first-century Jewish exorcism. Evidence Unseen may have a page on demon possession in the Gospels; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the later dating of the white synagogue and the basalt walls beneath it; the modern consensus for Tell Hum; Nazareth's elevation and the size of the descent; the map coordinates; Mark's wording in the comparison table; and the observations that this scene enacts 4:18's “release to the captives,” follows the devil's departure in 4:13, and that a demon is the first in the ministry to give Jesus a title.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Their discussion of source theories and of skeptical views of possession is left out, as are allegorical readings of the man.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="15-demon-cast-out-in-synagogue.md">Scene 15 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 15. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const wave = y => `<path class="wave" d="M0 ${y} q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>`;
+const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="4.5"/>`;
+const cols = [70, 114, 158, 202, 246, 290].map(x => `<circle class="col" cx="${x}" cy="122" r="3"/>`).join("") + [148, 176, 204].map(y => `<circle class="col" cx="70" cy="${y}" r="3"/><circle class="col" cx="290" cy="${y}" r="3"/>`).join("");
+pic.innerHTML =
+ // the descent
+ `<g class="pick" data-i="0" tabindex="0" role="button" aria-label="Step 1: the road down from Nazareth to the lake"><rect class="hl" x="2" y="2" width="356" height="86" rx="5"/>` +
+ `<text class="big" x="8" y="16">Nazareth · in the hills</text>` +
+ `<line class="sea" x1="8" y1="52" x2="352" y2="52"/><text class="lab" x="8" y="64">sea level</text>` +
+ `<rect class="water" x="248" y="70" width="104" height="7" rx="2"/>` +
+ `<path class="prof" d="M8 24 C70 22 100 28 132 38 S210 66 248 70"/>` +
+ `<circle cx="262" cy="70" r="4.5" fill="var(--red)"/><text class="big" x="352" y="62" text-anchor="end">Capernaum</text>` +
+ `<text class="lab" x="150" y="30">↘ “he came down”</text><text class="lab" x="352" y="86" text-anchor="end">the lake · 680 ft below sea level</text></g>` +
+ // the synagogue plan
+ `<text class="lab" x="48" y="101">The synagogue (schematic, not to scale)</text>` +
+ `<rect class="wall" x="48" y="106" width="264" height="140" rx="3"/>` +
+ `<rect class="bench" x="54" y="112" width="252" height="5"/><rect class="bench" x="54" y="112" width="6" height="128"/><rect class="bench" x="300" y="112" width="6" height="128"/>` +
+ cols +
+ `<rect class="ark" x="166" y="234" width="28" height="8" rx="1"/><text class="lab" x="180" y="229" text-anchor="middle">ark · toward Jerusalem</text>` +
+ `<g class="pick crowd" data-i="6" tabindex="0" role="button" aria-label="Step 7: the congregation asks, What is this word?"><rect class="hl" x="56" y="124" width="248" height="108" rx="5" style="fill-opacity:0"/>` +
+ [[90, 134], [128, 134], [80, 160], [80, 186], [80, 212], [110, 214], [250, 214], [284, 196], [284, 220]].map(p => dot(p[0], p[1])).join("") + `</g>` +
+ `<text class="ask opt" data-on="6" x="180" y="214" text-anchor="middle">“What is this word?”</text>` +
+ `<g class="pick jesus" data-i="1" tabindex="0" role="button" aria-label="Step 2: Jesus teaches at the reading desk"><rect class="hl" x="158" y="140" width="44" height="50" rx="5"/><rect class="desk" x="170" y="172" width="20" height="10" rx="1"/><circle cx="180" cy="150" r="5.5"/><path d="M180 156 V170 M180 161 L172 167 M180 161 L188 167"/></g>` +
+ `<text class="lab" x="180" y="198" text-anchor="middle">desk</text>` +
+ `<path class="cmd opt" data-on="3" d="M190 152 L268 156"/><text class="say opt" data-on="3" x="232" y="134" text-anchor="middle">“Be muzzled! Come out!”</text>` +
+ `<g class="pick fig opt hot" id="manA" data-i="2" data-on="0,1,2,3" tabindex="0" role="button" aria-label="Step 3: the man with an unclean demon cries out"><rect class="hl" x="262" y="140" width="32" height="38" rx="5"/><circle cx="278" cy="148" r="5"/><path d="M278 154 V170"/></g>` +
+ `<text class="cry opt" data-on="2,3" x="258" y="156" text-anchor="end">“Ah!”</text>` +
+ `<g class="pick fig opt hot" data-i="4" data-on="4" tabindex="0" role="button" aria-label="Step 5: thrown down in the middle of them"><rect class="hl" x="198" y="176" width="46" height="20" rx="5"/><circle cx="206" cy="186" r="5"/><path d="M212 186 H238"/></g>` +
+ `<text class="lab opt" data-on="4" x="222" y="208" text-anchor="middle">“in the middle of them”</text>` +
+ `<path class="wisp opt" data-on="5" d="M224 170 C250 150 270 128 306 108"/>` +
+ `<g class="pick fig free opt" data-i="5" data-on="5,6,7" tabindex="0" role="button" aria-label="Step 6: the demon comes out, and the man is unhurt"><rect class="hl" x="210" y="166" width="28" height="36" rx="5"/><circle cx="224" cy="174" r="5"/><path d="M224 180 V196"/></g>` +
+ `<text class="lab opt" data-on="5" x="246" y="196">no harm</text>` +
+ `<g class="opt" data-on="7"><circle class="ring" cx="180" cy="176" r="70"/><circle class="ring" cx="180" cy="176" r="120"/><circle class="ring" cx="180" cy="176" r="175"/></g>` +
+ wave(262) + wave(276) +
+ `<text class="lab" x="8" y="298">Lake of Galilee · the synagogue stood by the shore</text>` +
+ `<g class="pick" data-i="7" tabindex="0" role="button" aria-label="Step 8: the news goes out into the region"><rect class="hl" x="196" y="284" width="162" height="24" rx="5"/><text class="big" x="352" y="301" text-anchor="end">the news goes out →</text></g>`;
+
+const moments = [
+ {t:"Verse 31", h:"Down from the hills to the lake",
+  p:"From Nazareth in the hills Jesus “came down” to Capernaum, on the shore of a lake 680 feet below sea level. Plummer: “Nazareth is on higher ground than Capernaum.” Smith calls the lake shore “the bottom of a trench,” and describes the road “which our Lord Himself traversed between Nazareth and Capernaum.”",
+  s: c("Plummer","plummer",14321,"Nazareth is on higher ground than Capernaum") + " · " + c("Smith","smith",19226,"We do not realise") + " · " + c("Smith","smith",19229,"road which our Lord Himself") + " · " + c("JFB","jfb",645,"whereas Nazareth lay high")},
+ {t:"Verses 31–32", h:"Teaching on the Sabbath, with authority",
+  p:"In the synagogue he teaches, and “his word was with authority.” Plummer: the authority “with which they came home to the consciences of His hearers.” Edersheim: “no appeal to human authority, other than that of the conscience.” Easton: a desk in the centre and seats round the walls, so “the eyes of all” were on the speaker.",
+  s: c("Plummer","plummer",14395,"came home to the consciences") + " · " + c("Edersheim","elt",26150,"no appeal to human authority") + " · " + c("Easton","easton",16897,"desk in the centre") + " · " + c("Easton","easton",16901,"carefully closed ark")},
+ {t:"Verses 33–34", h:"A scream: “the Holy One of God!”",
+  p:"A man “who had a spirit of an unclean demon” cries out “with a loud voice,” which Robertson calls “really a scream caused by the sudden contact of the demon with Jesus.” Plummer: “In the unique holiness of Jesus the evil spirit felt an essentially hostile power.” The “we” and “us” are the evil spirits, not the man.",
+  s: c("Robertson","rwp",3011,"Really a scream") + " · " + c("Plummer","plummer",14512,"instinctive") + " · " + c("Plummer","plummer",14503,"do not include the man") + " · " + c("Godet","godet1",11936,"epithet unclean")},
+ {t:"Verse 35", h:"“Be muzzled, and come out of him!”",
+  p:"The verb means “be muzzled,” as an ox is muzzled. Jesus will not accept the demon's witness. Edersheim: “It was not by such voices that He would have His Messiahship ever proclaimed.” Calvin: the devil hoped to make people suspect “some secret understanding between him and Christ.”",
+  s: c("Robertson","rwp",3019,"The muzzle (phimos)") + " · " + c("Plummer","plummer",14539,"be muzzled") + " · " + c("Edersheim","elt",26362,"such voices that He would have") + " · " + c("Calvin","calvin1",10572,"The devil dexterously acknowledges")},
+ {t:"Verse 35", h:"Thrown down “in the middle of them”",
+  p:"The demon flings the man down in front of everyone: <i>rhiptō</i>, “an old verb with violent meaning.” Hobart: a word “used in medical language of convulsive fits.” Plummer: “The malice of the demon made the healing of the man as painful as possible.”",
+  s: c("Robertson","rwp",3023,"rhipsan auton") + " · " + c("Hobart","hobart",2221,"two medical words") + " · " + c("Plummer","plummer",14562,"The malice of the demon")},
+ {t:"Verse 35", h:"Out, and “having done him no harm”",
+  p:"The demon leaves. Only Luke adds that it did him no harm: “Luke as a physician carefully notes this important detail.” Godet pictures the people running to him “expecting to find him dead,” and finding him “perfectly restored.” Henry: no “parting blow.”",
+  s: c("Robertson","rwp",3027,"Luke as a physician carefully notes") + " · " + c("Hobart","hobart",2225,"no permanent") + " · " + c("Godet","godet1",11981,"expecting") + " · " + c("Henry","henry",718,"parting blow")},
+ {t:"Verse 36", h:"“What is this word?”",
+  p:"Amazement “akin to terror.” They see that the word that taught them is the word that commands the spirits: “with authority and power.” Plummer: a “single word sufficed for Him, whereas the exorcists used incantations, charms, and much superstitious ceremonial.”",
+  s: c("Plummer","plummer",14570,"akin to terror") + " · " + c("Robertson","rwp",3039,"Luke adds here") + " · " + c("Plummer","plummer",14575,"single word sufficed for Him") + " · " + c("Godet","godet1",11997,"The authority with which He taught")},
+ {t:"Verse 37", h:"The echo goes out",
+  p:"The word for “news” is <i>ēchos</i>, “our very word echo,” used for “the roar of the waves on the shore.” The verb means it “kept on going forth.” Hobart notes Luke alone in the New Testament uses this word, a doctors' term for sounds in the ears.",
+  s: c("Robertson","rwp",3044,"exeporeueto echos") + " · " + c("Robertson","rwp",3047,"roar of the waves") + " · " + c("Clarke","clarke",1370,"very elegant metaphor") + " · " + c("Hobart","hobart",5579,"technical word to signify")},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const opts = [...pic.querySelectorAll(".opt")];
+const steps = Scene.stepper("steps", moments, i => {
+ for (let k = 0; k < moments.length; k++) pic.classList.toggle("s" + k, k === i);
+ opts.forEach(el => {
+  const on = el.dataset.on.split(",").map(Number).includes(i);
+  el.classList.toggle("vis", on);
+  if (el.classList.contains("pick")) { el.setAttribute("tabindex", on ? "0" : "-1"); el.setAttribute("aria-hidden", on ? "false" : "true"); }
+ });
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i || (i === 3 && g.id === "manA")));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Luke and Mark ----------
+Scene.rows("markrows", [
+ ["<b>Where</b>", "“They went into Capernaum”", "“He came down to Capernaum, <b>a city of Galilee</b>”"],
+ ["<b>The teaching</b>", "“as having authority, and not as the scribes”", "“his word was with authority”; <b>no mention of the scribes</b>"],
+ ["<b>The man</b>", "“in an unclean spirit”", "“had a spirit of an unclean demon” (a phrase found only here)"],
+ ["<b>The cry</b>", "“cried out”", "“cried out <b>with a loud voice</b>”"],
+ ["<b>The exit</b>", "“tearing him and crying with a loud voice”", "“thrown him down in the middle... <b>having done him no harm</b>”"],
+ ["<b>The crowd</b>", "“A new teaching!... he commands even the unclean spirits, and they obey him”", "“What is this word? For with authority <b>and power</b> he commands the unclean spirits, and they come out!”"],
+]);
+Scene.$("marksrc").innerHTML = "Sources: " + [c("Robertson","rwp",2991,"and not as their scribes"), c("Robertson","rwp",2997,"unique in this"), c("Robertson","rwp",3011,"Not in Mark"), c("Robertson","rwp",3041,"kai upakouousin"), c("Plummer","plummer",14453,"opposite ways"), c("Godet","godet1",12008,"having torn"), c("Calvin","calvin1",10540,"and not as the Scribes")].join(" · ");
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Jesus' home town, in the hills, which has just rejected him (Scene 14). About 14 miles from the lake. " + c("Easton","easton",12711,"14 miles from the Sea"), o:[10,16,"start"]},
+ {n:"Tell Hum?", lon:35.575, lat:32.881, r:"Favored site of Capernaum: ruins half a mile long and a synagogue of white limestone on basalt. “Most modern writers are agreed” on it. <b>Most favored, not certain in the sources.</b> " + c("Edersheim","elt",20549,"half a mile in length") + " · " + c("Edersheim","elt",20935,"most modern writers are agreed") + " · " + c("Easton","easton",3058,"Tell Hum"), o:[10,-8,"start"]},
+ {n:"Khan Minyeh?", lon:35.523, lat:32.866, r:"The other proposed site, about three miles south, at the edge of Gennesaret. G. A. Smith preferred it. <b>Uncertain.</b> " + c("Smith","smith",20011,"greatly in favour") + " · " + c("Easton","easton",3065,"Khan Minyeh"), o:[-10,-8,"end"]},
+ {n:"Magdala", lon:35.515, lat:32.825, r:"On the plain of Gennesaret, for orientation. " + c("Smith","smith",19969,"Magdala"), o:[-10,6,"end"]},
+ {n:"Tiberias", lon:35.53, lat:32.79, r:"Herod Antipas' new city, “the chief Roman town” of the area, which the Gospels' story of Jesus avoids. " + c("Plummer","plummer",14332,"chief Roman town") + " · " + c("Smith","smith",19665,"unclean"), o:[-10,14,"end"]},
+ {n:"Jordan enters the lake", lon:35.63, lat:32.895, r:"Edersheim puts Capernaum “only two miles from where the Jordan falls into the lake.” " + c("Edersheim","elt",20548,"two miles from where the Jordan falls"), o:[-6,-12,"end"]},
+], {route:[]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The unclean cannot stand before the Holy One.", "The demon names him “the Holy One of God,” the title Gabriel's words pointed to (1:35). Calvin: the Messiah “was so called, because he was to be distinguished and separated from all others.” Edersheim: in his presence “the powers of moral destruction cannot be silent, but must speak, and own their subjection and doom. The Christ needs not to contend: that He is the Christ, is itself victory.” " + c("Calvin","calvin1",10621,"The title, Holy One") + " · " + c("Edersheim","elt",26353,"powers of moral destruction") + " · " + c("Edersheim","elt",26355,"The Christ needs not to contend") + " · " + c("Luke 1:35","web",39)],
+ ["Knowing who he is is not believing in him.", "“The devils also believe and tremble” (James 2:19). Plummer: not flattery but horror: “From the Holy One he could expect nothing but destruction.” Henry: “The devils have nothing to do with Jesus Christ, nor desire to have any thing to do with him.” " + c("Plummer","plummer",14519,"not in flattery") + " · " + c("Farrar","farrar",6299,"believe and tremble") + " · " + c("Henry","henry",718,"nothing to do with Jesus Christ")],
+ ["His word is enough.", "No ritual, no name invoked: two commands. Theophylact: “Holy men were able by the word of God to cast out devils, but the Word Himself does mighty works by His own power.” The miracle proves the teaching: “The following incident proves the right He had to teach in this way.” " + c("Theophylact in the Catena","catena",1953,"by His own power") + " · " + c("Godet","godet1",11791,"proves the right") + " · " + c("Calvin","calvin1",10639,"something more than man")],
+ ["The first battle after the wilderness.", "The devil left him “until another time” (" + c("4:13","web",196) + "). The first deed Luke narrates in the ministry defeats the devil's forces. Henry: he came “that he might destroy the works of the devil.” Godet ties his ease in casting out demons to “the personal victory which He had achieved over Satan at the beginning.” <span class='flag'>My observation</span> Linking this scene to 4:13 is from Luke's sequence. " + c("Henry","henry",716,"destroy the works of the devil") + " · " + c("Godet","godet1",11866,"facility with which He casts out")],
+ ["Release for a captive.", "At Nazareth he read that he was sent “to proclaim release to the captives” (" + c("4:18","web",201) + "). The next thing Luke shows is a man set free. Edersheim: “He had come not only to destroy the works of the Devil. His Incarnation meant this - and more: to set the prisoners free.” <span class='flag'>My observation</span> Joining the two passages is mine. " + c("Edersheim","elt",26359,"to set the prisoners")],
+ ["He frees without harming.", "The demon's last act is malice, and it fails. Henry: Satan “can harm them no further than Christ permits.” Calvin: the man was “restored to perfect health.” " + c("Henry","henry",718,"parting blow") + " · " + c("Calvin","calvin1",10634,"restored to perfect health") + " · " + c("Clarke","clarke",1364,"permitted it not")],
+ ["The account is to be taken at its word.", "Plummer: the sources “clearly, consistently, and repeatedly represent Christ as healing demoniacs by commanding demons to depart,” and “No explanation is satisfactory which does not account for” that testimony. Edersheim: Jesus “shared the views of the Evangelists.” Godet: his views “should determine ours.” The Gospels count the demonized among the sick, “never under that of the vicious.” " + c("Plummer","plummer",14621,"indisputable fact") + " · " + c("Plummer","plummer",14645,"No explanation is") + " · " + c("Edersheim","elt",26205,"impartial criticism") + " · " + c("Godet","godet1",11874,"should determine ours") + " · " + c("Godet","godet1",11829,"class the demoniacs")],
+]);
+Scene.cards("why", [
+ ["No hint of a partnership", "Calvin: the devil confesses him “in order to insinuate into the minds of men a suspicion, that there was some secret understanding between him and Christ.” Edersheim: allowing it would have given ground to the charge that he cast out demons “by the Prince of Demons” (" + c("11:15","web",561) + "). " + c("Calvin","calvin1",10572,"The devil dexterously acknowledges") + " · " + c("Edersheim","elt",26369,"Prince of Demons") + " · " + c("Godet","godet1",11971,"occasion may be taken")],
+ ["Not by such witnesses", "“It was not by such voices that He would have His Messiahship ever proclaimed,” a “strange discord” beside John and the voice from heaven. Athanasius: “we who know the divine Scripture, must not be taught by the devil.” " + c("Edersheim","elt",26362,"such voices that He would have") + " · " + c("Athanasius in the Catena","catena",1947,"must not be taught by the devil") + " · " + c("Godet","godet1",11967,"homage should be altogether")],
+ ["Flattery with a hook", "Cyril: the demons “thought by praises of this sort to make Him a lover of vainglory.” Calvin: Satan wanted Christ to “satisfy himself with an empty title, without exercising it.” " + c("Cyril in the Catena","catena",1943,"lover of vainglory") + " · " + c("Calvin","calvin1",10588,"empty title")],
+ ["The cross, not a proclamation", "Edersheim ties it to the temptation: “not the seemingly shortest, but the Divine way must lead Him to the goal, and that goal not Royal proclamation, but the Resurrection.” Luke gives the reason at sunset the same day: “because they knew that he was the Christ” (" + c("4:41","web",224) + "). " + c("Edersheim","elt",26372,"outcome of His Temptation")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did Jesus move to Capernaum?", "Nazareth had rejected him and tried to kill him. Capernaum was a busy town on the main roads by the lake, and it became his base, “his own city.”", c("Calvin","calvin1",10129,"final adieu") + " · " + c("Godet","godet1",11746,"permanent abode") + " · " + c("Plummer","plummer",14331,"chief Jewish") + " · " + c("Farrar","farrar",9586,"His own city")],
+ ["What made his teaching different?", "The scribes taught by quoting earlier rabbis. Jesus quoted no authorities and spoke as one with the right to say what God's word meant: “as a legislator, not as a lawyer.”", c("Farrar","farrar",6237,"second-hand") + " · " + c("Godet","godet1",11788,"Jesus did not dissect texts") + " · " + c("Clarke","clarke",1352,"new Lawgiver") + " · " + c("Easton","easton",15913,"supplemented the ancient written law")],
+ ["How could a man like that be in the synagogue?", "No one knows. He may have come in unnoticed, or the attacks may have been quiet until Jesus' presence provoked one. Edersheim thinks the Gospels describe sudden attacks, not a constant state.", c("Plummer","plummer",14458,"synagogue is surprising") + " · " + c("Godet","godet1",11924,"malady had not broken out before") + " · " + c("Edersheim","elt",26239,"scene in the Synagogue of")],
+ ["How did the demon know who Jesus was?", "By instinct, the way an enemy knows an enemy. The Greek “I know” is instinctive knowing; “In the unique holiness of Jesus the evil spirit felt an essentially hostile power.” Demons “recognize our Lord” elsewhere too.", c("Plummer","plummer",14512,"instinctive") + " · " + c("Godet","godet1",11965,"Holy One of God expresses") + " · " + c("Easton","easton",4267,"recognize")],
+ ["Who is “us” in “Have you come to destroy us?”", "Not the man. The demon speaks for evil spirits as a group. Edersheim reads it as a statement: “Thou art come to destroy us!”", c("Plummer","plummer",14503,"do not include the man") + " · " + c("Farrar","farrar",6294,"merging his individuality") + " · " + c("Edersheim","elt",26348,"art come to destroy us")],
+ ["Was the man hurt?", "No. He was thrown down in a convulsion, but Luke, a physician, notes that the demon did him no harm.", c("Robertson","rwp",3027,"Luke as a physician carefully notes") + " · " + c("Hobart","hobart",2221,"two medical words") + " · " + c("Calvin","calvin1",10632,"hurt him nothing")],
+ ["Was it really a demon, or an illness?", "The Gospels consistently describe a spirit that speaks and is commanded out, and they distinguish demonized people from the ordinary sick. The sources here take the account at its word.", c("Plummer","plummer",14621,"indisputable fact") + " · " + c("Easton","easton",4280,"distinguished from those who are") + " · " + c("Edersheim","elt",26205,"impartial criticism") + " · " + c("Godet","godet1",11914,"caricature of inspiration")],
+ ["Is the ruined synagogue at Capernaum the one Jesus taught in?", "Edersheim and Farrar thought so. The building is white limestone on a dark basalt foundation. <span class='flag'>Not from the archive</span> The white building is now dated centuries later; basalt walls under it may be from Jesus' time.", c("Edersheim","elt",20563,"white limestone") + " · " + c("Farrar","farrar",8659,"age of the Herods") + " · " + c("Edersheim","esocial",6923,"Herodian period")],
+ ["Why isn't this story in Matthew?", "Matthew tells a leper's healing as his first miracle and covers the move to Capernaum without this scene. Each Gospel selects.", c("Plummer","plummer",14314,"place this first among") + " · " + c("Godet","godet1",12005,"omitted by Matthew")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["4:34", "1 Kings 17:18<br><span class='src'>" + c("1 Kings 17:8–18:1","kgs1",511,"1 Kings 17:8-18:1") + "</span>", "The widow to Elijah: “What have I to do with you, you man of God? You have come to me... to kill my son!” The demon uses the same idiom to “the Holy One of God,” and also fears destruction. Plummer and Farrar list it among the Old Testament uses of the phrase. " + c("1 Kings 17:18","kgs1",533,"What have I to do with you") + " · " + c("Plummer","plummer",14477,"1 Kings xvii. 18") + " · " + c("Farrar","farrar",6296,"xvii. 18") + " · " + c("Luke 4:26","web",209), "Shared idiom; possible echo"],
+]);
+Scene.rows("extra", [
+ ["4:34", "Psalm 16:10<br><span class='src'>" + c("Psalm 16:8–11","ps",439,"Psalm 16:8-11") + "</span>", "“Your holy one” (Hebrew <i>chasid</i>, “godly one”). Farrar, Barnes and TSK give it for “the Holy One.” A verbal echo. " + c("Farrar","farrar",6301,"Ps. xvi. 10") + " · " + c("Barnes","barnes",1621,"Ps 16:10") + " · " + c("Clarke on Psalm 16","ps",566,"chasid")],
+ ["4:34", "Daniel 9:24<br><span class='src'>" + c("Daniel 9:21–27","dan",788,"Daniel 9:21-27") + "</span>", "“To anoint the most holy.” A cross-reference given by Farrar, Barnes and TSK. " + c("Farrar","farrar",6301,"Dan. ix. 24") + " · " + c("TSK","tsk",419,"Da 9:24")],
+ ["4:34", "Genesis 3:15<br><span class='src'>" + c("Genesis 3:15","gen",320,"Genesis 3:15") + "</span>", "The serpent's head bruised. TSK for “Have you come to destroy us?” A theme. " + c("TSK","tsk",419,"Ge 3:15") + " · " + c("Henry","henry",716,"destroy the works of the devil")],
+ ["4:31", "Isaiah 9:1–2<br><span class='src'>" + c("Isaiah 9:2","isa",857,"Isaiah 9:2") + "</span>", "Light on “Galilee of the nations”: Matthew's fulfillment for the move to Capernaum (Matt 4:13–16). Luke does not cite it. " + c("Farrar","farrar",6184,"fulfilment of Is. ix.") + " · " + c("Calvin","calvin1",10118,"That it might be fulfilled")],
+ ["4:32", "Jeremiah 23:29", "“Is not my word like fire?” Barnes and TSK for “his word was with authority.” " + c("Barnes","barnes",1609,"Jer 23:29") + " · " + c("TSK","tsk",415,"Jer 23:28,29")],
+ ["4:35", "Zechariah 3:2", "“Yahweh rebuke you, Satan!” TSK for “Jesus rebuked him.” <span class='flag'>My observation</span> There the angel appeals to the LORD; here Jesus rebukes in his own name. " + c("TSK","tsk",421,"Zec 3:2")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The long walk down", "Travel from Nazareth to the lake as a descent: basalt and lava underfoot, the heat rising, the blue lake appearing far below. “He came down” becomes something the player feels."],
+ ["Teaching without footnotes", "A scribe stacks names (“Rabbi Zeira says on the authority of Rabbi Jose...”); then Jesus speaks plainly. The player hears the difference before the crowd names it."],
+ ["The scream", "The teaching breaks off. The demon's words are true, which makes “Be muzzled!” surprising. An optional card asks: why silence the truth?"],
+ ["No ritual", "If another exorcist appears in the game (Josephus' ring and root), let the player compare. Here nothing is used but a word."],
+ ["Unhurt", "A “Luke the physician” collectible: the doctor's eye that noticed the man was unharmed."],
+ ["The echo", "Rings spreading from the synagogue over the region, for <i>ēchos</i>, a sound rolling out like waves on the shore."],
+ ["Two pins and a question mark", "Show Tell Hum and Khan Minyeh, and let the player read why each was proposed."],
+ ["Thread: Jesus and the demons", "Start a thread through Luke: 4:41, 8:28, 9:1, 10:17, 11:15–22."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; what Luke adds to Mark; “Luke as a physician”; ēchos",
+ plummer:"Exegesis only: “went down,” Capernaum and its site, authority, “unclean,” the Holy One, the muzzle, exorcists, on possession",
+ godet1:"Exegesis only: Capernaum, “as a legislator,” possession, why the demon is silenced, exorcists",
+ farrar:"Exegesis only: Tell Hum, the scribes' authorities, “unclean,” Eleazar",
+ calvin1:"Why Christ silences the demon; authority; the title; “hurt him nothing”",
+ catena:"Cyril, Theophylact, Athanasius",
+ henry:"The muzzle; charms and spells; “parting blow”",
+ jfb:"“Nazareth lay high”",
+ clarke:"“New Lawgiver”; “unclean”; “hurt him not”; ēchos",
+ barnes:"Cross-references only",
+ tsk:"Cross-references",
+ elt:"Capernaum, its synagogue, authority, the demonised, Jewish exorcism (Appendix XVI), why the demon is silenced",
+ esocial:"Synagogue buildings; Capernaum's one synagogue",
+ war:"The Baaras root",
+ easton:"Capernaum, Daemon, Daemoniac, Exorcist, Synagogue, Scribes, Nazareth",
+ smith:"The descent to the lake; lake towns; Tell Hum vs Khan Minyeh",
+ hobart:"rhiptein, blaptein, ēchos",
+ kgs1:"1 Kings 17:18", ps:"Psalm 16:10", dan:"Daniel 9:24", gen:"Genesis 3:15", isa:"Isaiah 9:2",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
