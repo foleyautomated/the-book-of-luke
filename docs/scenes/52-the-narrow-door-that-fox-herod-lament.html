@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 52 breakdown: the narrow door, the fox and the hen</title>
+<meta name="description" content="Luke 13:22–35: a door that will be shut, guests from every direction, a message to 'that fox' Herod, and a lament over Jerusalem. Step through two houses: the master's, and the one left empty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: two schematic pictures in one frame, the master's house and Jerusalem. */
+#pic text{font-size:13px}
+#pic .b{font-weight:700}
+#pic .off{display:none}
+#pic .floor{fill:light-dark(#fffaf0,#2c251b)}
+#pic .wall{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:square}
+#pic .door{stroke:light-dark(#8a5a22,#d9a561);stroke-width:7;stroke-linecap:round}
+#pic .door.shut{stroke:var(--red)}
+#pic .table{fill:light-dark(#e9d9b5,#4a3d27);stroke:light-dark(#b49c6b,#8a744b)}
+#pic .host circle{fill:var(--c1)}
+#pic .guest circle{fill:var(--c3)}
+#pic .out circle{fill:var(--red)}
+#pic .master{fill:var(--c4);stroke:currentColor;stroke-width:2}
+#pic .go{stroke:var(--c3);stroke-width:3.5}
+#pic .tip{fill:var(--c3)}
+#pic .land{fill:light-dark(#f3e6cf,#3a2f20);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .land.on{fill:light-dark(#f2d3c6,#4d2a1f);stroke:var(--red)}
+#pic .river{fill:none;stroke:light-dark(#3d7ea6,#7db7d8);stroke-width:3}
+#pic .city{fill:light-dark(#fffaf0,#2c251b);stroke:currentColor;stroke-width:3}
+#pic .temple{fill:light-dark(#e2c878,#8a6d25);stroke:currentColor;stroke-width:1.5}
+#pic .temple.empty{fill:none;stroke-dasharray:5 4;stroke:var(--red)}
+#pic .road{fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:4 5;opacity:.6}
+#pic .road.on{stroke:var(--red);stroke-width:4;opacity:1}
+#pic .day circle{fill:light-dark(#fffaf0,#2c251b);stroke:currentColor;stroke-width:2}
+#pic .day.on circle{stroke:var(--red);stroke-width:3}
+#pic .fox path{fill:light-dark(#c2622a,#e58a4e)}
+#pic .wing{fill:light-dark(#e9b84d55,#e9b84d44);stroke:light-dark(#9a6a00,#f0c65e);stroke-width:2.5}
+#pic .hen{fill:light-dark(#9a6a00,#f0c65e)}
+#pic .chick circle{fill:light-dark(#b98500,#ffe08a);stroke:currentColor;stroke-width:1}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 52 of 94</p>
+   <h1>The door is narrow, the feast is wide, and the city will not come in</h1>
+   <p class="lede">Someone asks whether only a few are saved. Jesus answers with a door that is open now and will one day be shut, and a feast with guests from every direction. The same day, warned that Herod wants him dead, he sends word to "that fox," and grieves over Jerusalem like a hen whose chicks will not come.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 13:22–35</dd>
+    <dt>Setting</dt><dd>On the road to Jerusalem, in Herod's land: probably Perea, east of the Jordan; some say Galilee</dd>
+    <dt>People</dt><dd>Jesus; an unnamed questioner; the crowd; some Pharisees; offstage, Herod Antipas</dd>
+    <dt>When</dt><dd>The last winter before the cross: AD 32–33 on this project's dating (derived)</dd>
+    <dt>Quotes</dt><dd>Psalm 6:8, "Depart from me"; Psalm 118:26, "Blessed is he who comes"</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Two schematic pictures, stepped through in eight moments: a house with a narrow door, and Jerusalem beside Herod's land">
+    <svg id="pic" viewBox="0 0 480 330" role="img" aria-label="First picture: a house with one narrow door, a banquet table inside, people knocking outside, and guests arriving from north, south, east and west. Second picture: Jerusalem west of the Jordan, Herod's land east of it with a fox, and a hen's wings spread over the city."></svg>
+    <div id="steps"></div>
+   </div>
+   <p class="src">A picture of the sayings, not a floor plan or a map to scale.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Herod and the warning</a><a href="#fox">The fox</a><a href="#culture">The feast and the hen</a><a href="#geography">Geography</a><a href="#lament">The lament</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>One day, two houses: one shuts its door, the other is left empty</h2>
+ <p>The first half ends with a house whose door is shut; the second ends with "your house is left to you desolate." <span class="flag">My observation</span> The Pharisees arrive "on that same day," so the scene "does not shift" (<a class="cite" data-src="plummer" data-line="27525" data-k="it is clear that">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>22</b>He went on his way through cities and villages, teaching, and traveling on to Jerusalem. <b>23</b>One said to him, “Lord, are they few who are saved?” He said to them, <b>24</b>“Strive to enter in by the narrow door, for many, I tell you, will seek to enter in and will not be able. <b>25</b>When once the master of the house has risen up and has shut the door, and you begin to stand outside and to knock at the door, saying, ‘Lord, Lord, open to us!’ then he will answer and tell you, ‘I don’t know you or where you come from.’ <b>26</b>Then you will begin to say, ‘We ate and drank in your presence, and you taught in our streets.’ <b>27</b>He will say, ‘I tell you, I don’t know where you come from. Depart from me, all you workers of iniquity.’ <b>28</b>There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in God’s Kingdom, and yourselves being thrown outside. <b>29</b>They will come from the east, west, north, and south, and will sit down in God’s Kingdom. <b>30</b>Behold, there are some who are last who will be first, and there are some who are first who will be last.” <b>31</b>On that same day, some Pharisees came, saying to him, “Get out of here and go away, for Herod wants to kill you.” <b>32</b>He said to them, “Go and tell that fox, ‘Behold, I cast out demons and perform cures today and tomorrow, and the third day I complete my mission. <b>33</b>Nevertheless I must go on my way today and tomorrow and the next day, for it can’t be that a prophet would perish outside of Jerusalem.’ <b>34</b>“Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to her! How often I wanted to gather your children together, like a hen gathers her own brood under her wings, and you refused! <b>35</b>Behold, your house is left to you desolate. I tell you, you will not see me until you say, ‘Blessed is he who comes in the name of the Lord!’”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="687-L700">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>22</b>And he went through the cities and villages, teaching, and journeying toward Jerusalem. <b>23</b>Then said one unto him, Lord, are there few that be saved? And he said unto them, <b>24</b>Strive to enter in at the strait gate: for many, I say unto you, will seek to enter in, and shall not be able. <b>25</b>When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are: <b>26</b>Then shall ye begin to say, We have eaten and drunk in thy presence, and thou hast taught in our streets. <b>27</b>But he shall say, I tell you, I know you not whence ye are; depart from me, all ye workers of iniquity. <b>28</b>There shall be weeping and gnashing of teeth, when ye shall see Abraham, and Isaac, and Jacob, and all the prophets, in the kingdom of God, and you yourselves thrust out. <b>29</b>And they shall come from the east, and from the west, and from the north, and from the south, and shall sit down in the kingdom of God. <b>30</b>And, behold, there are last which shall be first, and there are first which shall be last. <b>31</b>The same day there came certain of the Pharisees, saying unto him, Get thee out, and depart hence: for Herod will kill thee. <b>32</b>And he said unto them, Go ye, and tell that fox, Behold, I cast out devils, and I do cures to day and to morrow, and the third day I shall be perfected. <b>33</b>Nevertheless I must walk to day, and to morrow, and the day following: for it cannot be that a prophet perish out of Jerusalem. <b>34</b>O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not! <b>35</b>Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="687-L700">Source text</a> · <a class="cite" data-src="grc" data-line="687-L700">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+ <div class="two">
+  <div><h3>What only Luke has</h3>
+   <p>The man's question, the Pharisees' warning and the message to "that fox" appear in no other Gospel (<a class="cite" data-src="bruce" data-line="16003" data-k="peculiar to Lk.">Bruce</a>). The sayings about the gate, the shut-out, the guests and the last and first are in Matthew in other settings (Matthew 7:13–14, 21–23; 8:11–12; 19:30) (<a class="cite" data-src="bruce" data-line="15689" data-k="mosaic of">Bruce</a>). The lament is almost word for word in Matthew 23:37–39 (<a class="cite" data-src="rwp" data-line="8497" data-k="almost identical in both places">Robertson</a>).</p></div>
+  <div><h3>Two words the manuscripts disagree on</h3>
+   <p><b>"Door" or "gate" (v. 24).</b> The oldest manuscripts read "door"; the Majority Text behind the King James has "gate," as in Matthew (<a class="cite" data-src="farrar" data-line="14459" data-k="narrow door; reading">Farrar</a>). <b>"Desolate" (v. 35).</b> It is missing from the oldest manuscripts (<a class="cite" data-src="farrar" data-line="14674" data-k="very doubtful">Farrar</a>; <a class="cite" data-src="rwp" data-line="8510" data-k="wanting in Luke">Robertson</a>). Without it the house is still "left to you": God has gone out of it.</p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in six moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(6,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 22–23</div><h3>The question</h3><p>On the road to Jerusalem someone asks: are only a few saved?</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 24–27</div><h3>The door</h3><p>Strive to enter now. Once the master shuts the door, old acquaintance will not open it.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 28–30</div><h3>The feast</h3><p>Abraham's table fills with guests from the whole earth. Some who were first are last.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 31–32</div><h3>The fox</h3><p>Pharisees say Herod wants to kill him. Jesus sends back word: I will finish my work.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 33</div><h3>The road</h3><p>He must go on. Jerusalem is where prophets die.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 34–35</div><h3>The hen</h3><p>He wanted to gather the city's children. They refused. Their house is left to them.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The ruler who killed John now wants Jesus gone</h2>
+ <div class="two">
+  <div><h3>Herod Antipas</h3>
+   <p>A son of Herod the Great, he was "tetrarch of Galilee and Peraea during the whole period of our Lord's life on earth" (<a class="cite" data-src="easton" data-line="1299" data-k="tetrarch of Galilee and Peraea">Easton</a>). He divorced the daughter of King Aretas to marry Herodias, his half-brother's wife (<a class="cite" data-src="jos" data-line="10571" data-k="fell in love with Herodias">Josephus, <i>Antiquities</i> 18.5.1</a>). John the Baptist rebuked him for it (3:19). Josephus says Herod "feared lest the great influence John had over the people" might start a rebellion, and had him put to death at the fortress of Machaerus (<a class="cite" data-src="jos" data-line="10614" data-k="feared lest the great influence John had"><i>Antiquities</i> 18.5.2</a>).</p>
+   <p>Luke has already shown him asking about Jesus: "I beheaded John, but who is this?" (9:9). Edersheim finds in him "a good deal of that fox-cunning which, especially in the East, often forms the sum total of state-craft" (<a class="cite" data-src="elt" data-line="15204" data-k="fox-cunning">Edersheim</a>).</p></div>
+  <div><h3>How the threat ended</h3>
+   <p>Herod did see Jesus, but in Jerusalem: Pilate sent the prisoner to him, and he mocked him and sent him back (23:7–11) (<a class="cite" data-src="web" data-line="1119">23:7</a>). Aretas destroyed Herod's army, and some Jews took it as God's punishment "of what he did against John" (<a class="cite" data-src="jos" data-line="10603" data-k="destruction of Herod's army"><i>Antiquities</i> 18.5.2</a>). The emperor Caius later took his lands and sent him into "a perpetual banishment" at Lyons in Gaul (<a class="cite" data-src="jos" data-line="11305" data-k="perpetual banishment"><i>Antiquities</i> 18.7.2</a>), in AD 39. <span class="flag">The year is not from the archive</span></p>
+   <h3>When this happened</h3>
+   <p>Edersheim connects verse 22 with Jesus' journey to the Feast of the Dedication in December (John 10:22), and sets these discourses in the Perean ministry (<a class="cite" data-src="elt" data-line="48358" data-k="His journey">Edersheim</a>; <a class="cite" data-src="elt" data-line="51968" data-k="St. Luke xiii. 23-30">Edersheim</a>). Plummer says no time or place is given (<a class="cite" data-src="plummer" data-line="27367" data-k="no note is given of time or place">Plummer</a>).</p></div>
+ </div>
+ <h3>A friendly warning, or a trap?</h3>
+ <p>Pharisees looking after Jesus' safety is "a new role" for them (<a class="cite" data-src="rwp" data-line="8453" data-k="Pharisees in a new role">Robertson</a>). The sources read it four ways.</p>
+ <div class="cards views" id="warning"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> Jesus answers Herod, so some threat probably came from Herod. The Pharisees' motive cannot be settled. Bruce: "The one thing certain is that there was low cunning somewhere" (<a class="cite" data-src="bruce" data-line="16028" data-k="low cunning some">Bruce</a>).</p>
+</div></section>
+
+<section id="fox" class="band"><div class="wrap">
+ <h2>"That fox": sly, and not a lion</h2>
+ <p>Herod does not arrest Jesus; a threat is carried to him instead. Four readings of the word, with who holds them:</p>
+ <div class="cards views" id="foxes"></div>
+ <div class="two" style="margin-top:1em">
+  <div><h3>Which the evidence favors</h3><p>Herod is meant, since the message is for him, and cunning is the main note. The contempt is plain in the tone. Some modern readers think "fox" meant chiefly a petty, unimportant ruler. <span class="flag">Not from the archive</span> The nearest support here is the rabbis' contrast of foxes with lions.</p></div>
+  <div><h3>May one speak so of a ruler?</h3><p>Henry: Christ was a prophet, "and prophets always had a liberty of speech in reproving princes"; but "it is not to be drawn into an example by us" (<a class="cite" data-src="henry" data-line="1991" data-k="not to be drawn into an example by us">Henry</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A shut door at night, a feast for Israel, and a common farmyard bird</h2>
+ <div class="two">
+  <div><h3>The host rises and shuts the door</h3>
+   <p>Bruce sketches the custom: the master of a house is giving an entertainment and "waits for a certain time to receive his guests." Then "he rises and shuts the door, after which no one can be admitted" (<a class="cite" data-src="bruce" data-line="15838" data-k="waits for a certain time">Bruce</a>). The traveller Thomson saw narrow gates that at sunset "are shut and locked. It is then too late" (<a class="cite" data-src="barnes" data-line="4682" data-k="shut and locked">quoted by Barnes</a>).</p>
+   <h3>"We ate and drank in your presence"</h3>
+   <p>To have eaten with someone "is evidence of acquaintanceship or friendship" (<a class="cite" data-src="barnes" data-line="4701" data-k="evidence of acquaintanceship or friendship">Barnes</a>). The people outside are appealing to shared meals and a shared town. It is not enough.</p>
+   <h3>"Are they few?"</h3>
+   <p>The number of the saved was "an academic theological problem with the rabbis" (<a class="cite" data-src="rwp" data-line="8368" data-k="academic theological problem">Robertson</a>). One rabbinic saying compared the days of the Messiah to the entry into Canaan, "when only two (Joshua and Caleb)" of a generation went in (<a class="cite" data-src="elt" data-line="52006" data-k="Joshua and Caleb">Edersheim</a>). Others taught "that all Israel should have a place in the world to come" (<a class="cite" data-src="henry" data-line="1960" data-k="all Israel should have a place">Henry</a>).</p></div>
+  <div><h3>Who was expected at the feast</h3>
+   <p>"It was common belief, that in the day of the Messiah redeemed Israel would be gathered to a great feast, together with the patriarchs and heroes of the Jewish faith." But "Gentiles could have no part in that feast" (<a class="cite" data-src="elt" data-line="29628" data-k="common belief">Edersheim</a>; <a class="cite" data-src="elt" data-line="29639" data-k="Gentiles could have no part">Edersheim</a>). Jesus keeps the table and the patriarchs and changes the guest list: "the exact opposite of Jewish expectations" (<a class="cite" data-src="plummer" data-line="27491" data-k="exact opposite of">Plummer</a>).</p>
+   <h3>The hen and the wings</h3>
+   <p>The hen is named in the Bible only in this lament (<a class="cite" data-src="easton" data-line="8141" data-k="only">Easton</a>), but the picture was familiar. "They all knew the common illustration of the hen gathering her young brood for shelter," and spoke of "being gathered under the wings of the Shekhinah," God's presence (<a class="cite" data-src="elt" data-line="57452" data-k="common illustration of the hen">Edersheim</a>).</p>
+   <h3>A song for arriving pilgrims</h3>
+   <p>"Blessed is he who comes" is from Psalm 118, sung at the great feasts. The people of Jerusalem chanted these verses "as they went to welcome the festive pilgrims on their arrival" (<a class="cite" data-src="elt" data-line="55388" data-k="chanted antiphonally">Edersheim</a>).</p></div>
+ </div>
+ <h3>Luke the physician</h3>
+ <p>In verse 32 "cures" is <i>iasis</i>, which Hobart calls "the great medical word"; in the New Testament only Luke uses it (<a class="cite" data-src="hobart" data-line="3319" data-k="great medical">Hobart</a>; <a class="cite" data-src="rwp" data-line="8465" data-k="Old word">Robertson</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>He is in Herod's land; Jerusalem is not</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, Tiberias, Pella, Jericho, Jerusalem and Machaerus, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Coordinates not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two">
+  <div><h3>Perea or Galilee?</h3>
+   <p>Luke names no town. Herod ruled both regions. Plummer thinks the scene is probably in Perea, "but we cannot be certain" (<a class="cite" data-src="plummer" data-line="27527" data-k="we cannot be certain">Plummer</a>). Robertson, JFB and Edersheim say Perea (<a class="cite" data-src="rwp" data-line="8478" data-k="reaches Perea">Robertson</a>; <a class="cite" data-src="jfb" data-line="1618" data-k="on His way out of Perea">JFB</a>; <a class="cite" data-src="elt" data-line="52089" data-k="to depart from Per">Edersheim</a>); Henry and Calvin say Galilee (<a class="cite" data-src="henry" data-line="1989" data-k="now that he was in Galilee">Henry</a>; <a class="cite" data-src="calvin2" data-line="6405" data-k="residing in Galilee">Calvin</a>). Perea fits better: the journey turned from Galilee at 9:51, and Matthew and Mark bring Jesus south by the land beyond the Jordan (<a class="cite" data-src="smith" data-line="23550" data-k="it is Peraea">Smith</a>).</p></div>
+  <div><h3>Two more signposts</h3>
+   <p>Verses 22 and 33 are the third and fourth of Luke's eight reminders that the road leads to Jerusalem (<a class="cite" data-src="plummer" data-line="22124" data-k="constantly reminded">Plummer</a>). The Pharisees say "go away"; Jesus says he must "go on my way," using the same verb (<a class="cite" data-src="elt" data-line="52384" data-k="is also used">Edersheim</a>). He will leave Herod's land, but not because of Herod.</p></div>
+ </div>
+</div></section>
+
+<section id="lament" class="band"><div class="wrap">
+ <h2>"You refused": a lament, a verdict, and one open door</h2>
+ <p>The name is spoken twice. For Chrysostom that "betokens compassion or very great love" (<a class="cite" data-src="catena" data-line="5451" data-k="twice repeated word">Catena</a>). Farrar hears a voice that "seemed to break with tears" (<a class="cite" data-src="farrar" data-line="14632" data-k="seemed to break">Farrar</a>). Three things about verses 34–35 are debated.</p>
+ <h3>What is "your house"?</h3>
+ <div class="cards views" id="house"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> The Temple and the city together. In Luke they fall together (19:44; 21:6, 20). <span class="flag">My summary</span> Rome destroyed both in AD 70. Josephus: "as for that house, God had, for certain, long ago doomed it to the fire" (<a class="cite" data-src="war" data-line="12589" data-k="long ago doomed it to the fire"><i>War</i> 6.4.5</a>). Afterward the city was so leveled that nothing made visitors "believe it had ever been inhabited" (<a class="cite" data-src="war" data-line="13774" data-k="ever been inhabited"><i>War</i> 7.1.1</a>).</p>
+ <h3>When will they say, "Blessed is he who comes"?</h3>
+ <div class="cards views" id="until"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> Luke gives a first fulfillment himself: at 19:37–38 the disciples shout the words. But the Pharisees object, and Jesus weeps over a city that did not know its hour (19:39–44) (<a class="cite" data-src="web" data-line="937">19:41</a>). The disciples said it; Jerusalem did not. The full welcome still lies ahead. <span class="flag">My summary</span></p>
+ <h3>Spoken on the road, in the Temple, or both?</h3>
+ <p>Matthew places the lament in the Temple in Jesus' last week. <b>Both:</b> Robertson finds it "not easy to see why Jesus could not have made the lament both here and in Jerusalem" (<a class="cite" data-src="rwp" data-line="8495" data-k="easy to see why">Robertson</a>). <b>Placed here by subject:</b> Calvin and Bruce think Luke set it here because verse 33 had just named Jerusalem, and Henry thinks it possible (<a class="cite" data-src="calvin2" data-line="6478" data-k="according to his custom">Calvin</a>; <a class="cite" data-src="bruce" data-line="16131" data-k="not likely to have">Bruce</a>; <a class="cite" data-src="henry" data-line="1993" data-k="Perhaps this was not said now in Galilee">Henry</a>); Plummer also leans to Matthew's setting (<a class="cite" data-src="plummer" data-line="27703" data-k="seems to be more">Plummer</a>). <b>At home here:</b> Godet finds a cry to the city from a distance "more touching" (<a class="cite" data-src="godet2" data-line="6322" data-k="more touching">Godet</a>). Luke runs it straight on from verse 33, and Jesus often repeated his sayings, so nothing prevents his having said it twice.</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>A psalm for pilgrims, a feast for all peoples, and the wings of God</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 118:26</span><q>Blessed is he who comes in Yahweh’s name! We have blessed you out of Yahweh’s house.</q></div>
+  <div class="mid"><div class="arrow">→</div>Quoted by Jesus as the word Jerusalem must say</div>
+  <div class="end"><span class="r">Luke 13:35; 19:38</span><q>Blessed is the King who comes in the name of the Lord!</q> The disciples say it at the entry.</div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Jeremiah 22:5</span><q>...this house will become a desolation.</q></div>
+  <div class="mid"><div class="arrow">→</div>The same warning, now to Jesus' own generation</div>
+  <div class="end"><span class="r">Luke 13:35 · fulfilled AD 70</span><q>Behold, your house is left to you desolate.</q></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Predictions made in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>What Jesus says</th><th>Fulfilled</th></tr></thead>
+  <tbody id="preds"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus is still on the road to Jerusalem, teaching in the towns and villages on the way.</li>
+  <li>Asked how many are saved, he gives no number. He says: enter now, while the door is open.</li>
+  <li>The master of the house is Jesus. Having eaten near him and heard him teach is not the same as belonging to him.</li>
+  <li>The kingdom is a feast with Abraham and the prophets, and its guests come from every nation. Some who were last will be first.</li>
+  <li>"That fox" is Herod Antipas, who killed John the Baptist. His threat cannot shorten Jesus' work by a day.</li>
+  <li>"It can't be that a prophet would perish outside of Jerusalem" is bitter irony. Jerusalem had killed prophets before, and Jesus knew he would die there.</li>
+  <li>He longed to shelter the city as a hen shelters her chicks, a picture of God's own wings. The city refused.</li>
+  <li>The Temple would be left empty, and Rome destroyed it in AD 70. Yet the last words are a welcome: "Blessed is he who comes in the name of the Lord!"</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 13:22–35, especially what "fox" meant in Jesus' day (sly, or merely unimportant), the Pharisees' motive, "the third day," the place of the lament, and when verse 35 is fulfilled.</li>
+  <li><b>From my own knowledge, not the archive:</b> the map coordinates; AD 39 for Herod's banishment; the modern reading of "fox" as a petty ruler; the pairing of the two houses; the contrast of Uriah and Jesus; the summaries of what the evidence favors. AD 32–33 is derived from the project's dating.</li>
+  <li><b>Not verified:</b> the manuscript evidence for "door" and "desolate" is reported from the commentaries and was not checked against a modern edition. Evidence Unseen was not consulted for this scene.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="52-the-narrow-door-that-fox-herod-lament.md">Scene 52 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 52. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: picture A (the house) and picture B (the city) ----------
+const dots = a => a.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6.5"/>`).join("");
+const arrow = (x1, y1, x2, y2) => {
+ const a = Math.atan2(y2 - y1, x2 - x1), q = d => `${(x2 - 13 * Math.cos(a + d)).toFixed(1)},${(y2 - 13 * Math.sin(a + d)).toFixed(1)}`;
+ return `<line class="go" x1="${x1}" y1="${y1}" x2="${(x2 - 8 * Math.cos(a)).toFixed(1)}" y2="${(y2 - 8 * Math.sin(a)).toFixed(1)}"/><polygon class="tip" points="${x2},${y2} ${q(.5)} ${q(-.5)}"/>`;
+};
+$("pic").innerHTML = `
+<g id="A">
+ <rect class="floor" x="110" y="52" width="260" height="166"/>
+ <path class="wall" d="M222,218 H110 V52 H370 V218 H258"/>
+ <line class="door" id="leafO" x1="222" y1="218" x2="222" y2="186"/>
+ <line class="door shut off" id="leafS" x1="225" y1="218" x2="255" y2="218"/>
+ <rect class="table" x="170" y="102" width="140" height="42" rx="8"/><text x="240" y="128" text-anchor="middle">the feast</text>
+ <g class="host">${dots([[186,90],[214,90],[242,90],[270,90],[298,90]])}</g>
+ <text x="240" y="76" text-anchor="middle">Abraham, Isaac, Jacob, prophets</text>
+ <g class="guest off" id="guests">${dots([[156,112],[156,134],[324,112],[324,134],[186,157],[214,157],[242,157],[270,157],[298,157]])}</g>
+ <circle class="master" cx="290" cy="189" r="8"/><text x="303" y="194">master</text>
+ <g class="out">${dots([[198,246],[220,240],[240,246],[262,240],[282,246]])}</g>
+ <g class="off" id="winds">${arrow(240,10,240,46)}${arrow(30,135,104,135)}${arrow(450,135,376,135)}${arrow(408,276,352,226)}
+  <text class="b" x="252" y="24">north</text><text class="b" x="30" y="122">west</text><text class="b" x="450" y="122" text-anchor="end">east</text><text class="b" x="414" y="280">south</text></g>
+ <text class="b" id="say1" x="240" y="298" text-anchor="middle"></text><text id="say2" x="240" y="318" text-anchor="middle"></text>
+</g>
+<g id="B" class="off">
+ <rect class="land" id="perea" x="322" y="34" width="150" height="226" rx="8"/>
+ <text class="b" x="397" y="56" text-anchor="middle">Herod's land</text><text x="397" y="73" text-anchor="middle">(Perea)</text>
+ <path class="river" d="M308,24 q-12,30 0,60 t0,60 t0,60 t0,60"/><text x="298" y="32" text-anchor="end">Jordan</text>
+ <g class="fox"><path d="M372,98 l14,18 h22 l14,-18 l1,30 l-26,28 l-26,-28z"/><text x="397" y="176" text-anchor="middle">“that fox”</text></g>
+ <path class="road" id="way" d="M400,212 H210"/>
+ <g class="day" id="days">${[["today",368],["tomorrow",298],["third day",232]].map(d => `<circle cx="${d[1]}" cy="212" r="7"/><text x="${d[1]}" y="236" text-anchor="middle">${d[0]}</text>`).join("")}</g>
+ <path class="city" d="M62,128 L96,104 H162 L196,132 V208 L166,242 H84 L62,214Z"/><text class="b" x="129" y="262" text-anchor="middle">Jerusalem</text>
+ <rect class="temple" id="temple" x="106" y="184" width="46" height="24"/><text id="tlab" x="129" y="228" text-anchor="middle">the Temple</text>
+ <g class="off" id="heng"><path class="wing" d="M129,112 C92,72 34,104 30,182 C62,166 100,164 129,172Z"/><path class="wing" d="M129,112 C166,72 224,104 228,182 C196,166 158,164 129,172Z"/><circle class="hen" cx="129" cy="104" r="12"/><path class="hen" d="M139,99 l14,5 l-14,5z"/></g>
+ <g class="chick off" id="chicks">${dots([[22,226],[40,256],[216,264],[258,120],[18,96],[236,74]])}</g>
+ <text class="b" id="sayB" x="240" y="296" text-anchor="middle"></text><text id="sayC" x="240" y="316" text-anchor="middle"></text>
+</g>`;
+const SHOW = [ // which picture, which parts are lit, and the words under it
+ {p:"A", a:"“Are they few who are saved?”", b:"The door stands open, and it is narrow."},
+ {p:"A", shut:1, a:"“Lord, Lord, open to us!”", b:"The master has risen and shut the door."},
+ {p:"A", shut:1, a:"“We ate and drank in your presence.”", b:"“I don’t know where you come from.”"},
+ {p:"A", shut:1, winds:1, a:"“from the east, west, north, and south”", b:"and others “thrown outside”"},
+ {p:"B", fox:1, day:1, a:"“Go and tell that fox”", b:"“today and tomorrow, and the third day”"},
+ {p:"B", road:1, day:1, a:"“I must go on my way”", b:"The road ends where the prophets died."},
+ {p:"B", hen:1, a:"“How often I wanted to gather your children”", b:"“and you refused!”"},
+ {p:"B", empty:1, a:"“Your house is left to you desolate”", b:"until you say, “Blessed is he who comes”"}
+];
+Scene.stepper("steps", [
+ {t:"Verses 22–24", h:"A narrow door, still open", p:"Jesus will not give a number. He turns to the whole crowd: “Strive to enter in by the narrow door.” The word is <i>agōnizesthe</i>, what an athlete does for a prize. This is the small door into the house itself, not a city gate.", s:c("Robertson","rwp",8374,"contend for a prize") + " · " + c("Plummer","plummer",27406,"door leads directly into the house")},
+ {t:"Verse 25", h:"The master rises and shuts it", p:"He has been sitting, “as if calmly looking on to see who will ‘strive.’” Now he gets up. The verb means he “slammed the door fast,” and the people outside keep on knocking.", s:c("JFB","jfb",1598,"sitting posture") + " · " + c("Robertson","rwp",8390,"slammed the door fast")},
+ {t:"Verses 26–27", h:"“You taught in our streets”", p:"The parable drops its mask: only Jesus had taught in their streets, so he is the master. They knew him as a neighbor. He answers in the words of Psalm 6:8: “Depart from me, all you workers of iniquity.”", s:c("Calvin","calvin1",15225,"one but himself") + " · " + c("Psalm 6:8","ps",298,"Psalm 6:8")},
+ {t:"Verses 28–30", h:"Guests from every direction", p:"Inside are the patriarchs and prophets. People come from every quarter of the earth and recline at the table. The surprise is who they are: the nations. Many who expected a place see it all from outside.", s:c("Plummer","plummer",27495,"the Jews who gnash their teeth") + " · " + c("Isaiah 49:12","isa",3357,"Isaiah 49:12") + " · " + c("Psalm 107:3","ps",3121,"Psalm 107:3")},
+ {t:"Verses 31–32", h:"A message for the fox", p:"“Herod wants to kill you.” Jesus sends back a schedule, not a retreat: healing today and tomorrow, and on the third day his goal. The three days stand for a short time that God has fixed. The goal is his death.", s:c("Plummer","plummer",27606,"course of the Messiah") + " · " + c("Godet","godet2",6235,"that of His life")},
+ {t:"Verse 33", h:"Not here, and not by Herod", p:"“It can’t be that a prophet would perish outside of Jerusalem.” This is bitter irony. Godet: “Jerusalem has the monopoly of killing the prophets.” He is safe in Herod’s land, and he walks on toward the city where he will die.", s:c("Godet","godet2",6271,"monopoly of") + " · " + c("Plummer","plummer",27675,"it is not Herod")},
+ {t:"Verse 34", h:"The hen and her chicks", p:"The fox hunts; the hen spreads her wings. Bede noticed the pair: “foxes are ever lying in wait for birds.” In the Old Testament it is God who shelters Israel under his wings. Here the chicks will not come.", s:c("Bede","catena",5459,"foxes are ever lying in wait") + " · " + c("Deuteronomy 32:11","deut",2051,"Deuteronomy 32:11") + " · " + c("Psalm 91:4","ps",2670,"Psalm 91:4")},
+ {t:"Verse 35", h:"An empty house, and a welcome still to come", p:"“Your house,” no longer God’s. The Temple burned in AD 70. But the saying does not end there. The disciples will shout “Blessed” at his entry (19:38), and Farrar sees in the word “until” a “door of Hope” for Jerusalem too.", s:c("Clarke","clarke",3584,"not my house") + " · " + c("Easton","easton",17086,"A.D. 70") + " · " + c("19:38","web",934,"") + " · " + c("Farrar","farrar",14698,"door of Hope")}
+], i => {
+ const s = SHOW[i], show = (id, v) => $(id).classList.toggle("off", !v), lit = (id, k, v) => $(id).classList.toggle(k, !!v);
+ show("A", s.p === "A"); show("B", s.p === "B");
+ show("leafO", !s.shut); show("leafS", s.shut); show("winds", s.winds); show("guests", s.winds);
+ show("heng", s.hen); show("chicks", s.hen);
+ lit("perea", "on", s.fox); lit("way", "on", s.road); lit("days", "on", s.day); lit("temple", "empty", s.empty);
+ $("tlab").textContent = s.empty ? "“your house”" : s.hen ? "" : "the Temple";
+ $(s.p === "A" ? "say1" : "sayB").textContent = s.a; $(s.p === "A" ? "say2" : "sayC").textContent = s.b;
+}, {unit:"Moment", next:"Next moment"});
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["23", "“who are saved”", "<i>hoi sōzomenoi</i>", "“Those who are being saved, who are in the way of salvation.” " + c("Plummer","plummer",27386,"in the way of salvation")],
+ ["24", "“strive”", "<i>agōnizesthe</i>", "The root of “agonize”: to compete for a prize in the games. A related word describes Gethsemane (22:44). " + c("Robertson","rwp",8374,"contend for a prize")],
+ ["24", "“will not be able”", "<i>ouk ischysousin</i>", "“Will not have strength to”: fitting for people trying “to force a closed door.” " + c("Plummer","plummer",27420,"force a closed door")],
+ ["25", "“shut the door”", "<i>apokleisēi</i>", "Only here in the New Testament. “Slammed the door fast.” " + c("Robertson","rwp",8390,"slammed the door fast")],
+ ["27", "“workers of iniquity”", "<i>ergatai tēs adikias</i>", "Workers of “unrighteousness.” Matthew 7:23 has “lawlessness” in the same quotation. " + c("Edersheim","elt",52077,"unrighteousness")],
+ ["28", "“weeping and gnashing”", "<i>klauthmos kai brygmos</i>", "“The signs respectively of anguish and of rage.” " + c("Farrar","farrar",14512,"of anguish")],
+ ["29", "“will sit down”", "<i>anaklithēsontai</i>", "“Shall recline at banquet.” " + c("Farrar","farrar",14524,"recline at banquet")],
+ ["32", "“that fox”", "<i>tēi alōpeki tautēi</i>", "Literally “this fox.” The word is usually feminine in Greek, so its gender is not an extra insult. " + c("Plummer","plummer",27563,"usually fem")],
+ ["32", "“I complete my mission”", "<i>teleioumai</i>", "“I am perfected,” brought to the goal. Outside Hebrews, the only place the verb is used of Christ. " + c("Plummer","plummer",27615,"outside the Epistle to the Hebrews")],
+ ["33", "“I must”", "<i>dei</i>", "“It is ordained by Divine decree.” The “must” of 9:22. " + c("Plummer","plummer",27633,"ordained by Divine decree")],
+ ["33", "“it can’t be”", "<i>ouk endechetai</i>", "“It is inadmissible. A severely ironical indictment of Jerusalem.” " + c("Robertson","rwp",8476,"inadmissible")],
+ ["34", "“that kills”", "<i>hē apokteinousa</i>", "Present tense: “This is her abiding character.” " + c("Plummer","plummer",27709,"abiding character")],
+ ["34", "“I wanted... you refused”", "<i>ēthelēsa... ouk ēthelēsate</i>", "The same verb twice: I willed, you did not will. A “tragic contrast.” " + c("Plummer","plummer",27760,"tragic contrast")]
+]);
+
+// ---------- Debated points ----------
+const views = (id, a) => { $(id).innerHTML = a.map(v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join(""); };
+views("warning", [
+ ["var(--c1)", "Plummer", "A real threat, passed on", "They “did not invent this alarm,” and need not have been plotting with Herod. But they “wanted to frighten Jesus into Judea,” within reach of the Sanhedrin.", c("Plummer","plummer",27530,"not invent this alarm")],
+ ["var(--c2)", "Farrar; Cyril; Calvin", "Their own scheme", "Farrar thinks the claim “probably quite untrue.” Cyril: they spoke “with pretended love,” afraid of losing the people. Calvin: they wanted to scare him into hiding.", c("Farrar","farrar",14572,"probably quite untrue") + " · " + c("Cyril","catena",5435,"pretended love") + " · " + c("Calvin","calvin2",6417,"anxious about his life")],
+ ["var(--c3)", "JFB; Barnes; Godet", "Herod's scheme", "Herod wanted Jesus gone, so he sent the Pharisees “under pretense of a friendly hint.” Godet suspects a “secret understanding.”", c("JFB","jfb",1618,"under pretense of a friendly hint") + " · " + c("Barnes","barnes",4743,"Herod might have sent these Pharisees") + " · " + c("Godet","godet2",6188,"suspect a feint")],
+ ["var(--c4)", "Edersheim", "Real danger, false concern", "The danger “might have been real enough,” but the advice to leave was “a ruse” to get him away from people who were listening.", c("Edersheim","elt",52103,"might have been real")]
+]);
+views("foxes", [
+ ["var(--c1)", "Plummer; Barnes; Bruce; Easton", "Cunning", "“A symbol of craftiness, not of rapacity.” Herod used “a threat which he had not the courage to execute.” The Talmud calls the fox “the sliest of beasts.”", c("Plummer","plummer",27567,"symbol of craftiness") + " · " + c("Barnes","barnes",4749,"emblem of slyness") + " · " + c("Easton","easton",6817,"proverbial cunning")],
+ ["var(--c2)", "JFB; Clarke; Henry", "Cunning and cruel", "“That crafty, cruel enemy of God's innocent servants.” Clarke: among the Jews, the emblem of “a wicked ruler, who united cunning with cruelty.”", c("JFB","jfb",1622,"crafty, cruel enemy") + " · " + c("Clarke","clarke",3556,"emblem of a wicked ruler") + " · " + c("Henry","henry",1991,"subtle as a fox")],
+ ["var(--c3)", "Godet; Farrar", "Contempt: no lion", "Not daring to show “the teeth of the lion, he uses the tricks of the fox.” A rabbi's advice: “prefer to be the tail of lions, but be not the head to foxes.”", c("Godet","godet2",6209,"teeth of the lion") + " · " + c("Farrar","farrar",14583,"unmitigated contempt") + " · " + c("Edersheim","esocial",5451,"tail of lions")],
+ ["var(--c4)", "Cyril; Theophylact; Pearce", "Not Herod, but the messenger", "The Greek says “this fox,” as if pointing at someone present. Plummer answers that “this” is a normal way to speak of something despised.", c("Cyril","catena",5439,"Go tell this fox") + " · " + c("Clarke, quoting Pearce","clarke",3558,"Bishop Pearce") + " · " + c("Plummer","plummer",27597,"condemned or despised")]
+]);
+views("house", [
+ ["var(--c1)", "Clarke; Calvin; Henry", "The Temple", "“Called here your house, not my house - I acknowledge it no longer.” Henry: “The temple, though richly adorned... is yet desolate if Christ has deserted it.”", c("Clarke","clarke",3584,"not my house") + " · " + c("Calvin","calvin3",4177,"no longer the house of God") + " · " + c("Henry","henry",1995,"though richly adorned")],
+ ["var(--c2)", "Plummer; Bede", "The city", "The home of her children. Bede: the Romans came, “plundering it as a deserted nest.”", c("Plummer","plummer",27770,"the city of Jerusalem") + " · " + c("Bede","catena",5463,"deserted nest")],
+ ["var(--c3)", "Godet", "The land and the nation", "The land God gave his people, “and especially Jerusalem.” He had guarded it; now its defense is left to them.", c("Godet","godet2",6374,"especially Jerusalem")]
+]);
+views("until", [
+ ["var(--c1)", "Cyril; Wieseler (in Godet)", "At the entry into Jerusalem", "The crowd of disciples shouts the verse on the Mount of Olives (19:38). Plummer finds this alone “quite inadequate” for so solemn a saying.", c("Cyril","catena",5469,"Osanna to the Son of David") + " · " + c("Godet","godet2",6398,"Wieseler") + " · " + c("Plummer","plummer",27796,"quite inadequate")],
+ ["var(--c2)", "Calvin; Theophylact; Henry", "At his return as judge", "Him “whom you now despise as a Redeemer” you “will find to be your Judge.” They will say it “when it is too late.”", c("Calvin","calvin3",4221,"find to be your Judge") + " · " + c("Theophylact","catena",5473,"When you have crucified Me") + " · " + c("Henry","henry",1995,"when it is too late")],
+ ["var(--c3)", "Plummer; Godet; Farrar; Edersheim", "When Israel turns to him", "The words point to “the future and final penitence of Israel.” Edersheim: “a better Hosanna than that which greeted His Royal Entry.”", c("Plummer","plummer",27801,"conversion of the Jews") + " · " + c("Godet","godet2",6415,"cry of penitent") + " · " + c("Farrar","farrar",14695,"final penitence of Israel") + " · " + c("Edersheim","elt",57461,"better Hosanna")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.88, r:"Jesus' base in Galilee, now behind him.", o:[-10,-6,"end"]},
+ {n:"Tiberias", lon:35.53, lat:32.79, r:"Herod's city on the lake, named for the emperor. " + c("Josephus","jos",10145,"called it Tiberias"), o:[-10,14,"end"]},
+ {n:"Pella", lon:35.62, lat:32.45, r:"Near the north end of Perea, by Josephus' reckoning. " + c("Smith","smith",23512,"from Pella"), o:[-10,4,"end"]},
+ {n:"Jericho", lon:35.44, lat:31.86, r:"Jesus passes through at 19:1, on the last stretch of this journey. " + c("19:1","web",897,""), o:[-8,-8,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"The goal, and the city “that kills the prophets.” Under a Roman governor, not Herod. " + c("Edersheim","esocial",371,"under Roman procurators"), o:[-2,20,"middle"]},
+ {n:"Machaerus", lon:35.63, lat:31.56, r:"Herod's fortress at the southern edge of Perea, where John was put to death: a prophet who did die outside Jerusalem. " + c("Easton","easton",9750,"Machaerus") + "; " + c("Plummer","plummer",27681,"had been murdered"), o:[-10,4,"end"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He turns a theory into a summons.", "Henry: Christ “came to guide men's consciences, not to gratify their curiosity. Ask not, ‘How many shall be saved?’ But, be they more or fewer, ‘Shall I be one of them?’” " + c("Henry","henry",1962,"not to gratify their curiosity") + "."],
+ ["Both few and many.", "Many confident people will be shut out; many unexpected people will come in. Augustine: “few in comparison with those who are lost, many when united with the angels” " + c("Catena","catena",5399,"few in comparison") + ". The number is left with God."],
+ ["Striving is not earning.", "Godet takes the struggle as “the humiliations of penitence, the struggles of conversion,” and the low gate as attachment to a lowly Messiah " + c("Godet","godet2",6048,"humiliations of penitence") + ". Some stress effort: many only wish to enter " + c("JFB","jfb",1592,"slothful endeavor") + ". Others stress time: they seek after the door is shut " + c("Plummer","plummer",27413,"time of salvation") + "."],
+ ["Nearness is not belonging.", "“To have known Christ after the flesh gives no claim to admission into the kingdom” " + c("Plummer","plummer",27442,"To have known Christ after the flesh") + ". Theophylact and Henry turn the warning on Christians who take the Lord's Supper and hear sermons " + c("Theophylact","catena",5409,"mystic table") + "; " + c("Henry","henry",1976,"Judas ate bread with Christ") + "."],
+ ["The nations come to Abraham's table.", "“The believing Gentiles are admitted as well as the faithful posterity of Abraham” " + c("Godet","godet2",6131,"believing Gentiles are admitted") + ". It is not simply Jew out and Gentile in: “There are some of each class who will be transferred to the other” " + c("Plummer","plummer",27513,"some of each") + "."],
+ ["No threat can shorten his time.", "Henry: enemies “can have no power to take us off as long as God has any work for us to do” " + c("Henry","henry",1991,"as long as God has any work") + ". “I complete my mission” most likely means his death " + c("Godet","godet2",6235,"that of His life") + "; " + c("Calvin","calvin2",6437,"offered in sacrifice") + ". Barnes takes it as finishing his work in Herod's land " + c("Barnes","barnes",4757,"ended my course here") + "."],
+ ["He speaks with God's own voice.", "Prophets were sent to Jerusalem. Jesus says, “How often <i>I</i> wanted to gather your children.” Calvin: he speaks “in the person of God,” and stoops to “the humble affection of a hen” " + c("Calvin","calvin3",4055,"speaking in the person of God") + "; " + c("Calvin","calvin3",4071,"humble affection of a hen") + "."],
+ ["Love can be refused.", "Godet: the words prove “the sad privilege which man possesses of resisting the most earnest drawings of grace” " + c("Godet","godet2",6345,"sad privilege") + ". Calvin distinguishes God's open invitation to all from his secret election " + c("Calvin","calvin3",4131,"The will of God, which is here mentioned") + ". Both hold the city to blame."]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["So are only a few people saved?", "Jesus does not say. Godet: he “confines Himself to saying that there will be many lost,” and verse 29 shows that many are saved too. The question to ask is whether you are going in.", c("Godet","godet2",6058,"does not say whether") + "; " + c("Godet","godet2",6133,"many persons saved")],
+ ["Why won't the master open the door?", "Because he does not know them. They had his company and his teaching but not his friendship, and he calls them “workers of iniquity.” There is also a time limit. The open door was the offer.", c("Edersheim","elt",52047,"inward relationship") + "; " + c("Bruce","bruce",15846,"not too")],
+ ["Who are the people from east, west, north and south?", "Gentiles, people of every nation, joining Israel's patriarchs and prophets at God's feast.", c("Clarke","clarke",3536,"the Gentiles, in every part of the world") + "; " + c("Robertson","rwp",8446,"four quarters of the earth")],
+ ["Is Jesus rejecting the Jewish people?", "No. Abraham, Isaac, Jacob and the prophets are at the table, and faithful Israelites with them. The warning is against counting on descent or nearness. He grieves for Jerusalem, and his last word about it is a welcome.", c("Godet","godet2",6131,"faithful posterity") + "; " + c("Farrar","farrar",14698,"door of Hope")],
+ ["Were the Pharisees trying to help?", "Possibly, but most of the sources doubt it. Bruce: “It is impossible to ascertain.”", c("Bruce","bruce",16018,"impossible to ascertain") + "; " + c("Edersheim","elt",52105,"from a ruse")],
+ ["Which Herod is this?", "Herod Antipas, who beheaded John the Baptist. His father, Herod the Great, is the Herod of the Christmas story.", c("Easton","easton",1299,"Herod Antipas, a son of Herod the Great")],
+ ["Did Jesus mean exactly three days?", "Probably not. It is “a well-known figurative expression” for a short, fixed time. Wieseler took it literally; Godet thought that drained the saying of meaning.", c("Edersheim","elt",52387,"well-known figurative expression") + "; " + c("Godet","godet2",6254,"Wieseler takes the three")],
+ ["Did every prophet die in Jerusalem?", "No. John the Baptist had died at Machaerus. Jesus is speaking with bitter irony: the holy city had killed so many prophets that the crime seemed to belong to it.", c("Plummer","plummer",27681,"had been murdered") + "; " + c("Robertson","rwp",8477,"severely ironical")],
+ ["Which prophets had been killed?", "Zechariah son of Jehoiada was stoned in the Temple court. Uriah fled to Egypt, was brought back, and was killed by King Jehoiakim.", c("2 Chronicles 24:20–22","chr2",11,"2 Chronicles 24:20-22") + "; " + c("Jeremiah 26:20–23","jer",837,"Jeremiah 26:20-23")],
+ ["“How often”? Had Jesus been to Jerusalem before?", "Yes. Luke tells little of it, but John describes several visits. This verse is evidence for them from Luke and Matthew.", c("Robertson","rwp",8504,"repeated") + "; " + c("Plummer","plummer",27731,"evidence from the Synoptists")]
+]);
+
+// ---------- Prophecy ----------
+Scene.rows("callbacks", [
+ ["13:27", c("Psalm 6:8","ps",298,"Psalm 6:8"), "“Depart from me, all you workers of iniquity.” The psalmist says it to his enemies; here the judge says it at the shut door. " + c("Robertson","rwp",8418,"Jesus quotes Psa"), "Quotation"],
+ ["13:35", c("Psalm 118:26","ps",3956,"Psalm 118:26"), "Word for word from the Greek Old Testament. The disciples say it at 19:38. " + c("Plummer","plummer",27802,"verbatim from LXX"), "Quotation; fulfilled in part at 19:38"],
+ ["13:29", c("Isaiah 25:6–9","isa",1979,"Isaiah 25:6-9"), "“Yahweh of Armies will make all peoples a feast.” The hope behind the great banquet. " + c("Edersheim","elt",29631,"prophetic figures as in Is"), "Messianic promise; the feast itself is still to come"],
+ ["13:29", c("Isaiah 49:12","isa",3357,"Isaiah 49:12") + "; " + c("Psalm 107:3","ps",3121,"Psalm 107:3"), "God's people gathered from afar, “from the east and from the west, from the north and from the south.” " + c("Farrar","farrar",14519,"obvious reference") + "; " + c("Plummer","plummer",27502,"four quarters of the globe"), "Allusion"],
+ ["13:34", c("Deuteronomy 32:11","deut",2051,"Deuteronomy 32:11") + "; " + c("Psalm 91:4","ps",2670,"Psalm 91:4"), "God as an eagle over its young; “Under his wings you will take refuge.” Farrar finds the hen “more tender and appealing.” " + c("Farrar","farrar",14666,"more tender and appealing"), "Allusion"],
+ ["13:34", c("2 Chronicles 24:20–22","chr2",11,"2 Chronicles 24:20-22"), "Zechariah, stoned “in the court of Yahweh’s house.” Jesus named him at 11:51. " + c("Easton","easton",18650,"stoned him with stones"), "Figure"],
+ ["13:33–34", c("Jeremiah 26:20–23","jer",837,"Jeremiah 26:20-23"), "Uriah prophesied against the city, fled, and was killed. Jesus will not flee. <span class='flag'>My observation</span>", "Figure"],
+ ["13:35", c("Jeremiah 22:5","jer",575,"Jeremiah 22:5"), "“This house will become a desolation.” " + c("Plummer","plummer",27766,"Jer. XXil. 5"), "Allusion"],
+ ["13:34–35", c("2 Chronicles 36:15–16","chr2",160,"2 Chronicles 36:15-16"), "God sent messengers “because he had compassion on his people and on his dwelling place,” and they were mocked “until there was no remedy.” " + c("Cross-references","tsk",1347,"36:15,16"), "Pattern; not yet in the index here"],
+ ["13:25", c("Genesis 7:16","gen",836,"Genesis 6:5-7:23"), "“Then Yahweh shut him in.” Henry compares the door of Noah's ark. " + c("Henry","henry",1970,"when Noah was safe in the ark"), "Figure; not yet in the index"],
+ ["13:32", c("Hosea 6:2","hos",117,"Hosea 6:2"), "“After two days... On the third day”: the same way of naming a short time. " + c("Plummer","plummer",27609,"Hos. vi. 2"), "Idiom; not yet in the index here"]
+]);
+Scene.rows("preds", [
+ ["13:32–33", "“The third day I complete my mission”; a prophet cannot perish outside Jerusalem.", "He is crucified at Jerusalem (23:33)."],
+ ["13:35", "“Your house is left to you desolate.”", "The Temple is burned and the city razed, AD 70. " + c("Josephus, War 7.1.1","war",13765,"demolish the entire city")],
+ ["13:35", "“You will not see me until you say, ‘Blessed is he who comes.’”", "Said by the disciples at 19:38 (" + c("text","web",934,"") + "); many look for a fuller fulfillment at Israel's turning or Christ's return."]
+]);
+
+// ---------- Game ----------
+Scene.cards("ideas", [
+ ["Two houses", "The player visits a feast-house with a narrow door and the Temple with its great gates. One fills; the other empties."],
+ ["The door that will shut", "The door is open while the crowd debates the number of the saved. Players who stay to argue hear it close."],
+ ["Guests from four directions", "Four roads lead to the table, with Isaiah 49:12, Psalm 107:3 and Isaiah 25:6 as cards to collect on the way."],
+ ["Who sent the warning?", "Question the Pharisees and weigh the clues. The game, like the sources, may leave the answer open."],
+ ["Fox and hen", "Two cards that answer each other: the ruler who hunts and the Lord who shelters."],
+ ["The unfinished song", "Psalm 118:26 as a tune: hummed by pilgrims here, sung by disciples at the entry, with Jerusalem's part left silent."]
+]);
+
+Scene.sources("srcs", {web:"The text; links to other scenes", kjv:"The text", grc:"The Greek text", rwp:"Greek words; the warning; the irony; the lament", plummer:"The door; the fox; the three days; the house; when they will say “Blessed”", godet2:"The narrow gate; Herod's intrigue; the lament", farrar:"Manuscript readings; the fox; the door of hope", bruce:"The host and the late guests; who used whom", calvin1:"The master as judge", calvin2:"The Pharisees; the third day", calvin3:"The hen; God's will; the Temple; the return", henry:"The question; courage; the house", jfb:"The shut door; Herod's message", clarke:"The fox; “your house”", barnes:"Friendship at table; gates shut at sunset", catena:"Early church readings", tsk:"Cross-references", elt:"Rabbinic background; the feast; the hen; Psalm 118; dating", esocial:"Lions and foxes; who governed where", jos:"Herod Antipas, Herodias, John, the banishment", war:"The end of the Temple and city", easton:"Antipas; fox; hen; Machaerus; the Temple", hobart:"The medical word for “cures”", smith:"Perea", ps:"Psalms 6, 91, 107, 118", isa:"Isaiah 25 and 49", jer:"Jeremiah 22 and 26", deut:"Deuteronomy 32", chr2:"2 Chronicles 24 and 36", gen:"The door of the ark", hos:"Hosea 6:2"});
+Scene.done();
+}
+</script>
+</body>
+</html>

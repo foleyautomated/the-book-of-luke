@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 54 breakdown: The cost of discipleship</title>
+<meta name="description" content="Luke 14:25–35: Jesus turns to the crowds following him and tells them the price of being his disciple. Step through “hate” as a Hebrew idiom, the cross, the half-built tower, the king with 10,000 against 20,000, renouncing all, and salt that has lost its taste.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: one picture per condition of discipleship, built by the script below. */
+#pic .vg{opacity:0;transition:opacity .45s;pointer-events:none}
+#pic .vg.on{opacity:1}
+#pic .hd{font-size:13px;font-weight:700}
+#pic .sm{font-size:10.5px}
+#pic .fl{font-size:11px;font-weight:700}
+#pic .road{stroke:light-dark(#d9c8a0,#4a3f2c);stroke-width:10;stroke-linecap:round}
+#pic .p{fill:var(--k,currentColor)}
+#pic .p.dim{opacity:.45}
+#pic .jc{--k:var(--red)}
+#pic .ln{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+#pic .thin{stroke:currentColor;stroke-width:1.2;fill:none}
+#pic .dash{stroke:currentColor;stroke-width:1.4;fill:none;stroke-dasharray:5 4;opacity:.7}
+#pic .wood{fill:light-dark(#9a7a4a,#7a5d35)}
+#pic .stone{fill:light-dark(#d8c9a6,#5a4e3b);stroke:currentColor;stroke-width:1}
+#pic .soil{fill:light-dark(#e6d7b2,#3a3022)}
+#pic .bub{fill:light-dark(#fffaf0,#2d251b);stroke:currentColor;stroke-width:1.2}
+#pic .u1{fill:var(--c1);stroke:light-dark(#fff,#111);stroke-width:1}
+#pic .u2{fill:var(--red);stroke:light-dark(#fff,#111);stroke-width:1}
+#pic .coin{fill:light-dark(#c9a23a,#b08a2a);stroke:currentColor;stroke-width:.8}
+#pic .peb{fill:light-dark(#8d8270,#a99c86)}
+#pic .salt{fill:light-dark(#ffffff,#e9e4d8);stroke:currentColor;stroke-width:1.2}
+#pic .flat{fill:light-dark(#c8c0ae,#6f675a);stroke:currentColor;stroke-width:1.2}
+#pic .no{fill:var(--red);font-weight:700;font-size:16px}
+#pic .rd{fill:var(--red)}
+#pic .rl{stroke:var(--red)}
+#pic .box{fill:var(--panel);stroke:currentColor;stroke-width:1.2}
+#pic .box.gone{opacity:.4}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 54 of 94</p>
+   <h1>A crowd is following, so Jesus turns around and tells them the price</h1>
+   <p class="lede">Great crowds are walking with Jesus, many expecting glory. He faces them: put me above father, mother and your own life; carry your own cross; count the cost before you build or go to war; renounce everything. Salt that loses its taste is good for nothing, not even the manure pile.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 14:25–35 (Matthew 10:37–38; 5:13; Mark 9:49–50)</dd>
+    <dt>Setting</dt><dd>On the road, with “great multitudes”; Edersheim places it in Peraea, east of the Jordan</dd>
+    <dt>People</dt><dd>Jesus and the crowds; in the sayings, a builder, his mockers, two kings and an envoy</dd>
+    <dt>When</dt><dd>Late in the journey to Jerusalem, about the winter of AD 32–33</dd>
+    <dt>OT callbacks</dt><dd>Levi “I have not seen him” (Deuteronomy 33:9); “hated” means loved less (Genesis 29:30–31; Deuteronomy 21:15); the salt of the covenant (Leviticus 2:13)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Nine pictures, one for each part of Jesus' warning: the crowd, a balance, the cross, a tower being planned, a half-built tower, two armies, an envoy, belongings given up, and salt thrown out">
+    <svg id="pic" viewBox="0 0 420 300" role="img" aria-label="A picture that changes with each step: a crowd following Jesus; a balance with family on one side and Christ on the other; a man carrying a cross behind Jesus; a builder counting pebbles before a planned tower; a half-built foundation and mocking neighbors; an army of ten thousand facing one of twenty thousand; an envoy walking out to ask for peace; a row of belongings given up; good salt beside flat salt that is thrown out."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#hate">“Hate”</a><a href="#culture">Towers and envoys</a><a href="#salt">Salt</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#king">The other king</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Three times: “he can't be my disciple”</h2>
+ <p>The refrain comes at verses 26, 27 and 33. The World English Bible softens verse 26 to “disregard”; the King James keeps the Greek's word, “hate,” from <i>miseō</i>, “an old and very strong verb … to hate, detest” (<a class="cite" data-src="rwp" data-line="8784" data-k="Hateth not (ou misei)">Robertson</a>). The tower and the king are only in Luke (<a class="cite" data-src="bruce" data-line="16837" data-k="peculiar to">Bruce</a>; <a class="cite" data-src="calvin1" data-line="19826" data-k="of which Matthew takes no notice">Calvin</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>25</b>Now great multitudes were going with him. He turned and said to them, <b>26</b>“If anyone comes to me, and doesn’t disregard his own father, mother, wife, children, brothers, and sisters, yes, and his own life also, he can’t be my disciple. <b>27</b>Whoever doesn’t bear his own cross and come after me, can’t be my disciple. <b>28</b>For which of you, desiring to build a tower, doesn’t first sit down and count the cost, to see if he has enough to complete it? <b>29</b>Or perhaps, when he has laid a foundation and isn’t able to finish, everyone who sees begins to mock him, <b>30</b>saying, ‘This man began to build and wasn’t able to finish.’ <b>31</b>Or what king, as he goes to encounter another king in war, will not sit down first and consider whether he is able with ten thousand to meet him who comes against him with twenty thousand? <b>32</b>Or else, while the other is yet a great way off, he sends an envoy and asks for conditions of peace. <b>33</b>So therefore, whoever of you who doesn’t renounce all that he has, he can’t be my disciple. <b>34</b>“Salt is good, but if the salt becomes flat and tasteless, with what do you season it? <b>35</b>It is fit neither for the soil nor for the manure pile. It is thrown out. He who has ears to hear, let him hear.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="728-L738">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>25</b>And there went great multitudes with him: and he turned, and said unto them, <b>26</b>If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple. <b>27</b>And whosoever doth not bear his cross, and come after me, cannot be my disciple. <b>28</b>For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it? <b>29</b>Lest haply, after he hath laid the foundation, and is not able to finish it, all that behold it begin to mock him, <b>30</b>Saying, This man began to build, and was not able to finish. <b>31</b>Or what king, going to make war against another king, sitteth not down first, and consulteth whether he be able with ten thousand to meet him that cometh against him with twenty thousand? <b>32</b>Or else, while the other is yet a great way off, he sendeth an ambassage, and desireth conditions of peace. <b>33</b>So likewise, whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple. <b>34</b>Salt is good: but if the salt have lost his savour, wherewith shall it be seasoned? <b>35</b>It is neither fit for the land, nor yet for the dunghill; but men cast it out. He that hath ears to hear, let him hear.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="728-L738">Source text</a> · <a class="cite" data-src="grc" data-line="728-L738">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 25</div><h3>He turns</h3><p>A great crowd is walking along with him. Jesus stops and faces them.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 26–27</div><h3>Two conditions</h3><p>“Hate” family and your own life; carry your own cross. Otherwise “he can't be my disciple.”</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 28–32</div><h3>Two parables</h3><p>A builder sits down to count the cost of a tower. A king sits down to weigh 10,000 men against 20,000.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 33</div><h3>The point</h3><p>Whoever does not renounce all he has cannot be my disciple.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 34–35</div><h3>Salt</h3><p>Flat salt is fit for neither soil nor manure; it is thrown out. Let him who has ears hear.</p></div>
+ </div>
+ <p class="src">Plummer's four “Conditions of Discipleship”: the cross to be borne, the cost to be counted, all possessions to be renounced, the spirit of sacrifice to be kept (<a class="cite" data-src="plummer" data-line="28440" data-k="Conditions of Discipleship">Plummer</a>).</p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The crowd expected a feast; Jesus warned them of a cross</h2>
+ <div class="two">
+  <div><h3>Who was following</h3>
+   <p>JFB: “doubtless people going to the passover, who moved along in clusters” (<a class="cite" data-src="jfb" data-line="1670" data-k="people going to the passover">JFB</a>). Farrar: “Galilaean pilgrims … on their way to one of the great Jewish feasts” (<a class="cite" data-src="farrar" data-line="15190" data-k="Galilaean pilgrims">Farrar</a>). Plummer: “They are disposed to believe that Jesus is the Messiah,” and they keep close “in order not to miss any of the expected glories and blessings” (<a class="cite" data-src="plummer" data-line="28446" data-k="disposed to believe">Plummer</a>). Henry: “many for love and more for company” (<a class="cite" data-src="henry" data-line="2075" data-k="many for love and more for company">Henry</a>).</p>
+   <p>Jesus turning is “a deliberate effort to check the wild and unthinking enthusiasm of the crowds who followed just to be following” (<a class="cite" data-src="rwp" data-line="8776" data-k="deliberate effort to check">Robertson</a>). Farrar: the warning “might have prevented them from following Him now, and shouting ‘Crucify Him’ afterwards” (<a class="cite" data-src="farrar" data-line="15193" data-k="shouting">Farrar</a>).</p>
+   <h3>The same words, a stronger mould</h3>
+   <p>Jesus had told the Twelve something like it before their first mission (Matthew 10:37–38). “Only it was now cast in a far stronger mould, as befitted the altered circumstances, in the near prospect of Christ's condemnation” (<a class="cite" data-src="elt" data-line="52227" data-k="far stronger mould">Edersheim</a>). Bruce: here these sayings “assume the character of popular preaching” (<a class="cite" data-src="bruce" data-line="16781" data-k="Concio ad populum">Bruce</a>). The salt saying “was thrice used by Christ with different applications” (Matthew 5:13; Mark 9:50) (<a class="cite" data-src="farrar" data-line="15316" data-k="thrice used by Christ">Farrar</a>).</p></div>
+  <div><h3>An age of building and war</h3>
+   <p>Plummer: “It is possible that in both parables Jesus was alluding to recent instances of such folly. It was an age of ostentatious building and reckless warfare” (<a class="cite" data-src="plummer" data-line="28505" data-k="possible that in both parables">Plummer</a>). The Herods “had a passion for great buildings and probably found many imitators” (<a class="cite" data-src="farrar" data-line="15264" data-k="passion for great buildings">Farrar</a>).</p>
+   <p>Farrar and Bruce allow an allusion to Herod Antipas and his father-in-law Aretas, king of Arabia (<a class="cite" data-src="farrar" data-line="15270" data-k="Herod Antipas">Farrar</a>; <a class="cite" data-src="bruce" data-line="17015" data-k="A reference in this parable">Bruce</a>). Antipas agreed to divorce Aretas's daughter to marry Herodias. She fled to her father by way of Machaerus, on “the borders of the dominions of Aretas and Herod.” There was also a quarrel “about their limits.” Both kings raised armies, and “all Herod's army was destroyed” (<a class="cite" data-src="jos" data-line="10561" data-k="Herod The Tetrarch Makes War With Aretas">Josephus</a>; <a class="cite" data-src="jos" data-line="10582" data-k="borders of the">Josephus</a>; <a class="cite" data-src="jos" data-line="10594" data-k="all Herod's army was destroyed">Josephus</a>). Some Jews saw it as God's “punishment of what he did against John” (<a class="cite" data-src="jos" data-line="10603" data-k="destruction of Herod's army">Josephus</a>). Easton dates the defeat to AD 36, after this scene (<a class="cite" data-src="easton" data-line="1412" data-k="war between Aretas and Herod Antipas">Easton</a>).</p>
+   <div class="pair">
+    <div style="--k:var(--c1)"><div class="lbl">Said to the Twelve · Matthew 10:37</div><div class="s">“loves father or mother more than me … is not worthy of me”</div></div>
+    <div style="--k:var(--red)"><div class="lbl">Said to the crowd · Luke 14:26</div><div class="s">“and hate not his father, and mother … he cannot be my disciple”</div></div>
+   </div>
+   <p class="src">Bruce: in Matthew it is a question of being “worthy”; in Luke, of being “an effective disciple” (<a class="cite" data-src="bruce" data-line="16801" data-k="question of being a disciple worthy">Bruce</a>). The wording of Matthew 10:37 is <span class="flag">Not from the archive</span>.</p></div>
+ </div>
+</div></section>
+
+<section id="hate" class="band"><div class="wrap">
+ <h2>“Hate” is the Hebrew way of saying “love me more”</h2>
+ <p>“The orientals use strong language where cooler spirits would speak of preference or indifference” (<a class="cite" data-src="rwp" data-line="8785" data-k="orientals use strong language">Robertson</a>). Clarke calls this reading “agreeable to the Hebrew idiom” (<a class="cite" data-src="clarke" data-line="3682" data-k="agreeable to the Hebrew idiom">Clarke</a>). The Old Testament uses “hate” this way more than once:</p>
+ <div class="then">
+  <div><span class="lbl">Genesis 29:30–31 · Leah and Rachel</span><div class="s">Jacob loved Rachel “more than Leah,” and Leah “was hated.”</div>
+   <ul><li>Henry: we must “love them less than Christ, as Leah is said to be hated when Rachel was better loved” (<a class="cite" data-src="henry" data-line="2081" data-k="as Leah is said to be hated">Henry</a>)</li><li>Also Godet and Farrar (<a class="cite" data-src="godet2" data-line="6723" data-k="Gen. xxix. 30, 31">Godet</a>; <a class="cite" data-src="farrar" data-line="15196" data-k="love less (Gen. xxix. 31)">Farrar</a>)</li></ul>
+   <p class="src">These verses are not in the archive's Genesis file; the quoted words are <span class="flag">Not from the archive</span>.</p></div>
+  <div><span class="lbl">Deuteronomy 21:15 · the two wives</span><div class="s">“If a man has two wives, the one beloved and the other hated …”</div>
+   <ul><li>Clarke: “one loved less than the other. This is the true notion of the word hate in Scripture” (<a class="cite" data-src="deut" data-line="822" data-k="true notion of the word hate">Clarke on Deuteronomy</a>)</li><li>Henry: “that is, manifestly loved less” (<a class="cite" data-src="deut" data-line="798" data-k="manifestly loved less">Henry on Deuteronomy</a>)</li></ul>
+   <p class="src"><a class="cite" data-src="deut" data-line="769" data-k="Deuteronomy 21:15-17">Deuteronomy 21:15–17</a></p></div>
+  <div><span class="lbl">Malachi 1:2–3 · Jacob and Esau</span><div class="s">“Jacob I loved, but Esau I hated.”</div>
+   <ul><li>Clarke: “I have loved Jacob - the Israelites, more than Esau - the Edomites” (<a class="cite" data-src="clarke" data-line="3682" data-k="Jacob have I loved">Clarke</a>)</li><li>Barnes and the Treasury list it with Genesis 29 and Deuteronomy 21 (<a class="cite" data-src="barnes" data-line="5042" data-k="Mal 1:2,3">Barnes</a>; <a class="cite" data-src="tsk" data-line="1403" data-k="Ge 29:30,31">TSK</a>)</li></ul></div>
+ </div>
+ <h3>Three explanations that agree in practice</h3>
+ <div class="cards" id="hateviews"></div>
+ <p>The key is the last item on the list: “yes, and his own life also.” The self, “most loved of all, therefore forming the climax, and also determining the sense” of “hate” (<a class="cite" data-src="bruce" data-line="16824" data-k="most loved of all">Bruce</a>). No one loathes his own life; he can put it second. Still, “it must not be watered down till the point is gone” (<a class="cite" data-src="rwp" data-line="8795" data-k="exaggerated contrast">Robertson</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A watchtower left as a stump made a man the village joke</h2>
+ <div class="two">
+  <div><h3>What kind of tower</h3>
+   <p>Vineyards had towers: “a tower for the watchmen and labourers generally” (<a class="cite" data-src="elt" data-line="58522" data-k="for the watchmen and labourers">Edersheim</a>). Isaiah's vineyard song: “built a tower in the middle of it” (<a class="cite" data-src="isa" data-line="328" data-k="Isaiah 5:1-7">Isaiah 5:1–7</a>), “to watch the vineyard against the depredations of man or beast” (<a class="cite" data-src="isa" data-line="409" data-k="to watch the vineyard">JFB on Isaiah</a>). Towers were built “as watch-towers in vineyard … and towers for defence” (<a class="cite" data-src="easton" data-line="17550" data-k="watch-towers in vineyard">Easton</a>).</p>
+   <p>The sources differ on this one. Bruce: it “need not be magnified into a grand house with a tower”; it may be “a tower of observation in a vineyard” (<a class="cite" data-src="bruce" data-line="16849" data-k="need not be magnified">Bruce</a>; <a class="cite" data-src="bruce" data-line="16858" data-k="tower of observa">Bruce</a>). Clarke: “no more than a dwelling house” with battlements on top (<a class="cite" data-src="clarke" data-line="3694" data-k="no more than a dwelling house">Clarke</a>). Basil: a city watchtower (<a class="cite" data-src="catena" data-line="5663" data-k="watch-tower fitted">Catena</a>). Jesus asks “which of you,” and the war parable already pictures the great undertaking, so Bruce's ordinary farm tower fits best (<a class="cite" data-src="bruce" data-line="16856" data-k="first emblem">Bruce</a>).</p></div>
+  <div><h3>The mockery</h3>
+   <p>“An unfinished tower is specially ridiculous: height is essential.” Jesus appeals “to one of the most sensitive feelings of human nature — shrinking from ridicule. Who would care to be spoken of all his days as the man who commenced a tower and could not finish it?” (<a class="cite" data-src="bruce" data-line="16976" data-k="unfinished">Bruce</a>; <a class="cite" data-src="bruce" data-line="16981" data-k="characteristic">Bruce</a>). “This man” is “contemptuous or sarcastic” (<a class="cite" data-src="rwp" data-line="8860" data-k="This fellow">Robertson</a>). The verb “to mock” is “to play like a child … to mock, scoff at” (<a class="cite" data-src="rwp" data-line="8853" data-k="play like a child">Robertson</a>).</p>
+   <p>Edersheim: “It was not enough that he was prepared to defray the expense of the foundations; he must look to the cost of the whole” (<a class="cite" data-src="elt" data-line="52248" data-k="defray the expense of the foundations">Edersheim</a>). Henry: count on “a great deal more than his workmen will tell him it will cost” (<a class="cite" data-src="henry" data-line="2087" data-k="count upon a great deal more">Henry</a>).</p>
+   <h3>Envoys while the enemy is far off</h3>
+   <p>The “envoy” (<i>presbeia</i>) was a body of elders, “like Japanese Elder Statesmen who are supposed to possess wisdom” (<a class="cite" data-src="rwp" data-line="8882" data-k="Elder Statesmen">Robertson</a>). Better “to withdraw in time, even though it involved humiliation, from what … would end in miserable defeat” (<a class="cite" data-src="elt" data-line="52253" data-k="far better to">Edersheim</a>).</p></div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">1 pebble</div><p>“Count” is <i>psēphizō</i>, from <i>psēphos</i>, a pebble used in voting and counting; “calculate” comes from the Latin <i>calculus</i>, a pebble (<a class="cite" data-src="rwp" data-line="8831" data-k="used in voting">Robertson</a>)</p></div>
+  <div style="--k:var(--c2)"><div class="big">2 to 1</div><p>“to beat 20,000 with 10,000 is possible, but it is an unlikely event” (<a class="cite" data-src="bruce" data-line="17007" data-k="to beat 20,000 with 10,000">Bruce</a>; <a class="cite" data-src="jfb" data-line="1678" data-k="two to one">JFB</a>)</p></div>
+  <div style="--k:var(--c4)"><div class="big">Sit first</div><p>Both men “sit down first”: “long and serious consideration. The matter cannot be settled off-hand” (<a class="cite" data-src="plummer" data-line="28515" data-k="represents long and">Plummer</a>)</p></div>
+ </div>
+</div></section>
+
+<section id="salt" class="band"><div class="wrap">
+ <h2>Flat salt helps neither the field nor the manure heap</h2>
+ <div class="two">
+  <div><h3>Where salt came from</h3>
+   <p>Salt seasoned food, was mixed into fodder, and was required on every grain offering (<a class="cite" data-src="easton" data-line="15481" data-k="Used to season food">Easton</a>). One great source lay by the Dead Sea: “The Jebel Usdum, to the south of the Dead Sea, is a mountain of rock salt about 7 miles long” (<a class="cite" data-src="easton" data-line="15503" data-k="Jebel Usdum">Easton</a>). G. A. Smith met “the salt-carriers from Jebel Usdum to Jerusalem” (<a class="cite" data-src="smith" data-line="12364" data-k="salt-carriers from Jebel Usdum">Smith</a>). The Rabbis' “salt of Sodom” was “probably rock salt from the southern end of the Dead Sea” (<a class="cite" data-src="etemple" data-line="2999" data-k="salt of Sodom">Edersheim, <i>Temple</i></a>).</p>
+   <h3>How salt goes flat</h3>
+   <p>Pure salt does not lose its taste by exposure (<a class="cite" data-src="easton" data-line="15499" data-k="as salt does">Easton</a>). Farrar: “if it have been spoilt by rain or exposure, it is only fit to be used for paths” (<a class="cite" data-src="farrar" data-line="15323" data-k="spoilt by rain or">Farrar</a>). Plummer points to “this savourless salt in Palestine” in the travelers Maundrell and Thomson. Thomson “saw large quantities of it literally thrown into the street” (<a class="cite" data-src="plummer" data-line="28644" data-k="savourless salt in Palestine">Plummer</a>; <a class="cite" data-src="plummer" data-line="28648" data-k="literally thrown into the street">Plummer</a>). Godet: “Salt was sometimes used to cover slippery ways” (<a class="cite" data-src="godet2" data-line="6898" data-k="slippery ways">Godet</a>). The usual explanation, that Dead Sea salt was mixed with earth and rain washed the real salt out, leaving a tasteless crust, is <span class="flag">Not from the archive</span> (it is in Barnes's note on Matthew 5:13, outside the archive's Luke files).</p></div>
+  <div><h3>Not for the soil, not for the dunghill</h3>
+   <p>Edersheim: “Salt in such condition was neither fit to improve the land, nor, on the other hand, to be mixed with the manure” (<a class="cite" data-src="elt" data-line="52270" data-k="fit to improve the land">Edersheim</a>). Bede: on land it is “hindered from bearing” (<a class="cite" data-src="catena" data-line="5695" data-k="hindered from bearing">Catena</a>). Calvin: salt “communicates barrenness even to dunghills” (<a class="cite" data-src="calvin1" data-line="11565" data-k="barrenness even to dunghills">Calvin</a>), as when Abimelech sowed Shechem with salt (<a class="cite" data-src="easton" data-line="15493" data-k="Abimelech">Easton</a>). Plummer: “Many things which have deteriorated or become corrupt are useful as manure … Savourless salt is not even of this much use” (<a class="cite" data-src="plummer" data-line="28635" data-k="useful as manure">Plummer</a>).</p>
+   <h3>A proverb for the impossible</h3>
+   <p>The question “seems to have been proverbial, and occurs in exactly the same words in the Talmud, apparently to denote a thing that is impossible” (<a class="cite" data-src="elt" data-line="42748" data-k="seems to have been proverbial">Edersheim</a>). Jesus applies it: “The disciple who had lost his distinctiveness would neither benefit the land, nor was he even fit, as it were, for the dunghill, and could only be cast out” (<a class="cite" data-src="elt" data-line="52272" data-k="lost his distinctiveness">Edersheim</a>). The Greek for “becomes flat” means literally “becomes foolish” (<a class="cite" data-src="plummer" data-line="28622" data-k="I am foolish">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Probably Peraea, in the land of a king about to lose a war</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Peraea and the Dead Sea, plotted by latitude and longitude: Pella, Jericho, Jerusalem, Machaerus and Jebel Usdum"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The coordinates are mine, not from the archive. The scene's own place is not named.</p></div>
+  <div><p>Luke names no place: “The journeying continues, but we are not told the direction” (<a class="cite" data-src="plummer" data-line="28445" data-k="not told the direction">Plummer</a>). Edersheim sets it among the last discourses in Peraea, Antipas's land east of the Jordan (<a class="cite" data-src="elt" data-line="51966" data-k="CLOSE OF THE PER">Edersheim</a>; <a class="cite" data-src="elt" data-line="35025" data-k="Peræa, east of the Jordan">Edersheim</a>). If so, the warring king may have been close to home: the border with Aretas ran near Machaerus. <span class="flag">My observation</span></p>
+   <div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>Follow with your eyes open: everything is the price</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="king" class="band"><div class="wrap">
+ <h2>Who is the king with twenty thousand? Jesus answers in verse 33</h2>
+ <p>Readers have asked whom the stronger king stands for. The sources give four answers.</p>
+ <div class="cards" id="kings"></div>
+ <p>The evidence favors the third. Verse 33 begins “So therefore” and gives the meaning: count the cost, which is all you have. Augustine: “The foregoing introduction tallies then with the final conclusion” (<a class="cite" data-src="catena" data-line="5681" data-k="The foregoing introduction tallies">Catena</a>). The weaker king's surrender pictures what a half-hearted follower ends up doing; it is not advice to make terms with evil (<a class="cite" data-src="calvin1" data-line="19855" data-k="compromise with our spiritual foe">Calvin</a>).</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The Law already put God above the closest family tie</h2>
+ <p>No prophecy is fulfilled here. The Old Testament supplies the idiom of “hate,” Levi's loyalty, and the salt of the covenant. What is new is that Jesus claims that loyalty for himself: “Would any merely human teacher venture to make such claims?” (<a class="cite" data-src="plummer" data-line="28485" data-k="Would any merely human teacher">Plummer</a>)</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links to other scenes</h3>
+ <div class="cards" id="links"></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>A big crowd is following Jesus toward Jerusalem, many expecting glory. He turns around and tells them the cost.</li>
+  <li>“Hate your father and mother” is a Hebrew way of saying “love me more.” Leah “was hated” because Jacob loved Rachel more. Matthew gives the same saying as “loves father or mother more than me.”</li>
+  <li>It does not cancel “Honor your father and mother.” When family and Christ pull in different directions, Christ wins. Levi showed that loyalty to God long before.</li>
+  <li>“Carry your own cross” was a picture everyone knew: a condemned man walking to his death.</li>
+  <li>A farmer who starts a watchtower without the money to finish becomes the village joke. Count the cost first.</li>
+  <li>A king with 10,000 facing 20,000 thinks hard, or sends envoys while there is time. Jesus explains the point himself: renounce everything.</li>
+  <li>Salt that has lost its taste is useless, not even good for the manure pile. A disciple without devotion is the same.</li>
+  <li>The warning is sharp, but the door is open: in the next scene sinners come close to listen, and Jesus welcomes them.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 14:25–35, especially the Semitic idiom of “hate”; first-century farm towers and their cost; whether the Antipas–Aretas conflict was live when Jesus spoke; the chemistry and trade of Dead Sea salt and why it went flat; whether salt was used on fields or manure heaps; and Catholic and Protestant readings of “renounce all.”</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of Genesis 29:30–31, Malachi 1:2–3, Deuteronomy 13:6–10 and Matthew 10:37; the leaching of impure Dead Sea salt by rain; the honor-and-shame remark; the winter AD 32–33 date (calculated); that Antipas's quarrel would be local news; the links to Scenes 53 and 63 and to Simon of Cyrene; and the map coordinates.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="54-the-cost-of-discipleship.md">Scene 54 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 54. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: nine pictures, one per step ----------
+const P = (x, b, s, cls) => `<g class="p ${cls || ""}" transform="translate(${x} ${b}) scale(${s})"><circle cy="-36" r="7"/><path d="M-9 0 L-6 -25 Q0 -30 6 -25 L9 0 Z"/></g>`;
+const T = (x, y, t, cls, a) => `<text class="${cls || "sm"}" x="${x}" y="${y}" text-anchor="${a || "middle"}">${t}</text>`;
+const head = (a, b) => T(210, 22, a, "hd") + T(210, 40, b);
+const army = (x0, y0, n, cls) => { let h = ""; for (let i = 0; i < n; i++) h += `<rect class="${cls}" x="${x0 + (i % 5) * 16}" y="${y0 + Math.floor(i / 5) * 16}" width="14" height="14" rx="2"/>`; return h; };
+const V = [];
+// 0 the crowd
+{ let h = head("“Now great multitudes were going with him.”", "Then “he turned and said to them …” (14:25)");
+  h += `<line class="road" x1="10" y1="252" x2="410" y2="252"/>`;
+  const xs = [30,52,70,92,112,130,150,172,190,210,232,252,272,292]; xs.forEach((x, i) => { h += P(x, 246 - (i % 3) * 14, .62, "dim"); });
+  h += `<g style="--k:var(--red)">${P(360, 248, .8, "")}</g>` + T(360, 278, "Jesus turns", "fl");
+  h += `<path class="ln rl" d="M392 170 Q360 130 330 170"/><path class="ln rl" d="M330 170 l-2 -10 M330 170 l9 -5"/>`;
+  h += T(160, 120, "pilgrims going up to the feast,") + T(160, 134, "many expecting the kingdom's glory") + T(160, 280, "the crowd", "fl");
+  V.push(h); }
+// 1 hate = love less
+{ let h = head("“… and hate not his father, and mother …”", "a Hebrew idiom: love less, put second (KJV 14:26)");
+  h += `<line class="ln" x1="210" y1="92" x2="210" y2="232"/><path class="ln" d="M180 232 L240 232"/><circle cx="210" cy="92" r="4" class="rd"/>`;
+  h += `<line class="ln" x1="90" y1="76" x2="330" y2="108"/>`;
+  h += `<path class="thin" d="M90 76 L62 118 M90 76 L118 118 M330 108 L302 150 M330 108 L358 150"/><path class="ln" d="M56 118 L124 118"/><path class="ln rl" d="M296 150 L364 150"/>`;
+  ["father · mother","wife · children","brothers · sisters","his own life"].forEach((t, i) => { h += T(90, 136 + i * 14, t); });
+  h += T(330, 142, "Christ", "fl rd") + T(330, 172, "weighs more");
+  h += T(210, 262, "Leah “was hated”: Jacob loved Rachel more (Gen 29:30–31)") + T(210, 278, "Matthew 10:37: “loves father or mother more than me”");
+  V.push(h); }
+// 2 the cross
+{ let h = head("“Whoever doesn't bear his own cross and come after me …”", "said first at 9:23; seen at 23:26, when Simon carries it after Jesus");
+  h += `<line class="road" x1="10" y1="252" x2="410" y2="252"/>`;
+  h += `<g style="--k:var(--red)">${P(320, 248, .8, "")}</g>` + T(320, 278, "Jesus", "fl");
+  h += `<g style="--k:var(--c1)">${P(190, 248, .8, "")}</g>` + T(190, 278, "the disciple", "fl");
+  h += `<g transform="rotate(-28 190 205)"><rect class="wood" x="160" y="200" width="104" height="9" rx="2"/><rect class="wood" x="226" y="176" width="9" height="56" rx="2"/></g>`;
+  h += T(210, 92, "a condemned man carried his own cross") + T(210, 106, "to the place of execution: a familiar sight");
+  h += `<path class="ln" d="M240 150 L290 150"/><path class="ln" d="M290 150 l-8 -5 M290 150 l-8 5"/>` + T(265, 140, "after me");
+  V.push(h); }
+// 3 sit down and count
+{ let h = head("“… doesn't first sit down and count the cost?”", "count = psēphizō, from psēphos, a pebble");
+  h += `<path class="dash" d="M280 240 L280 78 L296 64 L330 64 L346 78 L346 240"/>` + T(313, 58, "the tower he wants");
+  h += `<rect class="stone" x="276" y="226" width="74" height="14"/>` + T(313, 256, "foundation first");
+  h += `<rect class="wood" x="72" y="214" width="34" height="6"/><line class="ln" x1="78" y1="220" x2="78" y2="242"/><line class="ln" x1="100" y1="220" x2="100" y2="242"/>`;
+  h += `<g style="--k:var(--c1)" transform="translate(89 214) scale(.75)"><circle cy="-36" r="7" class="p"/><path class="p" d="M-9 0 L-6 -25 Q0 -30 6 -25 L9 0 Z"/></g>`;
+  for (let i = 0; i < 10; i++) h += `<circle class="peb" cx="${132 + (i % 5) * 14}" cy="${206 + Math.floor(i / 5) * 14}" r="5"/>`;
+  for (let i = 0; i < 6; i++) h += `<circle class="coin" cx="${132 + (i % 5) * 14}" cy="${246 + Math.floor(i / 5) * 14}" r="5"/>`;
+  h += T(200, 210, "cost: 10", "sm", "start") + T(200, 250, "in hand: 6", "sm", "start");
+  h += T(150, 118, "“to see if he has enough") + T(150, 132, "to complete it”");
+  V.push(h); }
+// 4 the mockery
+{ let h = head("“This man began to build and wasn't able to finish.”", "everyone who sees begins to mock him (14:29–30)");
+  h += `<path class="dash" d="M280 212 L280 78 L296 64 L330 64 L346 78 L346 212"/>`;
+  h += `<rect class="stone" x="276" y="226" width="74" height="14"/><rect class="stone" x="279" y="212" width="68" height="14"/>`;
+  h += `<g style="--k:var(--c1)">${P(372, 248, .7, "")}</g>` + T(372, 272, "the builder", "fl");
+  [70, 112, 154].forEach(x => { h += `<g style="--k:var(--c2)">${P(x, 248, .7, "")}</g>`; }); h += T(112, 272, "the neighbors", "fl");
+  h += `<rect class="bub" x="44" y="96" width="140" height="60" rx="8"/><path class="bub" d="M104 156 L112 172 L122 156"/>`;
+  h += T(114, 116, "“This man began") + T(114, 130, "to build and wasn't") + T(114, 144, "able to finish.”");
+  h += T(313, 150, "height was the point;") + T(313, 164, "a stump is a joke");
+  V.push(h); }
+// 5 two armies
+{ let h = head("“… whether he is able with ten thousand …”", "“… to meet him who comes against him with twenty thousand” (14:31)");
+  h += army(24, 110, 10, "u1") + army(316, 78, 20, "u2");
+  h += T(64, 160, "10,000", "fl") + T(64, 174, "his army") + T(356, 160, "20,000", "fl") + T(356, 174, "the other king");
+  h += T(210, 112, "each square = 1,000 men") + T(210, 132, "two to one");
+  h += `<path class="rd" d="M48 214 l6 -10 l6 6 l6 -10 l6 10 l6 -6 l6 10 z"/>`;
+  h += `<rect class="wood" x="40" y="242" width="50" height="6"/><g style="--k:var(--c1)" transform="translate(66 242) scale(.7)"><circle class="p" cy="-36" r="7"/><path class="p" d="M-9 0 L-6 -25 Q0 -30 6 -25 L9 0 Z"/></g>`;
+  h += T(150, 236, "the king sits down first", "sm", "start") + T(150, 250, "and takes counsel with himself", "sm", "start");
+  V.push(h); }
+// 6 the envoy
+{ let h = head("“… while the other is yet a great way off …”", "“… he sends an envoy and asks for conditions of peace” (14:32)");
+  h += army(14, 110, 10, "u1") + army(326, 78, 20, "u2");
+  h += `<path class="dash" d="M100 200 Q210 240 320 200"/>`;
+  h += `<g style="--k:var(--c4)">${P(196, 228, .6, "")}${P(214, 228, .6, "")}</g><line class="thin" x1="222" y1="226" x2="222" y2="190"/><rect x="222" y="190" width="16" height="10" class="salt"/>`;
+  h += T(210, 256, "the envoy: presbeia, a party of elders", "fl") + T(210, 272, "Who is the other king? See “The other king” below.");
+  h += T(210, 120, "too weak to win?") + T(210, 134, "make terms before the battle");
+  V.push(h); }
+// 7 renounce all
+{ let h = head("“… whoever of you who doesn't renounce all that he has …”", "renounce = apotassomai, “say good-bye to,” the verb of 9:61");
+  ["house","fields","purse","family","his own life"].forEach((t, i) => { const x = 22 + i * 78; h += `<rect class="box gone" x="${x}" y="96" width="68" height="40" rx="6"/>` + T(x + 34, 121, t); h += `<path class="ln" d="M${x + 34} 142 L${x + 34} 172"/><path class="ln" d="M${x + 34} 172 l-5 -7 M${x + 34} 172 l5 -7"/>`; });
+  h += `<rect class="box" x="120" y="186" width="180" height="40" rx="6" style="stroke:var(--red)"/>` + T(210, 211, "Christ first", "fl rd");
+  h += T(210, 254, "the point of both parables: the cost is everything") + T(210, 270, "“he can't be my disciple” (14:33)", "fl");
+  V.push(h); }
+// 8 salt
+{ let h = head("“Salt is good, but if the salt becomes flat …”", "“… it is fit neither for the soil nor for the manure pile” (14:34–35)");
+  h += `<path class="salt" d="M30 170 Q70 100 110 170 Z"/>` + T(70, 190, "salt: good", "fl") + T(70, 204, "seasons, preserves");
+  h += `<path class="flat" d="M170 170 Q210 112 250 170 Z"/>` + T(210, 190, "flat, tasteless", "fl") + T(210, 204, "spoilt by rain");
+  h += `<rect class="soil" x="292" y="78" width="110" height="34" rx="6"/>` + T(347, 99, "the soil") + T(392, 100, "×", "no");
+  h += `<path class="soil" d="M292 162 Q347 122 402 162 Z"/>` + T(347, 156, "manure pile") + T(392, 150, "×", "no");
+  h += `<path class="ln" d="M252 142 L288 98 M252 150 L288 148"/>`;
+  h += `<path class="ln rl" d="M210 214 L210 240 L120 240"/><path class="ln rl" d="M120 240 l8 -5 M120 240 l8 5"/>` + T(250, 244, "“It is thrown out.”", "fl", "start");
+  h += T(210, 276, "“He who has ears to hear, let him hear.”", "fl rd");
+  V.push(h); }
+$("pic").innerHTML += V.map((h, i) => `<g class="vg" data-v="${i}">${h}</g>`).join("");
+const VG = [...document.querySelectorAll("#pic .vg")];
+
+Scene.stepper("steps", [
+ {t:"The crowd", h:"Great crowds are walking with him, and he turns around", p:"Many think the kingdom's glory is near and keep close so as not to miss it. Jesus stops and faces them: “a deliberate effort to check the wild and unthinking enthusiasm of the crowds who followed just to be following.”", s:c("Robertson","rwp",8776,"deliberate effort to check") + " · " + c("Plummer","plummer",28446,"disposed to believe") + " · " + c("JFB","jfb",1670,"people going to the passover")},
+ {t:"“Hate”", h:"“Hate” means love less: Christ must weigh more than family and self", p:"The Hebrew idiom: Leah “was hated” because Jacob loved Rachel more. Matthew gives it as “loves father or mother more than me.” “Yes, and his own life also” shows the sense: no one loathes his own life, but he can put it second. This does not cancel “Honor your father and mother”; it applies when the two pull apart.", s:c("Clarke","clarke",3682,"agreeable to the Hebrew idiom") + " · " + c("Bruce","bruce",16811,"practical meaning is love less") + " · " + c("Plummer","plummer",28464,"Does not hate them so")},
+ {t:"The cross", h:"Carry your own cross and come after me", p:"Everyone knew the sight: a condemned man carrying his cross to execution. Crucifixion had been “common enough in Palestine since the days of Antiochus Epiphanes.” Jesus said it first after Peter's confession (9:23); Luke will show it literally when Simon of Cyrene carries the cross after Jesus (23:26).", s:c("Robertson","rwp",8819,"Antiochus Epiphanes") + " · " + c("Plummer","plummer",28490,"Carrying his own") + " · " + c("Chrysostom, in the Catena","catena",5651,"death before our eyes")},
+ {t:"The builder", h:"Sit down first and count the cost", p:"A farmer wants a watchtower for his vineyard. Before he lays a stone he sits down and counts, the verb from <i>psēphos</i>, a pebble. “It was not enough that he was prepared to defray the expense of the foundations; he must look to the cost of the whole.”", s:c("Robertson","rwp",8831,"used in voting") + " · " + c("Edersheim","elt",52248,"defray the expense of the foundations") + " · " + c("Bruce","bruce",16858,"tower of observa")},
+ {t:"The mockers", h:"A bare foundation is a public joke", p:"“An unfinished tower is specially ridiculous: height is essential.” The neighbors sneer “This fellow.” Godet: “Nothing injures the gospel like those relapses, the ordinary results of hasty profession.”", s:c("Bruce","bruce",16976,"unfinished") + " · " + c("Robertson","rwp",8860,"This fellow") + " · " + c("Godet","godet2",6803,"Nothing injures the gospel")},
+ {t:"Two armies", h:"Ten thousand against twenty thousand", p:"A king with half the other's army does not rush into battle. He sits down and takes counsel. “To beat 20,000 with 10,000 is possible, but it is an unlikely event … the case manifestly calls for deliberation.”", s:c("Bruce","bruce",17007,"to beat 20,000 with 10,000") + " · " + c("Robertson","rwp",8870,"deliberate, to ponder") + " · " + c("JFB","jfb",1678,"two to one")},
+ {t:"The envoy", h:"Ask for terms while the enemy is far off", p:"If he cannot win, he sends a party of elders to ask for peace before the armies meet. Better “to withdraw in time, even though it involved humiliation.” Who the other king stands for is debated (below); Plummer: these details “by themselves mean nothing.”", s:c("Robertson","rwp",8882,"Elder Statesmen") + " · " + c("Edersheim","elt",52253,"far better to") + " · " + c("Plummer","plummer",28561,"futility of asking what the tower")},
+ {t:"Renounce all", h:"The point: say good-bye to everything you have", p:"“So therefore, whoever of you who doesn't renounce all that he has, he can't be my disciple.” The verb is the one used for “say good-bye” in 9:61. “All disciples must be ready to renounce their possessions. Many of the first disciples were called upon actually to do so.”", s:c("Robertson","rwp",8904,"say good-bye to") + " · " + c("Plummer","plummer",28588,"All disciples must be ready to renounce") + " · " + c("Bede, in the Catena","catena",5685,"difference between renouncing all things and leaving all things")},
+ {t:"Salt", h:"Flat salt is thrown out", p:"Salt spoilt by rain was useless: “neither fit to improve the land, nor … to be mixed with the manure.” So is a disciple who has lost his devotion. “He who has ears to hear, let him hear.”", s:c("Edersheim","elt",52270,"fit to improve the land") + " · " + c("Farrar","farrar",15323,"spoilt by rain or") + " · " + c("Plummer","plummer",28637,"self-devotion")}
+], (i) => { VG.forEach((g, j) => g.classList.toggle("on", j === i)); }, {unit:"Step", next:"Next", prev:"Previous"});
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["25", "“were going with him”", "<i>suneporeuonto</i>", "Imperfect: they kept going along with him. " + c("Robertson","rwp",8781,"suneporeuonto")],
+ ["25", "“He turned”", "<i>strapheis</i>", "“A dramatic act on the part of Jesus.” " + c("Robertson","rwp",8777,"dramatic act")],
+ ["26", "“comes to me … my disciple”", "<i>erchetai pros me … mathētēs</i>", "Godet: coming is outward attachment; being a disciple is “actual dependence on His person and Spirit.” " + c("Godet","godet2",6715,"denotes outward")],
+ ["26", "“hate”", "<i>misei</i>", "A very strong verb; here “the practical meaning is love less.” " + c("Robertson","rwp",8784,"Hateth not (ou misei)") + "; " + c("Bruce","bruce",16811,"practical meaning is love less")],
+ ["26", "“wife”", "<i>tēn gunaika</i>", "Not in Matthew; a comment on “I have married a wife” (14:20). " + c("Robertson","rwp",8796,"and wife") + "; " + c("Plummer","plummer",28474,"comment, whether")],
+ ["26", "“yes, and his own life also”", "<i>eti te kai tēn psuchēn heautou</i>", "One “bundle of renuncianda” (things to give up). “Martyrdom should be an ever-present possibility.” " + c("Robertson","rwp",8800,"renuncianda") + "; " + c("Robertson","rwp",8803,"Martyrdom")],
+ ["27", "“bear his own cross”", "<i>bastazei ton stauron heautou</i>", "<i>Bastazō</i> of the cross only here and John 19:17. " + c("Robertson","rwp",8811,"Each follower has a cross")],
+ ["28", "“tower”", "<i>purgon</i>", "A wall tower, a vineyard watchtower, or a refuge. " + c("Robertson","rwp",8823,"watchtower in a vineyard")],
+ ["28", "“count the cost”", "<i>psēphizei tēn dapanēn</i>", "Count with pebbles; the cost is “something which eats up one's resources.” " + c("Robertson","rwp",8831,"used in voting") + "; " + c("Robertson","rwp",8836,"eats up")],
+ ["28", "“to complete it”", "<i>eis apartismon</i>", "A rare word, only here in the New Testament. " + c("Robertson","rwp",8839,"rare and late")],
+ ["29", "“to mock”", "<i>empaizein</i>", "“To play like a child … to mock, scoff at.” " + c("Robertson","rwp",8853,"play like a child")],
+ ["31", "“encounter … in war”", "<i>sumbalein … eis polemon</i>", "“To clash in war.” " + c("Robertson","rwp",8865,"clash in war")],
+ ["32", "“an envoy”", "<i>presbeian</i>", "A delegation of elders; in the New Testament only here and 19:14. " + c("Robertson","rwp",8882,"Elder Statesmen")],
+ ["33", "“renounce”", "<i>apotassetai</i>", "“Say good-bye to (Luke 9:61), to renounce.” " + c("Robertson","rwp",8904,"say good-bye to")],
+ ["34", "“becomes flat”", "<i>mōranthē</i>", "Literally “becomes foolish.” " + c("Plummer","plummer",28622,"I am foolish")],
+ ["35", "“fit”", "<i>eutheton</i>", "The word of 9:62. Luke the physician: “of frequent occurrence in the medical writers.” " + c("Hobart","hobart",6119,"St. Luke (xiv. 35)") + "; " + c("Hobart","hobart",6138,"frequent occurrence in the medical")],
+ ["35", "“manure pile”", "<i>koprian</i>", "A colloquial word, only here in the New Testament. " + c("Robertson","rwp",8913,"Dunghill (koprian)") + "; " + c("Plummer","plummer",28655,"colloquial")]
+]);
+
+// ---------- Three readings of "hate" ----------
+Scene.cards("hateviews", [
+ ["Love less", "The Hebrew comparison: “does not love his father less than he loves me.” Clarke, Barnes, Henry, Bruce. " + c("Barnes","barnes",5038,"does not love his") + "; " + c("Clarke","clarke",3682,"expresses the true meaning of this word")],
+ ["When they stand in the way", "“The case supposed is one in which choice must be made between natural affection and loyalty to Christ. In most cases these two are not incompatible.” Plummer, Farrar, Robertson, Edersheim. " + c("Plummer","plummer",28464,"Does not hate them so") + "; " + c("Robertson","rwp",8789,"element of choice") + "; " + c("Farrar","farrar",15201,"hate by comparison")],
+ ["Hate the selfish life in them", "Godet keeps the plain sense: the loved ones stand for “our natural life … which separates us from God.” Gregory: this hatred comes “not from inclination or passion, but from love.” " + c("Godet","godet2",6739,"only thing to be") + "; " + c("Catena","catena",5645,"proceeds not from inclination")],
+ ["Not against the fifth commandment", "“We are not at liberty literally to hate our parents. This would be expressly contrary to the fifth commandment.” Jesus condemned neglect of parents (Matthew 15:4). The same answer as in <a href='39-would-be-followers.html'>Scene 39</a>. " + c("Barnes","barnes",5042,"expressly contrary to the fifth commandment") + "; " + c("Plummer","plummer",28469,"would be monstrous") + "; " + c("Exodus 20:12","exod",2852,"Exodus 20:12-16")]
+]);
+
+// ---------- The other king ----------
+Scene.cards("kings", [
+ ["The devil or the world", "Augustine: the Christian's simplicity against “the subtlety of the devil.” Theophylact: “sin reigning in our mortal body.” Godet: “not God, but the prince of this world.” " + c("Catena","catena",5673,"subtlety of the devil") + "; " + c("Catena","catena",5675,"sin reigning in our mortal body") + "; " + c("Godet","godet2",6838,"untenable")],
+ ["God the judge", "Gregory: the coming King, to whom we send “our tears, our works of mercy.” Henry's second application: sinners at war with God should make peace in time. JFB and Godet reject this. " + c("Catena","catena",5679,"our tears, our works of mercy") + "; " + c("Henry","henry",2091,"another way applicable") + "; " + c("JFB","jfb",1678,"go wide of the mark")],
+ ["No one: the details are scenery", "Plummer: they “by themselves mean nothing.” Would Christ suggest coming to terms with Satan? Would he rate God's power over man's at two to one? Calvin: “idle to treat parables as applying in every minute point.” " + c("Plummer","plummer",28561,"futility of asking what the tower") + "; " + c("Plummer","plummer",28574,"make him mean Satan") + "; " + c("Calvin","calvin1",19857,"idle to treat parables") + "; " + c("Robertson","rwp",8910,"minor details do not matter")],
+ ["A real king next door", "Farrar and Bruce allow an allusion to Herod Antipas and King Aretas, whose quarrel ended in Antipas's defeat. " + c("Farrar","farrar",15270,"Herod Antipas") + "; " + c("Bruce","bruce",17015,"A reference in this parable")]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Pella", lon:35.62, lat:32.45, r:"Northern limit of Peraea. “Machærus … marked the extreme point south, as Pella that north, in Peræa.” " + c("Edersheim","elt",35120,"extreme point south"), o:[10,4,"start"]},
+ {n:"Jericho", lon:35.44, lat:31.86, r:"On the pilgrims' road up to Jerusalem from the Jordan valley (the route is my inference).", o:[-10,-6,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"Where the journey ends, and the cross. " + c("Edersheim","elt",52228,"near prospect of Christ's condemnation"), o:[-10,14,"end"]},
+ {n:"Machaerus", lon:35.63, lat:31.56, r:"Antipas's fortress on the border with Aretas, “the boundary fortress in the south-east (towards Arabia).” Antipas's first wife fled to her father this way. " + c("Edersheim","elt",35122,"boundary fortress") + "; " + c("Josephus","jos",10582,"borders of the"), o:[10,4,"start"]},
+ {n:"Jebel Usdum", lon:35.39, lat:31.08, r:"“A mountain of rock salt” at the south end of the Dead Sea; salt-carriers took it up to Jerusalem. " + c("Easton","easton",15503,"Jebel Usdum") + "; " + c("Smith","smith",12364,"salt-carriers from Jebel Usdum"), o:[10,4,"start"]}
+], {route:["Pella","Jericho","Jerusalem"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Christ above every tie.", "Calvin: Jesus does not “lay aside human affections,” but wants all love “so regulated as to assign the highest rank to piety.” Henry: “When our duty to our parents comes in competition with our evident duty to Christ, we must give Christ the preference.” " + c("Calvin","calvin1",19760,"lay aside human affections") + "; " + c("Henry","henry",2081,"Not that their persons must be in any degree hated")],
+ ["He claims what the Law gave to God.", "Levi “said of his father, and of his mother, ‘I have not seen him’” for God's sake. Jesus asks that loyalty for himself: “comes to me … my disciple.” " + c("Deuteronomy 33:9","deut",2211,"Deuteronomy 33:9") + "; " + c("Henry","henry",2081,"as Levi's was") + "; " + c("Plummer","plummer",28485,"Would any merely human teacher")],
+ ["The cross is part of the deal.", "“Each follower has a cross which he must bear as Jesus did his.” Calvin: “in bearing the cross, we are the companions of Christ.” " + c("Robertson","rwp",8811,"Each follower has a cross") + "; " + c("Calvin","calvin1",19788,"companions of Christ")],
+ ["Think before you start.", "“It is folly to begin without much consideration.” Henry: “It is better never to begin than not to proceed.” Godet: Jesus had counted it himself, in the wilderness. " + c("Plummer","plummer",28537,"lesson conveyed") + "; " + c("Henry","henry",2085,"better never to begin") + "; " + c("Godet","godet2",6795,"what Jesus had done in the wilderness")],
+ ["God supplies what the cost requires.", "Calvin: if we calculate, “we are all destitute of power to lay a single stone,” but “the materials, expense, arms, and forces, are supplied by the Lord out of heaven.” Henry: “My grace is sufficient for thee.” " + c("Calvin","calvin1",19874,"calculate the expense") + "; " + c("Henry","henry",2087,"My grace is sufficient for thee")],
+ ["Renounce all.", "Bede: few “leave all things,” but all the faithful must “renounce all things,” holding the world's goods without being held by them. Catholic and Protestant readers agree on the inner surrender. " + c("Catena","catena",5685,"difference between renouncing all things and leaving all things") + "; " + c("Calvin","calvin1",19887,"prefer Christ so greatly")],
+ ["A disciple without devotion is flat salt.", "“Genuine disciples are an excellent thing, valuable as salt to a corrupt world, but spurious disciples are as utterly worthless as salt which has lost its savour.” Godet: “without previous heating there is no deadly chill.” " + c("Bruce","bruce",17070,"genuine disciples are an excellent thing") + "; " + c("Godet","godet2",6901,"reserved attitude")],
+ ["Hear it and do it.", "Bede: “Let him hear also not by despising, but by doing what he has learnt.” The same call followed the sower (8:8). " + c("Catena","catena",5699,"but by doing what he has learnt") + "; " + c("Robertson","rwp",8917,"ears to hear")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Did Jesus really tell people to hate their parents?", "No. “Hate” is a Hebrew way of saying “love less” or “put second.” Matthew gives the same saying as “loves father or mother more than me.”", c("Clarke","clarke",3682,"expresses the true meaning of this word") + "; " + c("Barnes","barnes",5042,"love them less than we love Christ")],
+ ["Where else does the Bible talk like that?", "Leah “was hated” because Jacob loved Rachel more (Genesis 29:30–31); the law of the “beloved” and “hated” wife (Deuteronomy 21:15); “Jacob I loved, Esau I hated” (Malachi 1:2–3).", c("Henry","henry",2081,"as Leah is said to be hated") + "; " + c("Deuteronomy 21:15–17","deut",769,"Deuteronomy 21:15-17") + "; " + c("TSK","tsk",1403,"Mal 1:2,3")],
+ ["Doesn't this break “Honor your father and mother”?", "No. Jesus condemned neglect of parents (Matthew 15:4). This applies when family and Christ pull in opposite directions; then Christ comes first.", c("Robertson","rwp",8788,"Matt. 15:4 proves") + "; " + c("Calvin","calvin1",19760,"lay aside human affections")],
+ ["Why does he mention “wife”?", "Probably a comment on the guest who said “I have married a wife, and therefore I can't come” in the parable just before.", c("Robertson","rwp",8796,"and wife") + "; " + c("Plummer","plummer",28474,"comment, whether")],
+ ["Would the crowd know what “carry his cross” meant?", "Yes. Crucifixion had been common in Palestine for two centuries, and the condemned carried their own crosses.", c("Robertson","rwp",8819,"Antiochus Epiphanes") + "; " + c("Plummer","plummer",28490,"Carrying his own")],
+ ["What kind of tower?", "Probably a farm or vineyard watchtower. Some think of a house with battlements.", c("Bruce","bruce",16858,"tower of observa") + "; " + c("Clarke","clarke",3694,"no more than a dwelling house")],
+ ["Who is the king with twenty thousand?", "The sources differ: the devil, God, or no one. Jesus explains it in verse 33: count the cost.", c("Plummer","plummer",28561,"futility of asking what the tower") + "; " + c("Godet","godet2",6838,"untenable")],
+ ["Was there a real war like that?", "Possibly. Herod Antipas quarrelled with King Aretas, who later destroyed his army.", c("Farrar","farrar",15270,"Herod Antipas") + "; " + c("Josephus","jos",10594,"all Herod's army was destroyed")],
+ ["Is Jesus trying to put people off?", "No. He wants them to follow with their eyes open. A careless start ends in a shameful stop.", c("Plummer","plummer",28537,"lesson conveyed") + "; " + c("Godet","godet2",6803,"Nothing injures the gospel")],
+ ["Must every Christian give away everything?", "Every disciple must be ready to; some are actually called to. Bede: all “renounce” all, though only some “leave” all.", c("Plummer","plummer",28588,"All disciples must be ready to renounce") + "; " + c("Catena","catena",5685,"difference between renouncing all things and leaving all things")],
+ ["How can salt lose its taste?", "Pure salt can't. Palestinian salt was impure, and rain spoiled it; travelers saw spoiled salt thrown into the street. The Rabbis used the saying for something impossible.", c("Farrar","farrar",15323,"spoilt by rain or") + "; " + c("Plummer","plummer",28644,"savourless salt in Palestine") + "; " + c("Edersheim","elt",42748,"seems to have been proverbial")],
+ ["Why mention soil and manure?", "They are the last uses left for spoiled things. Spoiled salt fails even there: it does not improve the land, and it is not fit to mix with manure.", c("Edersheim","elt",52270,"fit to improve the land") + "; " + c("Catena","catena",5695,"hindered from bearing")]
+]);
+
+// ---------- Callbacks ----------
+const ot = (label, key, line, k) => "<br><span class='src'>" + c(label, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["14:26", "Deut 33:9" + ot("Deuteronomy","deut",2211,"Deuteronomy 33:9"), "Levi said of father and mother “I have not seen him,” keeping God's covenant. Henry, Barnes, Farrar, TSK. " + c("Henry","henry",2081,"as Levi's was") + "; " + c("JFB on Deuteronomy","deut",2249,"unsparing severity"), "Allusion (in the index)"],
+ ["14:26", "Gen 29:30–31", "Leah “hated” = loved less. Not in the archive's Genesis file. " + c("Clarke","clarke",3682,"Leah's being hated"), "Idiom (not yet in the index)"],
+ ["14:26", "Deut 21:15–17" + ot("Deuteronomy","deut",769,"Deuteronomy 21:15-17"), "The “beloved” and the “hated” wife. " + c("Barnes","barnes",5042,"De 21:15-17"), "Idiom (not yet in the index)"],
+ ["14:26", "Mal 1:2–3", "“Jacob I loved, Esau I hated.” Not in the archive's Malachi file. " + c("TSK","tsk",1403,"Mal 1:2,3"), "Idiom (not yet in the index)"],
+ ["14:26", "Deut 13:6–10", "Not sparing even brother, child or wife who entices to idolatry. Not in the archive's Deuteronomy file. " + c("Farrar","farrar",15200,"Deut. xiii. 6") + "; " + c("TSK","tsk",1403,"De 13:6-8"), "Law (not yet in the index)"],
+ ["14:26", "Exod 20:12" + ot("Exodus","exod",2852,"Exodus 20:12-16"), "Honor father and mother: the commandment that rules out literal hatred. " + c("Barnes","barnes",5042,"fifth commandment"), "Law (not yet in the index here)"],
+ ["14:28", "Isa 5:2" + ot("Isaiah","isa",328,"Isaiah 5:1-7"), "“Built a tower in the middle of it”: what a vineyard tower was. " + c("Easton","easton",17550,"Isa. 5:2"), "Background only"],
+ ["14:34", "Lev 2:13" + ot("Leviticus","lev",29,"Leviticus 2:13"), "The salt of the covenant on every offering. The Treasury links it; questioned as light, since Luke's salt is about taste. " + c("TSK","tsk",1419,"See particularly Le") + "; " + c("Edersheim","elt",42744,"Salt symbolised to the Jews"), "Allusion (in the index; questioned)"]
+]);
+
+// ---------- Links to other scenes ----------
+Scene.cards("links", [
+ ["Scene 39 · would-be followers", "Two words come back: “say good-bye” (<i>apotassomai</i>, 9:61) is now “renounce,” and “fit” (<i>euthetos</i>, 9:62) is now used of salt. <a href='39-would-be-followers.html'>Scene 39</a>. " + c("Robertson","rwp",8904,"say good-bye to") + "; " + c("Bruce","bruce",17076,"as in ix. 62")],
+ ["Scene 35 · Peter's confession", "“Take up his cross, and follow me” (9:23), now said to the whole crowd. <a href='35-peters-confession-first-passion-prediction.html'>Scene 35</a>. " + c("Robertson","rwp",8809,"His own cross")],
+ ["Scene 53 · the great banquet", "The guest who “married a wife” (14:20). “Like the guest in the Pharisee's house … they have not realized what the invitation to enter the Kingdom implies.” " + c("Plummer","plummer",28451,"Like the guest in the Pharisee")],
+ ["Scene 55 · the lost found", "“There a thoughtless multitude … He warns them to count the cost. Here a number of publicans and sinners congregate about Him.” Bruce: the lost-and-found parables are “a set-off to the severe discourse.” " + c("Plummer","plummer",28686,"thoughtless") + "; " + c("Bruce","bruce",17090,"set-off")]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The turning", "The player walks in a happy, noisy crowd heading for the feast. Jesus stops, turns, and faces them. The mood changes."],
+ ["The balance", "Load father, mother, wife, children, brothers, sisters, and finally “his own life” on one pan. Christ on the other must still weigh more."],
+ ["Count with pebbles", "Before building a vineyard tower, the player sits and counts pebbles against coins. Short? Better not to start."],
+ ["The half-built tower", "A stone stump in a vineyard. Villagers point and laugh: “This man began to build and wasn't able to finish.”"],
+ ["Ten against twenty", "A map table with 10 blocks against 20. Fight, or send the elders out for terms while the enemy is far off?"],
+ ["Salt from the Dead Sea", "A salt-carrier from Jebel Usdum shows good salt and a rain-spoiled crust. The farmer won't put it on his field or his manure heap; it goes out on the path."],
+ ["Words that come back", "A collectible thread: <i>apotassomai</i> (good-bye, renounce) and <i>euthetos</i> (fit) link Scenes 39 and 54."]
+]);
+
+Scene.sources("srcs", {rwp:"Greek words; “hate” as strong oriental language; counting with pebbles; renounce = say good-bye", plummer:"Exegesis only: four conditions; hate as choice; the king's identity; savourless salt", godet2:"Exegesis only: the natural sense of hate; the improvident builder and warrior", farrar:"Exegesis only: pilgrims; hate by comparison; Antipas and Aretas; salt spoilt by rain", bruce:"Love less; the farm tower; ridicule; two to one", calvin1:"Love ordered; parables not pressed; God supplies; salt on dunghills", henry:"Mixed multitude; Leah; Levi; the cost; my grace is sufficient", jfb:"Passover pilgrims; two to one", clarke:"The Hebrew idiom; tower as house", barnes:"Love less; fifth commandment", catena:"Gregory, Ambrose, Chrysostom, Basil, Augustine, Theophylact, Bede", tsk:"Cross-references", elt:"Peraea; inward separation; tower and king; salt proverb; Machaerus", etemple:"Dead Sea salt", jos:"Antipas's war with Aretas", easton:"Salt, Jebel Usdum, towers, Aretas", smith:"Salt-carriers", hobart:"<i>Euthetos</i> in the medical writers"});
+Scene.done();
+}
+</script>
+</body>
+</html>
