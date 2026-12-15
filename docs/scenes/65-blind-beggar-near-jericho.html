@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 65 breakdown: Blind beggar near Jericho</title>
+<meta name="description" content="Luke 18:35–43: a blind beggar outside Jericho calls Jesus the Son of David and receives his sight. Follow the scene in the dark, as he heard it, until the moment he sees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the road as the blind man knows it (dark, with sounds), until verse 42 lifts the dark. */
+#pic .sky{fill:light-dark(#fffaf0,#2c241a)}
+#pic .hill{fill:light-dark(#e2d3b0,#3d3325)}
+#pic .road{fill:light-dark(#d6c193,#54462f)}
+#pic .wall{fill:light-dark(#c9b68a,#6d5c3d);stroke:currentColor;stroke-opacity:.45}
+#pic .trunk{stroke:light-dark(#8a6a3a,#b3925c);stroke-width:2.5;fill:none}
+#pic .leaf{stroke:var(--c3);stroke-width:2.2;fill:none;stroke-linecap:round}
+#pic .fig{stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+#pic .hd{fill:currentColor}
+#pic .jesus .fig{stroke:var(--c4);stroke-width:3}#pic .jesus .hd{fill:var(--c4)}
+#pic .man .fig{stroke:var(--c1);stroke-width:3}#pic .man .hd{fill:var(--c1)}
+#pic .crowd,#pic .man{transition:transform 1s ease}
+#pic .dark{fill:#15110d;transition:opacity 1.4s ease}
+#pic.lit .dark{opacity:0}
+#pic .sx{opacity:0;transition:opacity .5s}
+#pic .sx.on{opacity:1}
+#pic .say{font-family:"EB Garamond",serif;font-size:17px;font-style:italic;fill:#f3ecdc}
+#pic .big{font-size:20px;font-weight:700;fill:#ffb7a4}
+#pic .who{font-size:12px;fill:#d7c4a8}
+#pic.lit .say,#pic.lit .who{fill:currentColor}#pic.lit .big{fill:var(--red)}
+#pic .rip{stroke:#d7c4a8;stroke-width:1.8;fill:none;stroke-linecap:round}
+#pic .cry{stroke:#ffb7a4}
+#pic.lit .rip{stroke:var(--mute)}#pic.lit .cry{stroke:var(--red)}
+#peek[hidden]{display:none}
+#waypic .town{fill:light-dark(#e2d3b0,#54462f);stroke:currentColor;stroke-opacity:.5}
+#waypic .line{stroke:currentColor;stroke-width:2;fill:none}
+#waypic .heal{fill:var(--c1)}#waypic .cryo{fill:none;stroke:var(--red);stroke-width:2.5}
+#waypic .site{font-weight:700}
+@media (prefers-reduced-motion:reduce){#pic .crowd,#pic .man,#pic .dark,#pic .sx{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 65 of 94</p>
+   <h1>A blind man is the first to call him Son of David</h1>
+   <p class="lede">Outside Jericho a beggar hears a crowd and asks what is happening. “Jesus of Nazareth,” they tell him. He shouts a different name, the name of the promised King, and will not be hushed. Jesus stops and asks him what he wants.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 18:35–43 (also Matthew 20:29–34; Mark 10:46–52)</dd>
+    <dt>Setting</dt><dd>The roadside near Jericho, the last station before Jerusalem</dd>
+    <dt>People</dt><dd>Jesus; a blind beggar (Mark names him Bartimaeus); those in front; the crowd</dd>
+    <dt>When</dt><dd>Days before the Passover; on the project's dating, spring AD 33</dd>
+    <dt>Fulfills</dt><dd>2 Samuel 7:12–16 (“Son of David”); Isaiah 35:5 and 42:7 (the eyes of the blind opened)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene in nine steps, dark until the blind man sees">
+    <div class="chips"><button type="button" id="peek" aria-pressed="false">Show what the crowd sees</button></div>
+    <svg id="pic" viewBox="0 0 400 260" role="img" aria-label="A schematic road outside Jericho. For seven steps the picture is dark and shows only sounds, as the blind man would know them. At step eight the dark lifts and shows Jesus, the crowd, the road, palm trees and the town. The text under the picture describes each step."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#names">Two names</a><a href="#history">History</a><a href="#accounts">Three accounts</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#sight">Who can see?</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Luke tells it from the blind man's side. First there is only the sound of a crowd, “which he would have seen if he had not been blind,” says Bruce; Luke “is careful to bring out the fact of blindness” (<a class="cite" data-src="bruce" data-line="20877" data-k="in Lk. what he">Bruce</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>35</b>As he came near Jericho, a certain blind man sat by the road, begging. <b>36</b>Hearing a multitude going by, he asked what this meant. <b>37</b>They told him that Jesus of Nazareth was passing by. <b>38</b>He cried out, “Jesus, you son of David, have mercy on me!” <b>39</b>Those who led the way rebuked him, that he should be quiet; but he cried out all the more, “You son of David, have mercy on me!” <b>40</b>Standing still, Jesus commanded him to be brought to him. When he had come near, he asked him, <b>41</b>“What do you want me to do?” He said, “Lord, that I may see again.” <b>42</b>Jesus said to him, “Receive your sight. Your faith has healed you.” <b>43</b>Immediately he received his sight and followed him, glorifying God. All the people, when they saw it, praised God.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="885-L893">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>35</b>And it came to pass, that as he was come nigh unto Jericho, a certain blind man sat by the way side begging: <b>36</b>And hearing the multitude pass by, he asked what it meant. <b>37</b>And they told him, that Jesus of Nazareth passeth by. <b>38</b>And he cried, saying, Jesus, thou Son of David, have mercy on me. <b>39</b>And they which went before rebuked him, that he should hold his peace: but he cried so much the more, Thou Son of David, have mercy on me. <b>40</b>And Jesus stood, and commanded him to be brought unto him: and when he was come near, he asked him, <b>41</b>Saying, What wilt thou that I shall do unto thee? And he said, Lord, that I may receive my sight. <b>42</b>And Jesus said unto him, Receive thy sight: thy faith hath saved thee. <b>43</b>And immediately he received his sight, and followed him, glorifying God: and all the people, when they saw it, gave praise unto God.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="885-L893">Source text</a> · <a class="cite" data-src="grc" data-line="885-L893">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>One Greek verb carries the miracle</h3>
+ <div class="cards">
+  <div class="card"><h3>He asks</h3><p><i>Anablepsō</i>, verse 41: “that I may see again.”</p></div>
+  <div class="card"><h3>Jesus says</h3><p><i>Anablepson</i>, verse 42: “See again.” English: “Receive your sight.”</p></div>
+  <div class="card"><h3>It happens</h3><p><i>Aneblepsen</i>, verse 43: “he saw again.” English: “he received his sight.”</p></div>
+ </div>
+ <p class="src"><a class="cite" data-src="rwp" data-line="10386" data-k="uses of">Robertson</a> · <a class="cite" data-src="grc" data-line="891-L893">Greek text</a>. The verb can also mean “look up” (<a class="cite" data-src="plummer" data-line="32584" data-k="in both senses">Plummer</a>); Jesus does that at 19:5, when he sees Zacchaeus in the tree.</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 35–37</div><h3>The noise</h3><p>A beggar hears a crowd and asks what it is. “Jesus of Nazareth.”</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 38–39</div><h3>The cry</h3><p>“Son of David, have mercy on me!” They tell him to be quiet. He shouts all the more.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 40–41</div><h3>The stop</h3><p>Jesus stands still and has him brought. “What do you want me to do?”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 42</div><h3>The word</h3><p>“Receive your sight. Your faith has healed you.”</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 43</div><h3>The road</h3><p>He follows, glorifying God, and all the people praise God too.</p></div>
+ </div>
+</div></section>
+
+<section id="names" class="band"><div class="wrap">
+ <h2>The crowd gives him one name; he shouts another</h2>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">What they told him (v. 37)</div><div class="s">“Jesus of Nazareth”</div>
+   <p>The man and his home town. Some hear a deeper echo. The name may recall the Hebrew <i>netser</i>, “branch,” the word Isaiah 11:1 uses for the king who grows from the family of Jesse, David's father (<a class="cite" data-src="easton" data-line="12679" data-k="allusion to the Hebrew netser">Easton</a>; <a class="cite" data-src="isa" data-line="1112" data-k="the word is Netzer">Henry on Isaiah</a>). Both sources offer this only as what “some think.”</p></div>
+  <div style="--k:var(--c1)"><div class="lbl">What he cried (v. 38)</div><div class="s">“Jesus, you son of David”</div>
+   <p>A title of the Messiah. It “shows that he recognizes Jesus as the Messiah” (<a class="cite" data-src="rwp" data-line="10367" data-k="Shows that he recognizes">Robertson</a>). Godet: “a form of undisguised Messianic worship” (<a class="cite" data-src="godet2" data-line="10255" data-k="undisguised  Messianic">Godet</a>). A Jewish prayer book from about half a century before Christ already looks for the king: “He is the Son of David” (<a class="cite" data-src="elt" data-line="10346" data-k="the concluding Psalm">Edersheim</a>).</p></div>
+ </div>
+ <p style="margin-top:18px">“He is told one thing, he proclaims another,” says an old sermon in the Catena (<a class="cite" data-src="catena" data-line="6653" data-k="He is told one thing">Pseudo-Chrysostom</a>). <span class="flag">My observation</span> In Luke, no one has called Jesus “Son of David” to his face or in public before this. The name has been building since the first chapter:</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Who speaks</th><th>What is said</th></tr></thead>
+  <tbody id="davidrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A beggar sat outside the town Herod loved</h2>
+ <div class="two">
+  <div><h3>Palms, balsam and palaces</h3>
+   <p>Josephus calls the district “the most fruitful country of Judea.” Its balsam trees were cut “with sharp stones, and at the incisions they gather the juice, which drops down like tears” (<a class="cite" data-src="war" data-line="707" data-k="most fruitful country of Judea">Josephus, War 1</a>). Balsam was “the most precious drug that is there” (<a class="cite" data-src="jos" data-line="3437" data-k="the most precious drug">Josephus, Antiquities 15</a>).</p>
+   <p>Antony gave the land to Cleopatra, and Herod rented it from her (<a class="cite" data-src="jos" data-line="3436" data-k="farmed of her">Josephus, Antiquities 15</a>). In 30 BC Augustus made it his (<a class="cite" data-src="smith" data-line="12157" data-k="Herod  farmed  it  of  her">Smith</a>). He built a citadel and more palace buildings here (<a class="cite" data-src="war" data-line="2701" data-k="citadel that lay above Jericho">Josephus, War 1</a>; <a class="cite" data-src="war" data-line="2623" data-k="erected other places at Jericho">War 1</a>), and came back here to die (<a class="cite" data-src="war" data-line="4418" data-k="came to Jericho">War 1</a>). Rioters burned the palace. His son Archelaus “magnificently rebuilt” it (<a class="cite" data-src="jos" data-line="9275" data-k="burnt down the royal palace at Jericho">Antiquities 17</a>; <a class="cite" data-src="jos" data-line="9651" data-k="magnificently rebuilt the royal palace">17</a>).</p>
+   <p>By Jesus' day “Jericho was directly under the Romans, who farmed its revenues” (<a class="cite" data-src="smith" data-line="12163" data-k="directly">Smith</a>).</p></div>
+  <div><h3>A road full of pilgrims</h3>
+   <p>The crowd is “the caravan of pilgrims going up to the Passover” (<a class="cite" data-src="plummer" data-line="32517" data-k="The caravan of pilgrims">Plummer</a>). Galileans who had come down east of the Jordan joined the road here (<a class="cite" data-src="godet2" data-line="10205" data-k="rejoining  at  Jericho">Godet</a>).</p>
+   <p>Jesus is going up “openly, at the head of His Apostles, and followed by many disciples” (<a class="cite" data-src="elt" data-line="54601" data-k="And He was coming">Edersheim</a>). Farrar puts the scene a week before the crucifixion, on Nisan 7 or 8 (<a class="cite" data-src="farrar" data-line="17578" data-k="This  would  be  a  week">Farrar</a>).</p>
+   <p><span class="flag">My observation</span> A man begs outside a town of royal palaces, and calls out to the heir of a different royal house.</p></div>
+ </div>
+</div></section>
+
+<section id="accounts" class="band"><div class="wrap">
+ <h2>Coming in or going out? Three accounts, and five ways to fit them</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 20</th><th>Mark 10</th><th>Luke 18</th></tr></thead>
+  <tbody id="threerows"></tbody>
+ </table></div>
+ <p class="src">The three stand side by side in Calvin's <i>Harmony</i>: <a class="cite" data-src="calvin2" data-line="17463" data-k="while they were departing from Jericho">Matthew</a> · <a class="cite" data-src="calvin2" data-line="17475" data-k="they come to Jericho">Mark</a> · <a class="cite" data-src="calvin2" data-line="17491" data-k="while he was approaching Jericho">Luke</a>.</p>
+ <p><b>One man or two</b> is the easier question. To name one is not to deny a second. Augustine: “this one was well known, but the other not so” (<a class="cite" data-src="catena" data-line="6649" data-k="this one was well known">Catena</a>). Edersheim: Luke and Mark mention one “because he was the spokesman” (<a class="cite" data-src="elt" data-line="54822" data-k="two blind men sitting by">Edersheim</a>). Matthew also has two demoniacs where Mark and Luke have one, “and yet this involves no contradiction” (<a class="cite" data-src="calvin2" data-line="17542" data-k="The second difficulty">Calvin</a>).</p>
+ <p><b>Coming in or going out</b> is harder. Step through the five main answers.</p>
+ <div class="stage" aria-label="Five ways of fitting the accounts together">
+  <svg id="waypic" viewBox="0 0 400 130" role="img" aria-label="A road running from the Jordan on the left, through Jericho, toward Jerusalem on the right. Marks show where each view places the cry and the healing."></svg>
+  <div id="ways"></div>
+ </div>
+ <p style="margin-top:24px"><b>What can be said.</b> All five take Luke to be telling the truth. His own words favor “approaching”: the verb, the “to” after it, and the entry into Jericho that follows in 19:1. That there were two sites is well supported (<a class="cite" data-src="easton" data-line="9290" data-k="In New Testament times Jericho">Easton</a>; <a class="cite" data-src="smith" data-line="12184" data-k="occupies  the  site  neither">Smith</a>). What is missing is proof that people still called the old site “Jericho.” Views 1, 2 and 3 each let every Gospel's statement stand, and the text does not say which is right. Farrar, after Chrysostom, calls such differences “a marked proof of the mutual independence of the Evangelists” (<a class="cite" data-src="farrar" data-line="17587" data-k="as  Chrysostom  says">Farrar</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The blind had a claim on charity, but not on the great man's time</h2>
+ <div class="two">
+  <div><h3>Blind and begging</h3>
+   <p>“In the time of our Lord begging was common” (<a class="cite" data-src="easton" data-line="874" data-k="begging was common">Easton</a>). This man “was blind, and could not work for his living” (<a class="cite" data-src="henry" data-line="2530" data-k="could not work for his living">Henry</a>). The blind “were regarded as specially entitled to charity,” and beggars had set phrases such as “Gain merit by me” (<a class="cite" data-src="elt" data-line="45861" data-k="the blind were regarded">Edersheim</a>; <a class="cite" data-src="elt" data-line="45856" data-k="soliciting alms">Edersheim</a>). The Law told Israel to treat them kindly (Lev 19:14; Deut 27:18, in <a class="cite" data-src="easton" data-line="2451" data-k="treated with compassion">Easton</a>).</p>
+   <p>There was a darker side: people asked whose sin had caused a blindness, as the disciples do in John 9 (<a class="cite" data-src="elt" data-line="45869" data-k="through whose guilt">Edersheim</a>). Luke reports no such question here.</p>
+   <p>Why were so many people blind? Luke says Jesus gave sight “to many” (<a class="cite" data-src="web" data-line="345">7:21</a>). <span class="flag">Not from the archive</span> Eye infections, made worse by dust, glare and flies, are the usual explanation.</p></div>
+  <div><h3>Why hush him?</h3>
+   <p>Luke gives no reason. Most say he was a nuisance. Plummer: “They regard him as an ordinary beggar, asking for money” (<a class="cite" data-src="plummer" data-line="32547" data-k="It is not this which">Plummer</a>). Godet: it seemed presumptuous for a beggar to stop “so exalted a personage” (<a class="cite" data-src="godet2" data-line="10257" data-k="The  rebuke  addressed">Godet</a>).</p>
+   <p>Others think the title was the trouble. Calvin: such words “exposed them to the hatred of many, who were highly displeased with the honor done to Christ” (<a class="cite" data-src="calvin2" data-line="17573" data-k="exposed them to the hatred">Calvin</a>).</p>
+   <p><span class="flag">My observation</span> Earlier in the chapter the disciples “rebuked” people bringing babies (<a class="cite" data-src="web" data-line="865">18:15</a>; the same verb in <a class="cite" data-src="grc" data-line="865">Greek</a>). That fits the first reason: the people around Jesus think they know who is worth his time.</p></div>
+ </div>
+ <h3>Luke the physician</h3>
+ <p>Only Luke says the man was “brought to” Jesus. Hobart notes that no other New Testament writer uses this verb of bringing the sick to him, and that a compound of it was used in medical writing for “bringing sick to a physician” (<a class="cite" data-src="hobart" data-line="3426" data-k="never applied by them">Hobart</a>; <a class="cite" data-src="hobart" data-line="3438" data-k="most frequent use in">Hobart</a>). “Immediately” (<i>parachrēma</i>) is also Luke's word: 17 of its 19 uses in the New Testament are his, 13 of them with a healing, a disease or a death (<a class="cite" data-src="hobart" data-line="7197" data-k="is used nineteen times">Hobart</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Jericho was the last stop before the climb</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the Jordan crossing, the old and New Testament sites of Jericho, Bethany and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No terrain is drawn, and the line is only a guide. <span class="flag">Not from the archive</span> The coordinates, which are approximate; the point for the Jordan crossing only marks the river east of Jericho.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="sight" class="band"><div class="wrap">
+ <h2>The disciples could see, and did not understand</h2>
+ <div class="pair">
+  <div style="--k:var(--mute)"><div class="lbl">The Twelve, one verse earlier (18:34)</div><div class="s">“They understood none of these things. This saying was hidden from them.”</div>
+   <p>Jesus has just told them, for the third time, that he will be killed and will rise (<a class="cite" data-src="web" data-line="881-L884">Luke 18:31–34</a>).</p></div>
+  <div style="--k:var(--c1)"><div class="lbl">The blind man (18:38)</div><div class="s">“Jesus, you son of David, have mercy on me!”</div>
+   <p>“Their inward eyes had received capacity for The Light, before that of earth lit up their long darkness” (<a class="cite" data-src="elt" data-line="54876" data-k="Their inward eyes">Edersheim</a>, speaking of both of Matthew's blind men).</p></div>
+ </div>
+ <p style="margin-top:18px">The link is an old one. Gregory: because the disciples “were unable to receive the words of mystery, they are brought to a miracle. Before their eyes a blind man receives his sight, that by a divine work their faith might be strengthened” (<a class="cite" data-src="catena" data-line="6645" data-k="unable to receive the words">Catena</a>). Godet, on verse 34, quotes a writer who says there are truths to which the heart is blind, with “a blindness which nothing but a miracle can heal” (<a class="cite" data-src="godet2" data-line="10173" data-k="On  ver.  34">Godet</a>).</p>
+ <p>Luke finishes the thought at Emmaus. Two disciples walk with eyes “kept from recognizing him,” and then “their eyes were opened” (<a class="cite" data-src="web" data-line="1187">24:16</a>; <a class="cite" data-src="web" data-line="1202">24:31</a>). Plummer says the hiding of 18:34 ended when Jesus opened their minds to the Scriptures at 24:45 (<a class="cite" data-src="plummer" data-line="32441" data-k="This was changed when">Plummer</a>). Luke does not say that the blind man understood the cross any better than they did. He knew the King.</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Promised by Isaiah, read at Nazareth, done on the Jericho road</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 35:5 · c. 700 BC</span><q>Then the eyes of the blind will be opened</q><p class="src"><a class="cite" data-src="isa" data-line="2468" data-k="Isaiah 35:5-6">Isaiah</a></p></div>
+  <div class="mid"><div class="arrow">→</div>“This was often done by our Lord Jesus when he was here upon earth” (<a class="cite" data-src="isa" data-line="2497" data-k="this was often done by our Lord Jesus">Henry on Isaiah</a>)</div>
+  <div class="end"><span class="r">Luke 18:42–43</span><q>Receive your sight… Immediately he received his sight</q><p class="src"><a class="cite" data-src="web" data-line="892-L893">World English Bible</a></p></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Samuel 7:12, 16 · promised to David, c. 1000 BC</span><q>I will set up your offspring after you… Your throne will be established forever.</q><p class="src"><a class="cite" data-src="sam2" data-line="129" data-k="2 Samuel 7:12-16">2 Samuel</a></p></div>
+  <div class="mid"><div class="arrow">→</div>“That Son of David to whom these promises pointed” (<a class="cite" data-src="sam2" data-line="173" data-k="that Son of David">Henry on 2 Samuel</a>)</div>
+  <div class="end"><span class="r">Luke 18:38</span><q>Jesus, you son of David, have mercy on me!</q><p class="src"><a class="cite" data-src="web" data-line="888">World English Bible</a></p></div>
+ </div>
+ <h3>Luke's track to this roadside</h3>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">4:18, Nazareth (Scene 14)</div><h3>Read</h3><p>“Recovering of sight to the blind.” Jesus reads Isaiah 61, where the Greek has this line (<a class="cite" data-src="isa" data-line="4812" data-k="recovery of sight to the blind">Greek Isaiah</a>).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">7:22, to John's messengers (Scene 26)</div><h3>Reported</h3><p>“The blind receive their sight.” Cross-references here point ahead to 18:35–43 (<a class="cite" data-src="tsk" data-line="665" data-k="18:35-43">TSK</a>).</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">18:42, near Jericho</div><h3>Shown</h3><p>“Receive your sight.” <span class="flag">My observation</span> The only time Luke tells the story of a single blind person healed.</p></div>
+ </div>
+ <p class="src">The Greek has the same word family each time: <i>anablepsis</i> in <a class="cite" data-src="grc" data-line="201">4:18</a>, <i>anablepō</i> in <a class="cite" data-src="grc" data-line="346">7:22</a> and <a class="cite" data-src="grc" data-line="891-L893">18:41–43</a>.</p>
+ <h3>All the Old Testament links</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p><b>Predictions made in this scene:</b> none. It follows the third foretelling of the cross (18:31–33).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus is nearly at Jerusalem, traveling with the Passover crowd. Rich, green Jericho is the last stop before the climb.</li>
+  <li>A blind beggar asks what the noise is and is told, “Jesus of Nazareth.”</li>
+  <li>He shouts, “Son of David,” the name of the promised King. He is the first in Luke to say it to Jesus.</li>
+  <li>They tell him to be quiet. He shouts all the more.</li>
+  <li>Jesus stops for him and asks, “What do you want me to do?” “Lord, that I may see again.”</li>
+  <li>“Receive your sight.” What Isaiah promised, and Jesus read aloud at Nazareth, happens on the road.</li>
+  <li>The disciples could see and did not understand. The blind man knew who Jesus was before he could see him.</li>
+  <li>He follows, praising God, and all the people join in.</li>
+  <li>Matthew and Mark differ in some details, and Christians have several ways of fitting the accounts together.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 18:35–43, especially “approaching” and “leaving” Jericho, and whether the old site was lived in or still called Jericho; how widely “Son of David” was used for the Messiah; whether “see again” implies lost sight; whether “saved” means more than healed.</li>
+  <li><b>From my own knowledge, not the archive:</b> the usual explanation of widespread blindness; the verb “see again” in John 9:11; the date of the promise to David; the map coordinates.</li>
+  <li><b>My own observations, not a source's:</b> the palace town and the heir of David; this man as the first in Luke to call Jesus “Son of David”; the hushed beggar beside the babies; the only single blind person healed in Luke; the ruler and the beggar; the three-step track from 4:18 (the cross-references link the last two).</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="65-blind-beggar-near-jericho.md">Scene 65 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 65. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+// ---------- Centerpiece: the road, heard and then seen ----------
+const pic = Scene.$("pic"), peek = Scene.$("peek");
+const body = `<path class="fig" d="M0,-22V-9M-6,-17H6M0,-9L-5,0M0,-9L5,0"/><circle class="hd" cx="0" cy="-27" r="5"/>`;
+const at = (x, y, cls, inner) => `<g class="${cls}" transform="translate(${x},${y})">${inner}</g>`;
+const palm = (x, y, t) => `<path class="trunk" d="M${x},${y}q3,-${t / 2} 0,-${t}"/><path class="leaf" d="M${x},${y - t}q-12,-9 -19,3M${x},${y - t}q12,-9 19,3M${x},${y - t}q-7,-15 -15,-11M${x},${y - t}q7,-15 15,-11"/>`;
+const MX = 250; // where the blind man sits
+let h = `<rect class="sky" width="400" height="260" rx="5"/><path class="hill" d="M0,150Q60,112 130,140T260,132T400,112V190H0Z"/>`;
+h += `<path class="wall" d="M322,172V128h10v-8h10v8h12v-20h22v20h12v44Z"/>` + palm(306, 172, 44) + palm(194, 168, 36) + palm(176, 170, 28);
+h += `<rect class="road" y="182" width="400" height="50"/>`;
+h += `<g class="crowd">` + [[-118,196],[-98,214],[-78,198],[-60,218],[52,200],[70,216]].map(p => at(p[0], p[1] + 8, "", body)).join("") + at(-12, 212, "jesus", body) + `</g>`;
+h += `<g class="man"><g class="sit"><path class="fig" d="M0,-16V-3M0,-12L9,-7M0,-3H11V4"/><circle class="hd" cx="0" cy="-21" r="5"/></g><g class="stand">${body}</g></g>`;
+h += `<rect class="dark" width="400" height="260" rx="5"/>`;
+const rip = (x, y, dir, cls) => [12, 22, 32].map(r => `<path class="rip ${cls}" d="M${x + dir * r * .7},${y - r * .7}A${r},${r} 0 0 ${dir > 0 ? 1 : 0} ${x + dir * r * .7},${y + r * .7}"/>`).join("");
+const say = (s, t, cls = "", y = 46) => `<text class="say ${cls}" x="200" y="${y}" text-anchor="middle">${t}</text>`;
+const who = (t, y = 66) => `<text class="who" x="200" y="${y}" text-anchor="middle">${t}</text>`;
+const snd = [
+ who("the roadside near Jericho", 46),
+ rip(20, 196, 1, "") + say(1, "Many feet. Many voices.") + who("he keeps asking what it is"),
+ rip(60, 196, 1, "") + say(2, "“Jesus of Nazareth”") + who("is passing by, says the crowd"),
+ rip(MX, 160, -1, "cry") + say(3, "“Jesus, you son of David,") + say(3, "have mercy on me!”", "", 68) + who("the blind man", 88),
+ rip(MX, 160, -1, "cry") + rip(MX, 160, 1, "cry") + say(4, "“Be quiet!”", "", 34) + say(4, "“You son of David,", "big", 60) + say(4, "have mercy on me!”", "big", 84),
+ say(5, "The footsteps stop.") + who("a hand takes him forward"),
+ say(6, "“What do you want me to do?”") + say(6, "“Lord, that I may see again.”", "", 70),
+ say(7, "“Receive your sight.”", "big"),
+ say(8, "He followed him, glorifying God") + who("and all the people praised God"),
+];
+h += snd.map((s, i) => `<g class="sx" data-s="${i}">${s}</g>`).join("");
+pic.innerHTML = h;
+
+const crowd = pic.querySelector(".crowd"), man = pic.querySelector(".man"), sit = pic.querySelector(".sit"), stand = pic.querySelector(".stand"), sx = [...pic.querySelectorAll(".sx")];
+const cx = [-60, 30, 90, 128, 150, 176, 176, 176, 250];                  // where the procession has reached
+const manAt = [[MX,176],[MX,176],[MX,176],[MX,176],[MX,176],[202,212],[202,212],[202,212],[214,212]];
+const SEES = 7;
+let step = 0, peeking = false;
+const light = () => {
+ pic.classList.toggle("lit", peeking || step >= SEES);
+ peek.setAttribute("aria-pressed", String(peeking));
+ peek.classList.toggle("on", peeking);
+ peek.textContent = peeking ? "Back to what he hears" : "Show what the crowd sees";
+ peek.hidden = step >= SEES;
+};
+peek.addEventListener("click", () => { peeking = !peeking; light(); });
+const moments = [
+ {t:"Verse 35", h:"He sits in the dark", p:`A blind man sits by the road, begging. Ahead are palms, gardens and Herod's town, and he sees none of it. Use the button above the picture if you want to look with the crowd's eyes.`, s:`<a class="cite" data-src="web" data-line="885">Luke 18:35</a> · <a class="cite" data-src="elt" data-line="54643" data-k="All around">Edersheim</a>`},
+ {t:"Verse 36", h:"First, a noise", p:`Only Luke has this moment. He hears many people passing and asks what it means. The Greek tense suggests he kept on asking.`, s:`<a class="cite" data-src="bruce" data-line="20877" data-k="in Lk. what he">Bruce</a> · <a class="cite" data-src="rwp" data-line="10349" data-k="Inquired">Robertson</a>`},
+ {t:"Verse 37", h:"Then, a name", p:`“They told him that Jesus of Nazareth was passing by.” It is the crowd's name for him: a man and the town he comes from.`, s:`<a class="cite" data-src="plummer" data-line="32587" data-k="The multitude had called Jesus">Plummer</a>`},
+ {t:"Verse 38", h:"He answers with another name", p:`“Jesus, you son of David!” It is the title of the promised King. “He is told one thing, he proclaims another.”`, s:`<a class="cite" data-src="rwp" data-line="10367" data-k="Shows that he recognizes">Robertson</a> · <a class="cite" data-src="catena" data-line="6653" data-k="He is told one thing">Catena</a>`},
+ {t:"Verse 39", h:"They hush him, and he shouts louder", p:`Those in front rebuke him. The check is “but as a dam to a full stream, which makes it swell so much the more.” Luke changes verbs: the second cry is closer to a scream.`, s:`<a class="cite" data-src="henry" data-line="2536" data-k="dam to a full stream">Henry</a> · <a class="cite" data-src="plummer" data-line="32558" data-k="Note the change of verb">Plummer</a>`},
+ {t:"Verse 40", h:"The feet stop", p:`Jesus stands still and orders the man to be brought. The people who had hushed him “must now lend him their hands to lead him to Christ.”`, s:`<a class="cite" data-src="rwp" data-line="10375" data-k="Stood">Robertson</a> · <a class="cite" data-src="henry" data-line="2538" data-k="must now lend him their hands">Henry</a>`},
+ {t:"Verse 41", h:"“What do you want me to do?”", p:`A beggar might be asking for a coin. Jesus lets him say it aloud, so that all may know “that he sought not money, but divine power from God.”`, s:`<a class="cite" data-src="catena" data-line="6661" data-k="He asks the question purposely">Cyril, in the Catena</a> · <a class="cite" data-src="elt" data-line="54868" data-k="That question">Edersheim</a>`},
+ {t:"Verse 42", h:"The first thing he sees", p:`“Receive your sight. Your faith has healed you.” Luke uses the same Greek verb for what he asked, what Jesus said and what happened. Jesus is standing in front of him.`, s:`<a class="cite" data-src="grc" data-line="891-L893">Greek</a> · <a class="cite" data-src="rwp" data-line="10386" data-k="uses of">Robertson</a>`},
+ {t:"Verse 43", h:"He joins the road", p:`He follows, glorifying God. “All the people, when they saw it, praised God.” Only Luke tells us that. The road ahead goes into Jericho, and then up to Jerusalem and the cross.`, s:`<a class="cite" data-src="plummer" data-line="32594" data-k="Lk. alone records that the man">Plummer</a> · <a class="cite" data-src="smith" data-line="12022" data-k="usual  pilgrim  route">Smith</a>`},
+];
+Scene.stepper("steps", moments, i => {
+ step = i;
+ crowd.style.transform = `translate(${cx[i]}px,0)`;
+ man.style.transform = `translate(${manAt[i][0]}px,${manAt[i][1]}px)`;
+ sit.style.display = i < 5 ? "" : "none"; stand.style.display = i < 5 ? "none" : "";
+ sx.forEach((g, k) => g.classList.toggle("on", k === i));
+ light();
+}, {unit:"Moment", next:"Next moment"});
+
+// ---------- Five harmonizations ----------
+const waypic = Scene.$("waypic");
+const town = (x, n) => `<rect class="town" x="${x - 38}" y="44" width="76" height="44" rx="3"/><text class="site" x="${x}" y="70" text-anchor="middle">${n}</text>`;
+const heal = (x, n, t) => Array.from({length:n}, (_, i) => `<circle class="heal" cx="${x + i * 15 - (n - 1) * 7.5}" cy="66" r="6"/>`).join("") + `<text x="${x}" y="108" text-anchor="middle">${t}</text>`;
+const cryo = (x, t) => `<circle class="cryo" cx="${x}" cy="66" r="6"/><text x="${x}" y="108" text-anchor="middle">${t}</text>`;
+const one = town(200, "Jericho");
+const draw = [
+ town(120, "Old") + town(280, "New") + heal(200, 1, "healed here"),
+ one + heal(116, 1, "one healed") + heal(290, 2, "two healed"),
+ one + cryo(116, "cries out") + heal(290, 1, "healed"),
+ one + heal(264, 1, "healed, still near"),
+ one + `<text class="site" x="122" y="57" text-anchor="middle">?</text><text class="site" x="278" y="57" text-anchor="middle">?</text>`,
+];
+Scene.stepper("ways", [
+ {t:"Two Jerichos", h:"Leaving the old town, coming to the new", p:`<b>Who:</b> Robertson; Farrar (“possibly”); Macknight. Godet reports it. Robertson places the man “between the old Jericho and the new Roman Jericho.” <b>The difficulty:</b> Plummer says “there is no evidence that Old Jericho was still inhabited.”`, s:`<a class="cite" data-src="rwp" data-line="10342" data-k="two Jerichos">Robertson</a> · <a class="cite" data-src="farrar" data-line="17584" data-k="Possibly  it  may  arise  from">Farrar</a> · <a class="cite" data-src="godet2" data-line="10225" data-k="It  has  been  observed">Godet</a> · <a class="cite" data-src="plummer" data-line="32469" data-k="There were two Jerichos">Plummer</a>`},
+ {t:"More than one healing", h:"One on the way in, two on the way out", p:`<b>Who:</b> Augustine; Osiander; Euthymius (three healings); Godet mentions it as possible. Luke tells of the first, Matthew of the other two. Every statement stands just as written. <b>The difficulty:</b> Calvin says the scenes match too closely. Would the crowd hush the next man after seeing the first one cured?`, s:`<a class="cite" data-src="catena" data-line="6649" data-k="two such miracles">Augustine</a> · <a class="cite" data-src="calvin2" data-line="17515" data-k="when Christ's followers had">Calvin</a> · <a class="cite" data-src="plummer" data-line="32462" data-k="different healings">Plummer</a> · <a class="cite" data-src="godet2" data-line="10230" data-k="not  impossible  that  two  cures">Godet</a>`},
+ {t:"One healing in two stages", h:"He cries on the way in and is healed on the way out", p:`<b>Who:</b> Calvin, who calls it “my conjecture”; Maldonatus; Wordsworth. He was not heard at first for the noise, and Jesus sometimes delayed in order “to try the faith of men.” Luke starts at the beginning and passes over the stay in town. <b>The difficulty:</b> Luke gives no hint of a gap.`, s:`<a class="cite" data-src="calvin2" data-line="17530" data-k="conjecture is">Calvin</a> · <a class="cite" data-src="calvin2" data-line="17537" data-k="probability in the conjecture">Calvin</a> · <a class="cite" data-src="plummer" data-line="32463" data-k="As Christ entered Jericho">Plummer</a>`},
+ {t:"“Near,” not “nearing”", h:"Jesus had just left, and was still close by", p:`<b>Who:</b> Grotius and Nösgen; Henry allows it; Augustine weighs it, then prefers two healings. <b>The difficulty:</b> Plummer says the verb's meaning, “approach,” “is decisive.” Luke then tells of Jesus entering the town.`, s:`<a class="cite" data-src="henry" data-line="2528" data-k="when he was going out of it">Henry</a> · <a class="cite" data-src="plummer" data-line="32495" data-k="The translation">Plummer</a> · <a class="cite" data-src="catena" data-line="6649" data-k="as if they had already gone out">Augustine</a>`},
+ {t:"Leave it open", h:"We may not have all the facts", p:`<b>Who:</b> Edersheim. “There may have been circumstances unknown to us, which might show these statements to be not really diverging.” <b>The difficulty:</b> it offers no explanation, and says so.`, s:`<a class="cite" data-src="elt" data-line="54829" data-k="We can readily believe">Edersheim</a>`},
+], i => {
+ waypic.innerHTML = `<path class="line" d="M10,66H390M382,60L390,66L382,72"/><text x="10" y="24">← from the Jordan</text><text x="390" y="24" text-anchor="end">to Jerusalem →</text>` + draw[i];
+}, {unit:"View", next:"Next view"});
+
+// ---------- Tables ----------
+Scene.rows("davidrows", [
+ [`<a class="cite" data-src="web" data-line="36">1:32</a>`, "Gabriel, to Mary alone", "God “will give him the throne of his father David”"],
+ [`<a class="cite" data-src="web" data-line="73">1:69</a>`, "Zechariah", "“A horn of salvation for us in the house of his servant David”"],
+ [`<a class="cite" data-src="web" data-line="98">2:11</a>`, "An angel, to shepherds", "Born “in David’s city, a Savior, who is Christ the Lord”"],
+ [`<a class="cite" data-src="web" data-line="173">3:31</a>`, "Luke's genealogy", "“The son of David”"],
+ [`<b><a class="cite" data-src="web" data-line="888">18:38</a></b>`, "<b>The blind man, to Jesus, aloud</b>", "<b>“Jesus, you son of David, have mercy on me!”</b>"],
+ [`<a class="cite" data-src="web" data-line="988-L991">20:41–44</a>`, "Jesus, in the Temple", "“Why do they say that the Christ is David’s son?… David therefore calls him Lord”"],
+]);
+Scene.rows("threerows", [
+ ["<b>Where</b>", "Departing from Jericho", "Departing from Jericho", "Approaching Jericho"],
+ ["<b>How many</b>", "Two blind men", "One: Bartimaeus, son of Timaeus", "One, not named"],
+ ["<b>How healed</b>", "Jesus touches their eyes", "“Thy faith hath cured thee”", "“Receive sight: thy faith hath cured thee”"],
+ ["<b>Only here</b>", "Jesus is “moved with compassion”", "His name; he throws off his mantle", "He asks what the noise is; he glorifies God, and the people praise God"],
+]);
+Scene.map("map", [
+ {n:"Jordan crossing", lon:35.54, lat:31.84, r:`The pilgrims from east of the river cross here. Jericho is about six miles from the Jordan. <a class="cite" data-src="elt" data-line="54593" data-k="fords of Jordan">Edersheim</a> · <a class="cite" data-src="farrar" data-line="17653" data-k="City  of  Palm  trees">Farrar</a>`, o:[4,22,"end"]},
+ {n:"Old Jericho", lon:35.444, lat:31.871, r:`The city of Joshua's day, by Elisha's Fountain. <a class="cite" data-src="easton" data-line="9258" data-k="Elisha's Fountain">Easton</a> · <a class="cite" data-src="smith" data-line="12184" data-k="occupies  the  site  neither">Smith</a>`, o:[0,-12,"middle"]},
+ {n:"New Testament Jericho", lon:35.435, lat:31.852, r:`Herod's town, to the south of the old one, on the Wady Kelt. “The gateway of a province, the emporium of a large trade, the mistress of a great palm forest.” <a class="cite" data-src="smith" data-line="12119" data-k="gateway  of  a  province">Smith</a>`, o:[-10,4,"end"]},
+ {n:"Bethany", lon:35.261, lat:31.771, r:`On the Mount of Olives, near the top of the climb. Jesus comes near it at <a class="cite" data-src="web" data-line="925">19:29</a>.`, o:[8,18,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:`“Only about six hours” from Jericho. The road up is the Good Samaritan's road (Scene 41); “a more hot and heavy way it is impossible to conceive.” <a class="cite" data-src="elt" data-line="54606" data-k="The first station reached">Edersheim</a> · <a class="cite" data-src="smith" data-line="12027" data-k="When  taken  upwards">Smith</a>`, o:[-2,-12,"middle"]},
+], {route:["Jordan crossing", "New Testament Jericho", "Bethany", "Jerusalem"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Jesus accepts the name.", `He does not silence the man. “The time for any reticence respecting miracles was long past” (<a class="cite" data-src="farrar" data-line="17644" data-k="The  time  for  any  reticence">Farrar</a>). Days later he asks how David's son can also be David's Lord. He is not refusing the title: “the scribes are not reproved for teaching that Christ would be the Son of David, but for imagining that he was a mere man” (<a class="cite" data-src="calvin3" data-line="2507" data-k="the scribes are not reproved">Calvin</a>).`],
+ ["Jesus stops.", `He is on his way to die, with a crowd around him. “Christ has more tenderness and compassion for distressed supplicants than any of his followers have” (<a class="cite" data-src="henry" data-line="2538" data-k="more tenderness and compassion">Henry</a>).`],
+ ["He asks, though he knows.", `“Though Christ knows all our wants, he will know them from us” (<a class="cite" data-src="henry" data-line="2540" data-k="Though Christ knows all our wants">Henry</a>). The question turns a general cry into a particular request (<a class="cite" data-src="elt" data-line="54873" data-k="our general cry for mercy">Edersheim</a>). Godet hears a king's offer, made “with a majesty truly royal” (<a class="cite" data-src="godet2" data-line="10268" data-k="majesty  truly  royal">Godet</a>).`],
+ ["Faith keeps calling.", `The chapter opened with a parable about praying and not giving up (<a class="cite" data-src="web" data-line="851">18:1</a>). Henry says this story “intimates the same thing” (<a class="cite" data-src="henry" data-line="2536" data-k="intimates the same thing with the parable">Henry</a>). “The man's persistency is evidence of his faith, which Christ recognizes” (<a class="cite" data-src="plummer" data-line="32564" data-k="persistency is evidence">Plummer</a>).`],
+ ["“Your faith has saved you” may mean more than sight.", `It is the fourth and last time Jesus says this in Luke (7:50; 8:48; 17:19). Hobart takes the “saving” as the cure that follows (<a class="cite" data-src="hobart" data-line="2616" data-k="and in the account">Hobart</a>). Calvin: the word “is not limited to an outward cure, but includes also the health and safety of the soul” (<a class="cite" data-src="calvin2" data-line="17634" data-k="the word saved is not limited">Calvin</a>). Cyril: he was released “from a double blindness, both bodily and intellectual” (<a class="cite" data-src="catena" data-line="6667" data-k="double blindness">Catena</a>).`],
+ ["Two men, one chapter.", `<span class="flag">My observation</span> A ruler who had everything was told to sell it and follow, and became very sad (<a class="cite" data-src="web" data-line="872-L873">18:22–23</a>). A beggar who had nothing was asked what he wanted, and followed.`],
+]);
+Scene.qa("qa", [
+ ["Was his name Bartimaeus?", "Mark says so, and the name means “son of Timaeus.” Luke leaves him unnamed. On Augustine's view (two healings), Luke's man is someone else.", `<a class="cite" data-src="rwp" data-line="10345" data-k="gives his name">Robertson</a>; <a class="cite" data-src="godet2" data-line="10248" data-k="The  name  Bartimeus">Godet</a>; <a class="cite" data-src="catena" data-line="6649" data-k="two such miracles">Augustine</a>`],
+ ["Do the Gospels contradict each other here?", "They differ on where it happened and how many were healed. There are several reasonable ways to fit them together, and no way to be sure which is right.", `<a href="#accounts">Three accounts</a>, above`],
+ ["How did a blind man know who Jesus was?", "Luke does not say. Jesus' name and works must have been known in Jericho. Calvin thinks the man had been taught the prophets' promises.", `<a class="cite" data-src="elt" data-line="54677" data-k="must have been known to the">Edersheim</a>; <a class="cite" data-src="calvin2" data-line="17625" data-k="did not at">Calvin</a>`],
+ ["Why ask him what he wanted? Wasn't it obvious?", "Beggars usually want money. The question let him say, in front of everyone, what he believed Jesus could do.", `<a class="cite" data-src="catena" data-line="6661" data-k="He asks the question purposely">Cyril, in the Catena</a>; <a class="cite" data-src="plummer" data-line="32581" data-k="make clear to the multitude">Plummer</a>; <a class="cite" data-src="jfb" data-line="2124" data-k="to try them">JFB</a>`],
+ ["Had he ever been able to see?", "“See again” suggests it, but does not prove it. <span class='flag'>Not from the archive</span> John 9:11 uses the same verb of a man born blind.", `<a class="cite" data-src="rwp" data-line="10385" data-k="that I may see again">Robertson</a>; <a class="cite" data-src="elt" data-line="46000" data-k="accentuates by what means">Edersheim</a>`],
+ ["Why could he follow, when the man freed from Legion was sent home?", "Luke does not say. An old answer: that man was sent as a herald to tell what was done for him; this one may come because Jesus is going up to the cross.", `<a class="cite" data-src="catena" data-line="6671" data-k="We may here well inquire">Pseudo-Chrysostom, in the Catena</a>; <a class="cite" data-src="web" data-line="415-L416">Luke 8:38–39</a>`],
+ ["How far did he follow?", "We do not know. Calvin says it is “uncertain how long.”", `<a class="cite" data-src="calvin2" data-line="17641" data-k="when the blind men became followers">Calvin</a>`],
+]);
+
+// ---------- Old Testament ----------
+Scene.rows("callbacks", [
+ ["18:38–39", `2 Samuel 7:12–16<br><span class="src"><a class="cite" data-src="sam2" data-line="129" data-k="2 Samuel 7:12-16">2 Samuel</a> · <a class="cite" data-src="calvin1" data-line="4209" data-k="still clearer promise">Calvin</a></span>`, "The promised king from David's family, whose throne lasts forever. Gabriel applied it to Jesus at 1:32–33.", "Fulfillment"],
+ ["18:42", `Isaiah 35:5<br><span class="src"><a class="cite" data-src="isa" data-line="2468" data-k="Isaiah 35:5-6">Isaiah</a> · <a class="cite" data-src="tsk" data-line="1715" data-k="35:5">TSK</a></span>`, "“Then the eyes of the blind will be opened.”", "Fulfillment"],
+ ["18:43", `Isaiah 42:7<br><span class="src"><a class="cite" data-src="isa" data-line="3098" data-k="Isaiah 42:6-7">Isaiah</a> · <a class="cite" data-src="isa" data-line="3153" data-k="blind--spiritually">JFB on Isaiah</a></span>`, "God's servant is sent “to open the blind eyes.” Henry and JFB read this blindness as spiritual; this scene touches both kinds.", "Fulfillment"],
+ ["18:41–43", `Isaiah 61:1 (Greek)<br><span class="src"><a class="cite" data-src="isa" data-line="4796" data-k="Isaiah 61:1-3">Isaiah</a></span>`, "“Recovery of sight to the blind,” read by Jesus at Nazareth. Not yet in the index for this scene.", "Fulfillment"],
+ ["18:43", `Isaiah 29:18<br><span class="src"><a class="cite" data-src="isa" data-line="2275" data-k="Isaiah 29:18-19">Isaiah</a> · <a class="cite" data-src="easton" data-line="2457" data-k="opening of the eyes of">Easton</a></span>`, "“The eyes of the blind will see out of obscurity and out of darkness.” Not yet in the index for this scene.", "Fulfillment"],
+ ["18:38", `Isaiah 9:6–7; 11:1; Jeremiah 23:5<br><span class="src"><a class="cite" data-src="tsk" data-line="1705" data-k="Isa 9:6,7; 11:1">TSK</a> · <a class="cite" data-src="isa" data-line="914" data-k="Isaiah 9:6-7">Isaiah 9</a> · <a class="cite" data-src="isa" data-line="1108" data-k="rod out of the stem of Jesse">Isaiah 11, in Henry</a> · <a class="cite" data-src="jer" data-line="624" data-k="Jeremiah 23:5">Jeremiah</a></span>`, "A child on David's throne; a shoot from Jesse; a righteous Branch. Not yet in the index for this scene.", "Fulfillment"],
+]);
+Scene.cards("ideas", [
+ ["Play it in the dark", "The screen is black and the player has only sounds: many feet, voices, a name. Sight comes at verse 42, and the first thing on the screen is Jesus."],
+ ["Choose the name", "The crowd hands the player “Jesus of Nazareth.” A name collected earlier, from Gabriel, makes another one available."],
+ ["The louder cry", "Each time the crowd hushes him, the cry can be repeated, and gets bigger. It pairs with the persistent widow at the start of the chapter."],
+ ["The promise track", "Nazareth (4:18), John's question (7:22), Jericho (18:42): the third stamp completes the “sight to the blind” card."],
+ ["Son of David ledger", "Opened by Gabriel (1:32), spoken here (18:38), questioned in the Temple (20:41–44)."],
+ ["The fourth “faith” card", "7:50, 8:48, 17:19 and 18:42 complete the set."],
+ ["Three tellings", "The player lays the three accounts beside each other and tries the ways of fitting them, without being told that one is the answer."],
+ ["He joins the road", "The man can be seen in the crowd in the next scenes. Luke does not say how far he went, so the game should mark this as imagined."],
+]);
+Scene.sources("srcs", {
+ web:"The text", kjv:"The text", grc:"The verb “see again”; “rebuked”; the links to 4:18 and 7:22",
+ rwp:"Greek words; the two Jerichos", plummer:"Exegesis only: the harmonizations, the two names, the verbs",
+ godet2:"Exegesis only: the name, the title, the question", farrar:"Exegesis only: the week, the two towns, the title",
+ bruce:"What the blind man heard", calvin1:"“Son of David” as a title", calvin2:"The harmonization; the rebuke; faith", calvin3:"David's son and Lord",
+ henry:"Asking; persistence; naming the need", jfb:"The question",
+ catena:"Gregory on the disciples; Augustine on two healings; Cyril; Pseudo-Chrysostom",
+ tsk:"Isaiah and Jeremiah links; 7:22", elt:"Jericho; the pilgrims; the healing; charity to the blind",
+ war:"Balsam; Herod's buildings and death", jos:"Cleopatra, Herod and Archelaus at Jericho",
+ easton:"Jericho, Blind, Alms, Nazarene", smith:"Jericho's sites, wealth and roads",
+ hobart:"“Brought to him”; “immediately”; “saved”",
+ sam2:"The promise to David", isa:"The eyes of the blind; the branch of Jesse; David's throne", jer:"The righteous Branch",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

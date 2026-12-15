@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 63 breakdown: the rich ruler</title>
+<meta name="description" content="Luke 18:18–30: a rich ruler asks how to inherit eternal life, and is crushed when Jesus asks for everything. Step through the conversation beside the needle's eye, and test the camel, the cable and the gate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the ruler, his wealth and the needle's eye. */
+#pic .ground{fill:light-dark(#dccb9d,#3b3222)}
+#pic .needle,#nstage .needle{fill:light-dark(#8d949c,#a9b1ba);stroke:light-dark(#4c535a,#e3e8ec);stroke-width:1.2}
+#pic .eye,#nstage .eye{fill:light-dark(#2a2018,#0c0907);transition:fill .5s}
+#pic[data-open="1"] .eye{fill:var(--c4)}
+#pic .ray{stroke:var(--c4);stroke-width:3;stroke-linecap:round}
+#pic .fig{stroke:light-dark(#2a2018,#f3ead8);stroke-width:3;fill:none;stroke-linecap:round}
+#pic .fig.r{stroke:var(--c1)}
+#pic .fig.j{stroke:var(--red)}
+#pic .box{fill:light-dark(#b98a3a,#8f6a2c);stroke:light-dark(#5a4014,#efd08a);stroke-width:1.4}
+#pic .house,#nstage .wall{fill:light-dark(#c8a57c,#5d4733);stroke:light-dark(#5a4014,#d9b98e);stroke-width:1.4}
+#pic .rope{stroke:var(--c2);stroke-width:2.5;stroke-dasharray:5 4;fill:none}
+#pic .stone{fill:light-dark(#fffaf0,#3a332a);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:1.5}
+#pic .cam,#nstage .cam{fill:light-dark(#a9783f,#c79a62);stroke:light-dark(#5a3d1a,#f0d6a8);stroke-width:1.3}
+#pic .leg,#nstage .leg{stroke:light-dark(#8a5f2e,#c79a62);stroke-width:6;stroke-linecap:round}
+#pic .path{stroke:var(--c3);stroke-width:2.5;fill:none;stroke-dasharray:6 5}
+#pic .pill{fill:light-dark(#fffaf0,#2c251b);stroke:var(--c3);stroke-width:1.5}
+#pic text{font:600 17px Inter,sans-serif}
+#pic .big{font:700 27px "EB Garamond",serif}
+#pic .hit{fill:var(--c3);font-weight:700}
+#pic .miss{fill:var(--red);font-weight:700}
+#pic .dimt{opacity:.65}
+#pic .fx{transition:opacity .5s}
+#pic .off{opacity:0}
+#nstage svg{max-width:560px;margin:0 auto}
+#nstage .cable{stroke:light-dark(#a07c46,#d9b98e);stroke-width:26;fill:none;stroke-linecap:round}
+#nstage .twist{stroke:light-dark(#5a4014,#3b2a12);stroke-width:25;stroke-dasharray:2 20;fill:none}
+@media(prefers-reduced-motion:reduce){#pic .fx,#pic .eye{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 63 of 94</p>
+   <h1>One thing missing: the man who had everything</h1>
+   <p class="lede">A rich ruler asks what he must do to inherit eternal life. He has kept the commandments, he says. Then Jesus asks for all of it: sell, give, come, follow. The man is crushed, the listeners are shocked, and Jesus says that what people cannot do, God can.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 18:18–30</dd>
+    <dt>Setting</dt><dd>On the road to Jerusalem; Luke names no place (probably Peraea, east of the Jordan)</dd>
+    <dt>People</dt><dd>A ruler, Jesus, the listeners, Peter</dd>
+    <dt>When</dt><dd>Near the end of the last journey, early AD 33 on the project's dating</dd>
+    <dt>OT callbacks</dt><dd>Exodus 20:12–16 and Deuteronomy 5:16–20 (quoted); Jeremiah 32:17 and Genesis 18:14 (echoed)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The conversation, step by step, beside a needle">
+    <p class="src" style="margin:0 0 8px">Step through the conversation. The needle stands in the way from the start.</p>
+    <svg id="pic" viewBox="0 0 620 360" role="img" aria-label="A schematic scene. On the left a man stands by his house and chests. To the right stands a tall needle with a tiny eye at the bottom. As the steps go on, two stone tablets, a path to treasure in heaven, and a camel appear. At the end the eye glows and people stand on the far side."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#parallels">Three accounts</a><a href="#history">History</a><a href="#good">“Why call me good?”</a><a href="#commands">The commandments</a><a href="#needle">The needle</a><a href="#culture">Culture</a><a href="#sellall">Sell all?</a><a href="#tworich">Two rich men</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>“Eternal life” opens the scene and closes it. It is the ruler's question in verse 18 and Jesus' promise in verse 30 (<a class="cite" data-src="henry" data-line="2512" data-k="eye and heart upon">Henry</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>18</b>A certain ruler asked him, saying, “Good Teacher, what shall I do to inherit eternal life?” <b>19</b>Jesus asked him, “Why do you call me good? No one is good, except one: God. <b>20</b>You know the commandments: ‘Don’t commit adultery,’ ‘Don’t murder,’ ‘Don’t steal,’ ‘Don’t give false testimony,’ ‘Honor your father and your mother.’” <b>21</b>He said, “I have observed all these things from my youth up.” <b>22</b>When Jesus heard these things, he said to him, “You still lack one thing. Sell all that you have and distribute it to the poor. Then you will have treasure in heaven; then come, follow me.” <b>23</b>But when he heard these things, he became very sad, for he was very rich. <b>24</b>Jesus, seeing that he became very sad, said, “How hard it is for those who have riches to enter into God’s Kingdom! <b>25</b>For it is easier for a camel to enter in through a needle’s eye than for a rich man to enter into God’s Kingdom.” <b>26</b>Those who heard it said, “Then who can be saved?” <b>27</b>But he said, “The things which are impossible with men are possible with God.” <b>28</b>Peter said, “Look, we have left everything and followed you.” <b>29</b>He said to them, “Most certainly I tell you, there is no one who has left house, or wife, or brothers, or parents, or children, for God’s Kingdom’s sake, <b>30</b>who will not receive many times more in this time, and in the world to come, eternal life.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="868-L880">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>18</b>And a certain ruler asked him, saying, Good Master, what shall I do to inherit eternal life? <b>19</b>And Jesus said unto him, Why callest thou me good? none is good, save one, that is, God. <b>20</b>Thou knowest the commandments, Do not commit adultery, Do not kill, Do not steal, Do not bear false witness, Honour thy father and thy mother. <b>21</b>And he said, All these have I kept from my youth up. <b>22</b>Now when Jesus heard these things, he said unto him, Yet lackest thou one thing: sell all that thou hast, and distribute unto the poor, and thou shalt have treasure in heaven: and come, follow me. <b>23</b>And when he heard this, he was very sorrowful: for he was very rich. <b>24</b>And when Jesus saw that he was very sorrowful, he said, How hardly shall they that have riches enter into the kingdom of God! <b>25</b>For it is easier for a camel to go through a needle’s eye, than for a rich man to enter into the kingdom of God. <b>26</b>And they that heard it said, Who then can be saved? <b>27</b>And he said, The things which are impossible with men are possible with God. <b>28</b>Then Peter said, Lo, we have left all, and followed thee. <b>29</b>And he said unto them, Verily I say unto you, There is no man that hath left house, or parents, or brethren, or wife, or children, for the kingdom of God’s sake, <b>30</b>Who shall not receive manifold more in this present time, and in the world to come life everlasting.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="868-L880">Source text</a> · <a class="cite" data-src="grc" data-line="868-L880">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 18–21</div><h3>The question</h3><p>“Good Teacher, what shall I do to inherit eternal life?” Jesus questions the word “good” and names five commandments. “I have observed all these things.”</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 22–23</div><h3>The one thing</h3><p>Sell all, give to the poor, and come, follow me. He becomes very sad, because he is very rich.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 24–27</div><h3>The needle's eye</h3><p>It is easier for a camel to go through a needle's eye. “Then who can be saved?” What is impossible with men is possible with God.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 28–30</div><h3>Those who left</h3><p>Peter: “We have left everything.” Jesus promises many times more now, and in the world to come, eternal life.</p></div>
+ </div>
+ <p class="src">Bruce: this scene and the two before it (the Pharisee and the tax collector; the children) “set forth conditions of entrance into the Kingdom of God” (<a class="cite" data-src="bruce" data-line="20596" data-k="set forth conditions">Bruce</a>).</p>
+</div></section>
+
+<section id="parallels" class="band"><div class="wrap">
+ <h2>Three Gospels tell it, and each adds a stroke to the portrait</h2>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Detail</th><th>Matthew 19:16–30</th><th>Mark 10:17–31</th><th>Luke 18:18–30</th></tr></thead><tbody id="par"></tbody></table></div>
+ <p class="src">Wording from Calvin's translation of each Gospel: <a class="cite" data-src="calvin2" data-line="15933" data-k="one came">Matthew</a> · <a class="cite" data-src="calvin2" data-line="15948" data-k="going out into the road">Mark</a> · <a class="cite" data-src="calvin2" data-line="15963" data-k="a certain ruler">Luke</a> · <a class="cite" data-src="calvin2" data-line="16439" data-k="Peter answering">the promise</a>. Only Luke lists “wife” among the things left (<a class="cite" data-src="plummer" data-line="32289" data-k="Lk. alone has">Plummer</a>).</p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A man of standing, with a serious question</h2>
+ <div class="cards"><div class="card"><h3>“Rich young ruler” is a portrait from three Gospels</h3><p>All three say he was rich. Only Matthew calls him a young man, and only Luke calls him a ruler (<i>archōn</i>) (<a class="cite" data-src="rwp" data-line="10233" data-k="Not in Mark">Robertson</a>; <a class="cite" data-src="farrar" data-line="17281" data-k="only calls him">Farrar</a>; <a class="cite" data-src="godet2" data-line="9869" data-k="gives this">Godet</a>). Only Mark tells us that he came running, knelt, and that Jesus “loved him” (<a class="cite" data-src="farrar" data-line="17283" data-k="St Mark">Farrar</a>; <a class="cite" data-src="godet2" data-line="9936" data-k="beholding">Godet</a>).</p></div>
+<div class="card"><h3>What kind of ruler?</h3><p>“Lk. alone tells us this, and we are in doubt what he means by it” (<a class="cite" data-src="plummer" data-line="31993" data-k="alone tells us this">Plummer</a>). Godet, Farrar and Edersheim say probably the ruler of a local synagogue (<a class="cite" data-src="godet2" data-line="9870" data-k="president of the synagogue">Godet</a>; <a class="cite" data-src="farrar" data-line="17282" data-k="wealthy ruler">Farrar</a>; <a class="cite" data-src="elt" data-line="54060" data-k="local Synagogue">Edersheim</a>). Plummer thinks his youth counts against that, and against a seat on the Sanhedrin (<a class="cite" data-src="plummer" data-line="32000" data-k="rather against">Plummer</a>). Calvin keeps it general: “a man of very high authority” (<a class="cite" data-src="calvin2" data-line="15977" data-k="very high authority">Calvin</a>). Synagogue rulers were examined in their knowledge, ordained, and formed “the local Sanhedrin or tribunal” (<a class="cite" data-src="elt" data-line="24024" data-k="duly examined">Edersheim</a>). Edersheim rejects the guess that he was Lazarus of Bethany (<a class="cite" data-src="elt" data-line="54432" data-k="Plumptre needlessly">Edersheim</a>).</p></div>
+<div class="card"><h3>Was the question a trap?</h3><p>Ambrose and Cyril thought he came to test Jesus, like the lawyer of 10:25 (<a class="cite" data-src="catena" data-line="6539" data-k="tempting Him">Ambrose</a>; <a class="cite" data-src="catena" data-line="6541" data-k="tempt Him">Cyril</a>). Chrysostom disagreed: “I say not that he was a tempter” (<a class="cite" data-src="catena" data-line="6545" data-k="tempter">Chrysostom</a>). Calvin: he came “not ... treacherously, as the scribes were wont to do, but from a desire of instruction” (<a class="cite" data-src="calvin2" data-line="15983" data-k="treacherously">Calvin</a>). The text favors Chrysostom: Luke says the lawyer “tested” Jesus (<a class="cite" data-src="web" data-line="526">10:25</a>) and says nothing of the kind here, and the man goes away sad, not beaten in an argument.</p></div>
+</div>
+</div></section>
+
+<section id="good" class="band"><div class="wrap">
+ <h2>“Why do you call me good?” is a question, not a denial</h2>
+ <p>The man says “Good Teacher.” Jesus answers, “Why do you call me good? No one is good, except one: God.” The greeting was strange: “There is no instance in the whole Talmud of a Rabbi being addressed as ‘Good Master’” (<a class="cite" data-src="plummer" data-line="32023" data-k="no instance">Plummer</a>; <a class="cite" data-src="elt" data-line="54072" data-k="no recorded instance">Edersheim</a>). And Jewish writings called God “The Good One of the world” (<a class="cite" data-src="elt" data-line="54084" data-k="Good One of the world">Edersheim</a>). In the Greek the weight falls on “good,” not on “me” (<a class="cite" data-src="farrar" data-line="17317" data-k="emphasis is not">Farrar</a>; <a class="cite" data-src="plummer" data-line="32022" data-k="emphasis">Plummer</a>).</p>
+ <div class="cards"><div class="card"><h3>It points to who Jesus is</h3><p class="src">Henry, JFB, Cyril, Ambrose, Evidence Unseen</p><p>If only God is good, the man should think through what he has just said. Henry: “dost thou then take me for God? If so, thou art in the right” (<a class="cite" data-src="henry" data-line="2498" data-k="take me for God">Henry</a>). JFB: the aim was “to raise the youth's ideas of Himself” (<a class="cite" data-src="jfb" data-line="2068" data-k="raise the youth">JFB</a>). Ambrose: “He does not deny that He is good, but points to God” (<a class="cite" data-src="catena" data-line="6543" data-k="points to God">Ambrose</a>). Evidence Unseen agrees: Jesus “was not denying that he was God here” (<a href="https://evidenceunseen.com/new-testament/luke/difficulties/is-jesus-not-god" target="_blank" rel="noopener">Evidence Unseen</a>).</p></div>
+<div class="card"><h3>It vouches for his teaching</h3><p class="src">Calvin</p><p>Calvin declines the “refined” reading that Jesus is hinting at his divinity. The sense is: “Thou falsely callest me a good Master, unless thou acknowledgest that I have come from God” (<a class="cite" data-src="calvin2" data-line="16001" data-k="refined">Calvin</a>; <a class="cite" data-src="calvin2" data-line="16011" data-k="Thou falsely callest">Calvin</a>).</p></div>
+<div class="card"><h3>It points to the source of all goodness</h3><p class="src">Plummer, Godet</p><p>The man “trusted too much in himself, too little in God,” so Jesus “reminds him that there is only one source of goodness.” Jesus' own goodness “is the goodness of God working in Him” (<a class="cite" data-src="plummer" data-line="32034" data-k="His defect">Plummer</a>; <a class="cite" data-src="plummer" data-line="32038" data-k="no exception">Plummer</a>). Godet: he “does not accuse Himself of sin”; he refuses the title only “in the false sense in which it is given Him” (<a class="cite" data-src="godet2" data-line="9880" data-k="by">Godet</a>).</p></div>
+</div>
+ <p style="margin-top:18px"><b>What the words do and don't say.</b> Jesus asks a question. He does not say “I am not good,” and he does not say “I am not God.” Nor does he state here in so many words that he is God: JFB, who thinks it is implied, grants that it is “but distantly hinted” (<a class="cite" data-src="jfb" data-line="2068" data-k="distantly hinted">JFB</a>). Luke has already told his readers who this is: the child is “the holy one,” “the Son of God” (<a class="cite" data-src="web" data-line="39">1:35</a>), a verse the Treasury sets beside this one (<a class="cite" data-src="tsk" data-line="1667" data-k="1:35">Treasury</a>). Robertson: the question makes the man “define his attitude towards Christ” (<a class="cite" data-src="rwp" data-line="10245" data-k="define his attitude">Robertson</a>).</p>
+</div></section>
+
+<section id="commands" class="band"><div class="wrap">
+ <h2>Five commandments named, and one left unsaid</h2>
+ <p>The five Jesus names are shaded. The numbering is that of the Greek and Reformed churches; Jews, Catholics and Lutherans divide the Ten differently (<a class="cite" data-src="easton" data-line="3832" data-k="their division is not">Easton</a>).</p>
+ <div class="divs" id="ten"></div>
+ <p class="src">Titles shortened. The full text of the five: <a class="cite" data-src="exod" data-line="2860" data-k="Honor your father">Exodus 20:12–16</a>. The last command, against coveting, as Henry prints it: <a class="cite" data-src="exod" data-line="2880" data-k="shalt not covet">Exodus 20:17</a>.</p>
+ <div class="cards"><div class="card"><h3>Why only these five?</h3><p>Jesus names five of the Ten, all from the commands about other people, and “none of the first four is quoted” (<a class="cite" data-src="plummer" data-line="32088" data-k="none of the first four">Plummer</a>). Calvin: duties to God can be “feigned by hypocrites,” so how we treat people is the better test (<a class="cite" data-src="calvin2" data-line="16081" data-k="surprising">Calvin</a>). Edersheim: an earnest Jew would at once have claimed the first four (<a class="cite" data-src="elt" data-line="54099" data-k="Any Jewish Ruler">Edersheim</a>). Farrar: he chose “the plainest commandments,” to show the man he had fallen short “even of these in their true interpretation” (<a class="cite" data-src="farrar" data-line="17333" data-k="purposely">Farrar</a>).</p></div>
+<div class="card"><h3>The one he leaves out</h3><p>Luke's list has no “You shall not covet.” Mark's “Defraud not” may stand in for it (<a class="cite" data-src="plummer" data-line="32082" data-k="omits">Plummer</a>; <a class="cite" data-src="jfb" data-line="2072" data-k="stands for the tenth">JFB</a>). No source makes much of its absence in Luke. But Calvin says that when the list “had not affected him, Christ employed other words for detecting the hidden disease of avarice,” and that the Law “expressly condemns covetousness” (<a class="cite" data-src="calvin2" data-line="16110" data-k="bare recital">Calvin</a>; <a class="cite" data-src="calvin2" data-line="16114" data-k="nowhere commanded">Calvin</a>). “Sell all” presses on exactly the commandment that was not read out. <span class="flag">My observation</span></p></div>
+<div class="card"><h3>“All these I have kept”</h3><p>Plummer hears “an expression of dissatisfaction,” showing “great ignorance of self and of duty,” yet “perfectly sincere” (<a class="cite" data-src="plummer" data-line="32093" data-k="Not so much a boast">Plummer</a>). He was not odd to think so: a dying rabbi, Chanina, told the Angel of Death to fetch the book of the Law and see whether there was anything in it he had not kept (<a class="cite" data-src="farrar" data-line="17347" data-k="Chaninah">Farrar</a>; <a class="cite" data-src="plummer" data-line="32100" data-k="possible to keep">Plummer</a>). Jerome said he “speaks false”; Bede, that he had lived honestly “at least in outward things,” or Mark could not say Jesus loved him (<a class="cite" data-src="catena" data-line="6563" data-k="speaks false">Jerome</a>; <a class="cite" data-src="catena" data-line="6565" data-k="outward things">Bede</a>). Henry sets him beside the Pharisee of 18:11, just before (<a class="cite" data-src="henry" data-line="2504" data-k="than the Pharisee did">Henry</a>).</p></div>
+</div>
+</div></section>
+
+<section id="needle" class="band"><div class="wrap">
+ <h2>A real camel and a real needle: the point is that it can't be done</h2>
+ <p>People have long tried to make verse 25 easier. Try each version.</p>
+ <div class="stage" id="nstage">
+  <div class="chips" id="nchips" role="group" aria-label="Readings of the needle's eye"></div>
+  <svg id="npic" viewBox="0 0 560 220" role="img" aria-label="A drawing of the chosen reading: a camel, a cable or a city gate"></svg>
+  <div class="moment" id="ntext" aria-live="polite"></div>
+ </div>
+ <div class="two" style="margin-top:22px">
+  <div><h3>A surgeon's needle?</h3><p>Hobart noticed that Luke's words are “those which a medical man would naturally employ”: <i>belonē</i> “was the surgical needle” (<a class="cite" data-src="hobart" data-line="5383" data-k="medical man">Hobart</a>). Plummer accepts the claim “with good reason,” and Robertson gives the same meaning (<a class="cite" data-src="plummer" data-line="32197" data-k="claims both">Plummer</a>; <a class="cite" data-src="rwp" data-line="10274" data-k="means">Robertson</a>).</p></div>
+  <div><h3>It depends on the manuscript</h3><p><i>Belonē</i> is the reading of some of the oldest copies. The Majority Text, the Greek text in this project, has the ordinary word <i>rhaphis</i>, as in Mark (<a class="cite" data-src="grc" data-line="875">Greek 18:25</a>). Godet and Bruce think <i>belonē</i> is what Luke wrote, and that later copyists matched it to the other Gospels (<a class="cite" data-src="godet2" data-line="10029" data-k="received text">Godet</a>; <a class="cite" data-src="bruce" data-line="20684" data-k="Assimilation">Bruce</a>). It is a hint of a doctor's vocabulary, not a proof.</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Where wealth looked like God's approval, Jesus' words were a shock</h2>
+ <div class="cards"><div class="card"><h3>Wealth looked like a blessing</h3><p>“Wealth was assumed to be mark of divine favour, not a hindrance to salvation” (<a class="cite" data-src="rwp" data-line="10282" data-k="divine favour">Robertson</a>). The Law did promise “abundant prosperity” to an obedient Israel (<a class="cite" data-src="deut" data-line="1136" data-k="abundant prosperity">Deut 28:11</a>). Hence the shock: “if the most blessed among men can only be saved with difficulty, what will become of the rest?” (<a class="cite" data-src="godet2" data-line="10038" data-k="exclude the rich">Godet</a>).</p></div>
+<div class="card"><h3>Poverty looked like a curse</h3><p>Rabbinic sayings called poverty worse than all the plagues of Egypt put together (<a class="cite" data-src="elt" data-line="54468" data-k="worse than all the">Edersheim</a>).</p></div>
+<div class="card"><h3>Nobody was asked to give everything</h3><p>“Rabbinism had never asked this.” It was “declared even unlawful to give away all one's possessions”; at most, “a fifth of them might be dedicated” (<a class="cite" data-src="elt" data-line="54200" data-k="Rabbinism had">Edersheim</a>). These rules come from writings later than Jesus, so they show the outlook, not a law he must have known. Moses did command an open hand: “surely open your hand to your brother, to your needy, and to your poor” (<a class="cite" data-src="deut" data-line="449" data-k="open your hand">Deut 15:11</a>).</p></div>
+<div class="card"><h3>“What must I do?”</h3><p>It was a standard question, one that “repeatedly occurs in Jewish writings, as put to a Rabbi by his disciples” (<a class="cite" data-src="elt" data-line="54087" data-k="repeatedly occurs">Edersheim</a>). His Greek means “By doing what shall I inherit?”: one act, perhaps a costly one (<a class="cite" data-src="rwp" data-line="10234" data-k="By">Robertson</a>). Farrar cites the Talmud's nickname for one class of Pharisee: “tell-me-something-more-to-do-and-I-will-do-it” (<a class="cite" data-src="farrar" data-line="17346" data-k="tell-me-something-more">Farrar</a>). Eternal life appears in the Old Testament by name only at Daniel 12:2 (<a class="cite" data-src="easton" data-line="5967" data-k="only in Dan. 12:2">Easton</a>).</p></div>
+</div>
+</div></section>
+
+<section id="sellall" class="band"><div class="wrap">
+ <h2>Is everyone told to sell everything? Three answers</h2>
+ <div class="cards"><div class="card"><h3>A test for this man</h3><p class="src">Farrar, Calvin, JFB, Plummer</p><p>“This command to sell all and give to the poor was special, not general” (<a class="cite" data-src="farrar" data-line="17375" data-k="command to sell all">Farrar</a>). Calvin: it was “not an addition to the law, but the scrutiny of a concealed vice”; a farmer who sold the land that fed his children “would do wrong” (<a class="cite" data-src="calvin2" data-line="16215" data-k="at the outset">Calvin</a>; <a class="cite" data-src="calvin2" data-line="16161" data-k="without">Calvin</a>). JFB: riches “were his idol” (<a class="cite" data-src="jfb" data-line="2082" data-k="riches were his idol">JFB</a>). Plummer: Peter, James and John were not told to sell their boats, “because their hearts were not wedded to them” (<a class="cite" data-src="plummer" data-line="32164" data-k="possessed a great deal">Plummer</a>).</p></div>
+<div class="card"><h3>A call to join the travelling disciples</h3><p class="src">Godet, Edersheim, Plummer</p><p>Godet: the heart of it is “the call to follow Him.” At that time following Jesus meant walking with him, so property had to go; today “the only condition is the spiritual one” (<a class="cite" data-src="godet2" data-line="9954" data-k="real substance">Godet</a>; <a class="cite" data-src="godet2" data-line="9989" data-k="mode of following">Godet</a>). Plummer conjectures “that this was a call to become an Apostle” (<a class="cite" data-src="plummer" data-line="32119" data-k="conjecture that">Plummer</a>). Edersheim: “To him it was this; to us it may be something quite other. Yet each of us has a lack” (<a class="cite" data-src="elt" data-line="54177" data-k="To him it was this">Edersheim</a>).</p></div>
+<div class="card"><h3>A counsel of perfection</h3><p class="src">Bede, Theophylact, the monastic tradition</p><p>Matthew's wording is “If thou wilt be perfect.” Bede: “Whoever then wishes to be perfect must sell all that he has” (<a class="cite" data-src="catena" data-line="6571" data-k="wishes to be perfect">Bede</a>). Theophylact: Jesus “inculcates the most complete poverty” (<a class="cite" data-src="catena" data-line="6573" data-k="most complete poverty">Theophylact</a>). Monks and friars have taken it as a personal call, not as a rule binding every Christian: Catholic teaching calls voluntary poverty a “counsel.” <span class="flag">Not from the archive</span> Basil, himself a founder of monastic life, adds that no one is “condemned for possessing them, but for abusing them” (<a class="cite" data-src="catena" data-line="6575" data-k="nor is any one condemned">Basil</a>). Calvin and Plummer object that there is no perfection beyond keeping the Law (<a class="cite" data-src="calvin2" data-line="16159" data-k="excessively ridiculous">Calvin</a>; <a class="cite" data-src="plummer" data-line="32138" data-k="cannot mean a perfection">Plummer</a>).</p></div>
+</div>
+ <p style="margin-top:18px"><b>What Luke himself shows.</b> He does not let anyone off easily: “whoever of you who doesn't renounce all that he has, he can't be my disciple” (<a class="cite" data-src="web" data-line="736">14:33</a>); “Sell what you have and give gifts to the needy” (<a class="cite" data-src="web" data-line="636">12:33</a>). He also shows faithful people who kept property and used it: the women who supported Jesus “from their possessions” (<a class="cite" data-src="web" data-line="380">8:3</a>), and Zacchaeus, who gives half and hears “Today, salvation has come to this house” (<a class="cite" data-src="web" data-line="904">19:8–9</a>). So the evidence favors a command meant literally for this man, with a claim on everyone: nothing may be kept back as a rival to Jesus.</p>
+</div></section>
+
+<section id="tworich" class="band"><div class="wrap">
+ <h2>Two rich men, one road: the ruler and Zacchaeus</h2>
+ <div class="pair"><div style="--k:var(--c2)"><div class="lbl">The ruler · 18:18–30</div><div class="s">“A certain ruler ... very rich”</div><ul><li>Respected, and sure he has kept the commandments from his youth</li><li>Told to sell all and follow</li><li>Becomes “very sad”; Luke does not say what he did next</li><li>Shows what is “impossible with men”</li></ul><p class="src"><a class="cite" data-src="web" data-line="868-L873">text</a></p></div>
+<div style="--k:var(--c3)"><div class="lbl">Zacchaeus · 19:1–10, Scene 66</div><div class="s">“A chief tax collector, and he was rich”</div><ul><li>Despised as a sinner</li><li>Told only “hurry and come down”; offers half his goods and fourfold repayment</li><li>Receives Jesus “joyfully”</li><li>Shows it is “possible with God”: “Zacchaeus proved this”</li></ul><p class="src"><a class="cite" data-src="web" data-line="898-L905">text</a>; <a class="cite" data-src="plummer" data-line="32268" data-k="proved this">Plummer</a></p></div>
+</div>
+ <p class="src" style="margin-top:14px">Bede saw the link long ago: in Zacchaeus the camel puts down its load and passes through the needle's eye (paraphrased from the Latin in <a class="cite" data-src="plummer" data-line="32843" data-k="illustrates xviii. 27">Plummer</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>No place named: probably Peraea, “the land across” the Jordan</h2>
+ <p>Smith says of Peraea: “Here Christ met with Jewish doctors, who tempted Him, with a Jewish ruler who knew the law, and with Jewish mothers who brought their children to Him” (<a class="cite" data-src="smith" data-line="23553" data-k="Jewish doctors">Smith</a>). Jews “formed the bulk of the population” there (<a class="cite" data-src="smith" data-line="23528" data-k="Jews formed">Smith</a>). Edersheim also sets the scene in Peraea (<a class="cite" data-src="elt" data-line="54038" data-k="LAST INCIDENTS">Edersheim</a>).</p>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Pella, Peraea, Machaerus, Jericho and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The Peraea dot marks a region, not a town. <span class="flag">Coordinates not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The Law from Sinai, and a promise first made to Sarah</h2>
+ <p>No prophecy is fulfilled here. Jesus quotes the Ten Commandments, and his answer to “Who can be saved?” echoes what God said when he promised Sarah a child.</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Genesis 18:14 · about Sarah (Greek Old Testament)</span><q>Shall anything be impossible with the Lord?</q></div>
+  <div class="mid"><div class="arrow">→</div>By way of Gabriel's words to Mary: “nothing spoken by God is impossible” (1:37)</div>
+  <div class="end"><span class="r">Luke 18:27 · to the listeners</span><q>The things which are impossible with men are possible with God.</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="gen" data-line="2711" data-k="impossible with the Lord">Genesis 18:14</a> · <a class="cite" data-src="web" data-line="41">Luke 1:37</a> · <a class="cite" data-src="plummer" data-line="32274" data-k="Gen. xviii. 14">Plummer</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">The first two rows are in the project's callback index. The others are not yet listed there for these verses.</p>
+ <h3>Promises made in this scene</h3>
+ <p>Verses 29–30 look ahead. “Many times more in this time” begins in the shared life of the first church (the Treasury points to Acts 2:44–45 and 4:34–37: <a class="cite" data-src="tsk" data-line="1673" data-k="Ac 2:44">Treasury</a>). “In the world to come, eternal life” is still ahead.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big"><li>A respected, sincere, very rich man asked the best question there is, and expected the answer to be one more good deed.</li>
+<li>“Why do you call me good?” is not a denial. Only God is good, and Jesus wants him to think about what he has said and to whom.</li>
+<li>The commandments Jesus named were about other people. The man said he had kept them all. What held him was his money.</li>
+<li>“Sell all ... then come, follow me.” The command was fitted to this man. The claim behind it is on everyone.</li>
+<li>The camel and the needle are a real camel and a real needle. It is meant to be impossible. The gate and the cable are later attempts to make it easier.</li>
+<li>“Who can be saved?” Nobody, by human strength. Everything turns on “possible with God,” the same promise God made about Sarah and Gabriel brought to Mary.</li>
+<li>What is left for the kingdom is given back many times over now, in God's family, and then comes eternal life, the very thing the ruler had asked for.</li>
+</ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <p>Online, not in the archive: <a href="https://evidenceunseen.com/new-testament/luke/difficulties/is-jesus-not-god" target="_blank" rel="noopener">Evidence Unseen</a>, on Luke 18:19.</p>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 18:18–30, especially what “ruler” means, what “Why do you call me good?” implies, the earliest date of the gate story, whether <i>belonē</i> is a medical word, limits on giving in the time of Jesus, and how general “sell all” is.</li>
+  <li><b>From my own knowledge, not the archive:</b> that Catholic teaching calls voluntary poverty a “counsel,” and that Basil founded monastic communities; the link between “sell all” and the unmentioned command against coveting; the Psalm 49 link; that the rabbinic writings are later than Jesus; the year AD 33; the map coordinates and the schematic drawings.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="63-the-rich-ruler.md">Scene 63 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 63. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+const fig = (x, y, k = "", s = 1) => `<g class="fig ${k}" transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-46" r="7"/><path d="M0 -39 V-16 M0 -16 l-7 16 M0 -16 l7 16 M0 -32 l11 8 M0 -32 l-11 8"/></g>`;
+const camel = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><path class="leg" d="M-34 -34 V-3 M-22 -34 V-3 M18 -34 V-3 M30 -34 V-3" fill="none"/><path class="cam" d="M-48 -50 Q-44 -62 -24 -62 Q-12 -92 4 -64 Q22 -64 34 -58 Q46 -62 50 -86 Q50 -98 62 -98 L78 -92 Q80 -86 70 -84 L62 -82 Q60 -46 38 -36 Q0 -24 -40 -34 Q-50 -38 -48 -50Z"/></g>`;
+
+// ---------- Centerpiece ----------
+const SHOW = {ruler:[0,1,2,3,4,5,6,7], jesus:[0,1,2,3], up:[1], tab:[2], path:[3], rope:[4,5,6], camel:[5], crowd:[6], rays:[7,8], across:[8], kingdom:[5,6,7,8], left:[8], sad:[4]};
+{
+ let h = `<rect class="ground" x="0" y="318" width="620" height="42"/>`;
+ h += `<path class="house" d="M14 318 V262 L48 238 L82 262 V318Z"/>`;
+ h += `<rect class="box" x="88" y="298" width="30" height="20"/><rect class="box" x="92" y="279" width="24" height="18"/><rect class="box" x="121" y="300" width="26" height="18"/>`;
+ h += `<text x="72" y="345" text-anchor="middle">all that he has</text>`;
+ h += `<path class="needle" d="M430 60 L441 290 Q442 322 430 322 Q418 322 419 290Z"/><ellipse class="eye" cx="430" cy="296" rx="3.2" ry="15"/><text x="430" y="345" text-anchor="middle">a needle's eye</text>`;
+ h += `<g id="g-ruler" class="fx">${fig(182, 318, "r", 1.15)}<text x="182" y="345" text-anchor="middle">ruler</text></g>`;
+ h += `<g id="g-jesus" class="fx">${fig(262, 318, "j", 1.15)}<text x="262" y="345" text-anchor="middle">Jesus</text></g>`;
+ h += `<g id="g-up" class="fx"><path class="path" d="M262 250 V92"/><path class="path" style="stroke-dasharray:none" d="M254 104 L262 90 L270 104"/><text class="big" x="262" y="72" text-anchor="middle">“except one: God”</text><text class="big" x="172" y="226" text-anchor="middle">“Good?”</text></g>`;
+ const tb = (x, l) => `<path class="stone" d="M${x} 232 V66 Q${x} 26 ${x + 88} 26 Q${x + 176} 26 ${x + 176} 66 V232Z"/>` + l.map((t, i) => `<text x="${x + 14}" y="${78 + i * 27}" class="${t[1]}">${t[0]}</text>`).join("");
+ h += `<g id="g-tab" class="fx">${tb(24, [["1 No other gods","dimt"],["2 No idols","dimt"],["3 God's name","dimt"],["4 The Sabbath","dimt"]])}${tb(212, [["✓ 5 Parents","hit"],["✓ 6 Murder","hit"],["✓ 7 Adultery","hit"],["✓ 8 Stealing","hit"],["✓ 9 False witness","hit"],["? 10 Coveting","miss"]])}</g>`;
+ const pill = (x, y, t) => `<rect class="pill" x="${x - 42}" y="${y - 18}" width="84" height="28" rx="14"/><text x="${x}" y="${y + 1}" text-anchor="middle">${t}</text>`;
+ h += `<g id="g-path" class="fx"><path class="path" d="M182 240 C182 190 84 200 84 150 C84 90 190 80 262 80 C350 80 360 150 290 236"/>${pill(84, 156, "sell")}${pill(170, 92, "give")}${pill(338, 130, "come")}${pill(318, 200, "follow me")}<text class="big" x="252" y="44" text-anchor="middle">treasure in heaven</text></g>`;
+ h += `<g id="g-rope" class="fx"><path class="rope" d="M172 286 Q150 270 134 300 M172 290 Q130 250 106 280 M170 282 Q120 210 60 250"/></g>`;
+ h += `<g id="g-sad" class="fx"><text class="big" x="182" y="226" text-anchor="middle">very sad</text></g>`;
+ h += `<g id="g-camel" class="fx">${camel(310, 318, 1.05)}</g>`;
+ h += `<g id="g-crowd" class="fx">${[250, 278, 306, 334, 362].map((x, i) => fig(x, 318 - (i % 2) * 5, "", .95)).join("")}<text class="big" x="262" y="226" text-anchor="middle">“Then who can be saved?”</text></g>`;
+ h += `<g id="g-rays" class="fx"><path class="ray" d="M446 296 H474 M444 280 L466 264 M444 312 L466 326 M414 296 H386 M416 280 L394 264 M416 312 L394 326"/><text class="big" x="290" y="170" text-anchor="middle">“possible with God”</text></g>`;
+ h += `<g id="g-kingdom" class="fx"><text class="hit" x="540" y="226" text-anchor="middle">God's kingdom</text></g>`;
+ h += `<g id="g-across" class="fx">${[500, 526, 552, 578, 602].map((x, i) => fig(x, 318 - (i % 2) * 5, i === 1 ? "j" : "", .95)).join("")}<text x="552" y="345" text-anchor="middle">a new family</text></g>`;
+ h += `<g id="g-left" class="fx"><text x="262" y="282" text-anchor="middle">house, brothers, parents</text><text x="262" y="304" text-anchor="middle">left for the kingdom</text></g>`;
+ $("pic").innerHTML = h;
+}
+const draw = i => {
+ for (const k in SHOW) $("g-" + k).classList.toggle("off", !SHOW[k].includes(i));
+ $("pic").dataset.open = i >= 7 ? "1" : "0";
+};
+Scene.stepper("steps", [
+ {t:"Verse 18", h:"“What shall I do to inherit eternal life?”", p:`He is respected, rich and in earnest. His Greek means “By doing what shall I inherit?”, as if one great act would do it.`, s:`<a class="cite" data-src="rwp" data-line="10234" data-k="By">Robertson</a> · <a class="cite" data-src="plummer" data-line="32017" data-k="thought that by some">Plummer</a>`},
+ {t:"Verse 19", h:"“Why do you call me good?”", p:`Nobody addressed a rabbi as “Good Teacher.” Jesus points past the compliment: only God is good. He does not say that he himself is not good, or not God.`, s:`<a class="cite" data-src="plummer" data-line="32023" data-k="no instance">Plummer</a> · <a class="cite" data-src="catena" data-line="6543" data-k="points to God">Ambrose</a> · <a class="cite" data-src="jfb" data-line="2068" data-k="raise the youth">JFB</a>`},
+ {t:"Verses 20–21", h:"“I have observed all these things”", p:`Jesus names five commandments, all about other people. The man claims every one. The command against coveting is not read out.`, s:`<a class="cite" data-src="plummer" data-line="32088" data-k="none of the first four">Plummer</a> · <a class="cite" data-src="calvin2" data-line="16081" data-k="surprising">Calvin</a> · <a class="cite" data-src="plummer" data-line="32093" data-k="Not so much a boast">Plummer</a>`},
+ {t:"Verse 22", h:"“You still lack one thing”", p:`Sell, give, come, follow. The goal is the last verb: the selling clears the way for it. Calvin: Jesus was “laying his finger on the sore.”`, s:`<a class="cite" data-src="godet2" data-line="9987" data-k="real condition">Godet</a> · <a class="cite" data-src="plummer" data-line="32126" data-k="two charges">Plummer</a> · <a class="cite" data-src="calvin2" data-line="16137" data-k="finger on the sore">Calvin</a>`},
+ {t:"Verse 23", h:"“He became very sad, for he was very rich”", p:`The Greek word means grief on every side, a stronger word than Matthew or Mark uses here. He owns a great deal, and it has hold of him.`, s:`<a class="cite" data-src="plummer" data-line="32157" data-k="Stronger than">Plummer</a> · <a class="cite" data-src="rwp" data-line="10261" data-k="perilupos">Robertson</a> · <a class="cite" data-src="jfb" data-line="2082" data-k="riches were his idol">JFB</a>`},
+ {t:"Verses 24–25", h:"“Easier for a camel”", p:`A real camel, a real needle. The Talmud says the same of an elephant. It is a picture of what cannot happen.`, s:`<a class="cite" data-src="rwp" data-line="10278" data-k="current proverb">Robertson</a> · <a class="cite" data-src="plummer" data-line="32253" data-k="shows that ver. 25">Plummer</a> · <a class="cite" data-src="farrar" data-line="17439" data-k="The name of">Farrar</a>`},
+ {t:"Verse 26", h:"“Then who can be saved?”", p:`Wealth was taken as a sign of God's favor. If the rich can't get in, who can? The listeners are asking about everyone.`, s:`<a class="cite" data-src="rwp" data-line="10282" data-k="divine favour">Robertson</a> · <a class="cite" data-src="plummer" data-line="32245" data-k="what">Plummer</a> · <a class="cite" data-src="godet2" data-line="10038" data-k="exclude the rich">Godet</a>`},
+ {t:"Verse 27", h:"“Possible with God”", p:`The hole does not get bigger and the camel does not get smaller. God does what people can't. Gabriel had told Mary the same (1:37), and the Lord had said it of Sarah.`, s:`<a class="cite" data-src="rwp" data-line="10290" data-k="God can break">Robertson</a> · <a class="cite" data-src="plummer" data-line="32274" data-k="Gen. xviii. 14">Plummer</a> · <a class="cite" data-src="web" data-line="41">1:37</a>`},
+ {t:"Verses 28–30", h:"“Many times more in this time”", p:`Peter speaks up: we left everything. Jesus answers that no one loses by it: many times more now, in a new family, and then eternal life, the thing the ruler had asked for.`, s:`<a class="cite" data-src="plummer" data-line="32302" data-k="lost in the family">Plummer</a> · <a class="cite" data-src="godet2" data-line="10111" data-k="All the relations">Godet</a> · <a class="cite" data-src="henry" data-line="2512" data-k="eye and heart upon">Henry</a>`},
+], draw, {unit:"Moment", next:"Next moment"});
+
+// ---------- The needle ----------
+const NT = [{k:`camel`, h:`A real camel`, v:`The plain meaning`, p:`A camel and a needle's eye: the biggest animal in the street, the smallest hole in the house. The Talmud twice uses an elephant going through a needle's eye for the impossible (<a class="cite" data-src="plummer" data-line="32184" data-k="In the Talmud an elephant">Plummer</a>; <a class="cite" data-src="rwp" data-line="10277" data-k="current proverb">Robertson</a>; <a class="cite" data-src="esocial" data-line="8860" data-k="elephant going through">Edersheim, Social Life</a>). Verse 27 settles it: Jesus calls it “impossible with men.” Plummer: verse 25 “means an impossibility, not merely something difficult” (<a class="cite" data-src="plummer" data-line="32253" data-k="shows that ver. 25">Plummer</a>). Farrar, Plummer, Robertson and Easton all take it this way.`},
+ {k:`rope`, h:`A ship's cable`, v:`One letter's difference`, p:`<i>Kamēlos</i> is a camel; <i>kamilos</i>, a cable. A few late copies read <i>kamilos</i> (<a class="cite" data-src="plummer" data-line="32187" data-k="reading">Plummer</a>; <a class="cite" data-src="clarke" data-line="4570" data-k="a cable">Clarke</a>). Cyril and Theophylact knew this sense, and Calvin preferred it: “a rope used by sailors” (<a class="cite" data-src="plummer" data-line="32191" data-k="Some would give the meaning">Plummer</a>; <a class="cite" data-src="catena" data-line="6595" data-k="ship rope">Theophylact</a>; <a class="cite" data-src="calvin2" data-line="16353" data-k="The word camel">Calvin</a>). Farrar: “wholly without authority.” Plummer: “an attempt to tone down a strong statement.” Calvin's own editor says critics “have now very generally abandoned it” (<a class="cite" data-src="farrar" data-line="17438" data-k="conjecture">Farrar</a>; <a class="cite" data-src="plummer" data-line="32188" data-k="is an attempt to">Plummer</a>; <a class="cite" data-src="calvin2" data-line="16424" data-k="At one period">Calvin</a>). Even then nothing is gained: Theophylact notes that either way “impossibility is implied.”`},
+ {k:`gate`, h:`A small city gate`, v:`No ancient evidence`, p:`The story: a little side gate called the Needle's Eye, where a camel could squeeze through if it were unloaded. Farrar: the name is “probably a modern one which has actually originated from an attempt to soften this verse: at any rate there is no ancient trace of it” (<a class="cite" data-src="farrar" data-line="17439" data-k="The name of">Farrar</a>). Plummer: “this also is erroneous” (<a class="cite" data-src="plummer" data-line="32193" data-k="Others would make">Plummer</a>). Easton reports the gate, then says the proverb “is rather to be taken literally” (<a class="cite" data-src="easton" data-line="12821" data-k="Some interpret">Easton</a>). Godet comes nearest to it: he thinks the proverb began with a loaded camel stuck at a low city gate and turned the gate into a needle's eye, but he still reads it as “the impossibility of a thing” (<a class="cite" data-src="godet2" data-line="10019" data-k="Shemites denote">Godet</a>). The gate story makes a nice sermon and spoils the point. If unloading were enough, it would be possible with men.`}];
+const eye = `<path class="needle" d="M470 10 L482 176 Q483 208 470 208 Q457 208 458 176Z"/><ellipse class="eye" cx="470" cy="182" rx="3.4" ry="15"/>`;
+const ND = {
+ camel: camel(230, 206, 1.7) + eye,
+ rope: `<path class="cable" d="M30 60 Q130 220 240 130 T410 182"/><path class="twist" d="M30 60 Q130 220 240 130 T410 182"/>` + eye,
+ gate: `<path class="wall" d="M290 208 V20 H550 V208 H520 V166 Q505 146 490 166 V208 H460 V90 Q410 40 360 90 V208Z"/>` + camel(170, 206, 1.35) + `<text x="410" y="140" text-anchor="middle">main gate</text><text x="505" y="136" text-anchor="middle">side gate</text>`
+};
+const pickN = k => {
+ $("npic").innerHTML = ND[k];
+ const n = NT.find(x => x.k === k);
+ $("ntext").innerHTML = `<div class="mt">${n.v}</div><h3>${n.h}</h3><p>${n.p}</p>`;
+ Scene.linkCites($("ntext"));
+ for (const b of $("nchips").children) { const on = b.dataset.k === k; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); }
+};
+$("nchips").innerHTML = NT.map(n => `<button type="button" data-k="${n.k}">${n.h}</button>`).join("");
+$("nchips").addEventListener("click", e => { const b = e.target.closest("button"); if (b) pickN(b.dataset.k); });
+pickN("camel");
+
+// ---------- The Ten ----------
+$("ten").innerHTML = ["No other gods","No idols","God's name","The Sabbath","Honor father and mother","No murder","No adultery","No stealing","No false witness","No coveting"].map((x, i) => `<div class="${i > 3 && i < 9 ? "me" : ""}"><b>${i + 1}${i > 3 && i < 9 ? " · named" : i === 9 ? " · left unsaid" : ""}</b>${x}</div>`).join("");
+
+Scene.rows("par", [[`Who he is`,
+ `“one”; “young man”`,
+ `“one ran, and ... kneeled down”`,
+ `“a certain ruler”; “very rich”`],
+ [`The greeting`,
+ `“Good Master, what good thing”`,
+ `“Good Master”`,
+ `“Good Master”`],
+ [`Commandments`,
+ `Murder, adultery, theft, false witness, parents, and “love thy neighbor”`,
+ `Adultery, murder, theft, false witness, “Defraud not,” parents`,
+ `Adultery, murder, theft, false witness, parents`],
+ [`What he lacks`,
+ `He asks, “what do I still want?”`,
+ `Jesus, “beholding him, loved him”: “one thing”`,
+ `“Yet one thing thou wantest; sell all”`],
+ [`His exit`,
+ `“went away sorrowful”`,
+ `“went away sorrowful”`,
+ `“was grieved”; no exit told`],
+ [`The promise`,
+ `“a hundred-fold”; twelve thrones`,
+ `“a hundred-fold now ... with persecution”`,
+ `“much more at this time”; “wife” is in the list`]]);
+Scene.map("map", [
+ {n:"Pella", lon:35.61, lat:32.45, r:`Near Peraea's northern edge (<a class="cite" data-src="smith" data-line="23512" data-k="from Pella">Smith</a>).`},
+ {n:"Peraea", lon:35.70, lat:32.0, r:`The likely region of the scene. Herod Antipas ruled it with Galilee (<a class="cite" data-src="smith" data-line="23519" data-k="confirmed by Augustus">Smith</a>).`},
+ {n:"Machaerus", lon:35.624, lat:31.567, r:`At the southern edge (<a class="cite" data-src="smith" data-line="23513" data-k="Machaerus">Smith</a>).`},
+ {n:"Jericho", lon:35.444, lat:31.857, r:`The next named stop (<a class="cite" data-src="web" data-line="885">18:35</a>), where a rich man will be saved (<a class="cite" data-src="web" data-line="905">19:9</a>).`, o:[-10,-8,"end"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:`Where the road is going (<a class="cite" data-src="web" data-line="881">18:31</a>).`, o:[0,22,"middle"]}
+], {route:["Peraea","Jericho","Jerusalem"]}, "places");
+Scene.points("theo", [[`Eternal life is not bought with one great deed.`,
+ `He “thought that by some one act he could obtain eternal life” (<a class="cite" data-src="rwp" data-line="10237" data-k="thought that by some one">Robertson</a>). Farrar calls it winning life “by doing and not by being” (<a class="cite" data-src="farrar" data-line="17312" data-k="betrays a false">Farrar</a>). Jesus had just said that God's kingdom must be <i>received</i>, like a child (<a class="cite" data-src="web" data-line="867">18:17</a>).`],
+ [`The Law is good, and it finds us out.`,
+ `Jesus sends him to the commandments, not away from them. Henry: Christ “has not altered the way to heaven from what it was before his coming” (<a class="cite" data-src="henry" data-line="2500" data-k="has not altered">Henry</a>). Calvin: anyone who kept the Law perfectly, “if there were such a man,” would have life by it; learning that we have not should drive us to grace (<a class="cite" data-src="calvin2" data-line="16039" data-k="no right">Calvin</a>; <a class="cite" data-src="calvin2" data-line="16049" data-k="legal">Calvin</a>). Farrar quotes the saying that Christ sends “the proud to the Law” and invites “the humble to the Gospel” (<a class="cite" data-src="farrar" data-line="17337" data-k="send the proud">Farrar</a>). Catholic readers such as Titus of Bostra in the <i>Catena</i> put more weight on the giving itself: “scatter your goods among the poor, and you shall obtain it” (<a class="cite" data-src="catena" data-line="6567" data-k="scatter your goods">Titus</a>).`],
+ [`The one thing lacking was a whole heart.`,
+ `The “one thing” is not a sixth rule. Godet: it is “the spirit of the law, that is, love ready to give everything” (<a class="cite" data-src="godet2" data-line="9979" data-k="spirit of the law">Godet</a>). Calvin: he fell short not <i>beyond</i> the Law but “in the very keeping of the law” (<a class="cite" data-src="calvin2" data-line="16129" data-k="does not mean">Calvin</a>). In the end the command is “follow me.” Selling is the preparation (<a class="cite" data-src="plummer" data-line="32126" data-k="two charges">Plummer</a>).`],
+ [`Riches are a danger, not a crime.`,
+ `Godet: it is not ownership that holds the soul back, but “the feeling of security which it inspires” (<a class="cite" data-src="godet2" data-line="10015" data-k="fact of proprietorship">Godet</a>). Chrysostom: “He does not then forbid men to be rich, but to be the slaves of their riches”; Abraham “possessed wealth for the poor” (<a class="cite" data-src="catena" data-line="6597" data-k="slaves of their riches">Chrysostom</a>). Augustine: the poor who love money count among the rich too (<a class="cite" data-src="catena" data-line="6607" data-k="all who love riches">Augustine</a>).`],
+ [`Salvation is God's work, for anyone.`,
+ `The crowd's question is not about the rich alone. They mean “what person of any description” can be saved (<a class="cite" data-src="plummer" data-line="32245" data-k="what">Plummer</a>). Jesus does not shrink the problem. Calvin: earlier he said difficult, “he now affirms it to be impossible” (<a class="cite" data-src="calvin2" data-line="16382" data-k="formerly he said only">Calvin</a>). Then he points to God. Robertson: “God can break the grip of gold on a man's life” (<a class="cite" data-src="rwp" data-line="10290" data-k="God can break">Robertson</a>).`],
+ [`Nothing given up for the kingdom is lost.`,
+ `The promise is for “this time” and “the world to come.” Plummer: “What is lost in the family is replaced many times over in Christ and in the Church,” especially for converts thrown out by their families (<a class="cite" data-src="plummer" data-line="32302" data-k="lost in the family">Plummer</a>). It is not a scheme for getting rich: Farrar calls it “qualitative and spiritual,” and Mark adds “with persecutions” (<a class="cite" data-src="farrar" data-line="17488" data-k="qualitative">Farrar</a>; <a class="cite" data-src="godet2" data-line="10121" data-k="earthly paradise">Godet</a>).`]]);
+Scene.qa("qa", [[`Was Jesus saying he isn't God?`,
+ `No. He asks why the man used the word and says only God is good. He never says “I am not good.” Christians read the hint differently (see the three views), but none of these sources hears a denial.`,
+ `<a class="cite" data-src="henry" data-line="2498" data-k="take me for God">Henry</a>; <a class="cite" data-src="calvin2" data-line="16001" data-k="refined">Calvin</a>; <a class="cite" data-src="plummer" data-line="32034" data-k="His defect">Plummer</a>`],
+ [`Is this the same man as the lawyer in the Good Samaritan story?`,
+ `No. They ask the same question, but the lawyer was testing Jesus, and this man wanted the answer for himself.`,
+ `<a class="cite" data-src="rwp" data-line="10235" data-k="Precisely the same question">Robertson</a>; <a class="cite" data-src="elt" data-line="48784" data-k="keep in view">Edersheim</a>`],
+ [`Had he really kept all the commandments?`,
+ `On the outside, probably, and he was sincere. But Jesus' next words showed that he loved his money more than God or his neighbor.`,
+ `<a class="cite" data-src="plummer" data-line="32095" data-k="reply exhibits">Plummer</a>; <a class="cite" data-src="jfb" data-line="2086" data-k="all-comprehensive">JFB</a>; <a class="cite" data-src="catena" data-line="6565" data-k="outward things">Bede</a>`],
+ [`Why doesn't Jesus just say “believe in me”?`,
+ `The man asked what to <i>do</i>, so Jesus began with what he already knew. Then came the real call: “come, follow me.”`,
+ `<a class="cite" data-src="calvin2" data-line="16049" data-k="legal">Calvin</a>; <a class="cite" data-src="godet2" data-line="9987" data-k="real condition">Godet</a>`],
+ [`Must every Christian sell everything?`,
+ `Most of these sources say no: it was this man's command because money had his heart. Some Christians have taken it as a personal call to poverty. All agree that nothing may come before Jesus.`,
+ `<a class="cite" data-src="farrar" data-line="17375" data-k="command to sell all">Farrar</a>; <a class="cite" data-src="catena" data-line="6571" data-k="wishes to be perfect">Bede</a>; <a class="cite" data-src="elt" data-line="54177" data-k="To him it was this">Edersheim</a>`],
+ [`Was there a gate called the Needle's Eye?`,
+ `There is no ancient evidence for one. The name seems to have been given to small gates later, to explain this verse.`,
+ `<a class="cite" data-src="farrar" data-line="17439" data-k="The name of">Farrar</a>; <a class="cite" data-src="easton" data-line="12821" data-k="Some interpret">Easton</a>`],
+ [`Did Dr. Luke write “surgeon's needle”?`,
+ `Probably, but it depends on the manuscripts. Some of the oldest have <i>belonē</i>, the doctors' word. The Greek text printed in this project has <i>rhaphis</i>, the ordinary sewing needle, as in Matthew and Mark.`,
+ `<a class="cite" data-src="hobart" data-line="5383" data-k="medical man">Hobart</a>; <a class="cite" data-src="bruce" data-line="20684" data-k="Assimilation">Bruce</a>; <a class="cite" data-src="grc" data-line="875">Greek 18:25</a>`],
+ [`Can rich people be saved?`,
+ `Yes, by God. Jesus says so in verse 27, and in the next chapter a rich man is.`,
+ `<a class="cite" data-src="plummer" data-line="32268" data-k="proved this">Plummer</a>; <a class="cite" data-src="catena" data-line="6607" data-k="possible with God">Augustine</a>`],
+ [`Was Peter boasting?`,
+ `Readers differ. Henry hears some self-praise, Farrar is unsure, and Plummer and Robertson hear a worried man asking whether he is safe. Jesus answers with a promise.`,
+ `<a class="cite" data-src="henry" data-line="2512" data-k="magnifying">Henry</a>; <a class="cite" data-src="farrar" data-line="17458" data-k="feeling which">Farrar</a>; <a class="cite" data-src="plummer" data-line="32277" data-k="His being the one">Plummer</a>; <a class="cite" data-src="rwp" data-line="10294" data-k="Peter speaks here">Robertson</a>`],
+ [`What happened to the man?`,
+ `No Gospel says. Farrar and Edersheim hope he came back. Calvin thinks his money probably kept him away.`,
+ `<a class="cite" data-src="farrar" data-line="17391" data-k="forbids">Farrar</a>; <a class="cite" data-src="elt" data-line="54207" data-k="we hear no">Edersheim</a>; <a class="cite" data-src="calvin2" data-line="16225" data-k="Whether or not">Calvin</a>`],
+ [`Does giving up a wife or children mean leaving them?`,
+ `The verse is about putting God's kingdom first when the two collide, as with families who threw out a new believer. Jesus had just told this man to honor his father and mother.`,
+ `<a class="cite" data-src="plummer" data-line="32303" data-k="This would apply">Plummer</a>; <a class="cite" data-src="web" data-line="870">18:20</a>`]]);
+Scene.rows("callbacks", [[`18:20`,
+ `<a class="cite" data-src="exod" data-line="2852" data-k="Exodus 20:12-16">Exodus 20:12–16</a>; <a class="cite" data-src="deut" data-line="32" data-k="Deuteronomy 5:16-20">Deuteronomy 5:16–20</a>`,
+ `Jesus quotes five of the Ten Commandments, spoken at Sinai c. 1446 BC. He puts adultery before murder and parents last. The Greek Old Testament of Exodus 20 also has adultery first (<a class="cite" data-src="exod" data-line="2869" data-k="commit adultery">Greek Exod 20:13</a>); Plummer finds the same order in Rom 13:9, Jas 2:11 and one early copy of Deuteronomy (<a class="cite" data-src="plummer" data-line="32083" data-k="adultery is mentioned before">Plummer</a>).`,
+ `Quotation`],
+ [`18:27`,
+ `<a class="cite" data-src="jer" data-line="1062" data-k="Jeremiah 32:17">Jeremiah 32:17</a>`,
+ `“There is nothing too hard for you” (<a class="cite" data-src="jer" data-line="1070" data-k="nothing too hard">WEB</a>). Cited here by Barnes, Farrar, Plummer and the Treasury (<a class="cite" data-src="barnes" data-line="6265" data-k="Jer 32:17">Barnes</a>; <a class="cite" data-src="farrar" data-line="17455" data-k="too hard">Farrar</a>). Jeremiah prayed it when God promised to restore a city about to fall.`,
+ `Allusion`],
+ [`18:27`,
+ `<a class="cite" data-src="gen" data-line="2699" data-k="Genesis 18:14">Genesis 18:14</a>`,
+ `“Is anything too hard for Yahweh?”, said when Sarah laughed at having a son; in Greek, “Shall anything be impossible with the Lord?” (<a class="cite" data-src="gen" data-line="2711" data-k="impossible with the Lord">Greek OT</a>). Gabriel used it to Mary (<a class="cite" data-src="web" data-line="41">1:37</a>; <a class="cite" data-src="gen" data-line="2725" data-k="literatim">Clarke</a>). The Greek of 18:27 shares the root <i>adynat-</i> and the phrase <i>para tō theō</i>, “with God” (<a class="cite" data-src="grc" data-line="41">1:37</a>; <a class="cite" data-src="grc" data-line="877">18:27</a>). Plummer and the Treasury cite both verses here (<a class="cite" data-src="plummer" data-line="32274" data-k="Gen. xviii. 14">Plummer</a>; <a class="cite" data-src="tsk" data-line="1683" data-k="Ge 18:14">Treasury</a>).`,
+ `Echo; indexed only at 1:37`],
+ [`18:29`,
+ `<a class="cite" data-src="deut" data-line="2211" data-k="Deuteronomy 33:9">Deuteronomy 33:9</a>`,
+ `Levi “said of his father, and of his mother, ‘I have not seen him.’” Farrar: “Compare the sacrifice and reward of the sons of Levi” (<a class="cite" data-src="farrar" data-line="17466" data-k="Compare the sacrifice">Farrar</a>; <a class="cite" data-src="barnes" data-line="6271" data-k="De 33:9">Barnes</a>).`,
+ `Pattern; indexed only at 14:26`],
+ [`18:20–22`,
+ `<a class="cite" data-src="lev" data-line="1018" data-k="Leviticus 19:17-18">Leviticus 19:18</a>`,
+ `“You shall love your neighbor as yourself.” Matthew's account quotes it; Luke leaves it to the command to give (<a class="cite" data-src="jfb" data-line="2072" data-k="love thy neighbor">JFB</a>; <a class="cite" data-src="catena" data-line="6563" data-k="love your neighbor">Jerome</a>). It is the lawyer's verse at 10:27.`,
+ `Law behind the scene`],
+ [`18:18, 30`,
+ `<a class="cite" data-src="dan" data-line="1113" data-k="Daniel 12:1-2">Daniel 12:2</a>`,
+ `“Some to everlasting life”: the Old Testament's one use of the phrase (<a class="cite" data-src="easton" data-line="5967" data-k="only in Dan. 12:2">Easton</a>). The scene opens with the ruler's question about it and closes with Jesus' promise of it.`,
+ `Background`],
+ [`18:22`,
+ `<a class="cite" data-src="deut" data-line="437" data-k="Deuteronomy 15:7-11">Deuteronomy 15:7–11</a>`,
+ `“Open your hand to your brother, to your needy, and to your poor.” The command behind all giving to the poor (<a class="cite" data-src="easton" data-line="14250" data-k="generous to the poor">Easton</a>).`,
+ `Law behind the scene`],
+ [`18:26–27`,
+ `<a class="cite" data-src="ps" data-line="1796" data-k="Psalm 49:16-17">Psalm 49</a>`,
+ `In the Greek: those who “boast themselves in the multitude of their wealth” cannot “give to God a ransom,” yet “God shall deliver my soul” (<a class="cite" data-src="ps" data-line="1817" data-k="multitude of their wealth">49:6–7</a>; <a class="cite" data-src="ps" data-line="1826" data-k="deliver my soul">49:15</a>). Impossible with men, possible with God. <span class="flag">My observation</span>; the psalm is indexed at 12:15.`,
+ `Echo (my observation)`],
+ [`18:30`,
+ `Job 42:10`,
+ `Job's goods were doubled. Plummer: the Old Testament's compensations “are far exceeded by the moral and spiritual compensations of the Gospel” (<a class="cite" data-src="plummer" data-line="32293" data-k="exactly restored">Plummer</a>; <a class="cite" data-src="tsk" data-line="1689" data-k="Job 42:10">Treasury</a>). Not in the archive's Job file.`,
+ `Contrast`]]);
+Scene.cards("ideas", [[`The one thing`,
+ `The player fills in the ruler's record: five commandments, five ticks. A sixth, blank line has no label until Jesus speaks.`],
+ [`Through the eye`,
+ `A puzzle that cannot be solved: fit a camel through a needle's eye. The player tries unloading it, turning it, changing it into a rope. Nothing works until the player stops trying, and the next line is verse 27.`],
+ [`Myth or text?`,
+ `Sort claims about the needle: real camel, cable, gate. Each comes with its evidence and its date.`],
+ [`Two rich men`,
+ `Pair this scene with Zacchaeus (Scene 66) and compare how each receives Jesus.`],
+ [`Three witnesses`,
+ `Build the portrait from Matthew (young), Mark (running, kneeling, loved) and Luke (ruler).`],
+ [`Nothing too hard`,
+ `A callback chain the player can collect: Sarah's tent, Jeremiah's prison, Mary's house, the road to Jerusalem.`]]);
+Scene.sources("srcs", {web:"The text", kjv:"The text", grc:"Greek wording and readings", rwp:"Greek words; wealth as a sign of favor", plummer:"“Good Master”; the needle; manuscripts; Zacchaeus", godet2:"Goodness; the call to follow", farrar:"The gate story; the special command", bruce:"Place in Luke 18; manuscripts", calvin2:"“Good”; Law and grace; the cable; parallel texts", henry:"The ruler and the disciples", jfb:"The one thing lacking", clarke:"The cable reading", barnes:"Cross-references", catena:"The church fathers", tsk:"Cross-references", elt:"Jewish background; Peraea", esocial:"The elephant and the needle", easton:"Needle; eternal life; the Ten Commandments", hobart:"The surgeon's needle", smith:"Peraea", exod:"The commandments", deut:"The commandments; the open hand; Levi", jer:"“Nothing too hard”", gen:"“Anything too hard?”", lev:"Love your neighbor", dan:"Everlasting life", ps:"Wealth cannot ransom"});
+Scene.done();
+}
+</script>
+</body>
+</html>

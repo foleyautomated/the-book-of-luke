@@ -308,7 +308,7 @@ a.cite:hover{color:var(--red)}
   <div class="nm" style="--k:var(--c2)"><div class="h">Elizabeth</div><div class="heb">Elisheba</div><div class="m">"My God is an oath"</div><p class="src">Also the name of Aaron's wife (Exod 6:23). <a class='cite' data-src='easton' data-line='5751'>Easton</a></p></div>
   <div class="nm" style="--k:var(--c3)"><div class="h">John</div><div class="heb">Yohanan</div><div class="m">"The LORD is gracious"</div><p class="src"><a class='cite' data-src='jfb' data-line='85'>JFB</a></p></div>
   <div class="eq">=</div>
-  <div class="sum"><span class="r">Read together</span><q>God remembers his oath, and is gracious.</q><span class="r">At John's birth Zechariah sings almost exactly this: God "remember[s] his holy covenant, the oath which he swore" (1:72–73).</span> <span class="flag" style="color:#e8b64a">My observation</span></div>
+  <div class="sum"><span class="r">Read together</span><q>God remembers his oath, and is gracious.</q><span class="r">At John's birth Zechariah sings almost exactly this: God "remember[s] his holy covenant, the oath which he swore" (1:72–73).</span> <span class="r">Farrar reports that some have seen the three names here (<a class='cite' data-src='farrar' data-line='3313'>Farrar</a>).</span></div>
  </div>
 </div></section>
 
@@ -412,7 +412,7 @@ a.cite:hover{color:var(--red)}
  <ul>
   <li><b>Check against IVP:</b> Bock and Keener on Luke 1:5–25, especially whether this was the morning or evening service, the incense ritual, and Zechariah's home town.</li>
   <li><b>Morning or evening?</b> Luke doesn't say. Edersheim pictures the morning; the parallel with Daniel 9:21 makes the evening attractive. The plan above doesn't commit.</li>
-  <li><b>From my own knowledge, not the archive:</b> the Ein Karem tradition, the three names read as one sentence, and the bookend with Jesus blessing the disciples in 24:50.</li>
+  <li><b>From my own knowledge, not the archive:</b> the bookend with Jesus blessing the disciples in 24:50.</li>
  </ul>
  <p>Full research notes, with every claim linked to its source: <a href="02-gabriel-and-zechariah.md">Scene 2 notes</a>.</p>
 </div></section>
@@ -437,6 +437,8 @@ const SRC = {
  henry:   {n:"Matthew Henry", f:"archive/luke/commentary/matthew-henry.md", web:() => "https://biblehub.com/commentaries/mhc/luke/1.htm", u:"Herod and Gen 49:10; the silenced priesthood; faithful duty", line:32},
  clarke:  {n:"Adam Clarke", f:"archive/luke/commentary/adam-clarke.md", web:() => "https://biblehub.com/commentaries/clarke/luke/1.htm", u:"400 years of silence, Hebron, prayer, reproach", line:66},
  barnes:  {n:"Albert Barnes", f:"archive/luke/commentary/albert-barnes.md", web:() => "https://biblehub.com/commentaries/barnes/luke/1.htm", u:"Wine and strong drink, Gabriel, the delay, reproach", line:103},
+ farrar:  {n:"Farrar, Cambridge Bible: Luke", f:"archive/luke/commentary/farrar-cambridge-luke.txt", web:q => AO("gospelaccordingt00farruoft", q), u:"The three names; the Ain Karim tradition", line:2936},
+ plummer: {n:"Plummer, ICC", f:"archive/luke/commentary/plummer-icc-luke.txt", web:q => AO("criticalexegetic0000alfr_a6o4", q), u:"The Ain Karim tradition", line:7985},
  catena:  {n:"Aquinas, Catena Aurea", f:"archive/luke/commentary/catena-aurea-aquinas.md", web:q => AO("catenaaureacomme03thom", q), u:"Chrysostom, Ambrose, Origen and Theophylact on the scene", line:59},
  web:     {n:"World English Bible", f:"archive/luke/text/web.md", web:() => "https://ebible.org/eng-web/LUK01.htm", u:"On-screen text", line:9},
  kjv:     {n:"King James Version", f:"archive/luke/text/kjv.md", web:() => "https://ebible.org/kjv/LUK01.htm", u:"The wording the older commentaries quote", line:9},
@@ -552,7 +554,7 @@ document.getElementById("mothers").innerHTML = MO.map(r => `<tr><td>${r[0]}</td>
 // Map: Jerusalem and the hill country, by lon/lat
 const PL = [
  {n:"Jerusalem",lon:35.23,lat:31.78,r:"The Temple: Gabriel appears in the Holy Place (1:9–11).",o:[10,-8,"start"]},
- {n:"Ein Karem",lon:35.16,lat:31.77,r:"The later traditional birthplace of John, just west of Jerusalem. <span class='flag'>Tradition not in the archive</span>",o:[-10,-8,"end"]},
+ {n:"Ein Karem",lon:35.16,lat:31.77,r:"The later traditional birthplace of John, just west of Jerusalem. "+c("Farrar","farrar",2936)+"; "+c("Plummer","plummer",7985)+"",o:[-10,-8,"end"]},
  {n:"Bethlehem",lon:35.20,lat:31.70,r:"Not in this scene, but in the same hills: Jesus will be born here (2:4).",o:[10,4,"start"]},
  {n:"Hebron",lon:35.10,lat:31.53,r:"A priestly city. Edersheim and Clarke place Zechariah's home in this area.",o:[10,4,"start"]},
  {n:"Juttah",lon:35.09,lat:31.45,r:"A Levitical town about 5½ miles south of Hebron, suggested as Zechariah's home (Easton).",o:[10,6,"start"]},

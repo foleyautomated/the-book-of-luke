@@ -150,7 +150,7 @@ The scene names no place. It falls between the Jordan (the baptism) and the wild
 - Scene 9 (2:48–49): "your father and I" and "my Father's house": the same double sonship.
 - Scene 11 (3:22): "You are my beloved Son."
 - Scene 13 (4:3, 9): "If you are the Son of God." The devil picks up the title the list ends on. (The link of wording is my observation.)
-- Scene 15 (4:22): "Isn't this Joseph's son?" The Nazareth crowd says what "as was supposed" predicted ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L5407 "carpenter's son")).
+- Scene 14 (4:22): "Isn't this Joseph's son?" The Nazareth crowd says what "as was supposed" predicted ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L5407 "carpenter's son")).
 - 20:27–40: the Sadducees' question about levirate marriage. 20:41–44: "David's son" and David's Lord.
 - Acts 17:26–28: Paul at Athens on one human race and "his offspring."
 

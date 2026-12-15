@@ -2,12 +2,16 @@
 
 Points the scene writers raised that need a decision or a cross-scene fix. The reference index (`data/luke-ot-references.tsv`) and predictions file (`data/luke-predictions.tsv`) have **not** been edited yet; each scene's notes list its own proposed additions under "Not yet in the index", so those are not repeated here.
 
-## Fix across scenes
+## Fixed across scenes
 
-- **Moses' date.** Scene 36 labels Moses "c. 1400 BC"; `docs/dating.md` puts the Exodus at c. 1446 BC (and Deuteronomy c. 1406 BC). Align the labels.
-- **Ain Karim / Ein Karem.** Scene 2 says the tradition is not in the archive; Farrar and Plummer mention it (found in Scene 4).
-- **The three names (Scene 2).** Marked as my observation; Farrar reports it (`farrar-cambridge-luke.txt` L3313, found in Scene 5). Can now be cited.
-- **Capernaum.** Scenes 15, 16, 24 flag Tell Hum as the modern consensus; G. A. Smith favored Khan Minyeh. Keep the flags consistent.
+- Scene 36 now dates Moses' words to c. 1406 BC, matching `docs/dating.md`.
+- Scene 2 now cites Farrar and Plummer for the Ein Karem tradition, and Farrar for the reading of the three names.
+- Scene-number references checked against `docs/scenes.md` (`tools/site/check_scene_refs.py`); two corrected.
+- Every Evidence Unseen link and quote in Scenes 1–67 checked against the live site.
+
+## Keep consistent
+
+- **Capernaum.** Scenes 15, 16, 24 flag Tell Hum as the modern consensus; G. A. Smith favored Khan Minyeh.
 
 ## Index entries questioned (consider downgrading or relabeling)
 
@@ -45,4 +49,4 @@ Points the scene writers raised that need a decision or a cross-scene fix. The r
 
 ## Predictions to add
 
-- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45); 13:3, 13:5 "you will all perish in the same way" (AD 70) (Scene 49); 13:35 "your house is left to you desolate" (AD 70) (Scene 52); 14:14, 14:24 (Scene 53); 17:24, 17:30 (future; Scene 60).
+- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45); 13:3, 13:5 "you will all perish in the same way" (AD 70) (Scene 49); 13:35 "your house is left to you desolate" (AD 70) (Scene 52); 14:14, 14:24 (Scene 53); 17:24, 17:30 (future; Scene 60); 18:8 (Scene 61).
