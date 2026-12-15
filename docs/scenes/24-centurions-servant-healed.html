@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 24 breakdown: The centurion's servant healed</title>
+<meta name="description" content="Luke 7:1–10: a Gentile officer in Capernaum sends two delegations to Jesus and asks him only to “say the word,” and Jesus marvels at his faith. Step through the two delegations on the road and the centurion's chain of command.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the road to the centurion's house, two delegations, and the chain of command. */
+#pic .lab{font-size:11px;opacity:.8}
+#pic .big{font-weight:700;font-size:12px}
+#pic .road{stroke:currentColor;stroke-width:2;opacity:.35}
+#pic .house{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:2}
+#pic .roof{stroke:currentColor;stroke-width:4;stroke-linecap:round}
+#pic .bed{fill:var(--c4);opacity:.7}
+#pic .p circle{fill:currentColor}
+#pic .p path{stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+#pic .p.j{color:var(--red)}
+#pic .p.e{color:var(--c1)}
+#pic .p.f{color:var(--c3)}
+#pic .p.c{color:var(--purple)}
+#pic .p.s{color:var(--mute)}
+#pic .p.w{color:var(--c3)}
+#pic .crowd circle{fill:currentColor;opacity:.38;transition:fill .3s,opacity .3s}
+#pic.s6 .crowd circle{fill:var(--c2);opacity:.95}
+#pic .mv{transition:transform .7s ease,opacity .4s}
+#pic .gone{opacity:0;pointer-events:none}
+#pic .say{font:700 11.5px Inter,sans-serif}
+#pic .say.j{fill:var(--red)}
+#pic .say.e{fill:var(--c1)}
+#pic .say.f{fill:var(--c3)}
+#pic .say.c{fill:var(--purple)}
+#pic .arr{stroke:currentColor;stroke-width:1.6;stroke-dasharray:5 4;fill:none;opacity:.8}
+#pic .arr.e{stroke:var(--c1)}
+#pic .arr.f{stroke:var(--c3)}
+#pic .arr.j{stroke:var(--red)}
+#pic .box{fill:none;stroke:currentColor;stroke-width:1.5;opacity:.75}
+#pic .box.c{stroke:var(--purple);stroke-width:2.2;opacity:1}
+#pic .box.j{stroke:var(--red);stroke-width:2.2;opacity:1}
+#pic .box.none{stroke-dasharray:4 3;opacity:.5}
+#pic .down{stroke:currentColor;stroke-width:1.6;fill:none}
+#pic .chain{opacity:.5;transition:opacity .4s}
+#pic.s5 .chain{opacity:1}
+#pic .sep{stroke:currentColor;stroke-width:1;opacity:.25}
+#pic .opt{opacity:0;transition:opacity .45s}
+#pic .opt.vis{opacity:1}
+#pic .opt:not(.vis){pointer-events:none}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick{cursor:pointer}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.12;stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .mv,#pic .opt,#pic .chain,#pic .crowd circle{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 24 of 94</p>
+   <h1>A Gentile soldier asks only for a word, and Jesus marvels</h1>
+   <p class="lede">In Capernaum an officer, a Gentile who loves the Jews and built their synagogue, has a slave he loves, and the slave is dying. He never comes to Jesus himself. Jewish elders plead that he is worthy; then his friends bring his own message: he is not worthy to have Jesus under his roof. “Say the word.” He knows how orders work. Jesus is amazed: “not even in Israel” has he found such faith.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 7:1–10 (parallel: Matthew 8:5–13)</dd>
+    <dt>Setting</dt><dd>Capernaum, on the north shore of the Lake of Galilee, after the Sermon on the Plain</dd>
+    <dt>People</dt><dd>Jesus; a centurion, probably in Herod Antipas' service; his dying slave; elders of the Jews; the centurion's friends; the crowd</dd>
+    <dt>When</dt><dd>Early in the Galilean ministry; ministry begins about AD 29 (or AD 26–27)</dd>
+    <dt>Echoes</dt><dd>No prophecy fulfilled. Contrast: Naaman the Syrian (2 Kings 5). Cross-reference: Psalm 107:20, “He sent his word, and healed them.”</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene in eight steps: the road to the centurion's house with two delegations, and the chain of command">
+    <svg id="pic" viewBox="0 0 360 330" role="group" aria-label="Top: a schematic road. On the left Jesus with a crowd; on the right the centurion's house, with the centurion and his slave lying on a bed. Elders walk from the house to Jesus, then Jesus walks toward the house, then friends come out to meet him. Bottom: the chain of command, the centurion between his commanders and his soldiers, beside Jesus, with no one over him and the sickness under his word. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#matthew">Luke and Matthew</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Three “worthies” run through the passage. The elders say he is <i>axios</i>, worthy (v. 4). He says he is not <i>hikanos</i>, fit, to have Jesus under his roof (v. 6), and did not count himself worthy to come (v. 7) (<a class="cite" data-src="rwp" data-line="4530" data-k="ou gar hikanos eimi hina">Robertson</a>; <a class="cite" data-src="elt" data-line="29573" data-k="second message of the Centurion embodies two">Edersheim</a>). The KJV's “a synagogue” is “the synagogue” in Greek (<a class="cite" data-src="esocial" data-line="6913" data-k="article is definite">Edersheim</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>After he had finished speaking in the hearing of the people, he entered into Capernaum. <b>2</b>A certain centurion’s servant, who was dear to him, was sick and at the point of death. <b>3</b>When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant. <b>4</b>When they came to Jesus, they begged him earnestly, saying, “He is worthy for you to do this for him, <b>5</b>for he loves our nation, and he built our synagogue for us.” <b>6</b>Jesus went with them. When he was now not far from the house, the centurion sent friends to him, saying to him, “Lord, don’t trouble yourself, for I am not worthy for you to come under my roof. <b>7</b>Therefore I didn’t even think myself worthy to come to you; but say the word, and my servant will be healed. <b>8</b>For I also am a man placed under authority, having under myself soldiers. I tell this one, ‘Go!’ and he goes; and to another, ‘Come!’ and he comes; and to my servant, ‘Do this,’ and he does it.” <b>9</b>When Jesus heard these things, he marveled at him, and turned and said to the multitude who followed him, “I tell you, I have not found such great faith, no, not in Israel.” <b>10</b>Those who were sent, returning to the house, found that the servant who had been sick was well.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="325-L334">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>Now when he had ended all his sayings in the audience of the people, he entered into Capernaum. <b>2</b>And a certain centurion’s servant, who was dear unto him, was sick, and ready to die. <b>3</b>And when he heard of Jesus, he sent unto him the elders of the Jews, beseeching him that he would come and heal his servant. <b>4</b>And when they came to Jesus, they besought him instantly, saying, That he was worthy for whom he should do this: <b>5</b>For he loveth our nation, and he hath built us a synagogue. <b>6</b>Then Jesus went with them. And when he was now not far from the house, the centurion sent friends to him, saying unto him, Lord, trouble not thyself: for I am not worthy that thou shouldest enter under my roof: <b>7</b>Wherefore neither thought I myself worthy to come unto thee: but say in a word, and my servant shall be healed. <b>8</b>For I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it. <b>9</b>When Jesus heard these things, he marvelled at him, and turned him about, and said unto the people that followed him, I say unto you, I have not found so great faith, no, not in Israel. <b>10</b>And they that were sent, returning to the house, found the servant whole that had been sick.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="325-L334">Source text</a> · <a class="cite" data-src="grc" data-line="325-L334">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>Verse 1 really closes the Sermon on the Plain (Scene 23): Robertson says it “belongs as the conclusion of Chapter 6” (<a class="cite" data-src="rwp" data-line="4418" data-k="belongs as the conclusion of Chapter 6">Robertson</a>). Having taught with authority, Jesus now gives “an incontestable proof of the power and efficacy of his healing word” (<a class="cite" data-src="henry" data-line="958" data-k="incontestable proof">Henry</a>). Godet: “the most striking instance of faith that Jesus had met with up to this time,” and “He was indebted for this surprise to a Gentile” (<a class="cite" data-src="godet1" data-line="16181" data-k="most striking instance of faith">Godet</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--purple)"><div class="v">Verse 2</div><h3>A slave, dear and dying</h3><p>A centurion's slave, “dear to him,” is “sick and at the point of death.”</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 3–6a</div><h3>The elders: “He is worthy”</h3><p>He sends Jewish elders. They plead: he loves our nation; he built our synagogue. Jesus goes with them.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 6b–8</div><h3>The friends: “I am not worthy”</h3><p>Near the house, friends meet Jesus: don't come under my roof. “Say the word.” I give orders too, and they are obeyed.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 9–10</div><h3>“Not even in Israel”</h3><p>Jesus marvels and turns to the crowd. The messengers go back and find the slave well.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A Gentile officer in Herod Antipas' army, not a Roman legion</h2>
+ <div class="two">
+  <div><h3>Whose soldier?</h3>
+   <p>A centurion commanded a “century,” in practice “from fifty to a hundred” men (<a class="cite" data-src="rwp" data-line="4428" data-k="Latin word centurio">Robertson</a>; <a class="cite" data-src="rwp" data-line="4431" data-k="varied from fifty to a hundred">Robertson</a>). Farrar: “a captain; under him is a sergeant (<i>dekadarch</i>), and above him a colonel (<i>chiliarch</i>)” (<a class="cite" data-src="farrar" data-line="8600" data-k="A centurion is a captain">Farrar</a>). But Galilee belonged to Herod Antipas, “tetrarch of Galilee and Peraea during the whole period of our Lord's life” (<a class="cite" data-src="easton" data-line="1299" data-k="tetrarch of Galilee and Peraea">Easton</a>).</p>
+   <p>Most of the sources put this man in Antipas' service. Plummer: “probably in the service of Antipas” (<a class="cite" data-src="plummer" data-line="18217" data-k="service of Antipas">Plummer</a>). Bruce: “a Pagan, probably in the service of Antipas” (<a class="cite" data-src="bruce" data-line="7641" data-k="centurion was a Pagan">Bruce</a>). Edersheim: “captain of the troop quartered in Capernaum, and in the service of Herod Antipas,” troops “chiefly recruited from Samaritans and Gentiles of Cæsarea” (<a class="cite" data-src="elt" data-line="29483" data-k="captain of the troop quartered in Capernaum">Edersheim</a>). Farrar: “there is no direct proof that Romans ever held such offices under Herod Antipas. More probably he was some Greek or Syrian” (<a class="cite" data-src="farrar" data-line="8644" data-k="no direct proof that Romans">Farrar</a>). Calvin and Eusebius picture a Roman who had “crossed the sea” (<a class="cite" data-src="calvin1" data-line="16006" data-k="crossed the sea">Calvin</a>; <a class="cite" data-src="catena" data-line="2715" data-k="prefect of the Roman soldiers">Eusebius in the Catena</a>). The evidence favors a Gentile officer of the tetrarch. <span class="flag">Not from the archive</span> No Roman legion was stationed in Galilee in Jesus' day.</p></div>
+  <div><h3>Antipas had an army</h3>
+   <p>Josephus: in his war with the Nabatean king Aretas, “all Herod's army was destroyed,” which some Jews took as God's judgment for killing John the Baptist (<a class="cite" data-src="jos" data-line="10593" data-k="all Herod's army was destroyed">Josephus, Ant. 18.5.1</a>; <a class="cite" data-src="jos" data-line="10603" data-k="destruction of Herod's army">Josephus</a>). He was later accused of keeping “armor sufficient for seventy thousand men ready in his armory” (<a class="cite" data-src="jos" data-line="11297" data-k="armor">Josephus, Ant. 18.7.2</a>). The Herods' troops came largely from Samaria and Caesarea: “three thousand of the men of Sebaste” fought for Herod the Great, and in the 50s “the greatest part of the Roman soldiers” in Judea “were either of Cæsarea or Sebaste” (<a class="cite" data-src="war" data-line="5197" data-k="three thousand of the">Josephus, War 2.3.4</a>; <a class="cite" data-src="jos" data-line="13176" data-k="Cæsarea or Sebaste">Josephus, Ant. 20.8.7</a>).</p>
+   <h3>Good centurions</h3>
+   <p>“All the centurions in the N.T. are favourably mentioned” (<a class="cite" data-src="farrar" data-line="8602" data-k="All the centurions in the N.T. are">Farrar</a>). Polybius said they were “chosen by merit,” men of “deliberation, constancy, and strength of mind” (<a class="cite" data-src="easton" data-line="3186" data-k="chosen by merit">Easton</a>; <a class="cite" data-src="rwp" data-line="4434" data-k="Polybius">Robertson</a>). Luke has another at the cross (<a class="cite" data-src="web" data-line="1159">23:47</a>), and in Acts 10, Cornelius, “the first Gentile convert, was a centurion” (<a class="cite" data-src="easton" data-line="3177" data-k="Cornelius, the first Gentile convert">Easton</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="matthew" class="band"><div class="wrap">
+ <h2>Matthew says he came; Luke says he sent. What one does through others, he does himself</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 8:5–13</th><th>Luke 7:1–10</th></tr></thead>
+  <tbody id="mattrows"></tbody>
+ </table></div>
+ <p class="src" id="mattsrc"></p>
+ <div class="two" style="margin-top:14px">
+  <div><h3>How the sources harmonize it</h3>
+   <p>Robertson: “What one does through another he does himself,” and Luke “tells the story as it happened with the details, whereas Matthew simply presents a summary” (<a class="cite" data-src="rwp" data-line="4471" data-k="What one does through">Robertson</a>; <a class="cite" data-src="rwp" data-line="4469" data-k="Luke tells the story as it happened">Robertson</a>). Farrar: Matthew follows “the simple and common principle, <i>qui facit per alium facit per se</i>” (he who acts through another acts himself) (<a class="cite" data-src="farrar" data-line="8672" data-k="qui facit per">Farrar</a>). Henry: “as a man takes possession by his attorney” (<a class="cite" data-src="henry" data-line="956" data-k="Quod facimus per alium">Henry</a>). Calvin: “absurd to make two miracles instead of one” (<a class="cite" data-src="calvin1" data-line="15991" data-k="absurd to make two miracles">Calvin</a>). Augustine: “the more he believed the nearer he came” (<a class="cite" data-src="catena" data-line="2717" data-k="general mode of expression">Augustine in the Catena</a>). Henry and Schanz suggest he may have come in person at the end (<a class="cite" data-src="henry" data-line="956" data-k="came at last">Henry</a>; <a class="cite" data-src="bruce" data-line="7690" data-k="Schanz conjectures">Bruce</a>).</p></div>
+  <div><h3>A Gospel for Jews, a Gospel for Gentiles</h3>
+   <p>Edersheim notes a “strange inversion”: Matthew, writing for Jews, gives “the pro-Gentile,” Luke, writing for Gentiles, “the pro-Jewish, presentation.” In Luke the dealing with the Gentile is “throughout indirect, by the intervention of Jews” (<a class="cite" data-src="elt" data-line="29411" data-k="pro-Gentile">Edersheim</a>; <a class="cite" data-src="elt" data-line="29415" data-k="throughout indirect">Edersheim</a>). Matthew includes “many will come from the east and the west”; Luke gives that saying later (<a class="cite" data-src="plummer" data-line="18366" data-k="Lk. here omits the remarkable passage">Plummer</a>; <a class="cite" data-src="web" data-line="693">13:28–29</a>).</p>
+   <h3>Not the same as John 4</h3>
+   <p>The royal official's son (John 4:46–54) was healed at a distance too, but “here we have a soldier of Gentile origin, there a courtier of Jewish origin”; here a man who will not let Jesus come, there one who begs him to (<a class="cite" data-src="godet1" data-line="16321" data-k="soldier of Gentile origin">Godet</a>). Plummer: identifying them “is not probable”; Farrar: “arbitrary and untenable” (<a class="cite" data-src="plummer" data-line="18381" data-k="not probable">Plummer</a>; <a class="cite" data-src="farrar" data-line="8717" data-k="attempt to make these two miracles identical">Farrar</a>). Godet, Farrar and Edersheim think the centurion had heard of that cure (<a class="cite" data-src="godet1" data-line="16297" data-k="nobleman's son">Godet</a>; <a class="cite" data-src="elt" data-line="29514" data-k="fellow official">Edersheim</a>).</p></div>
+ </div>
+ <p><span class="flag">Not from the archive</span> Matthew's wording in the table is as Calvin and the other commentators give it; the archive does not hold Matthew's text.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A God-fearer at a door a Jew would not cross</h2>
+ <div class="two">
+  <div><h3>Not a convert</h3>
+   <p>Jews distinguished the “proselyte of the gate,” who “only professed their faith in the God of Israel” and kept the “seven Noachic commandments,” from the circumcised “proselyte of righteousness.” In the New Testament the first are those “who fear God” (<a class="cite" data-src="elt" data-line="75403" data-k="those who fear God">Edersheim</a>; <a class="cite" data-src="elt" data-line="75408" data-k="seven Noachic commandments">Edersheim</a>). Edersheim finds not “the slightest evidence” that this man was a full convert: he “was simply one who had learned to love Israel and to reverence Israel's God” (<a class="cite" data-src="elt" data-line="29486" data-k="slightest evidence">Edersheim</a>; <a class="cite" data-src="elt" data-line="29496" data-k="simply one who had">Edersheim</a>). Plummer: “He loves our nation” “would hardly be said of one who was actually a proselyte” (<a class="cite" data-src="plummer" data-line="18255" data-k="hardly be said of one">Plummer</a>). Godet and Calvin hold he was a proselyte (<a class="cite" data-src="godet1" data-line="16227" data-k="he was a proselyte">Godet</a>; <a class="cite" data-src="calvin1" data-line="16003" data-k="embraced the worship of one God">Calvin</a>). Most sources favor the first view; Farrar adds that the term “proselyte of the gate” “was invented later” (<a class="cite" data-src="farrar" data-line="8626" data-k="proselyte of the gate">Farrar</a>).</p>
+   <h3>“Not under my roof”</h3>
+   <p>“Entrance into a heathen house did Levitically render impure for that day - that is, till the evening,” a rule “clearly attested both in the New Testament and in the Mishnah” (<a class="cite" data-src="elt" data-line="65395" data-k="Entrance into a heathen house">Edersheim</a>). One reason given in the Mishnah was the suspicion of a stillborn child buried in the house (<a class="cite" data-src="elt" data-line="65955" data-k="buried abortus">Edersheim</a>). So “the higher he placed Jesus on the pinnacle of Judaism, the more natural was it for him to communicate with Christ through the elders” (<a class="cite" data-src="elt" data-line="29545" data-k="As the houses of Gentiles were unclean">Edersheim</a>). Plummer: “The house of a Gentile was polluting to a Jew” (<a class="cite" data-src="plummer" data-line="18306" data-k="The house">Plummer</a>). Yet Jesus was already on his way, with “no hint of scruples” (<a class="cite" data-src="bruce" data-line="7659" data-k="no hint of scruples">Bruce</a>).</p></div>
+  <div><h3>A patron, his synagogue, and the elders' case</h3>
+   <p>The elders plead like clients for a benefactor: he loves us, he built our synagogue, so he deserves this. “At his own expense he built us our synagogue” (<a class="cite" data-src="plummer" data-line="18262" data-k="At his own expense">Plummer</a>). Gentile gifts to Jewish worship were “by no means unfrequent” (<a class="cite" data-src="farrar" data-line="8659" data-k="liberality on the part">Farrar</a>), and “Augustus had recognized the value of synagogues” (<a class="cite" data-src="plummer" data-line="18276" data-k="Augustus had recognized">Plummer</a>). It cost him: he had not built it “without exposing himself to some hatred” (<a class="cite" data-src="calvin1" data-line="16000" data-k="exposing himself to some hatred">Calvin</a>). The Fathers heard the elders' tone. Eusebius: they “demand favors for a small sum spent”; Ambrose: he sent friends rather than seem “to have called for a requital of good offices” (<a class="cite" data-src="catena" data-line="2725" data-k="favors for a small sum">Eusebius in the Catena</a>; <a class="cite" data-src="catena" data-line="2731" data-k="requital of good offices">Ambrose in the Catena</a>). <span class="flag">Not from the archive</span> The wider Greco-Roman patronage system, in which gifts earned a claim on gratitude.</p>
+   <p><b>Who the elders were</b> is debated: synagogue rulers (<a class="cite" data-src="godet1" data-line="16244" data-k="rulers of the synagogue">Godet</a>), or “leading citizens” and town elders (<a class="cite" data-src="plummer" data-line="18235" data-k="leading citizens">Plummer</a>; <a class="cite" data-src="bruce" data-line="7637" data-k="elders of the city">Bruce</a>; <a class="cite" data-src="esocial" data-line="2553" data-k="municipal authorities">Edersheim</a>). The plainer reading is respected Jewish men of the town.</p>
+   <p><b>The synagogue and its ruins.</b> Capernaum seems to have had “but one synagogue,” perhaps none worth the name before this gift (<a class="cite" data-src="esocial" data-line="6911" data-k="but one synagogue">Edersheim</a>; <a class="cite" data-src="plummer" data-line="13512" data-k="until a Roman centurion was">Plummer</a>). It is the synagogue of Scene 15, later ruled by Jairus (<a class="cite" data-src="elt" data-line="25055" data-k="good centurion was the builder">Edersheim</a>). Edersheim and Farrar took the white ruins at Tell Hum for his building (<a class="cite" data-src="elt" data-line="29500" data-k="rich and elaborate carvings">Edersheim</a>; <a class="cite" data-src="farrar" data-line="8657" data-k="white marble">Farrar</a>); Plummer doubted they were “quite so early as the first century,” and Robertson pointed to “the black basalt ruins” (<a class="cite" data-src="plummer" data-line="18267" data-k="doubtful whether the excellent work">Plummer</a>; <a class="cite" data-src="rwp" data-line="4508" data-k="black basalt ruins">Robertson</a>). <span class="flag">Not from the archive</span> The white synagogue is now dated centuries later; basalt walls beneath it may be the first-century building.</p></div>
+ </div>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>Worthy, fit, dear, boy: four words that carry the scene</h2>
+ <div class="cards" id="wordcards"></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>A lakeside town on the tetrarch's road, with soldiers from the coast</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Galilee and Samaria with Capernaum, Tiberias, Cana, Nazareth, Nain, Sebaste and Caesarea, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Not from the archive</span> The coordinates, which are approximate; Capernaum is shown at Tell Hum, and Cana's site is uncertain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>The Gentile thread in Luke</h3>
+ <div class="cards" id="thread"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>No prophecy fulfilled, but Naaman's story run in reverse</h2>
+ <p>Luke has just had Jesus name “Naaman, the Syrian” at Nazareth (<a class="cite" data-src="web" data-line="210">4:27</a>). Here is another Gentile commander helped by God's prophet without meeting him face to face. But the two men want opposite things.</p>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">Naaman (2 Kings 5)</div>
+   <ul>
+    <li>“Captain of the army of the king of Syria,” a Gentile (<a class="cite" data-src="kgs2" data-line="762" data-k="captain of the army of the king of Syria">2 Kings 5:1</a>).</li>
+    <li>An Israelite slave-girl points him to the prophet (<a class="cite" data-src="kgs2" data-line="764" data-k="the prophet who is in Samaria">5:3</a>).</li>
+    <li>Elisha does not come out; he sends a messenger (<a class="cite" data-src="kgs2" data-line="771" data-k="Elisha sent a messenger">5:10</a>).</li>
+    <li>Naaman is angry: “I thought, ‘He will surely come out to me... and wave his hand over the place’” (<a class="cite" data-src="kgs2" data-line="772" data-k="wave his hand over the place">5:11</a>). Henry: he felt slighted at orders “by a servant, and not coming to him himself” (<a class="cite" data-src="kgs2" data-line="860" data-k="put a slight upon his person">Henry on 2 Kings</a>).</li>
+   </ul></div>
+  <div style="--k:var(--purple)"><div class="lbl">The centurion (Luke 7)</div>
+   <ul>
+    <li>A Gentile officer, probably of Herod Antipas.</li>
+    <li>A slave he loves is the one in need.</li>
+    <li>He sends messengers, and asks Jesus <i>not</i> to come.</li>
+    <li>“Say the word.” Henry: “so far was this centurion from Namaan's fancy, that he should come to him, and stand, and strike his hand over the patient” (<a class="cite" data-src="henry" data-line="970" data-k="Namaan's fancy">Henry</a>).</li>
+   </ul></div>
+ </div>
+ <p class="src">TSK lists Naaman's slave-girl (2 Kings 5:2–3) at 7:2 (<a class="cite" data-src="tsk" data-line="625" data-k="2Ki 5:2,3">TSK</a>). Section: <a class="cite" data-src="kgs2" data-line="748" data-k="2 Kings 4:42-5:15">2 Kings 4:42–5:15</a>.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> Plummer and Edersheim deny that Naaman is a real precedent: “the healing of Naaman is not really analogous,” and “Old Testament precedent there was none” (<a class="cite" data-src="plummer" data-line="18391" data-k="There is no parallel to it in O.T.">Plummer</a>; <a class="cite" data-src="elt" data-line="29457" data-k="Old Testament precedent there was none">Edersheim</a>). They are answering critics who said the story was copied from Naaman's, and they are right that Elisha did not heal by a word from afar. Keep it as a contrast, not an allusion. None of these links is in the callback index yet; the scene list gives none. No prediction is made in this scene.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>A Gentile officer in Capernaum, probably serving Herod Antipas, has a slave he loves, and the slave is dying.</li>
+  <li>He loves the Jewish people and built the town's synagogue, but he is not a Jew. He sends Jewish elders to ask Jesus for help.</li>
+  <li>The elders say, “He is worthy.” He says, “I am not worthy.” Jesus goes anyway.</li>
+  <li>He stops Jesus short of the door: a Jew who entered a Gentile's house became unclean, and Jesus need not come at all.</li>
+  <li>He knows how orders work: “I say Go, and he goes.” Jesus need only give the word.</li>
+  <li>Jesus marvels, one of only two times the Gospels say so, and says he has not found such faith in Israel.</li>
+  <li>The messengers find the slave well. Luke, a doctor, uses the word for sound health.</li>
+  <li>Matthew tells it as if the centurion came himself: what one does through messengers, one does oneself.</li>
+  <li>The Gentile thread runs on: Simeon's “light to the nations,” Naaman, this centurion, the centurion at the cross, Cornelius.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 7:1–10, especially whether the centurion served Antipas or Rome and how Antipas' forces were made up; first-century “God-fearers” and whether “proselyte of the gate” fits this period; Jewish purity rules about Gentile houses in Jesus' day (the Mishnah is later); the patronage system behind “he is worthy”; the dating of the Tell Hum synagogue and the basalt walls beneath it; and the harmony with Matthew 8:5–13. Evidence Unseen may have a page on the Matthew–Luke difference; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> that no Roman legion was stationed in Galilee then; the Greco-Roman patronage system; the later dating of the white synagogue and the basalt walls beneath it; the map coordinates; Matthew's wording in the comparison table; and the observations that no one in Luke's account meets the centurion, that the scene acts out 4:27, and that the centurion-then-widow order reverses 4:25–27.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Their source theories about how the two accounts were formed are left out, as are allegorical readings.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="24-centurions-servant-healed.md">Scene 24 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 24. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const fig = (x, cls, h = 104) => `<g class="p ${cls}"><circle cx="${x}" cy="${h}" r="4.6"/><path d="M${x} ${h + 5} V${h + 18} M${x} ${h + 9} L${x - 6} ${h + 14} M${x} ${h + 9} L${x + 6} ${h + 14} M${x} ${h + 18} L${x - 4} ${h + 24} M${x} ${h + 18} L${x + 4} ${h + 24}"/></g>`;
+const box = (x, y, w, cls, t) => `<rect class="box ${cls}" x="${x}" y="${y}" width="${w}" height="24" rx="4"/><text class="lab" x="${x + w / 2}" y="${y + 16}" text-anchor="middle">${t}</text>`;
+const dn = (x, y) => `<path class="down" d="M${x} ${y} V${y + 12} M${x - 4} ${y + 8} L${x} ${y + 12} L${x + 4} ${y + 8}"/>`;
+pic.innerHTML =
+ `<text class="lab" x="8" y="14">The road to the centurion's house (schematic)</text>` +
+ `<line class="road" x1="4" y1="128" x2="356" y2="128"/>` +
+ `<text class="lab" x="8" y="44">← into Capernaum</text>` +
+ // the house
+ `<g class="pick" data-i="0" tabindex="0" role="button" aria-label="Step 1: the centurion's house, where his slave lies dying"><rect class="hl" x="276" y="44" width="82" height="88" rx="5"/>` +
+ `<text class="lab" x="318" y="56" text-anchor="middle">his house</text>` +
+ `<path class="house" d="M282 100 V64 H354 V128 H282"/><line class="roof" x1="280" y1="64" x2="356" y2="64"/>` +
+ fig(292, "c", 96) + `</g>` +
+ `<g class="pick" data-i="7" tabindex="0" role="button" aria-label="Step 8: the slave on his bed, found well"><rect class="hl" x="300" y="84" width="52" height="44" rx="4"/><rect class="bed" x="302" y="118" width="46" height="6" rx="1"/>` +
+ `<g class="opt" data-on="0,1,2,3,4,5,6"><g class="p s"><circle cx="309" cy="113" r="4.4"/><path d="M314 114 H342"/></g></g>` +
+ `<g class="opt" data-on="7">` + fig(330, "w", 90) + `</g></g>` +
+ `<text class="say c opt" data-on="0" x="354" y="146" text-anchor="end">“dear to him” · dying</text>` +
+ `<text class="say f opt" data-on="7" x="318" y="146" text-anchor="middle">found well</text>` +
+ // arrows and speech
+ `<path class="arr e opt" data-on="1" d="M276 138 H186 M192 134 L186 138 L192 142"/><text class="say e opt" data-on="1" x="232" y="154" text-anchor="middle">1st delegation: elders</text>` +
+ `<text class="say e opt" data-on="2" x="100" y="86" text-anchor="middle">“He is worthy”</text>` +
+ `<text class="lab opt" data-on="2" x="100" y="154" text-anchor="middle">loves our nation · built our synagogue</text>` +
+ `<path class="arr j opt" data-on="3" d="M90 138 H262 M256 134 L262 138 L256 142"/><text class="say j opt" data-on="3" x="176" y="154" text-anchor="middle">Jesus went with them</text>` +
+ `<text class="say f opt" data-on="4" x="278" y="86" text-anchor="end">“I am not worthy”</text>` +
+ `<text class="say f opt" data-on="4" x="352" y="154" text-anchor="end">2nd delegation: friends, near the house</text>` +
+ `<text class="say f opt" data-on="5" x="278" y="86" text-anchor="end">“Say the word”</text>` +
+ `<text class="say j opt" data-on="6" x="176" y="84" text-anchor="middle">“Not even in Israel”</text>` +
+ `<path class="arr f opt" data-on="7" d="M250 138 H280 M274 134 L280 138 L274 142"/>` +
+ // moving groups
+ `<g id="gC" class="mv pick crowd" data-i="6" tabindex="0" role="button" aria-label="Step 7: the crowd following Jesus"><rect class="hl" x="-58" y="96" width="50" height="32" rx="4"/>` +
+ [[-18, 108], [-30, 113], [-42, 106], [-24, 121], [-38, 122], [-50, 115]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4"/>`).join("") + `</g>` +
+ `<g id="gJ" class="mv pick" data-i="3" tabindex="0" role="button" aria-label="Step 4: Jesus"><rect class="hl" x="-10" y="94" width="20" height="36" rx="4"/>` + fig(0, "j") + `</g>` +
+ `<g id="gE" class="mv pick" data-i="1" tabindex="0" role="button" aria-label="Step 2: the elders of the Jews"><rect class="hl" x="-8" y="94" width="36" height="36" rx="4"/>` + fig(0, "e") + fig(10, "e") + fig(20, "e") + `</g>` +
+ `<g id="gF" class="mv pick" data-i="4" tabindex="0" role="button" aria-label="Step 5: the centurion's friends"><rect class="hl" x="-8" y="94" width="27" height="36" rx="4"/>` + fig(0, "f") + fig(11, "f") + `</g>` +
+ // the chain of command
+ `<line class="sep" x1="4" y1="166" x2="356" y2="166"/>` +
+ `<g class="pick chain" data-i="5" tabindex="0" role="button" aria-label="Step 6: the chain of command, from the less to the greater"><rect class="hl" x="4" y="170" width="352" height="156" rx="5"/>` +
+ `<text class="big" x="180" y="186" text-anchor="middle">“I also am a man under authority” (v. 8)</text>` +
+ `<text class="lab" x="95" y="204" text-anchor="middle">the centurion's world</text><text class="lab" x="265" y="204" text-anchor="middle">what he believes of Jesus</text>` +
+ box(30, 210, 130, "", "his commanders") + dn(95, 236) + box(30, 250, 130, "c", "the centurion") + dn(95, 276) + box(30, 290, 130, "", "soldiers · his slave") +
+ box(200, 210, 130, "none", "no one over him") + box(200, 250, 130, "j", "Jesus") + dn(265, 276) + box(200, 290, 130, "", "the sickness") +
+ `<text class="say c" x="95" y="324" text-anchor="middle">“Go!” “Come!” “Do this!”</text><text class="say j" x="265" y="324" text-anchor="middle">“Say the word”</text>` +
+ `<text class="lab" x="180" y="266" text-anchor="middle">≫</text></g>`;
+
+const POS = {gJ:[70, 70, 70, 170, 200, 200, 200, 200], gC:[70, 70, 70, 170, 200, 200, 200, 200], gE:[262, 170, 88, 188, 218, 218, 218, 218], gF:[280, 280, 280, 280, 258, 258, 258, 280]};
+const HIDE = {gE:[0], gF:[0, 1, 2, 3, 7]};
+
+const moments = [
+ {t:"Verse 2", h:"A slave, “dear to him,” at the point of death",
+  p:"In his house the centurion's slave is dying. <i>Entimos</i>: “Held in honour, prized, precious... Even though a slave he was dear to him.” Plummer: the fact “explains why this deputation of elders came.” Farrar: a good example to Jews “who in the Talmud forbade mourning for slaves.”",
+  s: c("Robertson","rwp",4455,"Even though a slave") + " · " + c("Plummer","plummer",18229,"deputation of elders") + " · " + c("Farrar","farrar",8605,"mourning for slaves") + " · " + c("Calvin","calvin1",16011,"were not held in such estimation")},
+ {t:"Verse 3", h:"The first delegation: elders of the Jews",
+  p:"Having heard of Jesus, he does not come himself. He sends “elders of the Jews” to ask Jesus to come and “bring safe through” (<i>diasōzō</i>) his servant. Edersheim: “the higher he placed Jesus on the pinnacle of Judaism, the more natural was it for him to communicate with Christ through the elders.” Farrar: “deep humility, and the belief that the elders would be more likely to win the boon for him.”",
+  s: c("Robertson","rwp",4490,"bring safe through") + " · " + c("Edersheim","elt",29545,"As the houses of Gentiles were unclean") + " · " + c("Farrar","farrar",8668,"deep humility") + " · " + c("Bruce","bruce",7630,"reports of previous acts")},
+ {t:"Verses 4–5", h:"“He is worthy”",
+  p:"They “kept on beseeching”: “He is worthy (<i>axios</i>), for he loves our nation, and he built our synagogue for us,” at his own expense. A benefactor's claim. JFB: “a testimony most precious.” Plummer: this “would hardly be said of one who was actually a proselyte.”",
+  s: c("Robertson","rwp",4493,"parekaloun") + " · " + c("Robertson","rwp",4507,"at his own expense") + " · " + c("JFB","jfb",853,"testimony most precious") + " · " + c("Plummer","plummer",18255,"hardly be said of one")},
+ {t:"Verse 6a", h:"Jesus went with them",
+  p:"“He started to go along with them,” toward a Gentile's house, with “no hint of scruples.” Henry: “The centurion did not think himself worthy to visit Christ, yet Christ thought him worthy to be visited by him.” Edersheim places the house “probably on the road to Tiberias.”",
+  s: c("Robertson","rwp",4513,"eporeueto sun autois") + " · " + c("Bruce","bruce",7659,"no hint of scruples") + " · " + c("Henry","henry",968,"thought him worthy to be visited") + " · " + c("Edersheim","elt",29559,"not in Capernaum itself")},
+ {t:"Verses 6b–7", h:"The second delegation: “I am not worthy”",
+  p:"“Not far from the house” he sends friends: “Lord, don't trouble yourself, for I am not fit (<i>hikanos</i>) for you to come under my roof... say the word.” A Jew entering a Gentile's house became unclean until evening. Edersheim: “not fit (Levitically speaking)” for the house, and not “worthy” to come himself.",
+  s: c("Robertson","rwp",4517,"embassy also") + " · " + c("Edersheim","elt",65395,"Entrance into a heathen house") + " · " + c("Edersheim","elt",29575,"Levitically") + " · " + c("Plummer","plummer",18306,"The house")},
+ {t:"Verse 8", h:"Under authority: from the less to the greater",
+  p:"“I know from personal experience what a word from one in authority can do... Thou, who art under no man, and hast authority over unseen powers, hast only to say a word” (Plummer's paraphrase). Calvin: the comparison “is taken from the less to the greater.” Robertson: “He recognized Jesus as Master over disease with power to compel obedience.”",
+  s: c("Plummer","plummer",18338,"personal experience") + " · " + c("Calvin","calvin1",16099,"from the less to the greater") + " · " + c("Robertson","rwp",4556,"power to compel obedience") + " · " + c("Godet","godet1",16286,"hierarchy of being")},
+ {t:"Verse 9", h:"Jesus marveled: “not even in Israel”",
+  p:"He turns to the crowd: “Not even in Israel found I so great faith.” Farrar: the only other time Jesus' astonishment is recorded “is astonishment at unbelief. Mk. vi. 6.” Plummer: “Nowhere among the Jews had He found any one willing to believe that He could heal without being present.” Calvin: wonder “might exist in Christ, for he had clothed himself with our flesh.”",
+  s: c("Farrar","farrar",8737,"only other place where the astonish") + " · " + c("Plummer","plummer",18362,"Nowhere among the Jews") + " · " + c("Calvin","calvin1",16105,"Wonder cannot apply to God") + " · " + c("Robertson","rwp",4551,"vivid touch not in")},
+ {t:"Verse 10", h:"Back at the house: well",
+  p:"The messengers return and find the slave <i>hygiainonta</i>, “not only cured, but ‘in good health.’” Hobart: Luke is “the only N. T. writer” to use the verb in this sense, “the regular word in the medical writers.” Jesus never saw the man or entered the house.",
+  s: c("Plummer","plummer",18371,"not only cured") + " · " + c("Hobart","hobart",2641,"only N. T. writer who uses") + " · " + c("Farrar","farrar",8750,"a medical") + " · " + c("Robertson","rwp",4559,"hugiainonta")},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const opts = [...pic.querySelectorAll(".opt")];
+const movers = Object.keys(POS).map(id => Scene.$(id));
+movers.forEach(g => { g.style.transition = "none"; });
+const steps = Scene.stepper("steps", moments, i => {
+ for (let k = 0; k < moments.length; k++) pic.classList.toggle("s" + k, k === i);
+ opts.forEach(el => el.classList.toggle("vis", el.dataset.on.split(",").map(Number).includes(i)));
+ movers.forEach(g => {
+  g.style.transform = `translate(${POS[g.id][i]}px,0px)`;
+  const gone = (HIDE[g.id] || []).includes(i);
+  g.classList.toggle("gone", gone);
+  g.setAttribute("tabindex", gone ? "-1" : "0");
+  g.setAttribute("aria-hidden", gone ? "true" : "false");
+ });
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i || (i === 2 && g.id === "gE")));
+}, {unit:"Step", next:"Next"});
+requestAnimationFrame(() => requestAnimationFrame(() => movers.forEach(g => { g.style.transition = ""; })));
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Luke and Matthew ----------
+Scene.rows("mattrows", [
+ ["<b>Who speaks to Jesus</b>", "“A centurion came to him”", "Elders of the Jews, then friends; he never appears"],
+ ["<b>The sick man</b>", "<i>pais</i>, “afflicted with palsy, and is grievously tormented”", "<i>doulos</i>, “dear to him,” and <i>pais</i>; “sick and at the point of death”"],
+ ["<b>Jesus' answer</b>", "“When I shall come, I will heal him”", "He goes with the elders toward the house"],
+ ["<b>“Not worthy”</b>", "Once (<i>hikanos</i>)", "Twice: <i>hikanos</i> (v. 6) and “I didn't even think myself worthy” (v. 7)"],
+ ["<b>The authority speech</b>", "The same", "The same, with “placed” (<i>tassomenos</i>)"],
+ ["<b>Jesus marvels</b>", "Yes", "Yes, and “turned” to the crowd"],
+ ["<b>Many from east and west</b>", "Here (8:11–12)", "Later (13:28–29)"],
+ ["<b>The cure</b>", "“Go... as thou believest”; healed “in that hour”", "The messengers return and find him well"],
+]);
+Scene.$("mattsrc").innerHTML = "Sources: " + [c("Calvin (both texts)","calvin1",15943,"a centurion came to him"), c("Robertson","rwp",4466,"came unto him"), c("Robertson","rwp",4537,"exiosa"), c("Robertson","rwp",4546,"tassomenos"), c("Plummer","plummer",18287,"message of both"), c("Edersheim","elt",29580,"markedly"), c("Plummer","plummer",18321,"must mean")].join(" · ");
+
+// ---------- Word study ----------
+Scene.cards("wordcards", [
+ ["<i>axios</i>, “worthy” (v. 4)", "The elders' word: “drawing down the scale,” of full weight. They weigh his deeds and find him deserving. " + c("Robertson","rwp",4504,"drawing down") + " · " + c("Barnes","barnes",2307,"not improper to show him a kindness")],
+ ["<i>hikanos</i>, “fit” (v. 6)", "His word for himself: “to fit, to reach, be adequate.” Edersheim: “not fit (Levitically speaking) that Thou shouldest enter under my roof.” Godet takes it of “moral worth,” as in John's “not worthy to loosen” (" + c("3:16","web",158) + "). " + c("Robertson","rwp",4532,"hikano, to fit") + " · " + c("Edersheim","elt",29575,"Levitically") + " · " + c("Godet","godet1",16257,"denotes moral worth")],
+ ["<i>entimos</i>, “dear” (v. 2)", "“Held in honour, prized, precious.” The reason a Gentile officer would go to such trouble for a slave. " + c("Robertson","rwp",4453,"autoi entimos") + " · " + c("Bruce","bruce",7626,"humane master")],
+ ["<i>pais</i>, “boy” (v. 7)", "Luke calls him <i>doulos</i>, slave (v. 2); the centurion calls him <i>pais</i>, “boy,” “an affectionate term.” Not his son: “In both narratives παῖς and δοῦλος are used as synonyms.” " + c("Robertson","rwp",4543,"affectionate term") + " · " + c("Plummer","plummer",18324,"used as synonyms") + " · " + c("Plummer","plummer",18327,"more affectionate")],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Capernaum (Tell Hum?)", lon:35.575, lat:32.881, r:"The scene. Jesus' “temporary home,” with a garrison and a custom-house; the synagogue the centurion built. Site disputed (see Scene 15). " + c("Farrar","farrar",8594,"temporary home") + " · " + c("Edersheim","elt",20537,"station of a garrison") + " · " + c("Easton","easton",3058,"Tell Hum"), o:[-10,-10,"end"]},
+ {n:"Tiberias", lon:35.53, lat:32.79, r:"Herod Antipas' new capital on the lake, named for the emperor; Edersheim credits Capernaum's prosperity to it and puts the centurion's house “probably on the road to Tiberias.” " + c("Josephus, Ant. 18.2.3","jos",10145,"called it Tiberias") + " · " + c("Edersheim","elt",29327,"prosperity was chiefly due") + " · " + c("Edersheim","elt",29559,"not in Capernaum itself"), o:[10,4,"start"]},
+ {n:"Cana?", lon:35.29, lat:32.82, r:"Where Jesus spoke the word that healed a royal official's son lying in Capernaum (John 4): a different event. <b>Site uncertain.</b> " + c("Godet","godet1",16322,"there Cana") + " · " + c("Plummer","plummer",18381,"not probable"), o:[-10,4,"end"]},
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Where the only other “marveling” of Jesus took place, at unbelief (Mark 6:6); in Luke, the town that rejected him when he named Naaman (Scene 14). " + c("Farrar","farrar",8737,"only other place where the astonish") + " · " + c("4:27","web",210), o:[-10,4,"end"]},
+ {n:"Nain", lon:35.35, lat:32.63, r:"The next scene: a widow's son raised (Scene 25). " + c("Easton","easton",12612,"Nain"), o:[10,4,"start"]},
+ {n:"Sebaste (Samaria)", lon:35.19, lat:32.28, r:"Herod the Great's city, “called it Sebaste”; its men served in the Herods' and Romans' forces. " + c("Easton","easton",15614,"called it Sebaste") + " · " + c("Josephus, War 2.3.4","war",5197,"three thousand of the"), o:[10,4,"start"]},
+ {n:"Caesarea", lon:34.89, lat:32.50, r:"The coastal capital, a recruiting ground for soldiers; home of Cornelius, the centurion of Acts 10. " + c("Edersheim","elt",29485,"recruited from Samaritans") + " · " + c("Josephus, Ant. 20.8.7","jos",13176,"Cæsarea or Sebaste") + " · " + c("Edersheim","esocial",1213,"Cornelius"), o:[10,4,"start"]},
+], {route:[]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Faith that needs only a word.", "Godet: “such faith,” praise not for asking a cure but for asking it “without the aid of His bodily presence... a paroxysm of faith!” Calvin: the Jews were “excessively eager to obtain outward signs”; another would have said, “Come, Lord, see and touch.” Theophylact: “he with no one to teach him of his own accord believed.” " + c("Godet","godet1",16301,"refers not to the request") + " · " + c("Calvin","calvin1",16121,"excessively eager to") + " · " + c("Calvin","calvin1",16127,"Come, Lord, see and touch") + " · " + c("Theophylact in the Catena","catena",2747,"with no one to teach him")],
+ ["A soldier understands authority.", "If his word moves men where he is not, how much more can Jesus' word move a sickness. Plummer: “if an inferior can give effective orders, much more can a superior do so. It is the certainty of the result without personal presence that is the point.” Edersheim, quoting Bengel: “the wisdom of his faith beautifully shining out in the bluffness of the soldier.” " + c("Plummer","plummer",18344,"if an inferior can give effective orders") + " · " + c("Robertson","rwp",4554,"military man he had learned") + " · " + c("Edersheim","elt",29521,"bluffness of the soldier")],
+ ["He saw God's power in Jesus, without the full doctrine.", "Calvin: he “simply acknowledged in him the power of God.” Edersheim: no need to suppose he had “distinct apprehension of His essential Divinity”; his question was not “Could Jesus heal his servant, but, Would He do so?” for a Gentile. " + c("Calvin","calvin1",16075,"simply acknowledged in him the power of God") + " · " + c("Edersheim","elt",29526,"distinct apprehension") + " · " + c("Edersheim","elt",29534,"Would He do so")],
+ ["Jesus truly marveled.", "Calvin: “Wonder cannot apply to God... but it might exist in Christ, for he had clothed himself with our flesh, and with human affections.” Plummer ties it to the limits Jesus owned in his human knowledge. Theophylact reads it as a lesson: “the Lord marvels, it signifies that we must marvel.” " + c("Calvin","calvin1",16105,"Wonder cannot apply to God") + " · " + c("Plummer","plummer",18355,"omniscience") + " · " + c("Theophylact in the Catena","catena",2741,"we must marvel")],
+ ["“Not even in Israel” is not a rejection of Israel.", "Calvin: “not spoken absolutely, but in a particular point of view.” Edersheim: Gentile faith “is only put on an equality with that of believing Israel. It is not Israel, but Israel's fleshly claims and unbelief, that are rejected.” Augustine: “in the oleaster what He had not found in the olive.” " + c("Calvin","calvin1",16108,"not spoken absolutely") + " · " + c("Edersheim","elt",29431,"only put on an equality") + " · " + c("Farrar","farrar",8742,"oleaster")],
+ ["Humility and faith go together.", "The elders plead his worth; he pleads none. Godet: “Faith vies with humility in this man.” Edersheim: “in his self-acknowledged unfitness lay the real fitness of this good soldier for membership with the true Israel.” Ambrose: “laying aside his military pride puts on humility.” " + c("Godet","godet1",16267,"Faith vies with humility") + " · " + c("Edersheim","elt",29599,"self-acknowledged") + " · " + c("Ambrose in the Catena","catena",2727,"laying aside his military pride") + " · " + c("Calvin","calvin1",16054,"astonishing humility")],
+ ["A first-fruit of the Gentiles.", "Calvin: “In the person of the servant, Christ gave to the Gentiles a taste and a kind of first-fruits of his grace.” Henry: “a specimen of that much greater faith which would be found among the Gentiles.” Plummer: “the great truth which Lk. delights to exhibit, that Gentile and Jew alike share in the blessings of the kingdom.” " + c("Calvin","calvin1",16141,"first-fruits") + " · " + c("Henry","henry",974,"specimen of that much greater faith") + " · " + c("Plummer","plummer",18219,"Lk. delights to exhibit")],
+]);
+Scene.cards("thread", [
+ ["Simeon (2:32)", "“A light for revelation to the nations” (Scene 8). " + c("2:32","web",119) + " · " + c("Farrar","farrar",1138,"ministry to the world")],
+ ["Naaman at Nazareth (4:27)", "Elijah and Elisha “carried God's mercies to Gentiles”; Nazareth was enraged (Scene 14). " + c("4:25–27","web","208-L210") + " · " + c("Farrar","farrar",6133,"carried God's mercies to Gentiles")],
+ ["This centurion (7:9)", "“Not even in Israel have I found such faith.” " + c("7:9","web",333)],
+ ["From east and west (13:29)", "“They will come from the east, west, north, and south, and will sit down in God's Kingdom.” " + c("13:29","web",694)],
+ ["The centurion at the cross (23:47)", "“Certainly this was a righteous man.” " + c("23:47","web",1159)],
+ ["Cornelius (Acts 10)", "Another centurion, “the first Gentile convert.” Peter enters his house. " + c("Easton","easton",3177,"Cornelius, the first Gentile convert") + " · " + c("Edersheim","elt",65983,"Acts x 28")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Was he a Roman soldier?", "Probably not in the Roman army itself. Galilee belonged to Herod Antipas, who had his own army; most sources make him a Gentile officer of the tetrarch, perhaps Greek or Syrian.", c("Plummer","plummer",18217,"service of Antipas") + " · " + c("Edersheim","elt",29483,"captain of the troop quartered in Capernaum") + " · " + c("Farrar","farrar",8644,"no direct proof that Romans") + " · " + c("Josephus","jos",10593,"all Herod's army was destroyed")],
+ ["Why would a pagan soldier build a synagogue?", "He had come to love the Jews and reverence their God. Gentile gifts to Jewish worship were not unusual, and it cost him some hatred.", c("Edersheim","elt",29496,"simply one who had") + " · " + c("Farrar","farrar",8659,"liberality on the part") + " · " + c("Calvin","calvin1",16000,"exposing himself to some hatred")],
+ ["Why didn't he come himself?", "Humility, and Jewish custom: he thought himself unfit to meet so great a teacher, and believed respected Jews would plead better.", c("Farrar","farrar",8668,"deep humility") + " · " + c("Henry","henry",964,"uncircumcised Gentile") + " · " + c("Plummer","plummer",18289,"humility and faith prevail")],
+ ["Why “not under my roof”?", "A Jew who entered a Gentile's house became ritually unclean until evening. He would not put Jesus in that position, and Jesus did not need to come.", c("Edersheim","elt",65395,"Entrance into a heathen house") + " · " + c("Plummer","plummer",18306,"The house") + " · " + c("Calvin","calvin1",16059,"polluted")],
+ ["Matthew says the centurion came in person. Who is right?", "Both. What a man does through messengers he does himself; Matthew compresses, Luke gives the detail.", c("Robertson","rwp",4471,"What one does through") + " · " + c("Farrar","farrar",8672,"qui facit per") + " · " + c("Calvin","calvin1",15988,"no impropriety in Matthew saying") + " · " + c("Clarke","clarke",1872,"usual form of speech in all nations")],
+ ["What does “a man under authority” mean?", "“My commanders' word moves me; my word moves my men without my being there. You are under no one: give the order and the sickness will go.”", c("Plummer","plummer",18338,"personal experience") + " · " + c("Calvin","calvin1",16099,"from the less to the greater") + " · " + c("Chrysostom in the Catena","catena",2733,"he said not, pray, but, command")],
+ ["Can Jesus be amazed?", "Yes, as a man. The Gospels record it only here (at faith) and in Mark 6:6 (at unbelief).", c("Farrar","farrar",8737,"only other place where the astonish") + " · " + c("Calvin","calvin1",16105,"Wonder cannot apply to God") + " · " + c("Plummer","plummer",18349,"Comp. Mk. vi. 6")],
+ ["Was his faith greater than every Jew's?", "In one respect: no one in Israel had trusted Jesus to heal from a distance by a word. Not greater in every way.", c("Plummer","plummer",18362,"Nowhere among the Jews") + " · " + c("Calvin","calvin1",16108,"not spoken absolutely") + " · " + c("Theophylact in the Catena","catena",2747,"men of the present age")],
+ ["Is this the official's son from John 4?", "No. That was a Jewish court official at Cana who begged Jesus to come; this is a Gentile soldier who asked him not to.", c("Godet","godet1",16319,"identify this cure") + " · " + c("Plummer","plummer",18381,"not probable") + " · " + c("Edersheim","elt",23482,"somewhat similar history")],
+ ["What was the illness?", "Luke says only that he was dying. Matthew says paralysed and in terrible pain; Farrar suggests tetanus, Godet rheumatism, Calvin a sudden palsy. Calvin declines to be sure.", c("Farrar","farrar",8609,"St Luke, as a physician") + " · " + c("Godet","godet1",16239,"acute rheumatism") + " · " + c("Calvin","calvin1",16024,"unwilling to hazard")],
+ ["Does the synagogue still stand?", "Ruins of a synagogue stand at Tell Hum. Older sources took them for his; the white building is later, but may stand on first-century foundations.", c("Edersheim","elt",20563,"white limestone") + " · " + c("Robertson","rwp",4508,"black basalt ruins") + " · " + c("Plummer","plummer",18267,"doubtful whether the excellent work") + " · " + c("Easton","easton",3066,"If Tell Hum be Capernaum")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["7:1–10", "2 Kings 5:1–14<br><span class='src'>" + c("2 Kings 4:42–5:15","kgs2",748,"2 Kings 4:42-5:15") + "</span>", "A Gentile commander healed through a prophet who sends a messenger instead of coming. Naaman resents it; the centurion asks for it. Henry draws the contrast; Plummer and Edersheim deny a true parallel. " + c("Henry","henry",970,"Namaan's fancy") + " · " + c("Plummer","plummer",18391,"There is no parallel to it in O.T.") + " · " + c("TSK","tsk",625,"2Ki 5:2,3"), "Contrast pattern (not in the index)"],
+ ["7:7", "Psalm 107:20<br><span class='src'>" + c("Psalm 107","ps",3121,"Psalm 107:3") + "</span>", "“He sent his word, and healed them.” Barnes and TSK give it for “say in a word.” In the psalm the LORD heals by his word; here Jesus is asked to. " + c("Psalm 107:20, Greek OT","ps",3154,"He sent his word, and healed them") + " · " + c("Barnes","barnes",2325,"Ps 107:20") + " · " + c("TSK","tsk",635,"107:20"), "Cross-reference; theme (not in the index)"],
+ ["7:5", "1 Kings 5:1", "Hiram, a Gentile king who “loved David” and helped build the Temple. Barnes and TSK for “he loves our nation.” " + c("Barnes","barnes",2313,"1Kgs 5:1") + " · " + c("TSK","tsk",631,"1Ki 5:1"), "Cross-reference"],
+ ["7:9", "Psalm 147:19–20", "God gave his word to Israel, not to other nations. TSK for “not in Israel.” <span class='flag'>My observation</span> The irony: Israel had the word; a Gentile trusted it. " + c("TSK","tsk",639,"Ps 147:19,20"), "Cross-reference"],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The man you never meet", "Tell the scene from the road. The centurion is only a voice carried by two groups of messengers. The player can wonder what kind of man sends others to speak for him."],
+ ["Two delegations, two words", "The elders plead his worth; the friends plead his unworthiness. Let the player notice the difference before Jesus does."],
+ ["The order board", "A small chain-of-command puzzle: send a soldier with a word and watch it carried out out of sight. Then the centurion's leap: if my word works where I am not, how much more his."],
+ ["The threshold", "A Gentile house with a closed door. A short card on why a Jew would not go in, and how close Jesus came: “not far from the house.”"],
+ ["Jesus marvels", "Track it as one of only two “Jesus was amazed” moments in the Gospels, the other at Nazareth's unbelief."],
+ ["The builder of the synagogue", "Link back to Scene 15: the player has already stood in the building this man paid for."],
+ ["Luke the physician", "A collectible for <i>hygiainōn</i>, “in sound health”: not just cured, but well."],
+ ["Threads: centurions and nations", "Collect Luke's centurions (7:2, 23:47, Cornelius in Acts 10), and add this scene to the “light to the nations” thread (2:32, 4:27, 13:29, 24:47)."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; axios and hikanos; pais and doulos; “What one does through another he does himself”; the basalt ruins",
+ plummer:"Exegesis only: Antipas; not a proselyte; Gentile houses; the authority argument; marveling; John 4; Naaman; hygiainōn",
+ godet1:"Exegesis only: the two deputations; “a paroxysm of faith”; John 4 distinct; the proselyte view",
+ farrar:"Exegesis only: ranks; Antipas' officer; qui facit per alium; marveling twice; slaves; tetanus",
+ bruce:"Antipas; elders of the city; “no hint of scruples”",
+ calvin1:"Matthew's text; one miracle, not two; “less to the greater”; wonder in Christ; first-fruits",
+ catena:"Augustine, Chrysostom, Ambrose, Eusebius, Theophylact",
+ henry:"The harmony rule; “Namaan's fancy”; worthiness",
+ jfb:"“A testimony most precious”",
+ clarke:"“A usual form of speech”",
+ barnes:"Cross-references: Psalm 107:20, 1 Kings 5:1",
+ tsk:"Cross-references",
+ elt:"The centurion in Antipas' service; Gentile houses; fit and worthy; harmony; proselytes; Naaman; John 4",
+ esocial:"The one synagogue; municipal elders; Cornelius at Caesarea",
+ jos:"Antipas' army and armory; Tiberias; troops from Caesarea and Sebaste",
+ war:"The men of Sebaste",
+ easton:"Centurion, Cornelius, Antipas, Capernaum, Nain, Samaria",
+ hobart:"hygiainein",
+ kgs2:"2 Kings 5 (Naaman)", ps:"Psalm 107:20",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

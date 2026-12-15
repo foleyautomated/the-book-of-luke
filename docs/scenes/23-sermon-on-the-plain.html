@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 23 breakdown: the Sermon on the Plain</title>
+<meta name="description" content="Luke 6:17–49: on a level place Jesus heals a crowd from Judea to Tyre and Sidon, then pronounces four blessings and four woes, teaches love of enemies, and ends with two builders. Turn each blessing against its woe and watch now and then change places.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: four blessings facing four woes, and a beam that tips between "now" and "then". */
+#pic .hill{opacity:.2}
+#pic .hd{font:700 17px Inter,sans-serif}
+#pic .tile rect{fill:light-dark(#fffaf0,#2e261c);stroke:var(--k);stroke-width:1.5;transition:fill .2s,stroke-width .2s}
+#pic .tile text{font:14px Inter,sans-serif}
+#pic .tile .vr{font:600 10.5px Inter,sans-serif;fill:var(--k)}
+#pic .tile.on rect{fill:color-mix(in srgb,var(--k) 24%,transparent);stroke-width:3.5}
+#pic .tile.dim{opacity:.45}
+#pic .tile:hover rect{stroke-width:3}
+#pic .state{font:700 15px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;fill:var(--red)}
+#pic #beam{transform-box:view-box;transform-origin:210px 350px;transition:transform .6s ease}
+#pic .bar{stroke:currentColor;stroke-width:5;stroke-linecap:round}
+#pic .seat{stroke:none}
+#pic .lab{font:600 13.5px Inter,sans-serif}
+#pic .fulcrum{fill:var(--mute)}
+#nt{margin:10px 0 0}
+.measures text,.houses text{font:12.5px Inter,sans-serif;fill:currentColor}
+.measures .cup{fill:none;stroke:currentColor;stroke-width:2}
+.measures .grain{fill:var(--c4)}
+.measures .gap{fill:light-dark(#fffaf0,#2e261c)}
+.houses .earth{fill:color-mix(in srgb,var(--c4) 35%,transparent)}
+.houses .rock{fill:color-mix(in srgb,var(--mute) 55%,transparent)}
+.houses .wall{fill:none;stroke:currentColor;stroke-width:2}
+.houses .water{fill:none;stroke:var(--c3);stroke-width:3;stroke-linecap:round}
+.houses .found{fill:var(--c1)}
+@media(prefers-reduced-motion:reduce){#pic #beam,#pic .tile rect{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 23 of 94</p>
+   <h1>Blessed are you poor: the world turned upside down, and a house that stands in the flood</h1>
+   <p class="lede">Jesus comes down from a night of prayer and the choosing of the Twelve, stops on a level place and heals a crowd that has come from as far as Jerusalem and the Gentile coast of Tyre and Sidon. Then he speaks: four blessings and four woes, love for enemies, a generous measure poured into the lap, and two builders, one of whom dug down to rock.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 6:17–49</dd>
+    <dt>Setting</dt><dd>“A level place” on the way down from the mountain, in the hills near the Lake of Galilee; the site is not named</dd>
+    <dt>People</dt><dd>Jesus, the Twelve, a crowd of disciples, and people from Judea, Jerusalem, Tyre and Sidon</dd>
+    <dt>When</dt><dd>The morning after the night of prayer (6:12–13), about AD 29–30</dd>
+    <dt>Fulfills</dt><dd>Isaiah 61:1–3: good news to the poor, comfort for mourners</dd>
+    <dt>Echoes</dt><dd>Deuteronomy 28 (blessings and curses), Psalm 126, Amos 6, Jeremiah 5, Exodus 23, Proverbs 25, Leviticus 19, Malachi 1, Proverbs 10</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Four blessings facing four woes, with a balance beam that shows now and then">
+    <p class="src" style="margin:0 0 8px">Pick a pair, then switch between <b>Now</b> and <b>Then</b>.</p>
+    <svg id="pic" viewBox="0 0 420 400" role="img" aria-label="Two columns: Blessed on the left, Woe on the right, four rows each. Below, a balance beam with the blessed on the left end and those under woe on the right; it tips one way now and the other way then."></svg>
+    <div class="chips" id="nt" role="group" aria-label="Now or then"><button type="button" data-t="0" class="on" aria-pressed="true">Now</button><button type="button" data-t="1" aria-pressed="false">Then</button></div>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#compare">Luke and Matthew</a><a href="#culture">Culture</a><a href="#measure">The measure</a><a href="#builders">Two builders</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text</h2>
+ <p>Luke’s Greek says Jesus stood “on a level place,” not “in the plain” as the King James has it (<a class="cite" data-src="rwp" data-line="3928" data-k="level place">Robertson</a>; <a class="cite" data-src="godet1" data-line="14284" data-k="flat place on the mountain">Godet</a>). Every blessing and woe is spoken to “you” (<a class="cite" data-src="godet1" data-line="15165" data-k="direct form of address">Godet</a>). The passage is long, so the World English Bible is given in full and the King James Version below it.</p>
+ <h3>World English Bible</h3>
+ <p class="quote"><b>17</b>He came down with them and stood on a level place, with a crowd of his disciples and a great number of the people from all Judea and Jerusalem and the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases, <b>18</b>as well as those who were troubled by unclean spirits; and they were being healed. <b>19</b>All the multitude sought to touch him, for power came out of him and healed them all. <b>20</b>He lifted up his eyes to his disciples, and said: “Blessed are you who are poor, for God’s Kingdom is yours. <b>21</b>Blessed are you who hunger now, for you will be filled. Blessed are you who weep now, for you will laugh. <b>22</b>Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake. <b>23</b>Rejoice in that day and leap for joy, for behold, your reward is great in heaven, for their fathers did the same thing to the prophets. <b>24</b>“But woe to you who are rich! For you have received your consolation. <b>25</b>Woe to you, you who are full now, for you will be hungry. Woe to you who laugh now, for you will mourn and weep. <b>26</b>Woe, when men speak well of you, for their fathers did the same thing to the false prophets. <b>27</b>“But I tell you who hear: love your enemies, do good to those who hate you, <b>28</b>bless those who curse you, and pray for those who mistreat you. <b>29</b>To him who strikes you on the cheek, offer also the other; and from him who takes away your cloak, don’t withhold your coat also. <b>30</b>Give to everyone who asks you, and don’t ask him who takes away your goods to give them back again. <b>31</b>“As you would like people to do to you, do exactly so to them. <b>32</b>“If you love those who love you, what credit is that to you? For even sinners love those who love them. <b>33</b>If you do good to those who do good to you, what credit is that to you? For even sinners do the same. <b>34</b>If you lend to those from whom you hope to receive, what credit is that to you? Even sinners lend to sinners, to receive back as much. <b>35</b>But love your enemies, and do good, and lend, expecting nothing back; and your reward will be great, and you will be children of the Most High; for he is kind toward the unthankful and evil. <b>36</b>“Therefore be merciful, even as your Father is also merciful. <b>37</b>Don’t judge, and you won’t be judged. Don’t condemn, and you won’t be condemned. Set free, and you will be set free. <b>38</b>“Give, and it will be given to you: good measure, pressed down, shaken together, and running over, will be given to you. For with the same measure you measure it will be measured back to you.” <b>39</b>He spoke a parable to them. “Can the blind guide the blind? Won’t they both fall into a pit? <b>40</b>A disciple is not above his teacher, but everyone when he is fully trained will be like his teacher. <b>41</b>Why do you see the speck of chaff that is in your brother’s eye, but don’t consider the beam that is in your own eye? <b>42</b>Or how can you tell your brother, ‘Brother, let me remove the speck of chaff that is in your eye,’ when you yourself don’t see the beam that is in your own eye? You hypocrite! First remove the beam from your own eye, and then you can see clearly to remove the speck of chaff that is in your brother’s eye. <b>43</b>“For there is no good tree that produces rotten fruit, nor again a rotten tree that produces good fruit. <b>44</b>For each tree is known by its own fruit. For people don’t gather figs from thorns, nor do they gather grapes from a bramble bush. <b>45</b>The good man out of the good treasure of his heart brings out that which is good, and the evil man out of the evil treasure of his heart brings out that which is evil, for out of the abundance of the heart, his mouth speaks. <b>46</b>“Why do you call me, ‘Lord, Lord,’ and don’t do the things which I say? <b>47</b>Everyone who comes to me, and hears my words and does them, I will show you who he is like. <b>48</b>He is like a man building a house, who dug and went deep and laid a foundation on the rock. When a flood arose, the stream broke against that house, and could not shake it, because it was founded on the rock. <b>49</b>But he who hears and doesn’t do, is like a man who built a house on the earth without a foundation, against which the stream broke, and immediately it fell; and the ruin of that house was great.”</p>
+ <p class="textlinks"><a class="cite" data-src="web" data-line="289-L321">Source text</a></p>
+ <details><summary>King James Version</summary>
+ <p class="quote"><b>17</b>And he came down with them, and stood in the plain, and the company of his disciples, and a great multitude of people out of all Judæa and Jerusalem, and from the sea coast of Tyre and Sidon, which came to hear him, and to be healed of their diseases; <b>18</b>And they that were vexed with unclean spirits: and they were healed. <b>19</b>And the whole multitude sought to touch him: for there went virtue out of him, and healed them all. <b>20</b>And he lifted up his eyes on his disciples, and said, Blessed be ye poor: for yours is the kingdom of God. <b>21</b>Blessed are ye that hunger now: for ye shall be filled. Blessed are ye that weep now: for ye shall laugh. <b>22</b>Blessed are ye, when men shall hate you, and when they shall separate you from their company, and shall reproach you, and cast out your name as evil, for the Son of man’s sake. <b>23</b>Rejoice ye in that day, and leap for joy: for, behold, your reward is great in heaven: for in the like manner did their fathers unto the prophets. <b>24</b>But woe unto you that are rich! for ye have received your consolation. <b>25</b>Woe unto you that are full! for ye shall hunger. Woe unto you that laugh now! for ye shall mourn and weep. <b>26</b>Woe unto you, when all men shall speak well of you! for so did their fathers to the false prophets. <b>27</b>But I say unto you which hear, Love your enemies, do good to them which hate you, <b>28</b>Bless them that curse you, and pray for them which despitefully use you. <b>29</b>And unto him that smiteth thee on the one cheek offer also the other; and him that taketh away thy cloke forbid not to take thy coat also. <b>30</b>Give to every man that asketh of thee; and of him that taketh away thy goods ask them not again. <b>31</b>And as ye would that men should do to you, do ye also to them likewise. <b>32</b>For if ye love them which love you, what thank have ye? for sinners also love those that love them. <b>33</b>And if ye do good to them which do good to you, what thank have ye? for sinners also do even the same. <b>34</b>And if ye lend to them of whom ye hope to receive, what thank have ye? for sinners also lend to sinners, to receive as much again. <b>35</b>But love ye your enemies, and do good, and lend, hoping for nothing again; and your reward shall be great, and ye shall be the children of the Highest: for he is kind unto the unthankful and to the evil. <b>36</b>Be ye therefore merciful, as your Father also is merciful. <b>37</b>Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven: <b>38</b>Give, and it shall be given unto you; good measure, pressed down, and shaken together, and running over, shall men give into your bosom. For with the same measure that ye mete withal it shall be measured to you again. <b>39</b>And he spake a parable unto them, Can the blind lead the blind? shall they not both fall into the ditch? <b>40</b>The disciple is not above his master: but every one that is perfect shall be as his master. <b>41</b>And why beholdest thou the mote that is in thy brother’s eye, but perceivest not the beam that is in thine own eye? <b>42</b>Either how canst thou say to thy brother, Brother, let me pull out the mote that is in thine eye, when thou thyself beholdest not the beam that is in thine own eye? Thou hypocrite, cast out first the beam out of thine own eye, and then shalt thou see clearly to pull out the mote that is in thy brother’s eye. <b>43</b>For a good tree bringeth not forth corrupt fruit; neither doth a corrupt tree bring forth good fruit. <b>44</b>For every tree is known by his own fruit. For of thorns men do not gather figs, nor of a bramble bush gather they grapes. <b>45</b>A good man out of the good treasure of his heart bringeth forth that which is good; and an evil man out of the evil treasure of his heart bringeth forth that which is evil: for of the abundance of the heart his mouth speaketh. <b>46</b>And why call ye me, Lord, Lord, and do not the things which I say? <b>47</b>Whosoever cometh to me, and heareth my sayings, and doeth them, I will shew you to whom he is like: <b>48</b>He is like a man which built an house, and digged deep, and laid the foundation on a rock: and when the flood arose, the stream beat vehemently upon that house, and could not shake it: for it was founded upon a rock. <b>49</b>But he that heareth, and doeth not, is like a man that without a foundation built an house upon the earth; against which the stream did beat vehemently, and immediately it fell; and the ruin of that house was great.</p>
+ <p class="textlinks"><a class="cite" data-src="kjv" data-line="289-L321">Source text</a> · <a class="cite" data-src="grc" data-line="289-L321">Greek (Majority Text)</a></p>
+ </details>
+ <p>Matthew 5–7 reports the same sermon at greater length. Only Luke has the level place, the four woes, lending to sinners (6:34), the measure “pressed down, shaken together, and running over,” and the builder who “dug and went deep” (<a class="cite" data-src="plummer" data-line="17192" data-k="four woes corresponding">Plummer</a>; <a class="cite" data-src="jfb" data-line="833" data-k="fuller and more graphic">JFB</a>; <a class="cite" data-src="plummer" data-line="18103" data-k="not a hendiadys">Plummer</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))" id="movesgrid"></div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A mountain in Matthew, a level place in Luke: most sources hear one sermon</h2>
+ <p id="histintro"></p>
+ <div class="cards" id="views"></div>
+ <p id="histnote"></p>
+</div></section>
+
+<section id="compare" class="band"><div class="wrap">
+ <h2>Luke’s report is shorter, aimed at Gentiles, and built around love</h2>
+ <p id="cmpintro"></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Luke 6:17–49</th><th>Matthew 5–7</th></tr></thead>
+  <tbody id="cmprows"></tbody>
+ </table></div>
+ <p id="cmpnote"></p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Synagogue bans, two garments, a loan, a proverb: the sermon is built from daily life</h2>
+ <div class="cards" id="cult"></div>
+</div></section>
+
+<section id="measure" class="band"><div class="wrap">
+ <h2>Pressed down, shaken together, running over: how a generous seller fills a measure</h2>
+ <p id="measintro"></p>
+ <svg class="measures" id="meas" viewBox="0 0 640 190" role="img" aria-label="Four grain measures side by side: filled loosely, pressed down and topped up, shaken and topped up again, and heaped until it runs over into the fold of a robe."></svg>
+ <p class="src">A schematic drawing; the sources give the words and say they come from measuring grain, not this exact picture. <span class="flag">My observation</span></p>
+ <p id="measnote"></p>
+</div></section>
+
+<section id="builders" class="band"><div class="wrap">
+ <h2>Two houses, one flood: Luke’s builder digs through the earth to rock</h2>
+ <div class="two">
+  <div><svg class="houses" id="hs" viewBox="0 0 420 230" role="img" aria-label="Cross-section of a hillside: a layer of earth over rock. On the left a house whose foundation goes down through the earth to the rock; on the right a house on the surface. A stream runs against both."></svg>
+   <p class="src">A schematic cross-section after Godet’s description of the hills by the lake. <span class="flag">My observation</span></p></div>
+  <div id="bldtext"></div>
+ </div>
+ <div class="pair" id="bldpair"></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From Jerusalem in the south to the Gentile coast in the north, they came to one hillside</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jerusalem, the Horns of Hattin, Capernaum, Tyre and Sidon, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The coordinates are modern map figures, and the sermon site is only the traditional guess. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Isaiah promised good news to the poor; on the level place Jesus delivers it</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 61:1–2 · c. 700 BC (Greek Old Testament)</span><q>“He has sent me to preach glad tidings to the poor … to comfort all that mourn.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Read aloud at Nazareth and declared fulfilled (4:21); here it is done</div>
+  <div class="end"><span class="r">Luke 6:20–21</span><q>“Blessed are you who are poor, for God’s Kingdom is yours … Blessed are you who weep now, for you will laugh.”</q></div>
+ </div>
+ <p id="ledgernote"></p>
+ <h3>Every callback in the scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Questioned, and not yet in the index</h3>
+ <ul id="questioned"></ul>
+ <h3>Predictions made in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Given</th><th>Speaker</th><th>Prediction</th><th>Fulfilled</th></tr></thead>
+  <tbody id="preds"></tbody>
+ </table></div>
+ <p id="prednote"></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus came down from a night of prayer and the choosing of the Twelve to a level place, healed a huge crowd that included Gentiles from Tyre and Sidon, and then taught.</li>
+  <li>This is Luke’s report of the sermon Matthew calls the Sermon on the Mount; the level place was most likely a plateau on the mountainside. Some hold it was a separate sermon.</li>
+  <li>Four blessings and four woes turn the world’s values upside down, as Mary sang. Only Luke has the woes.</li>
+  <li>Luke’s “you poor” is real poverty among Jesus’ followers; Matthew’s “poor in spirit” draws out the inward side. Neither blesses poverty as such or curses wealth as such.</li>
+  <li>The heart of the sermon is love that returns good for evil: love enemies, give, lend expecting nothing, and do to others what you want done to you.</li>
+  <li>“Be merciful, as your Father is merciful”: God’s kindness to the ungrateful is the model.</li>
+  <li>God gives back generously, like a grain seller pressing, shaking and heaping the measure into the fold of your robe.</li>
+  <li>Judge yourself before others; a life shows the heart as fruit shows the tree.</li>
+  <li>Calling Jesus “Lord” means doing what he says. The one who digs down to rock survives the flood.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 6:17–49, especially whether this is the same sermon as Matthew 5–7 and where the level place was; “you poor” and “poor in spirit”; honor and shame in the blessings and woes (a hook from the scene list that the archive does not frame in those terms); the meaning of “expecting nothing back” / “never despairing” (6:35); Palestinian house foundations; the Golden Rule and Hillel; and the cloak and tunic in Luke’s and Matthew’s order.</li>
+  <li><b>From my own knowledge, not the archive:</b> the map coordinates; the step-by-step picture of filling a grain measure and the two schematic drawings; the contrast between Deuteronomy’s blessings on prosperity and Jesus’ blessings on the poor; that Exodus 34:6 in Greek uses Luke’s word for “merciful”; the summaries of Jeremiah 17 and Isaiah 65:13–14, which are not in the archive.</li>
+  <li><b>Looked for and not found:</b> Jeremiah 17, Deuteronomy 27, Isaiah 65:13–14, Isaiah 66:2, Psalm 79 and Proverbs 25:22 are not in the archive’s Old Testament files; Tobit is not in the archive at all.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="23-sermon-on-the-plain.md">Scene 23 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 23. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+const fill = (id, html) => { $(id).innerHTML = html; };
+
+// ---------- Centerpiece: blessings, woes, and the beam ----------
+const PAIRS = [
+ {b:"you who are poor", w:"you who are rich", vb:"6:20", vw:"6:24", now:["poor", "rich"], then:["Kingdom is yours", "paid in full"]},
+ {b:"you who hunger now", w:"you who are full now", vb:"6:21", vw:"6:25", now:["hungry now", "full now"], then:["filled", "hungry"]},
+ {b:"you who weep now", w:"you who laugh now", vb:"6:21", vw:"6:25", now:["weeping now", "laughing now"], then:["laughing", "mourning"]},
+ {b:"when men hate you", w:"when men speak well of you", vb:"6:22–23", vw:"6:26", now:["hated, cast out", "praised by all"], then:["great reward", "like false prophets"]},
+];
+const pic = $("pic");
+{
+ let h = `<path class="hill" fill="var(--c3)" d="M8 60 L58 22 L100 44 L148 14 L204 60 Z"/><path class="hill" fill="var(--c2)" d="M216 60 L272 14 L320 44 L362 22 L412 60 Z"/>`
+  + `<text class="hd" x="107" y="54" text-anchor="middle" fill="var(--c3)">Blessed</text><text class="hd" x="313" y="54" text-anchor="middle" fill="var(--c2)">Woe</text>`;
+ PAIRS.forEach((p, i) => {
+  const y = 70 + i * 46;
+  h += `<g class="tile pick" data-i="${i}" tabindex="0" role="button" aria-label="Pair ${i + 1}: ${p.b} and ${p.w}" style="--k:var(--c3)"><rect x="8" y="${y}" width="196" height="38" rx="5"/><text class="vr" x="16" y="${y + 13}">${p.vb}</text><text x="106" y="${y + 27}" text-anchor="middle">${p.b}</text></g>`
+     + `<g class="tile pick" data-i="${i}" tabindex="-1" aria-hidden="true" style="--k:var(--c2)"><rect x="216" y="${y}" width="196" height="38" rx="5"/><text class="vr" x="224" y="${y + 13}">${p.vw}</text><text x="314" y="${y + 27}" text-anchor="middle">${p.w}</text></g>`;
+ });
+ h += `<text class="state" id="state" x="210" y="275" text-anchor="middle">Now</text>`
+   + `<g id="beam"><line class="bar" x1="30" y1="350" x2="390" y2="350"/><rect class="seat" x="30" y="332" width="76" height="16" rx="3" fill="var(--c3)"/><rect class="seat" x="314" y="332" width="76" height="16" rx="3" fill="var(--c2)"/>`
+   + `<text class="lab" id="labL" x="68" y="322" text-anchor="middle"></text><text class="lab" id="labR" x="352" y="322" text-anchor="middle"></text></g>`
+   + `<polygon class="fulcrum" points="186,394 234,394 210,352"/>`;
+ pic.innerHTML = h;
+}
+const tiles = [...pic.querySelectorAll(".tile")];
+let pair = -1, then = 0;
+function draw() {
+ tiles.forEach(t => { const i = +t.dataset.i; t.classList.toggle("on", pair < 0 || i === pair); t.classList.toggle("dim", pair >= 0 && i !== pair); });
+ const L = pair < 0 ? (then ? "lifted up" : "low now") : PAIRS[pair][then ? "then" : "now"][0];
+ const R = pair < 0 ? (then ? "brought low" : "high now") : PAIRS[pair][then ? "then" : "now"][1];
+ $("labL").textContent = L; $("labR").textContent = R;
+ $("state").textContent = then ? "Then" : "Now";
+ $("beam").style.transform = `rotate(${then ? 11 : -11}deg)`;
+}
+const moments = [
+ {t:"Verses 20–26", h:"Four blessings face four woes",
+  p:"Jesus looks at his disciples and speaks to them directly: “Blessed are you.” Each blessing has a matching woe, and only Luke has the woes. Calvin: “so that the clauses mutually correspond.” Farrar compares Moses’ blessings and curses, proclaimed from two facing mountains: “as Ebal stands for ever opposite to Gerizim.” Switch between Now and Then to see the reversal, then pick a pair.",
+  s: c("Calvin","calvin1",11372,"four curses") + " · " + c("Plummer","plummer",17192,"four woes corresponding") + " · " + c("Farrar","farrar",8240,"Ebal") + " · " + c("Deuteronomy 28","deut",1117,"Deuteronomy 28:1-68")},
+ {t:"Pair 1 · 6:20, 24", h:"The poor and the rich",
+  p:"“God’s Kingdom is yours”: “is,” not “will be,” the statement of a fact. Plummer: “It is actual poverty that is here meant,” but “There is no Ebionite doctrine here”: to disciples it is a blessing “because it preserves you in your dependence on God.” The rich “have received” their comfort: a business word for paid in full. Matthew has “poor in spirit.” The root: Isaiah 61, good news to the poor, read at Nazareth (Scene 14). The woe echoes Amos: “Woe to those who are at ease in Zion.”",
+  s: c("Plummer","plummer",17361,"actual poverty that is here") + " · " + c("Plummer","plummer",17372,"not a promise") + " · " + c("Robertson","rwp",4095,"Receipt in full") + " · " + c("Isaiah 61:1–3","isa",4796,"Isaiah 61:1-3") + " · " + c("Amos 6:1","amos",17,"Amos 6:1") + " · " + c("Farrar","farrar",8249,"Amos vi")},
+ {t:"Pair 2 · 6:21, 25", h:"The hungry and the full",
+  p:"Luke alone adds “now,” which “sharpens the contrast between present sufferings and the future blessings.” “Filled” was first a word for feeding animals fodder, but carries no low sense here. Mary sang it: “He has filled the hungry with good things. He has sent the rich away empty” (1:53, Scene 4). The Psalm behind both: “He fills the hungry soul with good.” Matthew: “hunger and thirst after righteousness.”",
+  s: c("Robertson","rwp",4045,"Now") + " · " + c("Plummer","plummer",17384,"fodder") + " · " + c("Psalm 107:9","ps",3212,"Psalm 107:9-10") + " · " + c("Barnes","barnes",2093,"Matthew has expressed more fully")},
+ {t:"Pair 3 · 6:21, 25", h:"Those who weep and those who laugh",
+  p:"Both words mean grief and joy that show: loud weeping, laughter out loud. Henry hears Psalm 126: “you are but sowing in tears, and shall shortly reap in joy.” Isaiah 61 promised “to comfort all who mourn.” The woe: “The joys and sorrows in these two verses are turned round, measure for measure reversed.” The rich man and Lazarus (16:19–31) will act it out.",
+  s: c("Plummer","plummer",17396,"loud weeping") + " · " + c("Henry","henry",869,"Ps. cxxvi. 5, 6") + " · " + c("Psalm 126:5–6","ps",4250,"Psalm 126:5-6") + " · " + c("Robertson","rwp",4099,"turned round") + " · " + c("Henry","henry",875,"rich man and Lazarus")},
+ {t:"Pair 4 · 6:22–23, 26", h:"The hated and the praised",
+  p:"Hated, excluded from the synagogue (a ban of thirty days, or for life), insulted, their name hissed off like an actor from the stage, “for the Son of Man’s sake.” Leap for joy: they stand with the prophets, whom “their fathers” mocked. Woe to those everyone praises: so the fathers treated the false prophets, and “my people love to have it so.”",
+  s: c("Plummer","plummer",17411,"thirty days") + " · " + c("Robertson","rwp",4064,"hissing an actor") + " · " + c("2 Chronicles 36:15–16","chr2",160,"2 Chronicles 36:15-16") + " · " + c("Jeremiah 5:31","jer",172,"Jeremiah 5:31") + " · " + c("Farrar","farrar",8281,"love to have it so")},
+];
+const steps = Scene.stepper("steps", moments, i => { pair = i - 1; draw(); }, {unit:"Step", next:"Next pair", prev:"Previous"});
+tiles.forEach(t => {
+ t.addEventListener("click", () => steps.show(+t.dataset.i + 1));
+ t.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+t.dataset.i + 1); } });
+});
+const nt = $("nt");
+nt.addEventListener("click", e => {
+ const b = e.target.closest("button"); if (!b) return;
+ then = +b.dataset.t;
+ for (const x of nt.children) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); }
+ draw();
+});
+
+// ---------- The scene in moves ----------
+fill("movesgrid", [
+ ["var(--c1)", "Verses 17–19", "Down to the level place", "With the Twelve just chosen, Jesus stops on a level place. A crowd from Judea, Jerusalem and the coast of Tyre and Sidon presses to touch him, “for power came out of him and healed them all.” " + c("Robertson","rwp",3976,"power came forth") + " · " + c("Bruce","bruce",6746,"three classes")],
+ ["var(--c2)", "Verses 20–26", "Blessings and woes", "Four blessings on the poor, hungry, weeping and hated; four woes on the rich, full, laughing and praised. " + c("Plummer","plummer",17315,"Four Beatitudes; which") + " · " + c("Godet","godet1",15016,"The Call")],
+ ["var(--c3)", "Verses 27–38", "The law of love", "Love enemies, turn the cheek, give, lend expecting nothing, do as you would be done by, be merciful as your Father is, and receive a full measure back. " + c("Plummer","plummer",17559,"true righteousness is love") + " · " + c("Farrar","farrar",8286,"Laws of Love and Mercy")],
+ ["var(--c4)", "Verses 39–45", "Four comparisons", "The blind guide, the pupil and teacher, the speck and the beam, the tree and its fruit: look to yourself first, for the heart shows in what a person says and does. " + c("Farrar","farrar",8479,"four vivid") + " · " + c("Plummer","plummer",17995,"avoid becoming a blind teacher")],
+ ["var(--red)", "Verses 46–49", "Two builders", "“Why do you call me, ‘Lord, Lord’?” One man digs down to rock and his house stands in the flood; the other builds on the earth and his house collapses. " + c("Plummer","plummer",18087,"question here asked") + " · " + c("Godet","godet1",16091,"single lost soul")],
+].map(m => `<div class="step" style="--k:${m[0]}"><div class="v">${m[1]}</div><h3>${m[2]}</h3><p>${m[3]}</p></div>`).join(""));
+
+// ---------- History: one sermon or two ----------
+fill("histintro", "The night before, Jesus prayed on the mountain and chose the Twelve (6:12–16). Godet sees the two acts together as “the solemn inauguration of the people of Jesus Christ upon the earth,” with the Twelve as “the twelve patriarchs of a new people of God” (" + c("Godet","godet1",14358,"solemn inauguration") + "; " + c("Godet","godet1",14336,"twelve patriarchs") + "). Matthew says Jesus “went up on the mountain” and sat to teach; Luke says he “came down” and stood “on a level place.” The sources give four answers.");
+Scene.cards("views", [
+ ["1 · Same sermon, on a plateau", "The level place was a flat spot on the mountainside, still “the mountain” in Matthew’s sense. Godet; Robertson: “There is not the slightest reason for making Matthew locate this sermon on the mountain and Luke in the valley”; Bruce: the same sermon “beyond discussion”; Farrar: perhaps the flat space between the two peaks. Calvin calls the case for two sermons “a very light and frivolous argument.” " + c("Godet","godet1",14284,"flat place on the mountain") + " · " + c("Robertson","rwp",3933,"slightest reason") + " · " + c("Bruce","bruce",6819,"beyond discussion") + " · " + c("Farrar","farrar",8046,"plax") + " · " + c("Calvin","calvin1",11056,"light and frivolous argument")],
+ ["2 · Same sermon, after the healings", "He healed the crowd on the level ground, then went a little way back up so the people could sit and hear. Barnes: Luke “does not say that he delivered the sermon on the plain, but only that he healed the sick there.” So also Clarke, Henry and Edersheim. " + c("Barnes","barnes",2067,"retired into the mountain") + " · " + c("Clarke","clarke",1684,"no inconsistencies") + " · " + c("Henry","henry",863,"went up again to the mountain") + " · " + c("Edersheim","elt",28426,"retired again to the mountain-height")],
+ ["3 · Two sermons the same day", "One on the summit for the disciples (Matthew), one below for the crowd (Luke). Godet reports that “St. Augustine and the greater part of the Latin Fathers” held this. Theophylact: on the mountain only blessings, “but on the plain he describes also the ‘woe’ of the wicked.” " + c("Godet","godet1",14303,"Latin Fathers") + " · " + c("Plummer","plummer",17066,"same day") + " · " + c("Theophylact","catena",2515,"on the plain he describes also")],
+ ["4 · A similar sermon at another time", "JFB sees “weighty reasons for considering the discourses different”: Luke’s is about a fourth as long, has woes of its own, and comes after the Twelve were chosen, while Matthew’s came “a good while before.” Plummer lists six theories, says “the materials are insufficient for a final decision,” and leans toward a “very similar, but different sermon.” " + c("JFB","jfb",795,"weighty reasons") + " · " + c("Plummer","plummer",17060,"insufficient for a final decision") + " · " + c("Plummer","plummer",17132,"very similar, but")],
+]);
+fill("histnote", "<b>What the evidence favors.</b> Most sources read one sermon. Both reports open with beatitudes, follow the same order, end with the two builders, and are followed by the centurion’s servant in Capernaum (" + c("Godet","godet1",14275,"begin an the same way") + "; " + c("Barnes","barnes",2067,"centurion") + "; " + c("Henry","henry",861,"evangelist's abridgment") + "). Luke’s words fit a plateau on the mountainside. The same writers allow that Jesus repeated many of these sayings on other occasions (" + c("Robertson","rwp",4291,"repeated these sayings") + "; " + c("Farrar","farrar",8052,"more than once") + "). The game can treat Luke 6 as Luke’s report of the sermon Matthew also reports, without claiming the two are word for word. On timing, Edersheim pictures a “soft spring morning” (" + c("Edersheim","elt",28418,"soft spring morning") + "); Luke gives no season.");
+
+// ---------- Luke and Matthew ----------
+fill("cmpintro", "Farrar: Matthew writes for Jews and keeps what bears on the Law of Moses, which Luke leaves out as “less intelligible to Gentiles”; for Matthew the Mount is “the new and more blessed Sinai” (" + c("Farrar","farrar",8108,"Levitic Law") + "; " + c("Farrar","farrar",8114,"new and more blessed Sinai") + "). Godet: in Matthew the heart of the sermon is spirituality, in Luke charity (" + c("Godet","godet1",14278,"spirituality") + ").");
+Scene.rows("cmprows", [
+ ["<b>Place</b>", "Came down, stood on a level place (6:17)", "Went up the mountain and sat down (5:1)"],
+ ["<b>Blessings</b>", "Four, spoken to “you”: poor, hungry now, weeping now, hated", "Eight (or nine), in the third person: poor in spirit, mourners, meek, hungry for righteousness, merciful, pure in heart, peacemakers, persecuted"],
+ ["<b>Woes</b>", "Four, matching the blessings", "None here; eight woes on the scribes and Pharisees in Matthew 23"],
+ ["<b>The Law</b>", "Left out", "“You have heard it said … but I tell you” (5:17–48)"],
+ ["<b>Cloak and coat</b>", "A robber takes the cloak first", "A lawsuit claims the tunic first (5:40)"],
+ ["<b>Golden Rule</b>", "Among the sayings on love (6:31)", "Near the end, “this is the Law and the Prophets” (7:12)"],
+ ["<b>The model</b>", "“Be merciful, as your Father is merciful”", "“Be perfect, as your Father is perfect” (5:48)"],
+ ["<b>The builders</b>", "One man digs deep to rock; a river strikes", "Two sites, rock and sand; rain, floods and wind"],
+ ["<b>Length</b>", "30 verses of teaching", "107 verses; 41 of them with no parallel in Luke"],
+]);
+fill("cmpnote", "Sources for the table: " + c("Godet","godet1",15021,"only four beatitudes") + "; " + c("Farrar","farrar",8241,"eight woes") + "; " + c("Plummer","plummer",17673,"violent blow") + "; " + c("Bruce","bruce",7112,"law of reciprocity") + "; " + c("Bruce","bruce",7233,"alters the precept") + "; " + c("Plummer","plummer",18114,"water-course") + "; " + c("Plummer","plummer",17194,"forty-one verses") + ". Godet thinks Luke’s direct “you” is the more exact report: “Jesus was speaking to His hearers, not discoursing before them” (" + c("Godet","godet1",15165,"direct form of address") + ").");
+
+// ---------- Culture ----------
+Scene.cards("cult", [
+ ["“Exclude you”: the synagogue ban", "Plummer: “The usual sentence was for thirty days, during which the excommunicated might not come within four cubits of any one.” Farrar sees four rising steps in verse 22, ending in “permanent expulsion from the Synagogue and Temple.” " + c("Plummer","plummer",17411,"thirty days") + " · " + c("Farrar","farrar",8158,"four steps of persecution") + " · " + c("Clarke","clarke",1696,"excommunicate")],
+ ["The coat: next to the skin", "The <i>chitōn</i> (Hebrew <i>kethoneth</i>) was a tunic like a shirt, belted at the waist. A man in this alone was called “naked.” " + c("Easton, “Dress”","easton",5184,"kethoneth") + " · " + c("Easton, “Coat”","easton",3663,"shirt next the skin")],
+ ["The cloak: the outer robe", "The <i>himation</i> was “a large square piece of wollen cloth fastened round the shoulders, like the abba of the Arabs.” A creditor could take it in pledge, but it had to go back before sunset. Luke: a robber grabs it first; Matthew: a lawsuit takes the tunic first. " + c("Easton, “Cloak”","easton",3612,"himation") + " · " + c("Easton, “Poor”","easton",14248,"pledged raiment") + " · " + c("Godet","godet1",15616,"under garment or tunic") + " · " + c("Farrar","farrar",8351,"shawl-like abba")],
+ ["Lending", "The Law banned interest between Israelites and told them to lend to the poor even near the year of release. Jesus: lend even to those who may never repay. Calvin: it is “a mistake to confine this statement to usury.” " + c("Leviticus 25:35–37","lev",1579,"Leviticus 25:35-37") + " · " + c("Deuteronomy 15:7–11","deut",437,"Deuteronomy 15:7-11") + " · " + c("Calvin","calvin1",12853,"mistake to confine")],
+ ["Hillel’s rule and Jesus’ rule", "Asked to teach the whole Law standing on one foot, Hillel said: “What is hateful to thee, do not to another.” Edersheim: the words come from Tobit 4:15, and there is “a vast difference between this negative injunction” and Jesus’ positive command. Plummer: the negative form, “common with the Rabbis,” “falls immeasurably short.” " + c("Edersheim","elt",28860,"standing on one foot") + " · " + c("Edersheim","elt",28867,"negative injunction") + " · " + c("Plummer","plummer",17732,"Tobit iv. 15")],
+ ["Proverbs everyone knew", "“The same measure,” the speck and the beam, and grapes from thorns all appear in Jewish sayings; Edersheim calls them proverbial. The blind leading the blind was “a general proverb.” Farrar notes the Talmud was written down centuries after Christ. " + c("Edersheim","elt",29015,"same measure") + " · " + c("Edersheim","elt",29025,"grapes of thorns") + " · " + c("Clarke","clarke",1804,"general proverb") + " · " + c("Farrar","farrar",8440,"Talmud")],
+ ["Pits, specks and beams", "“Palestine is full of such things, open wells without walls, unfenced quarries.” The speck is a chip or bit of chaff; the beam is the main beam of a roof or floor. " + c("Plummer","plummer",17959,"Palestine is") + " · " + c("Plummer","plummer",18005,"bearing-beam") + " · " + c("Easton","easton",2114,"dokos")],
+ ["Figs, thorns and grapes", "Farrar pictures an orchard “with its festooning vines and fig-trees just beyond the rough hedges of prickly pear.” Luke’s “bramble” was a plant physicians used in medicines. " + c("Farrar","farrar",8529,"festooning vines") + " · " + c("Hobart","hobart",6312,"bramble bush") + " · " + c("Robertson","rwp",4346,"medicinal uses")],
+ ["Honor and shame", "To be excluded and have one’s name “thrown out as evil” was the deepest public disgrace; to be praised by all, the highest honor. Jesus blesses the first and warns the second. Plutarch’s Phocion, applauded by everyone, asked whether he had said something wrong. " + c("Plummer","plummer",17536,"Phocion") + " · " + c("Farrar","farrar",8176,"for the Son of man's sake") + " <span class='flag'>“Honor and shame” as a social model is not from the archive</span>"],
+]);
+
+// ---------- The measure ----------
+fill("measintro", "Verse 38 comes from the grain market. Plummer: the metaphors “are evidently taken from the measuring of corn,” and the lap shows it is dry grain, not liquid. Theophylact: “As when you wish to measure meal without sparing, you press it down, shake it together, and let it pour over abundantly.” Bruce: “all the terms applicable to dry goods, e.g., grain.” (" + c("Plummer","plummer",17913,"measuring of corn") + "; " + c("Theophylact","catena",2609,"measure meal without sparing") + "; " + c("Bruce","bruce",7276,"pressed down, shaken") + "; " + c("Godet","godet1",15826,"one for solids") + ")");
+{
+ const cup = (x, lvl, gaps, heap, lbl, sub) => {
+  let g = `<path class="grain" d="M${x + 6} 150 L${x + 6} ${150 - lvl} L${x + 94} ${150 - lvl} L${x + 94} 150 Z"/>`;
+  for (let k = 0; k < gaps; k++) g += `<circle class="gap" cx="${x + 18 + (k * 23) % 66}" cy="${150 - 10 - (k * 17) % (lvl - 14)}" r="4"/>`;
+  if (heap) g += `<path class="grain" d="M${x + 2} 70 Q${x + 50} 22 ${x + 98} 70 Z"/><path class="grain" d="M${x + 98} 70 q12 10 8 40 l-6 0 q2 -26 -6 -36 Z"/>`;
+  return g + `<path class="cup" d="M${x} 70 L${x + 6} 150 L${x + 94} 150 L${x + 100} 70"/><text x="${x + 50}" y="172" text-anchor="middle" font-weight="600">${lbl}</text><text x="${x + 50}" y="186" text-anchor="middle">${sub}</text>`;
+ };
+ $("meas").innerHTML = cup(20, 80, 6, false, "1. Filled", "loose, with air between") + cup(180, 68, 2, false, "2. Pressed down", "it settles; top it up") + cup(340, 80, 0, false, "3. Shaken together", "no gaps left") + cup(500, 80, 0, true, "4. Running over", "heaped, into the lap");
+}
+fill("measnote", "<b>Into the lap.</b> The buyer held out the fold of his outer robe, which, belted at the waist, made a deep pouch: “The fold of the wide upper garment bound by the girdle made a pocket in common use.” Farrar: “Pockets were unknown to the ancients.” (" + c("Robertson","rwp",4270,"fold of the wide") + "; " + c("Plummer","plummer",17925,"overhanging a girdle") + "; " + c("Easton, “Dress”","easton",5206,"served as a pocket") + "; " + c("Farrar","farrar",8436,"Pockets were unknown") + ") Luke names no particular measure; the Old Testament’s were the ephah and the smaller seah (" + c("Easton, “Measure”","easton",11815,"Eyphah") + "). The point, in Plummer’s words: “The loving spirit uses no measure in its services; and then God uses no measure in requiting” (" + c("Plummer","plummer",17938,"uses no measure") + "). Who does the giving? The Greek says only “they will give”: whoever God uses (" + c("Plummer","plummer",17921,"Who shall give") + ").");
+
+// ---------- Two builders ----------
+{
+ let h = `<path class="water" d="M4 128 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/><text x="208" y="112" text-anchor="middle">the stream</text>`
+  + `<rect class="earth" x="0" y="140" width="420" height="40"/><rect class="rock" x="0" y="180" width="420" height="50"/>`
+  + `<text x="410" y="164" text-anchor="end">earth</text><text x="410" y="210" text-anchor="end">rock</text>`
+  + `<rect class="found" x="48" y="140" width="104" height="42"/><path class="wall" d="M52 140 V80 H148 V140 M44 82 L100 48 L156 82"/><text x="100" y="40" text-anchor="middle" font-weight="600">dug and went deep</text>`
+  + `<path class="wall" d="M268 140 V80 H364 V140 M260 82 L316 48 L372 82"/><text x="316" y="40" text-anchor="middle" font-weight="600">on the earth</text><text x="100" y="200" text-anchor="middle">foundation on the rock</text><text x="316" y="200" text-anchor="middle">no foundation</text>`;
+ $("hs").innerHTML = h;
+}
+fill("bldtext", "<p>Godet: on “the shelving lands” around the Lake of Gennesaret “there are some hills on which the rock is covered with only a thin layer of earth.” The wise man digs through it to the rock; a cloudburst on the mountain makes torrents that wash the earth away, and the other house with it (" + c("Godet","godet1",16054,"thin layer of earth") + "; " + c("Godet","godet1",16071,"waterspout") + "). Plummer quotes the traveler Robinson, whose host at Nazareth had “dug down for thirty feet in order to build upon rock” (" + c("Plummer","plummer",18111,"thirty feet") + "). Farrar: the flood is “the sudden rush of a spait” (" + c("Farrar","farrar",8557,"spait") + ").</p><p>Calvin: both houses look the same until the storm; true faith “is not fully distinguished from its counterfeit, till it comes to the trial,” and “all build upon the sand, who do not dig so deep as to deny themselves” (" + c("Calvin","calvin1",15624,"same external appearance") + "; " + c("Calvin","calvin1",15652,"dig so deep") + "). A later rabbinic saying makes a similar point with stones and bricks (" + c("Edersheim","elt",29064,"lays stones first") + ").</p>");
+fill("bldpair", `<div style="--k:var(--c1)"><div class="lbl">Luke 6:48–49</div><div class="s">One man digs, keeps deepening, and lays a foundation on rock; the other builds on the earth with none. A river (<i>plēmmyra</i>) breaks against them; the second house collapses in a heap.</div><p class="src">${c("Robertson","rwp",4367,"Digged and went deep")} · ${c("Farrar","farrar",8551,"kept deepening")} · ${c("Plummer","plummer",18138,"river")} · ${c("Robertson","rwp",4397,"fell in")}</p></div>`
+ + `<div style="--k:var(--c4)"><div class="lbl">Matthew 7:24–27</div><div class="s">Two men build in two places: on the rock, and on the sand by a dry watercourse. Rain, floods and wind strike; the second house falls.</div><p class="src">${c("Plummer","plummer",18114,"water-course")} · ${c("Robertson","rwp",4393,"Upon the earth")}</p></div>`
+ + `<div style="--k:var(--c3)"><div class="lbl">Luke the physician</div><div class="s">Hobart: Luke’s four words for flood, striking, collapse and ruin “were in use in medical language”; Robertson: “the ruin” is the word for a fracture or a wound’s laceration.</div><p class="src">${c("Hobart","hobart",5120,"St. Luke, to express the same")} · ${c("Hobart","hobart",5126,"in use")} · ${c("Robertson","rwp",4400,"laceration")}</p></div>`);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Sidon", lon:35.37, lat:33.56, r:"The oldest Phoenician city, on the coast; “from this region many came forth to hear him preaching” (" + c("Easton, “Zidon”","easton",18742,"many came forth") + "). Elijah was sent to a widow “in the land of Sidon” (4:26, Scene 14).", o:[10,4,"start"]},
+ {n:"Tyre", lon:35.20, lat:33.27, r:"Phoenician port “about 23 miles, in a direct line, north of Acre, and 20 south of Sidon” (" + c("Easton, “Tyre”","easton",17704,"Phoenician city") + "). Theophylact: these Gentile cities are named “purposely ... to indicate how great was the fame and power of the Savior” (" + c("Catena","catena",2427,"these states being Gentile") + ").", o:[-10,4,"end"]},
+ {n:"Capernaum", lon:35.575, lat:32.88, r:"Jesus goes here when the sermon ends (7:1, Scene 24).", o:[10,-4,"start"]},
+ {n:"Horns of Hattin?", lon:35.45, lat:32.80, r:"The traditional site: “almost certainly the actual scene” (" + c("Farrar","farrar",7673,"Horns of Hattin") + "; " + c("Easton","easton",16018,"Horns of Hattin") + "). Edersheim: the tradition “dates only from late Crusading times” and the place is unsuitable (" + c("Edersheim","elt",29097,"Karn Hattin") + ").", o:[-10,14,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"People came “some scores of miles” from Judea and Jerusalem (" + c("Henry","henry",854,"some scores of miles") + "), perhaps including “spies and adversaries” (" + c("Plummer","plummer",17478,"spies and adversaries") + ").", o:[10,4,"start"]},
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God reverses the world’s verdict.", "The poor, hungry and weeping are blessed; the rich, full and laughing are warned: “measure for measure reversed” (" + c("Robertson","rwp",4099,"turned round") + "). This is Mary’s song made into a sermon (1:51–53, Scene 4). Calvin: Christ exposes “this mistaken opinion, that those are happy who lead an easy and prosperous life” (" + c("Calvin","calvin1",11100,"mistaken opinion") + ")."],
+ ["“You poor” and “poor in spirit” agree.", "Luke means real poverty, addressed to followers who depend on God; Matthew draws out the inward side. Calvin: “the words of Luke and those of Matthew must have the same meaning” (" + c("Calvin","calvin1",11136,"must have the same meaning") + "). Basil: “not every one oppressed with poverty is blessed, but he who has preferred the commandment of Christ to worldly riches” (" + c("Catena","catena",2451,"not every one oppressed with poverty") + "). The woe falls “not on all the rich, but on those who receive their consolation in the world” (" + c("Calvin","calvin1",11382,"not on all the rich") + ")."],
+ ["The kingdom is already theirs.", "“Is yours,” a present gift with more to come (" + c("Godet","godet1",15120,"partial present possession") + "). Edersheim: the link between the blessed state and the promise “is in each case Christ Himself” (" + c("Edersheim","elt",28606,"theological copula") + ")."],
+ ["Love has no limit but love.", "Plummer: in Luke “true righteousness is love” (" + c("Plummer","plummer",17559,"true righteousness is love") + "). The cheek and cloak are “illustrations of principles,” not rules for courts or states (" + c("Plummer","plummer",17652,"tllustrations") + "); Godet: “CHARITY HAS NO OTHER LIMIT THAN CHARITY ITSELF” (" + c("Godet","godet1",15606,"CHARITY HAS") + "). Jesus himself objected when struck (John 18:22–23) (" + c("Farrar","farrar",8318,"only meant as a paradox") + "), and on the cross he prayed for his executioners, as only Luke records (" + c("Farrar","farrar",8312,"prayer for His murderers") + ")."],
+ ["The Golden Rule is love of neighbor put into practice.", "Not “don’t do what you hate” but “do as you would be done by” (" + c("Edersheim","elt",28867,"negative injunction") + "). Henry: “this is loving your neighbour as yourselves,” the command of Leviticus 19:18 (" + c("Henry","henry",892,"loving your neighbour as yourselves") + "; " + c("Leviticus 19:17–18","lev",1018,"Leviticus 19:17-18") + ")."],
+ ["Be like your Father: merciful.", "Matthew’s “perfect” and Luke’s “merciful” mean the same thing. Calvin: God’s perfection is “that free and pure kindness, which is not induced by the expectation of gain,” and “This appears more clearly from the words of Luke” (" + c("Calvin","calvin1",13064,"perfection does not mean") + "). Robertson: the goal is set before the children; “In neither case is it said that they have reached it” (" + c("Robertson","rwp",4234,"reached it") + ")."],
+ ["Grace, not a trade.", "“What credit is that to you?” uses <i>charis</i>, grace: God’s favor, not human thanks (" + c("Plummer","plummer",17757,"thank, or favour") + "). Sinners love and lend to get back. God “is kind toward the unthankful and evil,” and his children show the family likeness (" + c("Plummer","plummer",17878,"moral likeness") + ")."],
+ ["Judge yourself first.", "The blind guide, the pupil, the speck and the beam belong together: correct yourself before others (" + c("Plummer","plummer",17995,"avoid becoming a blind teacher") + "). Basil: “self knowledge seems the most important of all” (" + c("Catena","catena",2643,"self knowledge") + "). Jesus forbids judging “rashly, unfairly,” not forming opinions (" + c("Robertson","rwp",4241,"rashly, unfairly") + ")."],
+ ["Hearing is not enough.", "“Lord, Lord” without obedience is empty. The rock is Christ and his words (" + c("Farrar","farrar",8552,"The rock is Christ") + "; " + c("Theophylact","catena",2685,"The rock is Christ") + "). The speaker claims to decide every hearer’s end: what most awed the crowd, says Edersheim, was that he “also claimed to be the God-appointed final Judge of all” (" + c("Edersheim","elt",29076,"final Judge") + ")."],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Is this the Sermon on the Mount?", "Most sources say yes: Luke’s shorter report of the same sermon, given on a flat place on the mountainside after the Twelve were chosen. JFB thinks it a similar sermon at another time; Augustine thought it a second sermon the same day. See the History section.", c("Godet","godet1",14249,"is the same as that we read") + " · " + c("Robertson","rwp",3933,"slightest reason") + " · " + c("JFB","jfb",795,"weighty reasons")],
+ ["Is Jesus saying poverty is good and wealth is bad?", "No. He blesses his poor followers, whose poverty keeps them dependent on God, and warns those whose riches are all the comfort they will get. Nicodemus and Joseph of Arimathea show the rich were not shut out.", c("Plummer","plummer",17364,"There is no Ebionite") + " · " + c("Plummer","plummer",17498,"Nicodemus") + " · " + c("Godet","godet1",15292,"not the rich, as such")],
+ ["Why does Luke have woes and Matthew not?", "No one knows. Plummer finds “no evidence” they were not part of the sermon; Matthew may have left them out. Ambrose: Matthew called people to virtue by rewards, “but Luke also frightened them from their sins.” Matthew 23 has eight woes of its own.", c("Plummer","plummer",17460,"no evidence that these were not") + " · " + c("Ambrose","catena",2517,"frightened them") + " · " + c("Farrar","farrar",8241,"eight woes")],
+ ["Must a Christian let a robber take everything?", "The sources say the sayings show a spirit, not a rule for courts or governments. Love may resist evil to protect others or to correct the wrongdoer, but never from revenge or love of possessions. Calvin: Christ forbids revenge, not stepping aside from an attack.", c("Plummer","plummer",17652,"tllustrations") + " · " + c("Calvin","calvin1",12709,"restrains our") + " · " + c("Augustine","catena",2551,"To him that seeks give all things")],
+ ["What does “expecting nothing back” mean?", "The King James and the WEB read “hoping for nothing again.” The Greek verb usually means “to despair,” so the Revised Version reads “never despairing”: do not give up on the hopeless case. Medical writers used it of desperate cases. Plummer and Robertson note that the Latin reading “hoping for nothing” led popes and councils to forbid all interest on loans. Bruce and Calvin accept “hoping for nothing” as the sense.", c("Robertson","rwp",4191,"Never despairing") + " · " + c("Hobart","hobart",8243,"hopeless, desperate") + " · " + c("Plummer","plummer",17866,"Popes and councils") + " · " + c("Bruce","bruce",7208,"hoping for")],
+ ["Why “merciful” in Luke and “perfect” in Matthew?", "Both point to God’s character. The perfection Matthew means is the very kindness to enemies that Luke calls mercy.", c("Calvin","calvin1",13073,"Luke") + " · " + c("Henry","henry",910,"this explains Matt. v. 48") + " · " + c("Godet","godet1",15752,"These two different forms")],
+ ["Didn’t Jewish teachers already have the Golden Rule?", "They had a negative form: “What is hateful to thee, do not to another” (Hillel, quoting Tobit 4:15). Jesus gives the positive: do for others the good you want for yourself. Chrysostom argues that the positive form includes the negative.", c("Edersheim","elt",28861,"What is hateful to thee") + " · " + c("Plummer","plummer",17732,"Tobit iv. 15") + " · " + c("Chrysostom","catena",2561,"He does not say, Whatever you would not")],
+ ["If we are not to judge, how can we tell a good tree from a bad one?", "Jesus forbids harsh fault-finding, not all discernment. Farrar: judgment “of others is not forbidden, so long as it be made in a forbearing and tender spirit.” Fruit shows the tree; a life shows the heart.", c("Farrar","farrar",8428,"not forbidden") + " · " + c("Henry","henry",933,"heart is the tree")],
+ ["What was wrong with the second builder’s house?", "It may have looked the same. He built on the surface without digging to rock, and the flood washed the ground out from under it.", c("Calvin","calvin1",15624,"same external appearance") + " · " + c("Godet","godet1",16054,"thin layer of earth")],
+ ["Why do Luke’s and Matthew’s builders differ?", "Luke tells it with one man digging through earth to rock and a river in flood; Matthew with two sites, rock and sand, and rain, floods and wind. Godet thinks the many small differences show two independent reports of the same saying.", c("Plummer","plummer",18114,"water-course") + " · " + c("Godet","godet1",16077,"too numerous")],
+]);
+
+// ---------- Prophecy ----------
+fill("ledgernote", "The Greek Old Testament’s word for “the poor” in Isaiah 61:1 is Luke’s word here and at 4:18 (" + c("Isaiah 61:1 (Greek)","isa",4812,"glad tidings to the poor") + "; " + c("Plummer","plummer",17360,"See on iv. 18") + "; " + c("Treasury","tsk",561,"4:18") + "; " + c("Treasury","tsk",563,"61:1-3") + "; " + c("Barnes","barnes",2095,"Is 61:3") + "). The index marks it as messianic prophecy.");
+Scene.rows("callbacks", [
+ ["6:20–21", "Isa 61:1–3<br><span class='src'>" + c("Isaiah","isa",4796,"Isaiah 61:1-3") + "</span>", "Good news to the poor, comfort for mourners", "Fulfillment"],
+ ["6:20–26", "Deut 28<br><span class='src'>" + c("Deuteronomy","deut",1117,"Deuteronomy 28:1-68") + " · " + c("28:15","deut",1140,"all these curses") + "</span>", "Covenant blessings and curses; Farrar’s Ebal and Gerizim (" + c("Farrar","farrar",8240,"Ebal") + ")", "Pattern"],
+ ["6:20", "Ps 1:1<br><span class='src'>" + c("Psalm 1 (Greek)","ps",67,"Blessed is the man") + "</span>", "“Blessed,” the Hebrew <i>ashrei</i> (" + c("Farrar","farrar",8067,"ashri") + ")", "Pattern · not yet in index"],
+ ["6:21", "Ps 107:9<br><span class='src'>" + c("Psalms","ps",3212,"Psalm 107:9-10") + "</span>", "“He fills the hungry soul with good” (" + c("Barnes","barnes",2095,"Ps 107:9") + ")", "Allusion · not yet in index"],
+ ["6:21", "Ps 126:5–6<br><span class='src'>" + c("Psalms","ps",4250,"Psalm 126:5-6") + "</span>", "Sow in tears, reap in joy (" + c("Henry","henry",869,"Ps. cxxvi. 5, 6") + ")", "Allusion"],
+ ["6:23", "Mal 4:2<br><span class='src'>" + c("Malachi","mal",385,"Malachi 4:1-2") + "</span>", "“Leap like calves of the stall” (" + c("Plummer","plummer",17442,"Mal. iv. 2") + ")", "Allusion · not yet in index"],
+ ["6:23", "2 Chr 36:16<br><span class='src'>" + c("2 Chronicles","chr2",160,"2 Chronicles 36:15-16") + "</span>", "The prophets mocked (" + c("Clarke","clarke",1702,"2Chr 36:16") + ")", "Allusion"],
+ ["6:24", "Amos 6:1<br><span class='src'>" + c("Amos","amos",17,"Amos 6:1") + "</span>", "Woe to those at ease in Zion (" + c("Farrar","farrar",8249,"Amos vi") + ")", "Allusion"],
+ ["6:26", "Jer 5:31<br><span class='src'>" + c("Jeremiah","jer",172,"Jeremiah 5:31") + "</span>", "False prophets the people love (" + c("Farrar","farrar",8281,"love to have it so") + ")", "Allusion"],
+ ["6:27", "Exod 23:4–5<br><span class='src'>" + c("Exodus","exod",3107,"Exodus 23:4-5") + "</span>", "Help your enemy’s animal (" + c("Farrar","farrar",8292,"highest part of the Law") + ")", "Allusion"],
+ ["6:27", "Prov 25:21<br><span class='src'>" + c("Proverbs","prov",350,"Proverbs 25:21") + "</span>", "Feed your hungry enemy (" + c("Farrar","farrar",8295,"Prov. xxv. 21") + ")", "Allusion"],
+ ["6:31", "Lev 19:18<br><span class='src'>" + c("Leviticus","lev",1018,"Leviticus 19:17-18") + "</span>", "Love your neighbor as yourself (" + c("Henry","henry",892,"loving your neighbour as yourselves") + ")", "Allusion"],
+ ["6:30, 34–35", "Deut 15:7–11<br><span class='src'>" + c("Deuteronomy","deut",437,"Deuteronomy 15:7-11") + "</span>", "Open your hand and lend (" + c("Henry","henry",906,"Deut. xv. 7-10") + ")", "Law · not yet in index"],
+ ["6:35", "Lev 25:35–37<br><span class='src'>" + c("Leviticus","lev",1579,"Leviticus 25:35-37") + "</span>", "Lend without interest (" + c("Treasury","tsk",591,"Le 25:35-37") + ")", "Law"],
+ ["6:36", "Exod 34:6<br><span class='src'>" + c("Exodus","exod",3631,"Exodus 34:6") + "</span>", "“A merciful and gracious God”", "Allusion · questioned"],
+ ["6:46", "Mal 1:6<br><span class='src'>" + c("Malachi","mal",20,"Malachi 1:6") + "</span>", "“If I am a master, where is the respect due me?” (" + c("Farrar","farrar",8540,"If I be a master") + ")", "Allusion"],
+ ["6:47–49", "Prov 10:25<br><span class='src'>" + c("Proverbs","prov",200,"Proverbs 10:25") + "</span>", "The righteous stand firm forever (" + c("Treasury","tsk",617,"Pr 10:25") + ")", "Allusion"],
+ ["6:47–49", "Ezek 13:10–14<br><span class='src'>" + c("Ezekiel","ezek",79,"Ezekiel 13:10-14") + "</span>", "A wall that falls in the flooding rain", "Allusion · questioned"],
+]);
+fill("questioned",
+ "<li><b>Exodus 34:6 at 6:36.</b> No commentator in the archive cites it here; Farrar gives other texts (" + c("Farrar","farrar",8410,"St Matthew has") + "). The echo is natural, and Brenton’s Greek has “pitiful and merciful” (" + c("Exodus 34:6 (Greek)","exod",3643,"pitiful and merciful") + "). <span class='flag'>My observation</span></li>"
+ + "<li><b>Ezekiel 13:10–14 at 6:47–49.</b> No commentary or cross-reference in the archive makes this link. The picture of a wall falling in a storm, its foundation laid bare, is close, but Ezekiel is about false prophets whitewashing a weak wall. Offer it as a possible echo.</li>"
+ + "<li><b>Deuteronomy 28 and Leviticus 19:18</b> show no support in the index’s check file, but Farrar supports the first and Henry the second (above). Both stand.</li>"
+ + "<li><b>Not yet in the index:</b> Psalm 1:1, Psalm 107:9, Malachi 4:2 and Deuteronomy 15:7–11 (above); and, not in the archive’s files, Jeremiah 17:5–8, where “the ‘cursed’ precedes the ‘blessed’” (" + c("Farrar","farrar",8242,"Jer. xvii") + "), Deuteronomy 27 (Gerizim and Ebal), Isaiah 65:13–14 (" + c("Plummer","plummer",17471,"Is. Ixv. 13-16") + "), Isaiah 66:2 (" + c("Godet","godet1",15124,"Isa. Ixvi. 2") + "), Micah 2:11 (" + c("JFB","jfb",825,"Mi 2:11") + ") and Psalm 79:12 (" + c("Barnes","barnes",2221,"Ps 79:12") + ").</li>");
+Scene.rows("preds", [
+ ["6:22–23", "Jesus", "His followers will be hated, excluded and their name thrown out as evil for the Son of Man’s sake", "Acts: “The Acts of the Apostles is a commentary on this prophecy” (" + c("Robertson","rwp",4070,"foretold") + "); the apostles rejoice to suffer for the Name (Acts 5:41; " + c("Farrar","farrar",8224,"Acts v. 41") + ")"],
+ ["6:25", "Jesus", "The full will hunger; those who laugh will mourn", "Chiefly at the judgment; a partial, literal fulfilment in the famine of the siege of Jerusalem, AD 70 (" + c("Plummer","plummer",17514,"partial and literal") + "; " + c("Godet","godet1",15301,"fall of Jerusalem fulfilled") + ")"],
+ ["6:38", "Jesus", "The measure you use will be measured back", "A rule of God’s dealing; Calvin notes such promises for this life “are not without exceptions” (" + c("Calvin","calvin1",14718,"do not always hold") + ")"],
+]);
+fill("prednote", "<b>An earlier word fulfilled.</b> Simeon said the child was set “for the falling and the rising of many in Israel” (2:34, Scene 8). Plummer, on the house that fell: that word “is fulfilled” (" + c("Plummer","plummer",18159,"ii. 34") + ").");
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The level place", "Arrive with the crowd from the south or from the coast, see the sick pressing to touch Jesus, then find a place to sit. A Jerusalem visitor, a Phoenician from Tyre and a poor Galilean hear the same words differently."],
+ ["The two lists", "Each blessing pairs with its woe. Turn a pair to see “now” and “then” swap, and collect the Old Testament verse behind it."],
+ ["Gerizim and Ebal", "A short flashback to Moses’ blessings and curses on two facing mountains, setting up Jesus’ blessings and woes."],
+ ["The second garment", "A robber takes the cloak; the player decides about the tunic. A follow-up shows Luke’s robbery beside Matthew’s lawsuit."],
+ ["The grain market", "Fill a measure: press, shake, heap, and pour into the fold of a robe. Set the stingy seller beside the generous one."],
+ ["Speck and beam", "A small comic scene: a man with a roof beam in his eye offers to help his brother with a speck."],
+ ["Two builders", "Dig through the earth to rock, or build fast on the surface; then the cloudburst and the river."],
+ ["The reversal ledger", "Carried over from Scene 4: these eight lines join Mary’s reversals, and later scenes (the rich fool, the rich man and Lazarus) add more."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words, the level place, one sermon, medical words, the builders",
+ plummer:"The views of the two sermons, the beatitudes and woes, garments, Tobit, the grain measure, the houses",
+ godet1:"The sermon’s plan and setting, “you” and “they,” the jaw and the garments, the hillside houses",
+ farrar:"Kurn Hattin, Ebal and Gerizim, Jeremiah 17, cross-references, garments, pockets",
+ bruce:"Same sermon, the audience, robbery, the grain measure",
+ calvin1:"Mountain and plain, poor and poor in spirit, the curses, the cheek, lending, perfect and merciful, the houses",
+ elt:"The morning, the plateau, Hattin doubted, Hillel and Tobit, Jewish proverbs, the builders",
+ easton:"Sermon on the Mount, Cloak, Coat, Dress, Measure, Beam, Poor, Tyre, Zidon",
+ hobart:"Medical words: never despairing, bramble, the flood and the ruin",
+ henry:"One sermon, the woes and Lazarus, neighbor-love, lending, tree and heart",
+ jfb:"The case for a different sermon; Micah 2:11",
+ clarke:"The setting, excommunication, the prophets, the proverb",
+ barnes:"The setting, cross-references, the bosom",
+ catena:"Theophylact, Ambrose, Basil, Chrysostom, Augustine",
+ tsk:"Cross-references",
+});
+draw();
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 21 breakdown: two Sabbath controversies, the grain and the withered hand</title>
+<meta name="description" content="Luke 6:1–11: the disciples pluck grain on the Sabbath and Jesus answers with David and the holy bread; on another Sabbath he heals a withered right hand while his enemies watch. Step through both scenes and compare what the Law said with what the rules added.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: two Sabbaths, the Law beside the rules. */
+#pic .scn{transition:opacity .5s}
+#pic:not(.isf) .sf,#pic:not(.iss) .ss{opacity:0;visibility:hidden}
+#pic .gnd{fill:var(--c3);opacity:.12}
+#pic .path{fill:light-dark(#e9dcc0,#3a3022)}
+#pic .stalk{stroke:var(--c4);stroke-width:1.3;fill:none;opacity:.8}
+#pic .head{fill:var(--c4);opacity:.9}
+#pic .fig path,#pic .fig rect{stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+#pic .fig circle{fill:currentColor}
+#pic .jes path{stroke:var(--red)}#pic .jes circle{fill:var(--red)}
+#pic .phar path{stroke:var(--purple)}#pic .phar circle{fill:var(--purple)}
+#pic.lord .jes .glow{opacity:.35}
+#pic .glow{fill:var(--red);opacity:0;transition:opacity .5s}
+#pic .bld{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:1.4}
+#pic .thin{stroke:currentColor;stroke-width:1.1;fill:none;opacity:.55}
+#pic .panel{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:1}
+#pic .cell{fill:currentColor;opacity:.13}
+#pic .cell.r{fill:var(--red);opacity:1}
+#pic .cell.t{fill:var(--c4);opacity:.95}
+#pic .loaf{fill:var(--c4);stroke:currentColor;stroke-width:.8}
+#pic .gold{fill:var(--c4);opacity:.35;stroke:currentColor;stroke-width:1}
+#pic .lab{font-size:10.5px;opacity:.8}
+#pic .c1{font-weight:700;font-size:12.5px}
+#pic .c2{font-size:11px;opacity:.8}
+#pic .big{font:600 19px "EB Garamond",serif}
+#pic .opt{opacity:0;transition:opacity .5s}
+#pic.pluck .o-pluck,#pic.grid .o-grid,#pic.ask .o-ask,#pic.bread .o-bread,#pic.lord .o-lord,#pic.eyes .o-eyes,#pic.q .o-q,#pic.heal .o-heal,#pic.rage .o-rage{opacity:1}
+#pic .o-rage path,#pic .o-ask path{stroke:var(--purple);stroke-width:1.6;fill:none}
+#pic #man{transition:transform .8s}
+#pic.mid #man{transform:translate(64px,-30px)}
+#pic .arm-w{stroke:currentColor;stroke-width:2;fill:none;transition:opacity .4s}
+#pic .arm-h{stroke:var(--red);stroke-width:2.4;fill:none;opacity:0;transition:opacity .6s}
+#pic.heal .arm-w{opacity:0}#pic.heal .arm-h{opacity:1}
+#pic.heal .o-heal circle{animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.4}}
+#pic .lg{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:.8;opacity:.95}
+#pic .lgk{fill:var(--c2)}#pic .lgk.b{fill:var(--red)}
+#pic .lgl{font:700 10px Inter,sans-serif;fill:#fff;text-transform:uppercase;letter-spacing:.04em}
+#pic .lgt{font-size:11px}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{stroke-opacity:1;fill-opacity:.08}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .scn,#pic .opt,#pic #man,#pic .glow,#pic .arm-w,#pic .arm-h{transition:none}#pic.heal .o-heal circle{animation:none}}
+.rulegrid td:first-child{white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 21 of 94</p>
+   <h1>The Law allowed it; the rules forbade it; the Lord of the Sabbath chose to do good</h1>
+   <p class="lede">On one Sabbath the disciples pick and rub grain as they walk, and the Pharisees call it reaping and threshing. Jesus answers with David, who ate the holy bread, and says, “The Son of Man is lord of the Sabbath.” On another Sabbath, with his enemies watching, he heals a withered right hand by a word and asks: is it lawful to do good, or to do harm? They go away mad with rage.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 6:1–11</dd>
+    <dt>Setting</dt><dd>A path through standing grain; a synagogue (both unnamed, in Galilee)</dd>
+    <dt>People</dt><dd>Jesus; his disciples; Pharisees and scribes; a man with a withered right hand. In the story: David and the priest at Nob</dd>
+    <dt>When</dt><dd>Two Sabbaths at harvest, spring or early summer (about AD 31 on the project's dating)</dd>
+    <dt>Callbacks</dt><dd>1 Samuel 21:1–6 (David and the holy bread); Leviticus 24:5–9; Deuteronomy 23:25; Exodus 34:21</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Two Sabbaths in ten steps: the grainfield and the synagogue, with what the Law said beside what the rules added">
+    <svg id="pic" viewBox="0 0 360 312" role="group" aria-label="A schematic picture. In steps 1 to 5, a path through a grainfield with Jesus, his disciples and two Pharisees. In steps 6 to 10, a synagogue hall with benches, the man with the withered hand and the watchers. Two bars at the bottom compare the Law with the rules for each step. Select a figure to jump to its step."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#secondfirst">“Second-first”</a><a href="#rules">Law and rules</a><a href="#physician">Luke the physician</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The KJV's “corn” means grain (wheat or barley), not maize (<a class="cite" data-src="rwp" data-line="3722" data-k="Whether wheat or barley">Robertson</a>). Both translations keep “the second Sabbath after the first” because they follow the Majority Text; the oldest manuscripts leave it out (see <a href="#secondfirst">“Second-first”</a>). The KJV's “madness” in verse 11 is closer to Luke's word than the WEB's “rage.”</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>Now on the second Sabbath after the first, he was going through the grain fields. His disciples plucked the heads of grain and ate, rubbing them in their hands. <b>2</b>But some of the Pharisees said to them, “Why do you do that which is not lawful to do on the Sabbath day?” <b>3</b>Jesus, answering them, said, “Haven’t you read what David did when he was hungry, he and those who were with him, <b>4</b>how he entered into God’s house, and took and ate the show bread, and gave also to those who were with him, which is not lawful to eat except for the priests alone?” <b>5</b>He said to them, “The Son of Man is lord of the Sabbath.” <b>6</b>It also happened on another Sabbath that he entered into the synagogue and taught. There was a man there, and his right hand was withered. <b>7</b>The scribes and the Pharisees watched him, to see whether he would heal on the Sabbath, that they might find an accusation against him. <b>8</b>But he knew their thoughts; and he said to the man who had the withered hand, “Rise up and stand in the middle.” He arose and stood. <b>9</b>Then Jesus said to them, “I will ask you something: Is it lawful on the Sabbath to do good, or to do harm? To save a life, or to kill?” <b>10</b>He looked around at them all, and said to the man, “Stretch out your hand.” He did, and his hand was restored as sound as the other. <b>11</b>But they were filled with rage, and talked with one another about what they might do to Jesus.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="273-L283">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And it came to pass on the second sabbath after the first, that he went through the corn fields; and his disciples plucked the ears of corn, and did eat, rubbing them in their hands. <b>2</b>And certain of the Pharisees said unto them, Why do ye that which is not lawful to do on the sabbath days? <b>3</b>And Jesus answering them said, Have ye not read so much as this, what David did, when himself was an hungred, and they which were with him; <b>4</b>How he went into the house of God, and did take and eat the shewbread, and gave also to them that were with him; which it is not lawful to eat but for the priests alone? <b>5</b>And he said unto them, That the Son of man is Lord also of the sabbath. <b>6</b>And it came to pass also on another sabbath, that he entered into the synagogue and taught: and there was a man whose right hand was withered. <b>7</b>And the scribes and Pharisees watched him, whether he would heal on the sabbath day; that they might find an accusation against him. <b>8</b>But he knew their thoughts, and said to the man which had the withered hand, Rise up, and stand forth in the midst. And he arose and stood forth. <b>9</b>Then said Jesus unto them, I will ask you one thing; Is it lawful on the sabbath days to do good, or to do evil? to save life, or to destroy it? <b>10</b>And looking round about upon them all, he said unto the man, Stretch forth thy hand. And he did so: and his hand was restored whole as the other. <b>11</b>And they were filled with madness; and communed one with another what they might do to Jesus.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="273-L283">Source text</a> · <a class="cite" data-src="grc" data-line="273-L283">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 1–2</div><h3>The grain</h3><p>The disciples pluck, rub and eat as they walk. “Why do you do that which is not lawful?”</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 3–5</div><h3>David's bread</h3><p>David ate the holy bread when he was hungry. “The Son of Man is lord of the Sabbath.”</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 6–9</div><h3>The watchers</h3><p>Another Sabbath. A withered right hand; men waiting to accuse. “Stand in the middle.” Good or harm? Save or kill?</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 10–11</div><h3>The hand</h3><p>“Stretch out your hand.” It is restored. They are filled with madness and talk about what to do to Jesus.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Two Sabbaths at harvest, and the quarrel becomes a plot</h2>
+ <div class="two">
+  <div><h3>The fourth objection</h3>
+   <p>The Pharisees have already objected to Jesus forgiving sins (<a class="cite" data-src="web" data-line="251">5:21</a>), eating with tax collectors (<a class="cite" data-src="web" data-line="260">5:30</a>) and not fasting (<a class="cite" data-src="web" data-line="263">5:33</a>). These two Sabbath scenes “provoke, at last, the outbreak of the conflict” (<a class="cite" data-src="godet1" data-line="13765" data-k="outbreak  of  the  conflict">Godet</a>). Luke and Mark put them right after the call of Levi; Matthew “has them much later” (<a class="cite" data-src="plummer" data-line="16386" data-k="two incidents on the sabbath">Plummer</a>). Edersheim thinks all three Gospels group them by subject, “with the view of grouping together what would exhibit Christ's relation to the Pharisees” (<a class="cite" data-src="elt" data-line="39581" data-k="grouping together">Edersheim</a>).</p>
+   <p>The ending is new. For the first time in Luke, his opponents talk about “what they might do to Jesus.” Robertson: “Already nearly two years before the end we see the set determination to destroy Jesus” (<a class="cite" data-src="rwp" data-line="3847" data-k="set determination to destroy">Robertson</a>).</p></div>
+  <div><h3>When</h3>
+   <p>The grain was standing, so it was spring or early summer, between Passover and Pentecost. “Happily there can be no question as to the time of year” (<a class="cite" data-src="farrar" data-line="7406" data-k="Happily  there  can  be  no  question">Farrar</a>; <a class="cite" data-src="elt" data-line="39594" data-k="harvest was still standing">Edersheim</a>). Harvest began with the first sheaf offered at Passover and ended at Pentecost (<a class="cite" data-src="easton" data-line="7877" data-k="first-fruit">Easton</a>). Godet: so Jesus spent a spring, and a Passover, in Galilee (<a class="cite" data-src="godet1" data-line="13923" data-k="passed  a  spring">Godet</a>).</p>
+   <p>Edersheim puts it between the second Passover and Pentecost of the ministry (<a class="cite" data-src="elt" data-line="39650" data-k="Second Passover and Pentecost">Edersheim</a>). <span class="flag">My observation</span> On the project's dating (ministry from about AD 29) that is about AD 31. The healing came “on another Sabbath,” perhaps the next (<a class="cite" data-src="elt" data-line="39586" data-k="another Sabbath">Edersheim</a>; <a class="cite" data-src="rwp" data-line="3760" data-k="not necessarily">Robertson</a>).</p></div>
+ </div>
+ <h3>Matthew, Mark and Luke side by side</h3>
+ <p>Calvin's <i>Harmony</i> prints all three accounts; the wording of Matthew and Mark below is from his translation (<a class="cite" data-src="calvin2" data-line="1676" data-k="Matthew 12:1-8; Mark 2:23-28; Luke 6:1-5">Calvin</a>; <a class="cite" data-src="calvin2" data-line="1949" data-k="Matthew 12:9-13; Mark 3:1-5; Luke 6:6-10">Calvin</a>). Across the three Gospels Calvin counts “five arguments”; Luke gives two of them, David and the Lord of the Sabbath (<a class="cite" data-src="calvin2" data-line="1796" data-k="five arguments">Calvin</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 12:1–14</th><th>Mark 2:23–3:6</th><th>Luke 6:1–11</th></tr></thead>
+  <tbody id="parrows"></tbody>
+ </table></div>
+ <p class="src" id="parsrc"></p>
+</div></section>
+
+<section id="secondfirst" class="band"><div class="wrap">
+ <h2>“The second Sabbath after the first”: a word nobody can explain</h2>
+ <p>Luke's word is <i>deuteroprōtos</i>, “second-first.” It is in the Majority Text (<a class="cite" data-src="grc" data-line="273">Greek</a>) and most manuscripts, but not in Sinaiticus, Vaticanus and a few others (<a class="cite" data-src="plummer" data-line="16405" data-k="most cursives">Plummer</a>). “In the whole of Greek literature, classical, Jewish, or Christian, no such word is found independently of this text” (<a class="cite" data-src="plummer" data-line="16424" data-k="whole of Greek literature">Plummer</a>). “Scholars have not—and probably never will—come to an agreement as to its exact meaning” (<a class="cite" data-src="farrar" data-line="7352" data-k="probably  never  will">Farrar</a>).</p>
+ <div class="then">
+  <div><div class="lbl">Question 1</div><div class="s">Did Luke write it?</div>
+   <ul>
+    <li><b>No:</b> Robertson, “undoubtedly spurious”: a scribe wrote “first” in the margin because of verse 6, another “second” because of 4:31, and a third joined them (<a class="cite" data-src="rwp" data-line="3713" data-k="undoubtedly spurious">Robertson</a>). Plummer agrees (<a class="cite" data-src="plummer" data-line="16431" data-k="more probable conclusion">Plummer</a>); Bruce: “simply a marginal gloss” (<a class="cite" data-src="bruce" data-line="6331" data-k="marginal gloss">Bruce</a>).</li>
+    <li><b>Yes:</b> Godet: it “cannot have been invented by Luke; neither could it have been introduced accidentally by the copyists,” and witnesses to “the originality and antiquity of his sources” (<a class="cite" data-src="godet1" data-line="13873" data-k="cannot  have  been  invented">Godet</a>). Edersheim: “so peculiar that it cannot be regarded as an interpolation” (<a class="cite" data-src="elt" data-line="39599" data-k="cannot be regarded as an interpolation">Edersheim</a>).</li>
+   </ul></div>
+  <div><div class="lbl">Question 2</div><div class="s">If he did, what does it mean?</div>
+   <ul>
+    <li><b>First Sabbath after the second day of Passover,</b> when the barley sheaf was waved and the count to Pentecost began (Scaliger, Lightfoot): Edersheim, Barnes, JFB, Henry, Clarke (<a class="cite" data-src="elt" data-line="39606" data-k="In Rabbinic writings">Edersheim</a>; <a class="cite" data-src="jfb" data-line="763" data-k="obscure expression">JFB</a>; <a class="cite" data-src="clarke" data-line="1590" data-k="Dr. Lightfoot">Clarke</a>).</li>
+    <li><b>First Sabbath of the religious year</b> in spring (Cappel) (<a class="cite" data-src="godet1" data-line="13818" data-k="Louis  Cappel">Godet</a>); <b>a doubled new-moon day</b> (Selden, Godet's choice) (<a class="cite" data-src="godet1" data-line="13829" data-k="Proposed  by  Selden">Godet</a>); <b>the feast of first-fruits</b> (<a class="cite" data-src="calvin2" data-line="1763" data-k="feast of first-fruits">Calvin</a>); and more (<a class="cite" data-src="farrar" data-line="7359" data-k="Wetstein">Farrar</a>).</li>
+   </ul></div>
+ </div>
+ <p><b>What the evidence favors.</b> The text is uncertain and the meaning unknown; Farrar calls all the theories “unsupported conjectures” (<a class="cite" data-src="farrar" data-line="7387" data-k="unsupported  conjec">Farrar</a>). If the word is genuine, the first view has the most support. Nothing else depends on it: it was harvest time. Henry: “Blessed be God we need not be critical in this matter” (<a class="cite" data-src="henry" data-line="839" data-k="need not be critical">Henry</a>).</p>
+ <h3>A saying in one manuscript</h3>
+ <p>Codex Bezae (D) moves verse 5 to after verse 10 and puts this in its place: “On the same day, seeing one working on the Sabbath, he said unto him, Man, if indeed thou knowest what thou dost, blessed art thou; but if thou knowest not, thou art cursed, and art a transgressor of the law” (<a class="cite" data-src="clarke" data-line="1610" data-k="Codex Bezae">Clarke</a>; <a class="cite" data-src="rwp" data-line="3754" data-k="Codex D transfers verse 5">Robertson</a>). Everyone agrees it is not Luke's: it “cannot be accepted as genuine on the authority of a single MS.” (<a class="cite" data-src="farrar" data-line="7549" data-k="single  MS">Farrar</a>; <a class="cite" data-src="elt" data-line="40057" data-k="Cod. D has this">Edersheim</a>). Plummer thinks the story may still be true (<a class="cite" data-src="plummer" data-line="16567" data-k="nothing incredible">Plummer</a>); Godet calls it “an invention or a perversion” (<a class="cite" data-src="godet1" data-line="13994" data-k="invention  or  a  perversion">Godet</a>).</p>
+</div></section>
+
+<section id="rules" class="band"><div class="wrap">
+ <h2>What the Law said, and what the rules added</h2>
+ <p>Edersheim: “it was clearly not a breach of the Biblical, but of the Rabbinic Law” (<a class="cite" data-src="elt" data-line="39700" data-k="not a breach of the Biblical">Edersheim</a>). The rules come from the Mishnah's tractate on the Sabbath, which Edersheim summarizes in an appendix (<a class="cite" data-src="elt" data-line="77183" data-k="APPENDIX XVII">Edersheim</a>). <span class="flag">My observation</span> The Mishnah was written down after Jesus' time; Edersheim uses it as the best evidence for the rules of his day.</p>
+ <div class="scrollx"><table class="stack rulegrid">
+  <thead><tr><th>Question</th><th>The Law of Moses</th><th>The rabbis' rules</th><th>In this scene</th></tr></thead>
+  <tbody id="lawrows"></tbody>
+ </table></div>
+ <h3>The thirty-nine “fathers” of work</h3>
+ <p>“Forty less one chief or ‘fathers’ of work (Aboth),” each with its “descendants” (<i>toledoth</i>). The number was said to match the times “labour” occurs in the Bible; the first eleven all concern making bread (<a class="cite" data-src="elt" data-line="77476" data-k="forty less one chief">Edersheim</a>; <a class="cite" data-src="elt" data-line="77489" data-k="number thirty-nine">Edersheim</a>; <a class="cite" data-src="elt" data-line="77496" data-k="preparation of bread">Edersheim</a>). Highlighted: the works the disciples were charged with. Plucking was reaping; rubbing could be “sifting in a sieve, threshing, sifting out fruit, grinding, or fanning” (<a class="cite" data-src="elt" data-line="39682" data-k="ranged under the sin of reaping">Edersheim</a>).</p>
+ <div class="divs" id="works"></div>
+ <p class="src">Edersheim names thirty-six works in one sentence, though his four groups (1–11, 12–24, 25–33, 34–39) count thirty-nine; the grid shows the thirty-six he names, in his order (<a class="cite" data-src="elt" data-line="77496" data-k="arranged in four groups">Edersheim</a>). <span class="flag">Not from the archive</span> The short labels, such as “weaving setup” for “putting it on the weaver’s beam.”</p>
+</div></section>
+
+<section id="physician" class="band"><div class="wrap">
+ <h2>“His right hand”: the doctor names the side</h2>
+ <div class="two">
+  <div><h3>What Hobart says</h3>
+   <p>Hobart's section is headed simply “the right hand” (<a class="cite" data-src="hobart" data-line="2460" data-k="§ VI.">Hobart</a>). “There is a mark of particularity here—‘right hand’—such as a physician would observe. The other Evangelists omit this. The medical writers invariably state whether it is the right or left member that is affected.” He then quotes a run of examples from Hippocrates (<a class="cite" data-src="hobart" data-line="2468" data-k="mark of particularity">Hobart</a>).</p>
+   <p>Robertson: “This alone in Luke, the physician's eye for particulars” (<a class="cite" data-src="rwp" data-line="3766" data-k="physician’s eye">Robertson</a>). Plummer: Luke alone says “the withered hand that was healed was the right one” (<a class="cite" data-src="plummer" data-line="16579" data-k="the withered hand that was healed was the right one">Plummer</a>). Robertson even wonders whether Luke cared about Sabbath healing because “as a physician” he “had to meet this problem in his own practise” (<a class="cite" data-src="rwp" data-line="3764" data-k="Luke as a physician">Robertson</a>).</p></div>
+  <div><h3>The working hand</h3>
+   <p>Bruce: “The right hand the working hand, the privation great, the cure the more valuable” (<a class="cite" data-src="bruce" data-line="6569" data-k="the working hand">Bruce</a>). Galen called the hand “the instrument of instruments,” and the right hand stood for “power and strength” (<a class="cite" data-src="easton" data-line="7797" data-k="instrument of instruments">Easton</a>; <a class="cite" data-src="easton" data-line="7811" data-k="symbol of power and">Easton</a>). Godet's diagnosis: paralysis from “the absence of the vital juices,” atrophy (<a class="cite" data-src="godet1" data-line="14091" data-k="atrophy">Godet</a>).</p>
+   <p>Two more of Luke's details. His verb for “rubbing” the grain “seems to occur elsewhere only in the medical writer Nicander” (<a class="cite" data-src="plummer" data-line="16485" data-k="medical writer">Plummer</a>). And his verb for “watched” fits both the doctor and the spy: “watching either assiduously like the physician at the bedside or insidiously with evil intent as here” (<a class="cite" data-src="rwp" data-line="3776" data-k="like the physician at the bedside">Robertson</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A field you could eat from, a bread only priests could eat, a hand that could wait a day</h2>
+ <div class="two">
+  <div><h3>A neighbor's grain</h3>
+   <p>“When you come into your neighbor's standing grain, then you may pluck the ears with your hand; but you shall not use a sickle” (<a class="cite" data-src="deut" data-line="923" data-k="Deuteronomy 23:25-24:5">Deuteronomy 23:25</a>). “A kindly privilege afforded to the poor and wayfaring man” (<a class="cite" data-src="deut" data-line="1002" data-k="kindly privilege">JFB on Deuteronomy</a>). The disciples “were not censured for plucking the ears of corn... but for doing it on the sabbath day” (<a class="cite" data-src="deut" data-line="970" data-k="disciples were not censured">Henry on Deuteronomy</a>). Travelers in the 1800s still saw it: “I have often seen my muleteers... pluck off ears, rub them in their hands, and eat the grains” (<a class="cite" data-src="barnes" data-line="1941" data-k="I have often seen my muleteers">Barnes, quoting Thomson</a>).</p>
+   <h3>Two sins in one handful</h3>
+   <p>“On any ordinary day this would have been lawful, but on the Sabbath it involved, according to Rabbinic statutes, at least two sins,” each needing a sin-offering (<a class="cite" data-src="elt" data-line="39675" data-k="at least two sins">Edersheim</a>). “Nay, to pluck a blade of grass was a sin” (<a class="cite" data-src="elt" data-line="77507" data-k="pluck a blade of grass">Edersheim</a>). Plummer: “it was reaping, thrashing, winnowing, and preparing food all at once” (<a class="cite" data-src="plummer" data-line="16482" data-k="reaping, thrashing, winnowing">Plummer</a>). Yet a man could move a sheaf by laying a spoon on it and moving the spoon (<a class="cite" data-src="elt" data-line="39691" data-k="spoon">Edersheim</a>). One rabbi said such laws were “like mountains suspended by a hair!” (<a class="cite" data-src="elt" data-line="77244" data-k="mountains suspended by a hair">Edersheim</a>).</p>
+   <p>The charge was serious: “The Mishnah includes Sabbath-desecration among those most heinous crimes for which a man was to be stoned” (<a class="cite" data-src="elt" data-line="39535" data-k="to be stoned">Edersheim</a>). Farrar tells of Jews driven from Spain in 1492 who, starving, cropped grass with their teeth on the Sabbath rather than pluck it (<a class="cite" data-src="farrar" data-line="7466" data-k="Abarbanel">Farrar</a>).</p></div>
+  <div><h3>The bread of the Presence</h3>
+   <p>Twelve loaves of fine flour in two rows on the gold table in the Holy Place, renewed “every Sabbath day,” and “for Aaron and his sons. They shall eat it in a holy place” (<a class="cite" data-src="lev" data-line="1447" data-k="Leviticus 24:5-9">Leviticus 24:5–9</a>). One loaf for each tribe (<a class="cite" data-src="easton" data-line="16186" data-k="twelve tribes of Israel">Easton</a>). Its name was “Bread of the Face,” of God's presence (<a class="cite" data-src="etemple" data-line="4794" data-k="Bread of the Face">Edersheim, <i>Temple</i></a>). Since new bread was set out only on the Sabbath, David's visit to Nob was on a Sabbath too (<a class="cite" data-src="farrar" data-line="7485" data-k="only  on  the  Sabbath  that">Farrar</a>; <a class="cite" data-src="sam1" data-line="826" data-k="was done on the Sabbath">JFB on 1 Samuel</a>).</p>
+   <p>The rabbis themselves excused David “on the plea that ‘danger to life’ superseded the Sabbath-Law” (<a class="cite" data-src="elt" data-line="39736" data-k="Jewish tradition vindicated his conduct">Edersheim</a>). Jesus chose an example they already accepted.</p>
+   <h3>Healing: only to save a life</h3>
+   <p>“Only actual danger to life warranted a breach of the Sabbath-Law” (<a class="cite" data-src="elt" data-line="39818" data-k="only actual danger to life">Edersheim</a>); “nothing short of that” (<a class="cite" data-src="elt" data-line="77759" data-k="nothing short of that">Edersheim</a>). “All applications to the outside of the body were forbidden” (<a class="cite" data-src="elt" data-line="39823" data-k="All applications to the outside">Edersheim</a>). “Bones might not be set, nor emetics given” (<a class="cite" data-src="elt" data-line="77693" data-k="Bones might not be set">Edersheim</a>). The school of Shammai “forbade even the consolation of the sick” (<a class="cite" data-src="godet1" data-line="14108" data-k="consolation  of  the  sick">Godet</a>; <a class="cite" data-src="farrar" data-line="7593" data-k="Shammai">Farrar</a>). And this man “could not be classed with those dangerously ill” (<a class="cite" data-src="elt" data-line="39841" data-k="could not be classed">Edersheim</a>).</p>
+   <h3>The watchers and the man</h3>
+   <p>Was the man planted? Edersheim cannot say whether he was “consciously or unconsciously their tool” (<a class="cite" data-src="elt" data-line="39799" data-k="on purpose">Edersheim</a>); Farrar thinks “he had come in the hope of being healed” (<a class="cite" data-src="farrar" data-line="7584" data-k="hope  of  being  healed">Farrar</a>). A later gospel known to Jerome made him a mason: “I pray thee, Jesus, to restore me to health, in order that I may not with shame beg my bread.” Godet calls it “amplification and vulgarity” beyond the canonical Gospels (<a class="cite" data-src="godet1" data-line="14183" data-k="I  was  a  mason">Godet</a>; <a class="cite" data-src="godet1" data-line="14188" data-k="amplification  and  vulgarity">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>No place is named; the story Jesus tells goes to Nob, near Jerusalem</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, the Plain of Gennesaret, Nob and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Not from the archive</span> The coordinates, which are approximate. The grainfield and the synagogue are unnamed; Nob's site is uncertain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p>“None of the Evangelists enable us to decide on the time or place when the healing occurred” (<a class="cite" data-src="farrar" data-line="7580" data-k="time  or  place">Farrar</a>). Luke's setting is Galilee; Edersheim places these events possibly east of the Jordan (<a class="cite" data-src="elt" data-line="39507" data-k="east of the Jordan">Edersheim</a>). The game should not commit.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>David's bread answers the Pharisees; the Law's own words answer their rules</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">1 Samuel 21:6 · David, c. 1010–970 BC</span><q>“So the priest gave him holy bread; for there was no bread there but the show bread.”</q></div>
+  <div class="mid"><div class="arrow">→</div>No prophecy is fulfilled here. Jesus names an event: if need set aside the rule of the holy bread, it can set aside a rule about Sabbath grain.</div>
+  <div class="end"><span class="r">Luke 6:3–4</span><q>“Haven’t you read what David did when he was hungry?”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="sam1" data-line="736" data-k="1 Samuel 21:1-6">1 Samuel 21:1–6</a> · <a class="cite" data-src="web" data-line="275-L276">Luke 6:3–4</a> · <a class="cite" data-src="sam1" data-line="822" data-k="necessity and mercy">JFB on 1 Samuel</a> · <a class="cite" data-src="godet1" data-line="13965" data-k="parallel  between  His  apostles">Godet</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> Exodus 34:21 at 6:2 has no commentary support in the archive; Exodus 20:9–10 is the passage the sources cite (Barnes's margin: <a class="cite" data-src="barnes" data-line="1971" data-k="Ex 20:10, Is 58:13">Barnes</a>). Keep both. 1 Samuel 21:1–6 is well supported; Ambrose and Godet also see David here as a figure of Christ. <b>Predictions made in this scene:</b> none. But verse 11 starts the plot that runs to <a class="cite" data-src="web" data-line="1040">22:2</a> and the cross.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>On a Sabbath at harvest, the disciples picked grain as they walked, rubbed it and ate. The Law allowed it (Deuteronomy 23:25).</li>
+  <li>The Pharisees' rules counted plucking as reaping and rubbing as threshing, two of thirty-nine kinds of forbidden work. The charge broke their rules, not God's Law.</li>
+  <li>Jesus answered with David, who ate the holy bread meant only for priests when he and his men were hungry. Need comes before a ceremonial rule.</li>
+  <li>“The Son of Man is lord of the Sabbath”: the authority of the one who gave the Law.</li>
+  <li>On another Sabbath he healed a man's withered right hand (only Luke, the physician, names the side) while scribes and Pharisees watched to accuse him.</li>
+  <li>Their rules allowed healing only to save a life. He asked: good or harm, save a life or kill? Failing to do good is harm, and they were the ones planning to kill.</li>
+  <li>He healed by a word alone. They were filled with <i>anoia</i>, rage without sense, and began to plot against him.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 6:1–11, especially the textual status and meaning of “second-first” in 6:1; how far the Mishnah's Sabbath rules (written down about AD 200) reflect practice in Jesus' day; the Abiathar question in Mark 2:26, if the game ever uses Mark's version; whether the rule on saving life applied to Gentiles; and how “Lord of the Sabbath” relates to the Lord's Day, where Christian traditions differ. Evidence Unseen may have a page on the Abiathar question; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the AD 31 estimate; the summary of 1 Kings 13:4–6 and its contrast with this healing; the remark that the Mishnah was written down later; the yard conversion of 2,000 cubits; and the map coordinates.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Bruce's remarks that Luke's account is “secondary” and that Luke may have added “right hand” to magnify the miracle are left out, as are the commentators' theories of literary dependence.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="21-two-sabbath-controversies.md">Scene 21 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 21. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece: two Sabbaths, the Law beside the rules ----------
+const pic = Scene.$("pic");
+const fig = (x, y, cls = "", arms = "M0 -14 L-6 -6 M0 -14 L6 -6") => `<g class="fig ${cls}" transform="translate(${x},${y})"><circle cy="-26" r="4.6"/><path d="M0 -21 V0 ${arms}"/></g>`;
+const stalks = (y0, h, from, to, step) => { let s = ""; for (let x = from; x <= to; x += step) { const d = (x * 7) % 5 - 2; s += `<path class="stalk" d="M${x} ${y0} q${d} ${-h / 2} ${d / 2} ${-h}"/><ellipse class="head" cx="${x + d / 2}" cy="${y0 - h - 3}" rx="1.8" ry="4"/>`; } return s; };
+const cells = () => { let s = ""; for (let i = 0; i < 39; i++) { const x = 28 + (i % 13) * 24, y = 66 + Math.floor(i / 13) * 20, k = i === 2 ? "r" : (i >= 4 && i <= 8 ? "t" : ""); s += `<rect class="cell ${k}" x="${x}" y="${y}" width="20" height="16" rx="2"/>`; } return s; };
+const loaves = () => { let s = ""; for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) s += `<rect class="loaf" x="${128 + i * 18}" y="${82 + r * 14}" width="14" height="10" rx="3"/>`; return s; };
+const zig = (x, y) => `<path d="M${x - 6} ${y} l3 -5 l3 5 l3 -5 l3 5"/>`;
+const eye = (x, y) => `<g transform="translate(${x},${y})"><path class="thin" d="M-6 0 q6 -5 12 0 q-6 5 -12 0" style="opacity:.9"/><circle r="1.8" style="fill:var(--purple)"/></g>`;
+const bench = y => `<rect class="thin" x="40" y="${y}" width="230" height="6" rx="2"/>`;
+
+pic.innerHTML =
+ `<text class="c1" id="chip1" x="8" y="18"></text><text class="c2" id="chip2" x="8" y="33"></text>` +
+ // ===== the grainfield =====
+ `<g class="scn sf">` +
+  `<rect class="gnd" x="0" y="44" width="360" height="166"/>` +
+  stalks(150, 26, 8, 352, 9) + stalks(172, 22, 12, 352, 9) +
+  `<rect class="path" x="0" y="176" width="360" height="18"/>` +
+  stalks(212, 14, 6, 352, 10) +
+  `<g class="pick" data-i="0" tabindex="0" role="button" aria-label="The disciples plucking grain"><rect class="hl" x="146" y="148" width="88" height="50" rx="5"/>${fig(160, 192, "", "M0 -14 L-4 -26 M0 -14 L6 -6")}${fig(186, 192, "", "M0 -14 L5 -27 M0 -14 L-6 -6")}${fig(212, 192, "", "M0 -14 L-5 -26 M0 -14 L5 -24")}</g>` +
+  `<g class="opt o-pluck"><circle cx="157" cy="160" r="1.6" style="fill:var(--c4)"/><circle cx="192" cy="158" r="1.6" style="fill:var(--c4)"/><circle cx="214" cy="164" r="1.6" style="fill:var(--c4)"/><circle cx="205" cy="168" r="1.4" style="fill:var(--c4)"/></g>` +
+  `<g class="pick" data-i="4" tabindex="0" role="button" aria-label="Jesus, Lord of the Sabbath"><rect class="hl" x="256" y="152" width="40" height="46" rx="5"/><g class="fig jes" transform="translate(276,192)"><circle class="glow" cy="-14" r="20"/><circle cy="-26" r="4.6"/><path d="M0 -21 V0 M0 -14 L-6 -6 M0 -14 L6 -6"/></g></g>` +
+  `<g class="pick" data-i="2" tabindex="0" role="button" aria-label="Two Pharisees: why do you do what is not lawful"><rect class="hl" x="40" y="152" width="62" height="46" rx="5"/>${fig(58, 192, "phar")}${fig(84, 192, "phar", "M0 -14 L8 -20 M0 -14 L-6 -6")}</g>` +
+  `<g class="opt o-ask"><path d="M60 140 q14 -16 30 -4"/><text class="big" x="96" y="136" style="fill:var(--purple)">?</text><text class="lab" x="18" y="128">“not lawful”</text></g>` +
+  `<g class="opt o-grid"><rect class="panel" x="20" y="48" width="320" height="94" rx="4"/><text class="c2" x="28" y="61">The 39 “fathers” of work (Mishnah)</text>${cells()}<text class="lab" x="28" y="136">red: reaping · gold: threshing, winnowing, sorting, grinding, sifting</text></g>` +
+  `<g class="opt o-bread"><rect class="panel" x="96" y="50" width="168" height="96" rx="4"/><text class="c2" x="180" y="66" text-anchor="middle">At Nob: the bread of the Presence</text><rect class="gold" x="120" y="76" width="120" height="36" rx="3"/>${loaves()}<text class="lab" x="180" y="128" text-anchor="middle">12 loaves · for the priests alone</text><text class="lab" x="180" y="140" text-anchor="middle">David ate when he was hungry</text></g>` +
+  `<g class="opt o-lord"><text class="big" x="276" y="84" text-anchor="middle">Lord of</text><text class="big" x="276" y="104" text-anchor="middle">the Sabbath</text><path class="thin" d="M276 112 V140" style="stroke:var(--red);opacity:1"/></g>` +
+ `</g>` +
+ // ===== the synagogue =====
+ `<g class="scn ss">` +
+  `<rect class="bld" x="20" y="48" width="320" height="160" rx="2"/>` +
+  bench(84) + bench(190) +
+  `<rect class="thin" x="286" y="104" width="44" height="50" rx="2"/><text class="lab" x="308" y="168" text-anchor="middle">teacher's place</text>` +
+  `<path class="thin" d="M20 112 v24" style="stroke-width:3;opacity:.9"/><text class="lab" x="26" y="146">door</text>` +
+  `<g class="pick" data-i="5" tabindex="0" role="button" aria-label="The scribes and Pharisees watching"><rect class="hl" x="44" y="50" width="160" height="40" rx="5"/>${[64, 98, 132, 166].map(x => fig(x, 86, "phar")).join("")}</g>` +
+  `${[212, 246].map(x => fig(x, 86)).join("")}${[60, 92, 196, 228, 258].map(x => fig(x, 196)).join("")}` +
+  `<g class="opt o-eyes">${[64, 98, 132, 166].map(x => eye(x, 51)).join("")}</g>` +
+  `<g class="pick" data-i="6" tabindex="0" role="button" aria-label="The man with the withered right hand"><rect class="hl" x="112" y="148" width="104" height="54" rx="5"/><g id="man"><g class="fig" transform="translate(130,196)"><circle cy="-26" r="4.6"/><path d="M0 -21 V0 M0 -14 L-6 -6"/><path class="arm-w" d="M0 -14 L3 -10 L2 -6"/><path class="arm-h" d="M0 -14 L16 -16"/></g><g class="opt o-heal"><circle cx="146" cy="180" r="12" style="fill:var(--red)"/></g></g></g>` +
+  `<g class="fig jes" transform="translate(308,146)"><circle cy="-26" r="4.6"/><path d="M0 -21 V0 M0 -14 L-8 -18 M0 -14 L6 -6"/></g>` +
+  `<g class="opt o-q"><text class="big" x="196" y="106" text-anchor="middle">Good or harm?</text><text class="big" x="196" y="124" text-anchor="middle">Save or kill?</text></g>` +
+  `<g class="opt o-rage">${zig(64, 34 + 10)}${zig(98, 44)}${zig(132, 44)}${zig(166, 44)}<text class="c2" x="36" y="102" style="fill:var(--purple)">“What might we do to Jesus?”</text></g>` +
+ `</g>` +
+ // ===== the ledger =====
+ `<rect class="lg" x="4" y="220" width="352" height="40" rx="4"/><rect class="lgk" x="4" y="220" width="82" height="40" rx="4"/><text class="lgl" id="la" x="45" y="244" text-anchor="middle"></text><text class="lgt" id="ta" x="94" y="244"></text>` +
+ `<rect class="lg" x="4" y="266" width="352" height="40" rx="4"/><rect class="lgk b" x="4" y="266" width="82" height="40" rx="4"/><text class="lgl" id="lb" x="45" y="290" text-anchor="middle"></text><text class="lgt" id="tb" x="94" y="290"></text>`;
+
+const CHIP = [
+ ["First Sabbath · the grainfield", "Plucking, rubbing, eating"],
+ ["First Sabbath · the rules", "One handful, several works"],
+ ["First Sabbath · the charge", "“Why do you do what is not lawful?”"],
+ ["First Sabbath · Jesus answers", "“Haven't you read what David did?”"],
+ ["First Sabbath · the claim", "“The Son of Man is lord of the Sabbath”"],
+ ["Another Sabbath · the synagogue", "A withered hand; men watching"],
+ ["Another Sabbath · in the open", "“Rise up and stand in the middle”"],
+ ["Another Sabbath · the question", "He knows their thoughts"],
+ ["Another Sabbath · the word", "“Stretch out your hand”"],
+ ["Another Sabbath · afterward", "Filled with madness"],
+];
+const LEDGER = [
+ ["The Law", "Deut 23:25: pluck by hand, no sickle", "The rules", "On the Sabbath, plucking = reaping"],
+ ["The Law", "Exod 20:10: do no work on the Sabbath", "The rules", "39 works; rubbing = threshing"],
+ ["The Law", "Exod 34:21: rest even at harvest", "The charge", "“Not lawful”: by rules, not the Law"],
+ ["The Law", "Lev 24:9: the loaves are for priests", "Jesus", "David ate them when hungry"],
+ ["The Law", "Exod 20:10: “a Sabbath to Yahweh”", "Jesus", "“The Son of Man is lord of it”"],
+ ["The rules", "No cures unless a life is in danger", "Watchers", "Waiting “to find an accusation”"],
+ ["The rules", "A withered hand can wait a day", "Jesus", "“Stand in the middle”"],
+ ["The rules", "Saving a life sets the Sabbath aside", "Jesus", "Then may I do good, or harm?"],
+ ["The rules", "No remedy, no plaster, no treatment", "Jesus", "A word only: “Stretch out”"],
+ ["Luke", "Filled with anoia: rage without sense", "Mark", "They plot with the Herodians"],
+];
+const moments = [
+ {t:"Verse 1 · the grainfield", h:"Plucking as they walk",
+  p:"A path through standing grain at harvest. The disciples pick heads of grain, rub out the kernels in their hands and eat. The Law allowed any passer-by to do this with the hand, though not with a sickle. Only Luke mentions the rubbing.",
+  s: c("Deuteronomy 23:25","deut",923,"Deuteronomy 23:25-24:5") + " · " + c("Robertson","rwp",3726,"Rubbing them in their hands") + " · " + c("Godet","godet1",13887,"expressly  authorized  by  the  law") + " · " + c("Easton","easton",18035,"ate the grain unroasted")},
+ {t:"Verse 1 · the rules", h:"Reaping and threshing in one handful",
+  p:"The rabbis listed 39 main kinds of forbidden work. Plucking counted as reaping; rubbing could be threshing, winnowing, sorting, grinding or sifting. “On any ordinary day this would have been lawful, but on the Sabbath it involved, according to Rabbinic statutes, at least two sins.”",
+  s: c("Edersheim","elt",39675,"at least two sins") + " · " + c("Edersheim","elt",39682,"ranged under the sin of reaping") + " · " + c("Edersheim","elt",77476,"forty less one chief") + " · " + c("Plummer","plummer",16482,"reaping, thrashing, winnowing")},
+ {t:"Verse 2 · the charge", h:"“Why do you do that which is not lawful?”",
+  p:"Only “some” of the Pharisees, and in Luke they speak to the disciples. The objection is the day, not the field: the Law forbade harvest work on the Sabbath, and their rules made a handful of grain into harvest work. “Yet it was clearly not a breach of the Biblical, but of the Rabbinic Law.”",
+  s: c("Bruce","bruce",6351,"more exact than Mt. and Mk.") + " · " + c("Exodus 34:21","exod",3715,"Exodus 34:21") + " · " + c("Edersheim","elt",39700,"not a breach of the Biblical") + " · " + c("Calvin","calvin2",1786,"no inconsistency here")},
+ {t:"Verses 3–4 · David at Nob", h:"The holy bread, eaten by the hungry",
+  p:"“Haven't you read even this?” Fleeing Saul, David asked the priest for bread. There was only the holy bread, the twelve loaves set out before God and meant for the priests alone. The priest gave it to him, and no one blamed David. Need comes before a ceremonial rule.",
+  s: c("1 Samuel 21:1–6","sam1",736,"1 Samuel 21:1-6") + " · " + c("Leviticus 24:5–9","lev",1447,"Leviticus 24:5-9") + " · " + c("Plummer","plummer",16501,"Does your knowledge not extend") + " · " + c("Godet","godet1",13934,"moral  obliga")},
+ {t:"Verse 5 · the claim", h:"“The Son of Man is lord of the Sabbath”",
+  p:"“As naked a claim to all the authority of Him who gave the law at Mount Sinai as could possibly be made.” He does not abolish the day; “The Son of Man controls the sabbath, not is controlled by it.”",
+  s: c("JFB","jfb",769,"naked a claim") + " · " + c("Plummer","plummer",16540,"not is controlled by it") + " · " + c("Godet","godet1",14016,"peculiar  property  of  Jehovah") + " · " + c("Calvin","calvin2",1898,"entirely abolished")},
+ {t:"Verses 6–7 · another Sabbath", h:"A withered right hand, and men watching",
+  p:"Jesus is teaching in a synagogue. A man is there whose right hand is withered; only Luke says which hand. Scribes and Pharisees watch “narrowly,” “with sinister intent,” to see whether he will heal: by their rules, only danger to life allowed it.",
+  s: c("Hobart","hobart",2468,"mark of particularity") + " · " + c("Plummer","plummer",16598,"watch narrowly") + " · " + c("Edersheim","elt",39818,"only actual danger to life") + " · " + c("Robertson","rwp",3781,"That they might find out")},
+ {t:"Verse 8 · in the open", h:"“Rise up and stand in the middle”",
+  p:"“He knew their thoughts.” He does not heal quietly in a corner. The man stands in the center where everyone can see. “Christ's method is as open as that of His adversaries is secret.” A withered hand was no danger to life; by their rules it could wait a day.",
+  s: c("Robertson","rwp",3797,"open book") + " · " + c("Robertson","rwp",3802,"right out in the open") + " · " + c("Plummer","plummer",16629,"as open as that of His adversaries") + " · " + c("Edersheim","elt",39841,"could not be classed")},
+ {t:"Verse 9 · the question", h:"Good or harm? Save a life or kill?",
+  p:"Their own rule said saving a life sets the Sabbath aside. Then must it not be lawful to do good? “To refuse to do good is to do evil.” And the men who forbid healing are plotting to kill him that same day: “Were they to be allowed to destroy, while He was forbidden to save?”",
+  s: c("Edersheim","elt",39847,"lawful to do good") + " · " + c("Plummer","plummer",16643,"To refuse to do good is to do evil") + " · " + c("Plummer","plummer",16667,"Were they to be allowed to destroy") + " · " + c("Godet","godet1",14132,"good  omitted  as  evil  committed")},
+ {t:"Verse 10 · the word", h:"“Stretch out your hand”",
+  p:"He looks around at them all, and speaks. No touch, no remedy, no plaster: “The Saviour had broken their Sabbath-Law, and yet He had not broken it.” The man tries to obey, and the hand is restored “as sound as the other.”",
+  s: c("Edersheim","elt",39896,"yet He had not broken it") + " · " + c("Robertson","rwp",3825,"complete restoration") + " · " + c("Plummer","plummer",16680,"evidence of his faith") + " · " + c("Godet","godet1",14167,"every  call  addressed  to  faith")},
+ {t:"Verse 11 · afterward", h:"Filled with madness",
+  p:"Luke's word is anoia, “mindlessness”: “rage that is kin to insanity.” They talk together about “what they might do to Jesus”; Mark says they plotted with Herod's party. “As He did it, He had been filled with sadness: as they saw it, they were filled with madness.”",
+  s: c("Robertson","rwp",3834,"kin to insanity") + " · " + c("Godet","godet1",14192,"fools  through  rage") + " · " + c("Edersheim","elt",39908,"filled with sadness") + " · " + c("Calvin","calvin2",2115,"with the Herodians")},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const steps = Scene.stepper("steps", moments, i => {
+ Scene.$("chip1").textContent = CHIP[i][0];
+ Scene.$("chip2").textContent = CHIP[i][1];
+ const L = LEDGER[i];
+ Scene.$("la").textContent = L[0]; Scene.$("ta").textContent = L[1];
+ Scene.$("lb").textContent = L[2]; Scene.$("tb").textContent = L[3];
+ const on = {isf: i <= 4, iss: i >= 5, pluck: i <= 1, grid: i === 1, ask: i === 2, bread: i === 3, lord: i === 4, eyes: i >= 5 && i <= 7, mid: i >= 6, q: i === 7, heal: i >= 8, rage: i === 9};
+ for (const k in on) pic.classList.toggle(k, on[k]);
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Parallels ----------
+Scene.rows("parrows", [
+ ["<b>Note of time</b>", "“At that time”", "—", "“<b>Second-first</b> Sabbath” (most manuscripts)"],
+ ["<b>The disciples</b>", "“Were hungry, and began to pluck”", "“Began to pluck”", "Plucked, ate, <b>rubbing them in their hands</b>"],
+ ["<b>Charge made to</b>", "Jesus", "Jesus", "<b>The disciples</b>"],
+ ["<b>David</b>", "Yes", "Yes, “in the time of Abiathar, the high-priest”", "Yes; David “<b>took</b>” the bread"],
+ ["<b>More arguments</b>", "Priests work in the Temple; “one greater than the temple”; “I choose mercy, and not sacrifice”", "“The Sabbath was made for man”", "—"],
+ ["<b>The man</b>", "“A withered hand”", "“A withered hand”", "“His <b>right</b> hand was withered”"],
+ ["<b>Who watches</b>", "They ask, “Is it lawful to heal?”", "“They watched him”", "“<b>The scribes and the Pharisees</b>”; <b>he knew their thoughts</b>"],
+ ["<b>Jesus' argument</b>", "The sheep in a pit", "“Good or evil? save life or kill?”", "“Good or harm? save a life or kill?”"],
+ ["<b>Afterward</b>", "“Took counsel against him, how they might destroy him”", "“Took counsel with the Herodians”", "“<b>Filled with madness</b>”; talked “what they might do to Jesus”"],
+]);
+Scene.$("parsrc").innerHTML = "Sources: " + [c("Calvin (Matthew)","calvin2",1684,"were hungry"), c("Calvin (Matthew)","calvin2",1692,"priests in"), c("Calvin (Mark)","calvin2",1705,"in the time of Abiathar"), c("Calvin (Matthew)","calvin2",1957,"Is it lawful to heal"), c("Calvin (Mark)","calvin2",1973,"with indignation"), c("Calvin (Matthew)","calvin2",2101,"took counsel against him"), c("Calvin (Mark)","calvin2",2115,"with the Herodians"), c("Robertson","rwp",3738,"Not in Mark and Matthew"), c("Plummer","plummer",16596,"Lk. alone tells us")].join(" · ");
+
+// ---------- Law and rules ----------
+Scene.rows("lawrows", [
+ ["<b>Picking grain</b>", "Allowed by hand in a neighbor's field, not with a sickle. " + c("Deuteronomy 23:25","deut",923,"Deuteronomy 23:25-24:5"), "On the Sabbath, plucking is reaping; “to pick fruit, or even to lift it from the ground, would be like reaping.” " + c("Edersheim","elt",77510,"like reaping"), "The disciples' plucking"],
+ ["<b>Preparing grain</b>", "No rule; only “no work” on the seventh day. " + c("Exodus 20:9–10","exod",2784,"Exodus 20:9-10"), "Rubbing is threshing; throwing it up in the hands is winnowing. " + c("Edersheim","elt",77515,"rubbing the ears of corn"), "The rubbing, which only Luke mentions"],
+ ["<b>Harvest</b>", "“In plowing time and in harvest you shall rest.” " + c("Exodus 34:21","exod",3715,"Exodus 34:21"), "Each act of work is a separate sin needing a sin-offering. " + c("Edersheim","elt",39677,"sin-offering"), "“Not lawful”"],
+ ["<b>Holy bread</b>", "For Aaron and his sons, eaten in a holy place. " + c("Leviticus 24:9","lev",1447,"Leviticus 24:5-9"), "David was excused because “danger to life” overrides. " + c("Edersheim","elt",39736,"Jewish tradition vindicated his conduct"), "Jesus' first answer"],
+ ["<b>Saving life</b>", "Keep my statutes, “which if a man does, he shall live in them.” " + c("Leviticus 18:5","lev",983,"Leviticus 18:5"), "Danger to life sets aside the Sabbath, but only for a Jew. " + c("Edersheim","elt",39713,"danger to life"), "“To save a life, or to kill?”"],
+ ["<b>Healing</b>", "Not mentioned. " + c("Calvin","calvin2",2027,"did not lay down a law for himself"), "No remedy or outside application unless life is in danger; not even a plaster to heal. " + c("Edersheim","elt",77446,"not to heal it") + " " + c("Edersheim","elt",39823,"All applications to the outside"), "The withered hand"],
+]);
+const WORKS = ["sowing","plowing","reaping","binding sheaves","threshing","winnowing","sorting","grinding","sifting","kneading","baking","shearing wool","washing it","beating it","dyeing it","spinning","weaving setup","making a knot","untying a knot","sewing two stitches","tearing to sew","catching a deer","killing","skinning","salting","tanning","scraping hair","cutting up","writing two letters","erasing to write","building","pulling down","putting out fire","lighting fire","the final hammer blow","carrying"];
+Scene.$("works").innerHTML = WORKS.map((w, i) => `<div class="${[2, 4, 5, 6, 7, 8].includes(i) ? "me" : ""}"><b>${i + 1}</b>${w}</div>`).join("");
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' base in Galilee, for orientation. Luke names no town for this scene. " + c("Easton","easton",3042,"## Capernaum"), o:[10,-8,"start"]},
+ {n:"Plain of Gennesaret", lon:35.515, lat:32.855, r:"Farrar: wheat “would ripen earlier in the rich deep hollow of Gennesareth.” A possible setting for the grainfield; <b>a guess.</b> " + c("Farrar","farrar",7412,"rich  deep  hollow"), o:[-10,16,"end"]},
+ {n:"Nob?", lon:35.240, lat:31.800, r:"Where David ate the holy bread. “A city of the priests... on the Mount of Olives—a little north of the top”; the tabernacle stood there. <b>Site uncertain.</b> " + c("JFB on 1 Samuel","sam1",804,"city of the priests") + " · " + c("Easton","easton",15716,"Nob, where it remained many years") + " · " + c("Smith","smith",13315,"halteth  at  Nob"), o:[10,-6,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The Temple, where the bread of the Presence was renewed every Sabbath in Jesus' day. " + c("Edersheim, Temple","etemple",4775,"renewal of the shewbread"), o:[-10,14,"end"]},
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He kept the Law and broke the fence around it.", "Jesus “would certainly have had no difficulty in showing that the act of the disciples... was in perfect agreement with the Mosaic commandment.” Calvin: “the Law ought to be interpreted according to the design of the Legislator”; they acted as if “famishing men ought rather to die than to satisfy their hunger.” Easton: Jesus “rescued it from their perversions.” " + c("Godet","godet1",13928,"perfect  agreement  with  the") + " · " + c("Calvin","calvin2",1771,"famishing men ought rather to die") + " · " + c("Easton","easton",15286,"perverted the Sabbath by their traditions")],
+ ["Mercy comes before ceremony.", "David's case rests on the principle “that in exceptional cases, when a moral obligation clashes with a ceremonial law, the latter ought to yield.” “The absurdity of Pharisaism is just this, that it subordinates the end to the means.” Edersheim adds a second reason: David, like the disciples, was “on the service of the Lord.” " + c("Godet","godet1",13934,"moral  obliga") + " · " + c("Godet","godet1",13943,"absurdity  of  Pharisaism") + " · " + c("Edersheim","elt",39757,"on the service of the Lord") + " · " + c("Henry","henry",839,"Ceremonial appointments may be dispensed with")],
+ ["He is Lord of the Sabbath, and so of the Law.", "“Even of the Sabbath, this peculiar property of Jehovah; with how much greater reason, of all the rest of the law!” He does not abolish it but rules it: “power to cancel the literal observance of it in order to perform or permit what is in accordance with its spirit.” Theophylact: “as being He who ordained it.” " + c("Godet","godet1",14016,"peculiar  property  of  Jehovah") + " · " + c("Plummer","plummer",16542,"does not mean") + " · " + c("Theophylact in the Catena","catena",2341,"as being He who ordained it")],
+ ["The Sabbath was a gift, not a burden.", "Even the rabbis said, “the Sabbath is handed over to you; not, ye are handed over to the Sabbath.” Plummer: it “was given to be a blessing, not a burden,” but “the Pharisees had made it an iron taskmaster.” Farrar: they “turned the Sabbath from a holy delight into a revolting bondage.” Cyril: it “was introduced for an object of mercy.” " + c("Edersheim","elt",39767,"handed over") + " · " + c("Plummer","plummer",16547,"blessing, not a burden") + " · " + c("Farrar","farrar",7540,"holy  delight") + " · " + c("Cyril in the Catena","catena",2369,"object of mercy")],
+ ["Not doing good is doing harm.", "“The skilfulness of the question... consists in its representing good omitted as evil committed.” “To neglect any opportunity of doing good is to incur the guilt of doing evil.” Why not wait a day? “To-morrow belongs to God; only to-day belongs to me.” " + c("Godet","godet1",14132,"good  omitted  as  evil  committed") + " · " + c("JFB","jfb",779,"neglect any opportunity") + " · " + c("Godet","godet1",14141,"To-morrow  belongs  to") + " · " + c("Calvin","calvin2",2046,"manslaughter")],
+ ["God's work is not Sabbath-breaking.", "He healed by a word, “as God breaks it, when He sends, or sustains, or restores life, or does good.” Calvin: “When God appointed the Sabbath, he did not lay down a law for himself.” Titus of Bostra: “I command you, Who created man.” " + c("Edersheim","elt",39896,"yet He had not broken it") + " · " + c("Calvin","calvin2",2027,"did not lay down a law for himself") + " · " + c("Titus of Bostra in the Catena","catena",2377,"Who created man")],
+ ["Rage without sense.", "Anoia “denotes literally the absence of nous, of the power to discriminate the true from the false. They were fools through rage.” “Anger is a short madness, malice is a long one.” Calvin, on Jesus' own anger: “the true moderation of zeal, to be distressed about the destruction of wicked men, and, at the same time, to be filled with wrath at their ungodliness.” " + c("Godet","godet1",14192,"fools  through  rage") + " · " + c("Henry","henry",841,"Anger is a short madness") + " · " + c("Calvin","calvin2",2076,"true moderation of zeal") + " · " + c("Farrar","farrar",7642,"frenzy  of  obstinate  prejudice")],
+ ["The plot begins.", "Mark says the Pharisees joined Herod's party, whom they hated: “No hostilities prevent them from giving their hand to each other for opposing the truth of God.” They hoped Antipas would do to Jesus what he had done to John. In Luke the thread runs to 11:53 and 22:2. " + c("Calvin","calvin2",2170,"giving their hand to each other") + " · " + c("Plummer","plummer",16705,"Antipas might be induced") + " · " + c("11:53","web",599) + " · " + c("22:2","web",1040)],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Weren't the disciples stealing?", "No. The Law let a passer-by pluck grain by hand in a neighbor's field, though not with a sickle. The Pharisees objected to the day, not the act.", c("Deuteronomy 23:25","deut",923,"Deuteronomy 23:25-24:5") + " · " + c("Henry on Deuteronomy","deut",970,"disciples were not censured") + " · " + c("Barnes","barnes",1964,"rights of property")],
+ ["How is picking grain “work”?", "The rabbis listed 39 kinds of forbidden work. Plucking counted as reaping, rubbing as threshing or winnowing. Two acts, two sins.", c("Edersheim","elt",39682,"ranged under the sin of reaping") + " · " + c("Farrar","farrar",7454,"thirty-nine  principal  prohibitions") + " · " + c("Bruce","bruce",6346,"threshing on a small scale")],
+ ["Did Jesus break the Law of Moses?", "No. He broke the rabbis' rules, not the Law: “not a breach of the Biblical, but of the Rabbinic Law.”", c("Edersheim","elt",39700,"not a breach of the Biblical") + " · " + c("Godet","godet1",13928,"perfect  agreement  with  the")],
+ ["What is “show bread”?", "Twelve loaves set out on a gold table in the Holy Place every Sabbath, one for each tribe. The old loaves were eaten by the priests only.", c("Leviticus 24:5–9","lev",1447,"Leviticus 24:5-9") + " · " + c("Easton","easton",16179,"twelve loaves made of the finest flour") + " · " + c("Plummer","plummer",16515,"the loaves of the setting")],
+ ["Why bring up David?", "The Pharisees' own hero ate the holy bread when he was hungry, and they never blamed him. If need could set aside a rule about holy bread, it could set aside a rule about Sabbath grain.", c("Farrar","farrar",7509,"favourite  saint") + " · " + c("Edersheim","elt",39736,"Jewish tradition vindicated his conduct")],
+ ["Didn't David lie to get the bread?", "Yes (1 Samuel 21:2), and the commentators say so plainly. Jesus' point is the bread, not David's honesty.", c("JFB on 1 Samuel","sam1",810,"direct falsehood") + " · " + c("Clarke on 1 Samuel","sam1",846,"untruth")],
+ ["What is “the second Sabbath after the first”?", "No one knows for sure. The word is missing in the oldest manuscripts; if genuine, it most likely means the first Sabbath after the second day of Passover. It was spring, at harvest.", c("Plummer","plummer",16391,"well-known") + " · " + c("Edersheim","elt",39606,"In Rabbinic writings") + " · " + c("Farrar","farrar",7406,"Happily  there  can  be  no  question")],
+ ["Was healing on the Sabbath forbidden?", "By the rabbis' rules, yes, unless a life was in danger. A withered hand was no danger to life, so in their eyes it could wait.", c("Edersheim","elt",39818,"only actual danger to life") + " · " + c("Edersheim","elt",39841,"could not be classed") + " · " + c("Robertson","rwp",3810,"Periculum vitae")],
+ ["Why make the man stand in the middle?", "So everyone could see. Jesus worked in the open while his enemies worked in secret.", c("Robertson","rwp",3802,"right out in the open") + " · " + c("Plummer","plummer",16629,"as open as that of His adversaries")],
+ ["Why “right hand”?", "Only Luke says it. A doctor always notes which side is affected, and the right is the working hand.", c("Hobart","hobart",2468,"mark of particularity") + " · " + c("Bruce","bruce",6569,"the working hand")],
+ ["Why were they so angry about a healing?", "Their rules had been answered in public by a miracle they could not deny. Luke calls it anoia, rage without sense.", c("Godet","godet1",14192,"fools  through  rage") + " · " + c("Bruce","bruce",6602,"senseless anger") + " · " + c("JFB","jfb",783,"senseless rage")],
+ ["My Bible has a footnote about a man working on the Sabbath.", "One old manuscript, Codex Bezae, adds a saying there. All the sources agree it is not part of Luke.", c("Clarke","clarke",1610,"Codex Bezae") + " · " + c("Farrar","farrar",7549,"single  MS") + " · " + c("Plummer","plummer",16560,"Cod. D transfers")],
+ ["Should Christians keep the Sabbath?", "The sources say Jesus did not abolish it but freed it from the rabbis' burdens, and that Christians keep its rest on the Lord's Day. Christians hold differing views on this.", c("Godet","godet1",14053,"Are  we  authorized") + " · " + c("Henry","henry",839,"turned into a Lord's day") + " · " + c("Easton","easton",15291,"permanent and universal obligation")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["6:3–4", "1 Samuel 21:1–6<br><span class='src'>" + c("1 Samuel 21:1–6","sam1",736,"1 Samuel 21:1-6") + " · David, c. 1010–970 BC</span>", "David, fleeing Saul, is given “holy bread” by the priest at Nob. “The ritual ordinance would have to yield to the great law of necessity and mercy.” Ambrose sees “a foreshadowing of Christ” with his companions. " + c("JFB on 1 Samuel","sam1",822,"necessity and mercy") + " · " + c("TSK on 1 Samuel","sam1",868,"Lu 6:3,4") + " · " + c("Ambrose in the Catena","catena",2351,"foreshadowing of Christ"), "Event named; David as a figure"],
+ ["6:4", "Leviticus 24:5–9<br><span class='src'>" + c("Leviticus 24:5–9","lev",1447,"Leviticus 24:5-9") + " · Moses, c. 1446 BC</span>", "Twelve loaves renewed every Sabbath, “for Aaron and his sons.” The “not lawful... except for the priests” of 6:4. Eaten only by priests “except in cases of necessity.” " + c("JFB on Leviticus","lev",1498,"except in cases of necessity") + " · " + c("TSK on Leviticus","lev",1518,"urgent necessity"), "Law"],
+ ["6:1", "Deuteronomy 23:25<br><span class='src'>" + c("Deuteronomy 23:25","deut",923,"Deuteronomy 23:25-24:5") + " · Moses</span>", "“You may pluck the ears with your hand; but you shall not use a sickle.” What the disciples did was allowed. " + c("Plummer","plummer",16479,"This was allowed") + " · " + c("Farrar","farrar",7425,"Deut.  xxiii.  25"), "Law"],
+ ["6:2", "Exodus 34:21<br><span class='src'>" + c("Exodus 34:21","exod",3715,"Exodus 34:21") + " · Moses, c. 1446 BC</span>", "“In plowing time and in harvest you shall rest.” The commandment behind the charge of reaping. No Luke commentary in the archive cites it here. " + c("Henry on Exodus","exod",3740,"Once a week they must rest"), "Law (questioned)"],
+]);
+Scene.rows("extra", [
+ ["6:2, 6:9", "Exodus 20:9–10<br><span class='src'>" + c("Exodus 20:9–10","exod",2784,"Exodus 20:9-10") + "</span>", "“You shall not do any work in it.” The commandment the 39 works were meant to define. Barnes lists it at both verses. " + c("Barnes","barnes",1971,"Ex 20:10, Is 58:13")],
+ ["6:9", "Leviticus 18:5<br><span class='src'>" + c("Leviticus 18:5","lev",983,"Leviticus 18:5") + "</span>", "“He shall live in them”: the rabbis' ground for “danger to life” overriding the Sabbath. Jesus' “save a life” uses their own rule. " + c("Edersheim","elt",39716,"Lev. xviii. 5")],
+ ["6:6–10", "1 Kings 13:4–6<br><span class='src'>not in the archive's 1 Kings file</span>", "TSK and Farrar point to King Jeroboam's hand. <span class='flag'>Not from the archive</span> It dried up when he stretched it out against the man of God and was restored when the prophet prayed. <span class='flag'>My observation</span> A hand stretched out in rebellion withers; a withered hand stretched out in obedience is restored. " + c("TSK","tsk",533,"1Ki 13:4") + " · " + c("Farrar","farrar",7640,"Compare  i  K.")],
+ ["6:1", "Leviticus 23:10–15<br><span class='src'>not in the archive's Leviticus file</span>", "The wave-sheaf after Passover and the count of Sabbaths to Pentecost: the basis of the main reading of “second-first,” if the word is genuine. " + c("TSK","tsk",523,"Le 23:7,10,11,15") + " · " + c("Clarke","clarke",1582,"seven Sabbaths complete")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Law or rule?", "Cards with actions (plucking grain, rubbing it, healing a hand, lifting a sheep, carrying a mat). The player sorts them: forbidden by the Law of Moses, forbidden only by the rules, or allowed. The answers surprise."],
+ ["The 39 works", "A grid of thirty-nine tiles. When the disciples pluck and rub, several tiles light up at once: one handful of grain becomes two sins."],
+ ["David's bread", "A flashback to Nob: hungry, with only the holy bread on the table. The priest's choice sets up Jesus' answer."],
+ ["Watchers", "In the synagogue, the player sees the Pharisees' eyes follow Jesus. He “knew their thoughts”; let the player read them too."],
+ ["Stand in the middle", "A camera move: the man steps into the center, everyone looks, the question hangs in silence. Then: “Stretch out your hand.”"],
+ ["The physician's notebook", "Add “right hand” to the list of Luke's medical details begun in Scene 16."],
+ ["The plot thread", "A quiet counter of every scene where opponents watch, test or plot against Jesus (6:11, 11:53, 20:20, 22:2). It runs to the cross."],
+ ["Sabbath healings", "Link this scene to the later Sabbath healings, the bent woman (13:10–17) and the man with dropsy (14:1–6), as a set to complete."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; the “second-first” reading; “only in Luke”; anoia",
+ hobart:"“Right hand” as a physician's detail",
+ plummer:"Exegesis only: the textual crux, rubbing, shewbread, Lord of the Sabbath, Codex Bezae, saving life, anoia",
+ godet1:"Exegesis only: the case for “second-first,” the 39 articles, David's principle, Shammai, “good omitted,” anoia, the mason",
+ farrar:"Exegesis only: the time of year, abhoth and toldoth, the shewbread, Codex Bezae, Shammai, 1 Kings 13:4",
+ bruce:"The gloss view; rubbing as threshing; the working hand; senseless anger",
+ calvin2:"Matthew's and Mark's text; five arguments; the Law's design; manslaughter; holy anger; the Herodians",
+ catena:"Ambrose, Cyril, Theophylact, Titus of Bostra",
+ henry:"Necessity and ceremony; the Lord's Day; madness",
+ jfb:"“Second-first”; Lord of the Sabbath; neglecting good; senseless rage",
+ clarke:"Theories of “second-first”; Codex Bezae",
+ barnes:"Travelers plucking grain; cross-references",
+ tsk:"Cross-references, including Leviticus 23 and 1 Kings 13:4",
+ elt:"The chapter on the two controversies; Appendix XVII on the Mishnah's Sabbath law; healing rules",
+ etemple:"The shewbread in Jesus' day",
+ easton:"Sabbath, Shewbread, Hand, Harvest, Wheat, Nob",
+ smith:"Nob",
+ sam1:"1 Samuel 21:1–6", lev:"Leviticus 24:5–9; 18:5", deut:"Deuteronomy 23:25", exod:"Exodus 20:9–10; 34:21",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

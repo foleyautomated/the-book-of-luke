@@ -182,3 +182,6 @@ a.cite:hover{color:var(--red)}
 .poem .ln.in{padding-left:2.4em}
 mark.ot{background:color-mix(in srgb,var(--c4) 28%,transparent);color:inherit;border-radius:3px;padding:0 2px}
 .kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px}.kv dt{color:var(--mute)}.kv dd{margin:0}
+
+/* Long flags must wrap on narrow screens. */
+.flag{white-space:normal}
