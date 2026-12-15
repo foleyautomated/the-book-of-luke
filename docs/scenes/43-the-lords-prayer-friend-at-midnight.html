@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 43 breakdown: The Lord's Prayer; friend at midnight; ask, seek, knock</title>
+<meta name="description" content="Luke 11:1–13: a disciple asks Jesus to teach them to pray. Step through Luke's short form of the Lord's Prayer beside Matthew's, petition by petition, with the Old Testament behind each line; then the friend at midnight, and the Father who gives the Holy Spirit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: Luke's and Matthew's prayer, line by line. */
+#pic .cell{fill:currentColor;opacity:.06}
+#pic .none{fill:none;stroke:currentColor;stroke-dasharray:4 4;opacity:.35}
+#pic .add{fill:none;stroke:var(--c4);stroke-width:1.5;stroke-dasharray:5 3}
+#pic .bd{font:700 11px Inter,sans-serif}
+#pic .bd.lk{fill:var(--c1)}#pic .bd.mt{fill:var(--c3)}
+#pic .tx{font:14px "EB Garamond",serif;fill:currentColor}
+#pic .tx.gone{opacity:.45;font-style:italic;font:italic 12.5px Inter,sans-serif}
+#pic .tx.kjv{fill:var(--c4);font-style:italic}
+#pic .row{cursor:pointer;transition:opacity .3s}
+#pic .row:focus{outline:none}
+#pic .row:focus-visible .hl{stroke:var(--red);stroke-width:2.5}
+#pic .hl{fill:var(--red);opacity:0;transition:opacity .3s}
+#pic .row.on .hl{opacity:.16}
+#pic.sel .row:not(.on){opacity:.5}
+#pic .grp{font:600 11px Inter,sans-serif;fill:currentColor;opacity:.65}
+#pic .brk{stroke:currentColor;stroke-width:1.5;fill:none;opacity:.5}
+#pic .band{fill:var(--purple)}
+#pic .bl{font:700 10.5px Inter,sans-serif;fill:var(--onpm);letter-spacing:.05em}
+#pic .bq{font:italic 15px "EB Garamond",serif;fill:var(--onp)}
+#pic .spirit{fill:none;stroke:var(--red);stroke-width:2.5;opacity:0;transition:opacity .4s}
+#pic .spirit.on{opacity:1}
+#cap{font-size:14px;margin:8px 0 0;min-height:2.6em}
+#house .w{fill:none;stroke:currentColor;stroke-width:2;opacity:.6}
+#house .pl{fill:currentColor;opacity:.12}
+#house .zz{fill:var(--c1)}
+#house .lb{font:12px Inter,sans-serif;fill:currentColor;opacity:.8}
+#house .bar{stroke:var(--c2);stroke-width:5}
+#house .k{fill:var(--red)}
+#house .kn{stroke:var(--red);stroke-width:2;fill:none}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 43 of 94</p>
+   <h1>Pray to God as Father, and keep on asking: he gives the best gift there is</h1>
+   <p class="lede">Jesus has been praying. A disciple asks, “Lord, teach us to pray.” Jesus gives them a short prayer, then a story about a man who bangs on a neighbor's door at midnight until he gets bread. If a sleepy neighbor gives in the end, and a father gives his son bread and not a stone, how much more will the Father in heaven give the Holy Spirit to those who ask.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 11:1–13 (the prayer and “ask, seek, knock” also in Matthew 6–7; the friend at midnight only in Luke)</dd>
+    <dt>Setting</dt><dd>“A certain place,” unnamed; perhaps Peraea, east of the Jordan</dd>
+    <dt>People</dt><dd>Jesus; an unnamed disciple; the disciples. In the story: a host, a traveler, a neighbor in bed with his children</dd>
+    <dt>When</dt><dd>On the journey to Jerusalem; perhaps autumn AD 32</dd>
+    <dt>OT echoes</dt><dd>God as Father (Isa 63:16); the holy name (Ezek 36:23); manna for each day (Exod 16:4); “food that is needful” (Prov 30:8)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Luke's and Matthew's forms of the Lord's Prayer, line by line">
+    <div class="chips" id="mode" role="group" aria-label="Which text of Luke to show">
+     <button type="button" class="on" data-m="old" aria-pressed="true">Luke: oldest copies</button>
+     <button type="button" data-m="kjv" aria-pressed="false">Luke: KJV / WEB text</button>
+    </div>
+    <svg id="pic" viewBox="0 0 400 446" role="img" aria-label="Nine rows, one for each line of the Lord's Prayer. In each row the upper line gives Luke's wording and the lower line Matthew's. Lines missing from the oldest copies of Luke are shown as dashed empty boxes; in the KJV view they fill with Matthew's words. A band at the bottom shows the Old Testament or Jewish background of the selected line."></svg>
+    <p id="cap"></p>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Once or twice?</a><a href="#forms">Two forms</a><a href="#culture">Jewish prayer</a><a href="#bread">Daily bread</a><a href="#midnight">Midnight</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#spirit">The Holy Spirit</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Thirteen verses: what to pray, and why God will answer</h2>
+ <p>Plummer: “the Lord's Prayer (1-4); the Friend at Midnight (5-8); Exhortation to Perseverance in Prayer (9-13)” (<a class="cite" data-src="plummer" data-line="24165" data-k="three divisions">Plummer</a>). Bruce: the parts “might very well have formed a single lesson” (<a class="cite" data-src="bruce" data-line="12652" data-k="thoroughly coherent">Bruce</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.” <b>2</b>He said to them, “When you pray, say, ‘Our Father in heaven, may your name be kept holy. May your Kingdom come. May your will be done on earth, as it is in heaven. <b>3</b>Give us day by day our daily bread. <b>4</b>Forgive us our sins, for we ourselves also forgive everyone who is indebted to us. Bring us not into temptation, but deliver us from the evil one.’” <b>5</b>He said to them, “Which of you, if you go to a friend at midnight and tell him, ‘Friend, lend me three loaves of bread, <b>6</b>for a friend of mine has come to me from a journey, and I have nothing to set before him,’ <b>7</b>and he from within will answer and say, ‘Don’t bother me. The door is now shut, and my children are with me in bed. I can’t get up and give it to you’? <b>8</b>I tell you, although he will not rise and give it to him because he is his friend, yet because of his persistence, he will get up and give him as many as he needs. <b>9</b>“I tell you, keep asking, and it will be given you. Keep seeking, and you will find. Keep knocking, and it will be opened to you. <b>10</b>For everyone who asks receives. He who seeks finds. To him who knocks it will be opened. <b>11</b>“Which of you fathers, if your son asks for bread, will give him a stone? Or if he asks for a fish, he won’t give him a snake instead of a fish, will he? <b>12</b>Or if he asks for an egg, he won’t give him a scorpion, will he? <b>13</b>If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="547-L559">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And it came to pass, that, as he was praying in a certain place, when he ceased, one of his disciples said unto him, Lord, teach us to pray, as John also taught his disciples. <b>2</b>And he said unto them, When ye pray, say, Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done, as in heaven, so in earth. <b>3</b>Give us day by day our daily bread. <b>4</b>And forgive us our sins; for we also forgive every one that is indebted to us. And lead us not into temptation; but deliver us from evil. <b>5</b>And he said unto them, Which of you shall have a friend, and shall go unto him at midnight, and say unto him, Friend, lend me three loaves; <b>6</b>For a friend of mine in his journey is come to me, and I have nothing to set before him? <b>7</b>And he from within shall answer and say, Trouble me not: the door is now shut, and my children are with me in bed; I cannot rise and give thee. <b>8</b>I say unto you, Though he will not rise and give him, because he is his friend, yet because of his importunity he will rise and give him as many as he needeth. <b>9</b>And I say unto you, Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you. <b>10</b>For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened. <b>11</b>If a son shall ask bread of any of you that is a father, will he give him a stone? or if he ask a fish, will he for a fish give him a serpent? <b>12</b>Or if he shall ask an egg, will he offer him a scorpion? <b>13</b>If ye then, being evil, know how to give good gifts unto your children: how much more shall your heavenly Father give the Holy Spirit to them that ask him?</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="547-L559">Source text</a> · <a class="cite" data-src="grc" data-line="547-L559">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>Both translations follow the Majority Text, which gives Luke's prayer nearly in Matthew's words. The oldest manuscripts have a shorter prayer (see <a href="#forms">Two forms</a>). The KJV's “importunity” translates a Greek word meaning “shamelessness.”</p>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 1</div><h3>The request</h3><p>Jesus finishes praying. A disciple asks, “Lord, teach us to pray, as John taught his disciples.”</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 2–4</div><h3>The prayer</h3><p>“Father”: two lines for God's name and kingdom, three for our bread, our sins, our testing.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 5–8</div><h3>Midnight</h3><p>A friend knocks for bread at a barred door until the neighbor gets up and gives him all he needs.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 9–13</div><h3>How much more</h3><p>Keep asking, seeking, knocking. A father gives good things; the Father gives the Holy Spirit.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Matthew has the prayer in the Sermon on the Mount; Luke gives the day the disciples asked for it</h2>
+ <div class="two">
+  <div><h3>Taught once, or twice?</h3>
+   <div class="scrollx"><table class="stack">
+    <thead><tr><th>View</th><th>Who</th><th>Reasoning</th></tr></thead>
+    <tbody id="views"></tbody>
+   </table></div>
+   <p><b>What the evidence favors:</b> twice. A teacher repeats his central lessons, and Luke gives an occasion no one would invent. “Lk. would not invent this special incident” (<a class="cite" data-src="plummer" data-line="24162" data-k="would not invent">Plummer</a>).</p></div>
+  <div><h3>Jesus praying is what started it</h3>
+   <p>“Somehow the example of Jesus on this occasion stirred them to fresh interest in the subject” (<a class="cite" data-src="rwp" data-line="6971" data-k="example of Jesus">Robertson</a>). Plummer counts seven times that only Luke records Jesus praying, this among them; and “It was out of the fulness of His own experience that Jesus said, ‘Ask, and it shall be given you’” (<a class="cite" data-src="plummer" data-line="2611" data-k="seven occasions">Plummer</a>; <a class="cite" data-src="plummer" data-line="2624" data-k="fulness of His own experience">Plummer</a>). They waited until “he ceased; for they would not disturb him when he was at prayer” (<a class="cite" data-src="henry" data-line="1534" data-k="they would not disturb him">Henry</a>). Luke's other notes of Jesus' prayer are listed in Scene 11.</p>
+   <h3>When?</h3>
+   <p>Luke “shows no knowledge of time or place” (<a class="cite" data-src="plummer" data-line="24151" data-k="no knowledge of time">Plummer</a>). Edersheim puts it at the start of Jesus' ministry in Peraea, “from after the Feast of Tabernacles” (<a class="cite" data-src="elt" data-line="46733" data-k="Feast of Tabernacles">Edersheim</a>); Clarke, after Bishop Newcome, “between the feasts of tabernacles, and the dedication” (<a class="cite" data-src="clarke" data-line="2852" data-k="Bishop Newcome">Clarke</a>). Farrar thinks it belongs to Galilee (<a class="cite" data-src="farrar" data-line="12553" data-k="decisive rupture">Farrar</a>). On the project's chronology, autumn AD 32 <span class="flag">My calculation</span></p></div>
+ </div>
+</div></section>
+
+<section id="forms" class="band"><div class="wrap">
+ <h2>Luke's prayer is shorter than Matthew's; later copies filled it in</h2>
+ <p>The oldest Greek manuscripts (Sinaiticus, Vaticanus, L), the Vulgate and Origen give Luke's prayer without “our … in heaven,” “your will be done,” and “deliver us from evil” (<a class="cite" data-src="plummer" data-line="24236" data-k="NBL, Vulg">Plummer</a>; <a class="cite" data-src="godet2" data-line="2441" data-k="omitted by">Godet</a>; <a class="cite" data-src="bruce" data-line="12788" data-k="are wanting">Bruce</a>). The Majority Text, KJV and WEB have them (<a class="cite" data-src="grc" data-line="548-L550">Greek</a>). Bruce prints the short form:</p>
+ <div class="poem" style="background:var(--panel);border-radius:6px;padding:16px 20px;max-width:34em">
+  <span class="ln">Father! Hallowed be Thy name.</span>
+  <span class="ln">Come Thy kingdom.</span>
+  <span class="ln">The bread of each day give us daily.</span>
+  <span class="ln">And forgive our sins, for we also forgive every one owing us.</span>
+  <span class="ln">And bring us not into temptation.</span>
+ </div>
+ <p class="src"><a class="cite" data-src="bruce" data-line="12774" data-k="Father! Hallowed be Thy name">Bruce</a></p>
+ <div class="cards" id="formcards"></div>
+ <p><b>What it means for the game:</b> nothing in the teaching depends on it, since every added clause is in Matthew. Show Luke's short form, with a note that later copies, the KJV and the WEB add Matthew's words.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The disciples knew set prayers; Jesus gave one that sounds like them and is unlike them</h2>
+ <div class="two">
+  <div><h3>Teachers gave their pupils prayers</h3>
+   <p>“Nothing is known of a form of prayer taught by the Baptist; but Rabbis sometimes drew up such forms for their disciples” (<a class="cite" data-src="plummer" data-line="24196" data-k="Rabbis">Plummer</a>). Jews prayed “regularly three times a day,” and John “had given a form to his disciples” (<a class="cite" data-src="godet2" data-line="2462" data-k="three times a day">Godet</a>). John's disciples “often fast and pray” (5:33) (<a class="cite" data-src="web" data-line="263">Luke 5:33</a>). JFB: “we may be sure he never taught his disciples to say, ‘Our Father’” (<a class="cite" data-src="jfb" data-line="1316" data-k="never taught his disciples">JFB</a>).</p>
+   <h3>The Eighteen Benedictions</h3>
+   <p>The main synagogue prayer, said “before the ark.” Its first three and last three blessings are the oldest: “There can be no reasonable doubt that these were said at worship in the synagogues, when our Lord was present” (<a class="cite" data-src="esocial" data-line="7348" data-k="eighteen eulogies">Edersheim</a>; <a class="cite" data-src="esocial" data-line="7352" data-k="no reasonable doubt">Edersheim</a>). Farrar: comparing the Benedictions with the Lord's Prayer “is deeply instructive” (<a class="cite" data-src="farrar" data-line="12570" data-k="18 Benedictions">Farrar</a>).</p>
+   <div class="pair">
+    <div style="--k:var(--c3)"><div class="lbl">Third Benediction</div><div class="s">“Thou art holy, and Thy Name is holy; and the holy ones praise Thee every day.”</div><p class="src"><a class="cite" data-src="esocial" data-line="7393" data-k="Thy Name is holy">Edersheim</a> · compare “your name be holy”</p></div>
+    <div style="--k:var(--c3)"><div class="lbl">Evening prayer after the Shema</div><div class="s">“Keep far from us the enemy … Keep Satan from before and from behind us.”</div><p class="src"><a class="cite" data-src="esocial" data-line="7335" data-k="Keep Satan">Edersheim</a> · compare “deliver us from the evil one”</p></div>
+   </div>
+   <p class="src">The Kaddish (“Magnified and sanctified be his great name … may he establish his kingdom”) is the other prayer usually compared. It is not in the archive <span class="flag">Not from the archive</span></p></div>
+  <div><h3>Like them in words, unlike them in spirit</h3>
+   <p>Edersheim: “the form, and sometimes even the spirit, approached closely to the words of our Lord. On the other hand, it would be folly to deny that the Lord's Prayer, in its sublime spirit, tendency, combination, and succession of petitions, is unique”; “forgive us our debts” has “no true parallel in Jewish theology” (<a class="cite" data-src="elt" data-line="28907" data-k="freely admitted">Edersheim</a>; <a class="cite" data-src="elt" data-line="28915" data-k="no true parallel">Edersheim</a>).</p>
+   <p>Farrar: the Talmud's parallels are “only to some of the clauses,” “mostly distant and imperfect,” and the Mishnah “was not committed to writing till the second century after Christ” (<a class="cite" data-src="farrar" data-line="12580" data-k="parallels are only">Farrar</a>). Godet: “the originality … is not in the words; it is in the filial feeling” (<a class="cite" data-src="godet2" data-line="2519" data-k="originality">Godet</a>). Plummer: it is “not addressed to the ‘Lord God of Israel,’ nor does it ask for blessings upon Israel” (<a class="cite" data-src="plummer" data-line="24251" data-k="free from Jewish elements">Plummer</a>).</p>
+   <h3>“Father” was rare</h3>
+   <p>“In O.T. God is seldom spoken of as a Father, and then in reference to the nation … not to the individual” (<a class="cite" data-src="plummer" data-line="24227" data-k="seldom spoken of as a Father">Plummer</a>). “The pious Israelite felt himself the servant of Jehovah, not His child” (<a class="cite" data-src="godet2" data-line="2508" data-k="not His child">Godet</a>). Farrar points to Romans 8:15 (<a class="cite" data-src="farrar" data-line="12588" data-k="Rom. viii. 15">Farrar</a>), where Paul uses the Aramaic <i>Abba</i>, “Father.” That <i>Abba</i> lies behind Luke's bare “Father” is a common view <span class="flag">Not from the archive</span></p></div>
+ </div>
+</div></section>
+
+<section id="bread" class="band"><div class="wrap">
+ <h2>“Daily bread”: a word no one had seen before, and a gift like the manna</h2>
+ <p><i>Epiousios</i> “appears here first in Greek literature, and is the only epithet in the whole Prayer” (<a class="cite" data-src="plummer" data-line="24287" data-k="remarkable word">Plummer</a>). Origen thought the evangelists had coined it (<a class="cite" data-src="farrar" data-line="23022" data-k="invented by the Evangelists">Farrar</a>; <a class="cite" data-src="godet2" data-line="2595" data-k="Origan">Godet</a>). Three main readings:</p>
+ <div class="cards" id="epiousios"></div>
+ <div class="ledger">
+  <div class="end"><span class="r">Exodus 16:4 · the manna</span><q>“The people shall go out and gather a day’s portion every day.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Bread one day at a time</div>
+  <div class="end"><span class="r">Luke 11:3</span><q>“Give us day by day our daily bread.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="exod" data-line="2098" data-k="Exodus 16:1-17:7">Exodus 16</a> · Clarke on Exodus 16:19: “is not that petition in our Lord's prayer founded on this very circumstance?” (<a class="cite" data-src="exod" data-line="2572" data-k="daily bread">Clarke</a>) · The rabbis taught “that the Manna fell only for each day, in order that thought of their daily dependence might call forth constant faith” (<a class="cite" data-src="elt" data-line="46772" data-k="Manna fell only for each day">Edersheim</a>).</p>
+ <p>Luke's verb is present tense, “keep on giving,” where Matthew's is “a single act” (<a class="cite" data-src="rwp" data-line="6982" data-k="keep on giving">Robertson</a>). Plummer: Luke asks “Continually give us day by day our bread for the coming day.” “One stage in advance is asked for, but no more: ‘one step enough for me’” (<a class="cite" data-src="plummer" data-line="24361" data-k="one step enough">Plummer</a>).</p>
+</div></section>
+
+<section id="midnight" class="band"><div class="wrap">
+ <h2>A guest at midnight, a barred door, a family asleep in one room</h2>
+ <div class="two">
+  <div>
+   <div class="stage">
+    <svg id="house" viewBox="0 0 420 260" role="img" aria-label="Schematic of a one-room house at night. Inside, a raised platform along the back wall where the father and his children sleep together. The door at the front is barred. Outside, the friend knocks; behind him the traveler who has just arrived."></svg>
+   </div>
+   <p class="src">A schematic, not a reconstruction. The platform bed and wooden bolt are from Easton and Edersheim; the arrangement is mine <span class="flag">My observation</span></p>
+  </div>
+  <div class="cards" id="night" style="grid-template-columns:minmax(0,1fr)"></div>
+ </div>
+ <h3>“Shameless persistence”</h3>
+ <p><i>Anaideia</i>: “From <i>anaidēs</i>, shameless … shamelessness, impudence. An old word, but here alone in the N.T.” (<a class="cite" data-src="rwp" data-line="7045" data-k="shamelessness, impudence">Robertson</a>). Farrar: “unblushing persistence, which is not however selfish, but that he may do his duty towards another” (<a class="cite" data-src="farrar" data-line="12708" data-k="shamelessness">Farrar</a>). Bruce: “the total disregard of domestic privacy and comfort shown by persistent knocking” (<a class="cite" data-src="bruce" data-line="12925" data-k="total dis">Bruce</a>). The Vulgate adds “if he shall continue knocking”; not in the Greek, but “necessarily implied” (<a class="cite" data-src="clarke" data-line="2874" data-k="if he persevere knocking">Clarke</a>; <a class="cite" data-src="barnes" data-line="3625" data-k="continue knocking">Barnes</a>).</p>
+ <p>Every source in the archive takes the shamelessness as the asker's. Some modern scholars read it as the sleeper's: he gets up to avoid the shame of refusing a guest, since the village's honor is at stake <span class="flag">Not from the archive</span>. Verses 9–10, “keep asking … keep knocking,” fit the asker's persistence.</p>
+ <h3>Ask, seek, knock</h3>
+ <p>“All the figures appear to be borrowed from that example”: asking (the friend's cries), seeking (finding the door in the night), knocking, with “increasing energy in the face of multiplying obstacles” (<a class="cite" data-src="godet2" data-line="2878" data-k="borrowed from that example">Godet</a>; <a class="cite" data-src="godet2" data-line="2882" data-k="increasing energy">Godet</a>). “They are all pres. imperat. ‘Continue asking, seeking, knocking’” (<a class="cite" data-src="plummer" data-line="24539" data-k="Continue asking">Plummer</a>). Edersheim: “the emphasis … [is] in the word every one” (<a class="cite" data-src="elt" data-line="49038" data-k="every one">Edersheim</a>).</p>
+ <h3>Bread or stone, fish or snake, egg or scorpion</h3>
+ <div class="pair" id="gifts"></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Luke names no place: “a certain place” somewhere on the journey</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the Jordan valley and Judea with Capernaum, Beth-Abara near Beisan, the traditional baptism site near Jericho, Bethany and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. Coordinates are approximate and mine <span class="flag">Not from the archive</span>. None of these is known to be the place; they are the sources' guesses.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Why it is suggested</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="spirit" class="band"><div class="wrap">
+ <h2>Matthew says “good things”; Luke says “the Holy Spirit,” a thread through Luke and Acts</h2>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Matthew 7:11</div><div class="s">“How much more will your Father who is in heaven give good things to those who ask him!”</div><p class="src">Wording from my own knowledge <span class="flag">Not from the archive</span></p></div>
+  <div style="--k:var(--c1)"><div class="lbl">Luke 11:13</div><div class="s">“How much more will your heavenly Father give the Holy Spirit to those who ask him?”</div><p class="src"><a class="cite" data-src="web" data-line="559">WEB</a></p></div>
+ </div>
+ <p>“Only here Jesus adds the Holy Spirit … as the great gift (the summum bonum)” (<a class="cite" data-src="rwp" data-line="7076" data-k="summum bonum">Robertson</a>). Bede: “the Holy Spirit is the fullness of God's gifts” (<a class="cite" data-src="catena" data-line="4447" data-k="fullness of God's gifts">Catena</a>). Calvin: “This does not exclude other benefits, but points out what we ought chiefly to ask” (<a class="cite" data-src="calvin1" data-line="14954" data-k="Luke says the Holy">Calvin</a>).</p>
+ <div class="odds">
+  <div style="--k:var(--c3)"><div class="big">5 · 4 · 4</div><p>“Holy Spirit” in Matthew, Mark and John</p></div>
+  <div style="--k:var(--c1)"><div class="big">12</div><p>in Luke's Gospel</p></div>
+  <div style="--k:var(--red)"><div class="big">41</div><p>in Acts. <a class="cite" data-src="plummer" data-line="2346" data-k="Holy Spirit">Plummer</a></p></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>The Spirit</th></tr></thead>
+  <tbody id="spiritrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>No prophecy is fulfilled; the prayer is built from Israel's own words to God</h2>
+ <p>The index has three rows for these verses (Isa 63:16; Ezek 36:23; Exod 16:4). The commentators add more.</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 63:16 · c. 700 BC</span><q>“You, Yahweh, are our Father. Our Redeemer from everlasting is your name.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The Father and his name</div>
+  <div class="end"><span class="r">Luke 11:2</span><q>“Father, may your name be kept holy.”</q></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">No prediction is listed for these verses. Verse 13 is a promise; within Luke it points to “the promise of my Father” (24:49) and to Pentecost (Acts 2) (<a class="cite" data-src="web" data-line="1220">Luke 24:49</a>; <a class="cite" data-src="joel" data-line="75" data-k="Joel 2:28-30">Joel 2:28–30</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>After watching Jesus pray, a disciple asked him to teach them to pray, as John the Baptist had taught his followers. Luke, more than any other Gospel, shows Jesus praying.</li>
+  <li>Jesus gave a short prayer: “Father, may your name be holy; may your kingdom come; give us each day our daily bread; forgive us our sins, for we forgive everyone who owes us; and do not bring us into temptation.” Matthew's longer form is the one most people know; later copies of Luke borrowed its words.</li>
+  <li>God comes first (his name, his kingdom), then our needs (bread, forgiveness, protection). It says “us,” not “me.”</li>
+  <li>The Old Testament rarely calls God “Father,” and then for Israel as a nation. Jesus teaches each disciple to come to God as a child to a father.</li>
+  <li>“Daily bread” is real food, one day at a time, as God gave manna in the wilderness. The Greek word for “daily” is so rare its exact meaning is still debated.</li>
+  <li>At midnight, a man with an unexpected guest knocks at a neighbor's barred door. The family is asleep in one room; the neighbor doesn't want to get up. The man's shameless persistence gets him the bread.</li>
+  <li>God is not like the grumpy neighbor: “how much more” will he answer. So keep asking, seeking, knocking. No father gives a snake for a fish or a scorpion for an egg.</li>
+  <li>The best gift the Father gives those who ask is the Holy Spirit, a gift that runs through Luke and on into Acts.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 11:1–13, especially the short text of Luke's prayer; <i>epiousios</i>; <i>Abba</i> behind “Father”; the Kaddish and the Eighteen Benedictions as parallels, with their dates; whether <i>anaideia</i> is the asker's persistence or the sleeper's shame; whether three loaves were a meal for one; “Holy Spirit” against “good things.”</li>
+  <li><b>From my own knowledge, not the archive:</b> the year AD 32; the Kaddish; <i>Abba</i> and Romans 8:15; the “sleeper's shame” reading; the Mount of Olives tradition; the wording of Matthew 6:9–13 and 7:11; the WEB wording of Proverbs 30:8, Isaiah 49:15 and Genesis 32:26; Acts 1:14 and 2; the links to 10:27, 22:42 and Malachi 1:6; the house schematic and the map coordinates.</li>
+  <li><b>Not verified:</b> where and when the prayer was taught; once or twice; which form of Luke's text is original; the meaning of <i>epiousios</i>.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="43-the-lords-prayer-friend-at-midnight.md">Scene 43 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 43. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: the two prayers ----------
+// Each row: label group, Luke (oldest copies, null = absent), Luke in KJV/WEB if different, Matthew.
+const ROWS = [
+ {g:"addr", lk:"Father", kjv:"Our Father in heaven", mt:"Our Father in heaven"},
+ {g:"god", lk:"May your name be kept holy", mt:"May your name be kept holy"},
+ {g:"god", lk:"May your kingdom come", mt:"May your kingdom come"},
+ {g:"god", lk:null, kjv:"Your will be done, as in heaven, so on earth", mt:"Your will be done, on earth as in heaven"},
+ {g:"us", lk:"Give us day by day our daily bread", mt:"Give us today our daily bread"},
+ {g:"us", lk:"Forgive our sins, for we forgive our debtors", mt:"Forgive our debts, as we forgave our debtors"},
+ {g:"us", lk:"Bring us not into temptation", mt:"Bring (lead) us not into temptation"},
+ {g:"us", lk:null, kjv:"But deliver us from evil", mt:"But deliver us from the evil one"},
+ {g:"end", lk:null, kjv:null, mt:"[For yours is the kingdom …] later copies"}
+];
+const Y0 = 30, RH = 40;
+{
+ let h = `<text class="bd lk" x="40" y="16">LK</text><text class="grp" x="62" y="16">Luke 11:2–4</text><text class="bd mt" x="200" y="16">MT</text><text class="grp" x="222" y="16">Matthew 6:9–13</text>`;
+ ROWS.forEach((r, i) => {
+  const y = Y0 + i * RH;
+  h += `<g class="row pick" id="r${i}" tabindex="0" role="button" aria-label="Line ${i + 1}: ${r.mt.replace(/[\[\]…]/g, "")}">`;
+  h += `<rect class="hl" x="34" y="${y}" width="364" height="${RH - 3}" rx="4"/>`;
+  h += `<rect class="cell" x="34" y="${y}" width="364" height="${RH - 3}" rx="4"/>`;
+  h += `<rect id="lkbox${i}" class="${r.lk ? "" : "none"}" x="62" y="${y + 3}" width="332" height="16" rx="3" fill="none"/>`;
+  h += `<text class="bd lk" x="40" y="${y + 15}">LK</text><text class="tx" id="lk${i}" x="66" y="${y + 15}"></text>`;
+  h += `<text class="bd mt" x="40" y="${y + 32}">MT</text><text class="tx" x="66" y="${y + 32}">${r.mt}</text></g>`;
+ });
+ const br = (a, b, lbl) => { const y1 = Y0 + a * RH + 2, y2 = Y0 + (b + 1) * RH - 5, ym = (y1 + y2) / 2; return `<path class="brk" d="M28,${y1} h-6 V${y2} h6"/><text class="grp" transform="translate(14,${ym}) rotate(-90)" text-anchor="middle">${lbl}</text>`; };
+ h += br(1, 3, "God's cause") + br(4, 7, "our needs");
+ const yb = Y0 + ROWS.length * RH + 4;
+ h += `<rect class="band" x="0" y="${yb}" width="400" height="52" rx="5"/><text class="bl" id="otl" x="12" y="${yb + 18}"></text><text class="bq" id="otq" x="12" y="${yb + 40}"></text>`;
+ h += `<rect class="spirit" id="spr" x="32" y="${Y0 - 2}" width="368" height="${RH + 1}" rx="5"/>`;
+ $("pic").innerHTML = h;
+}
+let mode = "old";
+function paintLuke() {
+ ROWS.forEach((r, i) => {
+  const t = $("lk" + i), box = $("lkbox" + i);
+  if (mode === "kjv" && r.kjv !== undefined && r.kjv !== null && r.kjv !== r.lk) { t.textContent = r.kjv + " · from Mt"; t.setAttribute("class", "tx kjv"); box.setAttribute("class", "add"); }
+  else if (r.lk) { t.textContent = r.lk; t.setAttribute("class", "tx"); box.setAttribute("class", ""); }
+  else { t.textContent = r.g === "end" ? "none in any copy of Luke" : "not in the oldest copies"; t.setAttribute("class", "tx gone"); box.setAttribute("class", "none"); }
+ });
+}
+// Band text for each step: [label, quotation]
+const BAND = [
+ ["LUKE 5:33 · JOHN'S DISCIPLES", "“John's disciples often fast and pray”"],
+ ["OLD TESTAMENT · ISAIAH 63:16", "“You, Yahweh, are our Father”"],
+ ["OLD TESTAMENT · EZEKIEL 36:23", "“I will sanctify my great name”"],
+ ["OLD TESTAMENT · DANIEL 2:44", "“The God of heaven will set up a kingdom”"],
+ ["OLD TESTAMENT · PSALM 103:20 (GREEK 102:20)", "angels “who perform his bidding”"],
+ ["OLD TESTAMENT · EXODUS 16:4; PROVERBS 30:8", "“a day's portion every day”"],
+ ["OLD TESTAMENT · PSALM 103:3", "“who forgives all your sins”"],
+ ["GENESIS 22:1, AS GODET AND CALVIN READ IT", "God tests, as he tested Abraham; he does not entice"],
+ ["JEWISH EVENING PRAYER", "“Keep Satan from before and from behind us”"],
+ ["JEWISH PRAYER", "the common Jewish ascription of praise"],
+ ["OLD TESTAMENT · JOEL 2:28", "“I will pour out my Spirit on all flesh”"]
+];
+const ROWOF = [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 0];
+const CAPS = [
+ "Nine lines. LK is Luke, MT is Matthew. Dashed boxes are lines missing from the oldest copies of Luke; switch to the KJV text to see what later copies added.",
+ "The address. Luke: one word. Matthew (and later copies of Luke): “Our Father in heaven.”",
+ "The first petition, the same in both.",
+ "The second petition, the same in both.",
+ "Matthew's third petition. The oldest copies of Luke do not have it.",
+ "Luke: “keep on giving … day by day.” Matthew: “give … today.”",
+ "Luke: “sins,” but “indebted” in the second half. Matthew: “debts.”",
+ "The same in both. “Bring” is closer to the Greek than “lead.”",
+ "Matthew's last petition. The oldest copies of Luke do not have it.",
+ "The doxology is in no copy of Luke and not in the oldest copies of Matthew.",
+ "The lesson ends where the prayer began: with the Father, who gives the Holy Spirit."
+];
+const MOM = [
+ {t:"The request", h:"“Lord, teach us to pray”", p:"Jesus has finished praying. One disciple asks for a prayer, “as John also taught his disciples.” “Nothing is known of a form of prayer taught by the Baptist; but Rabbis sometimes drew up such forms for their disciples.” Step through the lines, or tap one.", s:c("Plummer","plummer",24196,"Rabbis") + " · " + c("Robertson","rwp",6971,"example of Jesus") + " · " + c("Luke 5:33","web",263,"")},
+ {t:"Father", h:"One word: “Father”", p:"“In O.T. God is seldom spoken of as a Father, and then in reference to the nation … not to the individual.” Isaiah 63:16 is one of the few: “You, Yahweh, are our Father.” The title holds “the double feeling of submission and confidence.” “Our … in heaven” is “a gloss taken from Matthew.”", s:c("Plummer","plummer",24227,"seldom spoken of as a Father") + " · " + c("Isaiah 63:16","isa",4979,"Isaiah 63:16") + " · " + c("Godet","godet2",2505,"submission and confidence") + " · " + c("Godet","godet2",2502,"gloss taken from Matthew")},
+ {t:"The name", h:"“May your name be kept holy”", p:"“Let it be acknowledged to be holy, treated as holy, venerated.” In Ezekiel God promises to do it himself: “I will sanctify my great name, which has been profaned among the nations.” Compare the synagogue's Third Benediction: “Thou art holy, and Thy Name is holy.”", s:c("Plummer","plummer",24255,"acknowledged to be holy") + " · " + c("Ezekiel 36:23","ezek",1138,"Ezekiel 36:23") + " · " + c("Edersheim","esocial",7393,"Thy Name is holy")},
+ {t:"The kingdom", h:"“May your kingdom come”", p:"Perhaps better “dominion”: “Thy sway be extended from heaven to this world.” Calvin: God reigns when people “voluntarily devote and submit themselves to be governed by him.” TSK sets it beside Daniel's kingdom that “will never be destroyed.”", s:c("Plummer","plummer",24270,"dominion") + " · " + c("Calvin","calvin1",13518,"voluntarily devote") + " · " + c("Daniel 2:44–45","dan",173,"Daniel 2:44-45") + " · " + c("TSK","tsk",1053,"Da 2:44")},
+ {t:"Your will", h:"“Your will be done” (Matthew)", p:"Godet: in Luke this is “certainly an importation from Matthew,” though “there is no reason for doubting that it belongs to the Lord's Prayer as Jesus uttered it.” “As in heaven” recalls the angels “who perform his bidding” (Ps 103:20). In Gethsemane Jesus prays it himself: “not my will, but yours, be done” (22:42).", s:c("Godet","godet2",2561,"importation from Matthew") + " · " + c("Farrar","farrar",12627,"as in heaven") + " · " + c("Psalm 103 (Greek)","ps",2855,"Psalm 103:3") + " · " + c("Luke 22:42","web",1080,"")},
+ {t:"Bread", h:"“Give us day by day our daily bread”", p:"Present tense: “keep on giving.” Like the manna, “a day's portion every day.” Godet and Farrar hear Proverbs 30:8, “feed me with food convenient for me.” “No poor man will hesitate about the sense which is to be given to this petition.”", s:c("Robertson","rwp",6982,"keep on giving") + " · " + c("Exodus 16","exod",2098,"Exodus 16:1-17:7") + " · " + c("Godet","godet2",2619,"Proverbs (xxx. 8)") + " · " + c("Godet","godet2",2588,"No poor")},
+ {t:"Forgiveness", h:"“Forgive us our sins”", p:"Matthew says “debts.” Bruce: “Lk. avoids making our forgiving and God's parallel: we forgive debts, God sins.” Godet hears the same argument as verse 13: if we who are evil forgive our debtors, “how much more wilt not Thou, Father.” Psalm 103: “who forgives all your sins.”", s:c("Bruce","bruce",12800,"we forgive debts, God sins") + " · " + c("Godet","godet2",2678,"ver. 1 3") + " · " + c("Psalm 103:3","ps",2855,"Psalm 103:3")},
+ {t:"Temptation", h:"“Bring us not into temptation”", p:"“‘Bring us not’ is a better translation than ‘lead us not.’ There is no such thing as God enticing one to sin (James 1:13).” God “tempted” Abraham in the sense of testing (Gen 22:1). In Gethsemane: “Pray that you don't enter into temptation” (22:40).", s:c("Robertson","rwp",7001,"better translation") + " · " + c("Godet","godet2",2734,"Gen. xxii. 1") + " · " + c("Luke 22:40","web",1078,"")},
+ {t:"Deliverance", h:"“But deliver us from the evil one” (Matthew)", p:"In Luke “an interpolation derived from Matthew.” Augustine read Luke's short form as one petition: “Do not this, but this.” The synagogue's evening prayer asked God to “Keep Satan from before and from behind us.”", s:c("Godet","godet2",2780,"interpolation") + " · " + c("Augustine in the Catena","catena",4385,"Do not this, but this") + " · " + c("Edersheim","esocial",7335,"Keep Satan")},
+ {t:"The doxology", h:"“For yours is the kingdom …”", p:"“There is no vestige of the doxology found in Matthew, in any copy of St. Luke's Gospel.” It is “wanting in the oldest copies of Matthew” too, “an appendix due to the liturgical use.” Edersheim thinks it came from “the common Jewish ascription.”", s:c("Clarke","clarke",2854,"no vestige of the doxology") + " · " + c("Godet","godet2",2784,"not found in any MS. of Luke") + " · " + c("Edersheim","elt",28994,"closing doxology")},
+ {t:"How much more", h:"“Your heavenly Father will give the Holy Spirit”", p:"The lesson “brings us back to the starting-point: the title Father given to God.” Where Matthew has “good things,” Luke has the Holy Spirit, “the great gift.” Some early copies even read, in place of a petition, “Let thy Holy Spirit come upon us and cleanse us.”", s:c("Godet","godet2",2934,"starting-point") + " · " + c("Robertson","rwp",7076,"summum bonum") + " · " + c("Plummer","plummer",24296,"gift of the Spirit") + " · " + c("Joel 2:28–30","joel",75,"Joel 2:28-30")}
+];
+const steps = Scene.stepper("steps", MOM, i => {
+ const r = ROWOF[i];
+ ROWS.forEach((_, j) => $("r" + j).classList.toggle("on", j === r));
+ $("pic").classList.toggle("sel", r >= 0);
+ $("spr").classList.toggle("on", i === MOM.length - 1);
+ $("otl").textContent = BAND[i][0]; $("otq").textContent = BAND[i][1];
+ $("cap").textContent = CAPS[i];
+}, {unit:"Line", next:"Next", prev:"Previous"});
+ROWS.forEach((_, j) => {
+ const g = $("r" + j), go = () => steps.show(ROWOF.indexOf(j));
+ g.addEventListener("click", go);
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+});
+for (const b of document.querySelectorAll("#mode button")) b.addEventListener("click", () => {
+ mode = b.dataset.m;
+ for (const x of document.querySelectorAll("#mode button")) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }
+ paintLuke();
+});
+paintLuke();
+
+// ---------- The house at midnight (static schematic) ----------
+{
+ let h = `<rect class="w" x="40" y="40" width="250" height="180" rx="3"/>`;
+ h += `<rect class="pl" x="42" y="42" width="246" height="62"/><text class="lb" x="165" y="120" text-anchor="middle">raised platform: the family's bed</text>`;
+ h += [70, 105, 140, 175, 230].map((x, i) => `<circle class="zz" cx="${x}" cy="72" r="${i === 4 ? 11 : 8}"/>`).join("") + `<text class="lb" x="230" y="96" text-anchor="middle">father</text><text class="lb" x="122" y="96" text-anchor="middle">children</text>`;
+ h += `<text class="lb" x="165" y="170" text-anchor="middle">one room, perhaps “eight or ten yards square”</text>`;
+ h += `<line class="bar" x1="288" y1="150" x2="288" y2="210"/><line x1="276" y1="180" x2="300" y2="180" stroke="var(--c2)" stroke-width="3"/><text class="lb" x="282" y="236" text-anchor="end">door barred</text>`;
+ h += `<circle class="k" cx="330" cy="180" r="11"/><text class="lb" x="330" y="208" text-anchor="middle">the friend</text>`;
+ h += `<path class="kn" d="M306,166 q-6,14 0,28 M312,160 q-9,20 0,40"/>`;
+ h += `<circle cx="385" cy="150" r="9" fill="var(--c3)"/><text class="lb" x="385" y="134" text-anchor="middle">traveler</text>`;
+ h += `<text class="lb" x="165" y="28" text-anchor="middle">midnight</text>`;
+ $("house").innerHTML = h;
+}
+Scene.cards("night", [
+ ["Why travel at night?", "“In the East it is common to travel by night to avoid the heat.” The hour was “seasonable from the traveller's point of view, while unseasonable from the point of view of people at home.” " + c("Plummer","plummer",24484,"travel by night") + " · " + c("Bruce","bruce",12839,"seasonable")],
+ ["Why no bread?", "“Bread for the day was baked every morning. It is rather to be wondered at that a man with a family of children … had any over.” A guest had to be fed: “hospitality demands it.” " + c("Bruce","bruce",12847,"baked every morning") + " · " + c("Edersheim","elt",48990,"hospitality demands it")],
+ ["Why three loaves?", "Godet: “One of the loaves is for the traveller; the second for the host … the third will be their reserve.” Plummer: “no need to seek any meaning in the number three.” " + c("Godet","godet2",2860,"One of the loaves") + " · " + c("Plummer","plummer",24494,"number three")],
+ ["Why won't he get up?", "“It is the common practice--for a whole family--parents, children, and servants--to sleep in the same room.” The bed was often “the divan or platform along the sides of the house.” The door was “barred for the night.” " + c("Barnes","barnes",3615,"same room") + " · " + c("Easton","easton",2184,"divan or platform") + " · " + c("Bruce","bruce",12855,"barred for the night") + " · " + c("Edersheim","esocial",2673,"wooden bolts")]
+]);
+$("gifts").innerHTML = [
+ ["var(--c4)", "Bread / stone", "A round loaf and a round stone. “A stone for a loaf” was probably a proverb. " + c("Plummer","plummer",24578,"proverbial")],
+ ["var(--c3)", "Fish / snake", "A fish and an eel-like snake. Clarke: “the utmost similitude between some fish, especially those of the eel kind, and serpents.” " + c("Clarke","clarke",2886,"eel kind")],
+ ["var(--c2)", "Egg / scorpion", "Only in Luke. “When its limbs are closed round it, it is egg-shaped.” Bruce: “a little round lobster-like animal … with a sting in its tail.” " + c("Plummer","plummer",24576,"egg-shaped") + " · " + c("Bruce","bruce",12965,"lobster-like")]
+].map(d => `<div style="--k:${d[0]}"><div class="lbl">${d[1]}</div><p class="s" style="font-size:17px">${d[2]}</p></div>`).join("");
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["1", "“teach us”", "<i>didaxon hēmas</i>", "Jesus had taught by “precept” and “example (Luke 9:29).” " + c("Robertson","rwp",6971,"example of Jesus")],
+ ["2", "“Father”", "<i>Pater</i>", "One word in the oldest copies of Luke; “Our … in heaven” from Matthew. " + c("Godet","godet2",2501,"single word Father")],
+ ["2", "“hallowed”", "<i>hagiasthētō</i>", "“Let it be acknowledged to be holy, treated as holy, venerated.” " + c("Plummer","plummer",24255,"acknowledged to be holy")],
+ ["3", "“give”", "<i>didou</i>", "Present: “keep on giving”; Matthew's <i>dos</i> is “a single act.” " + c("Robertson","rwp",6980,"a single act")],
+ ["3", "“daily”", "<i>epiousios</i>", "A new word, “the only epithet in the whole Prayer.” See below. " + c("Plummer","plummer",24287,"remarkable word")],
+ ["4", "“sins … indebted”", "<i>hamartias … opheilonti</i>", "Matthew: “debts.” “We forgive debts, God sins.” " + c("Bruce","bruce",12800,"we forgive debts, God sins")],
+ ["4", "“bring us not”", "<i>mē eisenenkēs</i>", "“A better translation than ‘lead us not.’” " + c("Robertson","rwp",7001,"better translation")],
+ ["5", "“lend me”", "<i>chrēson moi</i>", "Lending “as a matter of friendly interest,” not for profit. Only here in the New Testament. " + c("Robertson","rwp",7012,"friendly interest")],
+ ["7", "“don't bother me”", "<i>mē moi kopous pareche</i>", "“Stop furnishing troubles to me.” He does not say “friend.” " + c("Robertson","rwp",7024,"Stop furnishing troubles") + " · " + c("Farrar","farrar",12697,"rough and discouraging")],
+ ["7", "“the door is shut”", "<i>kekleistai</i>", "Perfect: “shut to stay shut. Oriental locks are not easy to unlock.” " + c("Robertson","rwp",7028,"Oriental locks")],
+ ["8", "“persistence”", "<i>anaideia</i>", "“Shamelessness, impudence.” Only here in the New Testament. " + c("Robertson","rwp",7045,"shamelessness, impudence")],
+ ["9", "“keep asking”", "<i>aiteite</i>", "Present imperatives: “Continue asking, seeking, knocking,” “a climax of increasing earnestness.” " + c("Plummer","plummer",24539,"Continue asking")],
+ ["13", "“being evil”", "<i>ponēroi huparchontes</i>", "“Being evil from the first, evil already.” " + c("Plummer","plummer",24584,"Being evil")],
+ ["13", "“the Holy Spirit”", "<i>pneuma hagion</i>", "“The great gift (the summum bonum)”; Matthew has “good things.” " + c("Robertson","rwp",7076,"summum bonum")]
+]);
+
+// ---------- Once or twice ----------
+Scene.rows("views", [
+ ["Twice: in the Sermon, and again on request", "Plummer (possible); Farrar; Edersheim; Clarke", "“Christ may have delivered the Prayer once spontaneously to a large number of disciples, and again at the request of a disciple to a smaller group.” " + c("Plummer","plummer",24155,"Both arrangements may be right") + " · " + c("Farrar","farrar",12574,"Sermon on the Mount") + " · " + c("Edersheim","elt",46762,"repeat")],
+ ["Once, here; Matthew groups it with the Sermon", "Godet", "A repetition is “far from probable”; “Matthew teaches, Luke relates.” " + c("Godet","godet2",2420,"far from probable") + " · " + c("Godet","godet2",2432,"Matthew teaches, Luke relates")],
+ ["Undecided", "Calvin; Bruce", "Calvin: “I am unwilling to debate with any person.” Bruce: it “cannot be ascertained.” " + c("Calvin","calvin1",13371,"once only or twice") + " · " + c("Bruce","bruce",12650,"cannot be ascertained")]
+]);
+
+// ---------- Two forms ----------
+Scene.cards("formcards", [
+ ["The case for the short form", "Plummer: “The widespread omission is inexplicable, if the three clauses are genuine; the widespread insertion is quite intelligible, if they are not.” Copyists “would regard the abbreviation of such a prayer as intolerable.” Origen says his copies of Luke lacked them. " + c("Plummer","plummer",24208,"assimilated to Mt.") + " · " + c("Plummer","plummer",24213,"intolerable") + " · " + c("Plummer","plummer",24216,"Origen")],
+ ["Godet, Clarke, Robertson", "“A gloss taken from Matthew”; “certainly an importation from Matthew.” Clarke: the variations come “from the desire of rendering this similar to that in Matthew.” " + c("Godet","godet2",2502,"gloss taken from Matthew") + " · " + c("Clarke","clarke",2854,"desire of rendering this similar") + " · " + c("Robertson","rwp",6976,"oldest documents")],
+ ["A caution", "Edersheim advises readers, “before accepting the proposed alterations” of the Revised Version, to consult Canon Cook, who defended the received text. " + c("Edersheim","elt",47062,"proposed alterations")],
+ ["Augustine on the five petitions", "Luke “has suggested by his brevity how those seven are to be understood”: “deliver us” is part of “lead us not,” “Do not this, but this.” " + c("Catena","catena",4357,"comprehended it in five") + " · " + c("Catena","catena",4385,"Do not this, but this")],
+ ["No doxology", "“No vestige of the doxology … in any copy of St. Luke's Gospel”; in Matthew “no doubt a liturgical addition.” " + c("Clarke","clarke",2854,"no vestige of the doxology") + " · " + c("Plummer","plummer",24464,"liturgical addition")],
+ ["“Your Holy Spirit come upon us”", "A few early writers read in Luke, instead of a petition, “Let thy Holy Spirit come upon us and cleanse us.” Not original, but it ties the prayer to verse 13. " + c("Plummer","plummer",24296,"gift of the Spirit") + " · " + c("Farrar","farrar",12620,"early gloss") + " · " + c("Gregory of Nyssa in the Catena","catena",4347,"May Your Holy Spirit come upon us")]
+]);
+
+// ---------- Epiousios ----------
+Scene.cards("epiousios", [
+ ["“For the coming day”", "From <i>epienai</i>, “the coming day”: Plummer with Lightfoot and others; “the testimony of the most ancient Versions is strongly in favour.” Lightfoot, via Farrar: “daily” is “a fairly adequate representation.” Jerome reports the Gospel of the Hebrews read “tomorrow's bread.” " + c("Plummer","plummer",24313,"the coming day") + " · " + c("Farrar","farrar",23057,"fairly adequate") + " · " + c("Godet","godet2",2601,"Gospel of the Hebrews")],
+ ["“Needful,” enough to live on", "From <i>ousia</i>: “Give us day by day bread sufficient for our existence, not what is superfluous,” matching Proverbs 30:8 (Godet). Farrar leans the same way. Henry: “our necessary bread.” Calvin: “continual.” " + c("Godet","godet2",2616,"s-njflcient for our existence") + " · " + c("Farrar","farrar",23069,"mentally referred") + " · " + c("Henry","henry",1558,"necessary bread") + " · " + c("Calvin","calvin1",13652,"continual")],
+ ["“Supersubstantial”", "Jerome put <i>supersubstantialem</i> in Matthew and left <i>quotidianum</i> in Luke. Some Fathers read it as the bread of eternal life or the Sacrament. Calvin: “exceedingly absurd”; Farrar: “afterthoughts of theology.” " + c("Plummer","plummer",24321,"supersubstantialem") + " · " + c("Pseudo-Augustine in the Catena","catena",4359,"bread of everlasting life") + " · " + c("Calvin","calvin1",13618,"supersubstantial") + " · " + c("Farrar","farrar",23041,"afterthoughts")],
+ ["What fits best", "Ordinary bread for today's need, given again tomorrow. Luke's “day by day” and the manna point that way. Farrar: “practically the difference is nothing,” for anyone praying it “will certainly include the spiritual sense in using the word ‘bread.’” " + c("Farrar","farrar",23074,"practically the difference is") + " · " + c("Godet","godet2",2585,"daily gifts")]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Farrar places chapters 11–12 in Galilee, “shortly before our Lord ceased to work in Galilee.” " + c("Farrar","farrar",12553,"decisive rupture"), o:[-10,4,"end"]},
+ {n:"Beth-Abara?", lon:35.56, lat:32.55, r:"Edersheim: the disciples' mention of John suggests “the scene of John's labours - of course, in Peræa.” He places John's Beth-Abara at a Jordan ford “a little north of Beisân.” Site uncertain. " + c("Edersheim","elt",46790,"scene of John's labours") + " · " + c("Edersheim","elt",16586,"Jordan fords"), o:[10,4,"start"]},
+ {n:"Jordan near Jericho", lon:35.55, lat:31.84, r:"The traditional place of John's baptizing, “near Jericho.” " + c("Edersheim","elt",16584,"traditional site near Jericho"), o:[10,16,"start"]},
+ {n:"Bethany", lon:35.262, lat:31.771, r:"Scene 42 was probably here. A later tradition puts the Lord's Prayer on the nearby Mount of Olives. <span class='flag'>Not from the archive</span>", o:[10,4,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The goal of the journey (9:51).", o:[-10,-6,"end"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Prayer is learned by watching Jesus.", "Luke shows him praying at turning points; here his praying makes the disciples ask. “It was out of the fulness of His own experience that Jesus said, ‘Ask, and it shall be given you.’” " + c("Plummer","plummer",2624,"fulness of His own experience") + " · " + c("Henry","henry",1532,"praying often")],
+ ["A pattern, and words to say.", "“When you pray, say.” Godet: not “slavishly repeated,” but “the type which was to give its impression to every Christian prayer.” Calvin: the rule “relates not to the words, but to the things themselves.” Edersheim: also “the words for the future use of the Church.” " + c("Godet","godet2",2469,"slavishly repeated") + " · " + c("Calvin","calvin1",13410,"not to the words") + " · " + c("Edersheim","elt",46784,"furnishing the words")],
+ ["God's cause first, then ours; and “we,” not “I.”", "Godet: two petitions “bear directly on the cause of God — they stand at the head; three to the wants of man.” “The Lord's Prayer is thus nothing else than the summary of the law put into practice.” Calvin compares the two tables of the law. " + c("Godet","godet2",2476,"five petitions") + " · " + c("Godet","godet2",2491,"summary of the law") + " · " + c("Calvin","calvin1",13417,"two tables")],
+ ["God asks to be called Father.", "Calvin: prayer rests on “his fatherly love toward us, and his boundless power.” Pseudo-Augustine: “From an evil servant you are made a good son.” Jesus had just prayed “I thank you, O Father” (10:21). " + c("Calvin","calvin1",13430,"fatherly love") + " · " + c("Catena","catena",4331,"common Father") + " · " + c("Luke 10:21–22","web","522-L523","")],
+ ["Daily bread is real bread.", "“No poor man will hesitate about the sense.” Calvin: even the rich must pray it, for “unless God feed us daily, the largest accumulation … will be of no avail.” " + c("Godet","godet2",2588,"No poor") + " · " + c("Calvin","calvin1",13666,"unless God feed us daily")],
+ ["Forgiven people forgive.", "Our forgiving does not earn God's: Calvin calls it “a mark, to distinguish the children of God from strangers”; Barnes: it does not mean “we deserve forgiveness.” On the cross: “Father, forgive them” (23:34). " + c("Calvin","calvin1",13755,"does not depend") + " · " + c("Barnes","barnes",3601,"deserve forgiveness") + " · " + c("Luke 23:34","web",1146,"")],
+ ["God tests but does not entice.", "“There is no such thing as God enticing one to sin.” Godet: God “does not impel to evil; but it is enough for Him to withdraw His hand.” " + c("Robertson","rwp",7003,"James 1:13") + " · " + c("Godet","godet2",2760,"does not impel")],
+ ["God is not the grumpy neighbor.", "The story argues “how much more.” Henry: “We prevail with men by importunity because they are displeased with it, but with God because he is pleased with it.” Edersheim: “a gross misunderstanding” to call it “a mechanical view of prayer.” Bruce: the neighbor “represents God as He seems.” " + c("Henry","henry",1570,"pleased with it") + " · " + c("Edersheim","elt",49011,"gross misunderstanding") + " · " + c("Bruce","bruce",12940,"God as He seems")],
+ ["Keep asking; the Father gives what is good.", "Augustine: “He is more willing to give than we to receive.” Calvin: God “has a right to distinguish what we actually need.” The same lesson returns in the persistent widow (18:1). " + c("Catena","catena",4427,"more willing to give") + " · " + c("Calvin","calvin1",14943,"distinguish what we actually need") + " · " + c("Luke 18:1","web",851,"")]
+]);
+
+// ---------- The Spirit in Luke ----------
+Scene.rows("spiritrows", [
+ ["1:15", "John “will be filled with the Holy Spirit, even from his mother's womb.” " + c("WEB","web",19,"")],
+ ["1:35", "“The Holy Spirit will come on you,” to Mary. " + c("WEB","web",39,"")],
+ ["1:41, 67", "Elizabeth and Zechariah are filled with the Spirit. " + c("WEB","web",45,"") + " · " + c("WEB","web",71,"")],
+ ["3:22", "As Jesus prays, the Spirit descends on him (Scene 11). " + c("WEB","web",164,"")],
+ ["4:1, 18", "Full of the Spirit, led by the Spirit; “The Spirit of the Lord is on me.” " + c("WEB","web",184,"") + " · " + c("WEB","web",201,"")],
+ ["11:13", "The Father gives the Spirit “to those who ask him.” Plummer lists this among the Spirit passages found only in Luke. " + c("Plummer","plummer",2354,"office of the Holy Spirit")],
+ ["24:49", "“I send out the promise of my Father on you” (Scene 93); fulfilled at Pentecost (Acts 2). Henry links 11:13 to Acts 2:33, 38. " + c("WEB","web",1220,"") + " · " + c("Henry","henry",1586,"Acts ii. 33, 38")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why is Luke's Lord's Prayer shorter than the one I know?", "The familiar one is Matthew's. The oldest copies of Luke have a shorter form; later copies, which the KJV follows, filled it out from Matthew.", c("Plummer","plummer",24208,"assimilated to Mt.") + "; " + c("Godet","godet2",2561,"importation from Matthew")],
+ ["Did Jesus teach it twice?", "Probably: once in the Sermon on the Mount (Matthew), again here when asked. Godet thinks once; Calvin won't decide.", c("Plummer","plummer",24155,"Both arrangements may be right") + "; " + c("Calvin","calvin1",13371,"once only or twice")],
+ ["Where does “For yours is the kingdom” come from?", "It is in no copy of Luke and not in the oldest copies of Matthew. It was added for worship.", c("Clarke","clarke",2854,"no vestige of the doxology") + "; " + c("Plummer","plummer",24464,"liturgical addition")],
+ ["Is it a prayer to repeat or a pattern?", "Both. “When you pray, say” gives words; the differences between Luke and Matthew show the content matters more than exact wording.", c("Henry","henry",1540,"form of prayer and a directory") + "; " + c("Bruce","bruce",12702,"divergence")],
+ ["Did Jews call God “Father”?", "Rarely, and mostly for the nation (Isaiah 63:16). Jesus teaches each disciple to call God Father.", c("Plummer","plummer",24227,"seldom spoken of as a Father") + "; " + c("Godet","godet2",2506,"Ixiii. 16")],
+ ["What does “daily” really mean?", "No one is sure; the word appears nowhere earlier. “For the coming day” and “needful” are the main views. Either way it is bread for today's need, like manna.", c("Plummer","plummer",24313,"the coming day") + "; " + c("Godet","godet2",2616,"s-njflcient for our existence")],
+ ["Sins, debts or trespasses?", "Luke says “sins,” Matthew “debts”; “trespasses” comes from Tyndale's English. Sin is a debt we owe God.", c("Robertson","rwp",6988,"debts") + "; " + c("Farrar","farrar",12641,"Tyndale")],
+ ["Does God lead people into temptation?", "No: he does not entice anyone to sin. The prayer asks him to keep us out of its power.", c("Robertson","rwp",7001,"better translation") + "; " + c("Calvin","calvin1",13792,"inward temptation")],
+ ["Why would anyone come at midnight?", "Travelers went by night to avoid the heat. A guest had to be fed, and bread was baked each morning, so by night there was none left.", c("Farrar","farrar",12685,"travel at night") + "; " + c("Bruce","bruce",12847,"baked every morning")],
+ ["Why couldn't the neighbor just get up?", "The door was barred and the whole family slept together in one room. Getting up meant waking everyone.", c("Robertson","rwp",7030,"whole family") + "; " + c("Henry","henry",1570,"in the same room with him")],
+ ["What is “importunity”?", "<i>Anaideia</i>, “shamelessness”: asking without embarrassment and not giving up.", c("Plummer","plummer",24524,"Absence of aidus") + "; " + c("Godet","godet2",2843,"carried even to")],
+ ["Why an egg and a scorpion?", "Bread, fish and eggs were everyday food, and each bad gift looks a little like the good one.", c("Plummer","plummer",24577,"hardboiled eggs") + "; " + c("Godet","godet2",2945,"traveller's fare")],
+ ["If everyone who asks receives, why don't I get everything?", "A father gives what is good for his child. Origen: one who “asks not as it becomes him, … does not ask.”", c("Catena","catena",4431,"asks not as it becomes him") + "; " + c("Calvin","calvin1",14943,"distinguish what we actually need")],
+ ["Why “the Holy Spirit” instead of “good things”?", "The Spirit is the best of God's gifts, and a major theme of Luke and Acts.", c("Bruce","bruce",12979,"summum donum") + "; " + c("Plummer","plummer",2346,"Holy Spirit")]
+]);
+
+// ---------- Callbacks ----------
+const ot = (name, key, line, k) => "<span class='src'>" + c(name, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["11:2", "Isa 63:16<br>" + ot("Isaiah 63:16","isa",4979,"Isaiah 63:16"), "“You, Yahweh, are our Father.” One of the few Old Testament places that call God Father; a pleading prayer from exile. " + c("Plummer","plummer",24228,"Is. lxiii. 16") + " · " + c("Henry on Isaiah","isa",5002,"importunate"), "Allusion (in the index)"],
+ ["11:2", "Ezek 36:23<br>" + ot("Ezekiel 36:23","ezek",1138,"Ezekiel 36:23"), "“I will sanctify my great name.” God makes his own name holy. " + c("TSK","tsk",1053,"Eze 36:23") + " · " + c("JFB on Ezekiel","ezek",1171,"vindicate and manifest as holy"), "Allusion (in the index)"],
+ ["11:3", "Exod 16:4<br>" + ot("Exodus 16","exod",2098,"Exodus 16:1-17:7"), "Manna, “a day's portion every day.” " + c("Henry","henry",1542,"as the Israelites had manna") + " · " + c("Edersheim","elt",46772,"Manna fell only for each day"), "Allusion, type (in the index)"],
+ ["11:3", "Prov 30:8", "“Feed me with food convenient for me”: Godet's and Farrar's key to <i>epiousios</i>. " + c("Godet","godet2",2619,"Proverbs (xxx. 8)") + " · " + c("Farrar","farrar",23069,"mentally referred") + " · " + c("TSK","tsk",1055,"Pr 30:8"), "Allusion (not yet in the index)"],
+ ["11:2, 11–13", "Ps 103:13<br>" + ot("Psalm 103 (Greek text)","ps",2855,"Psalm 103:3"), "“As a father pities his children, the Lord pities them that fear him.” Godet sets it beside Isa 63:16. " + c("Godet","godet2",2507,"ciii. 13"), "Allusion (not yet in the index)"],
+ ["11:2", "Dan 2:44<br>" + ot("Daniel 2:44–45","dan",173,"Daniel 2:44-45"), "“The God of heaven will set up a kingdom which will never be destroyed.” " + c("TSK","tsk",1053,"Da 2:44"), "Allusion (not yet in the index)"],
+ ["11:2", "Mal 1:6<br>" + ot("Malachi 1:6","mal",20,"Malachi 1:6"), "“If I am a father, then where is my honor?” Father and name together. Plummer lists Mal 1:6 among the Father texts. " + c("Plummer","plummer",24228,"Deut. xxxii. 6") + " <span class='flag'>Pairing is my observation</span>", "Background (not yet in the index)"],
+ ["11:2", "Exod 4:22; Isa 64:8", "Israel as God's son; “you are our Father.” " + c("Easton","easton",6358,"Ex. 4:22") + " <span class='flag'>Wording not from the archive</span>", "Background (planned in scenes.md)"],
+ ["11:11–13", "Isa 49:15", "“Though a mother forget her children,” the Lord “will always show himself to be a Father.” " + c("Calvin","calvin1",14931,"Though a mother") + " · " + c("TSK","tsk",1071,"Isa 49:15"), "Allusion (not yet in the index)"],
+ ["11:3, 13", "Ps 84:11", "“He will withhold from us no good thing.” " + c("Calvin","calvin1",13634,"Psalm 84:11") + " <span class='flag'>Not in the archive's Psalms file</span>", "Echo (not yet in the index)"],
+ ["11:8", "Gen 18:23–33; 32:26", "Abraham pleading for Sodom; Jacob: “I will not let you go unless you bless me.” " + c("Robertson","rwp",7049,"Vincent notes") + " · " + c("Farrar","farrar",12687,"wrestling with God") + " · " + c("TSK","tsk",1065,"Ge 32:26"), "Pattern (not yet in the index)"],
+ ["11:8–9", "Isa 62:6–7", "“Give him no rest, till he establish.” " + c("Farrar","farrar",12710,"give him no") + " · " + c("Henry","henry",1576,"Isa. lxii. 6, 7"), "Echo (not yet in the index)"],
+ ["11:13", "Joel 2:28; Ezek 36:27<br>" + ot("Joel 2:28–30","joel",75,"Joel 2:28-30"), "“I will pour out my Spirit on all flesh.” " + c("TSK","tsk",1075,"Joe 2:28"), "Allusion (not yet in the index)"],
+ ["11:4", "Gen 22:8", "No source links “God will provide” to this scene; the sources cite only 22:1 (God testing Abraham). " + c("Godet","godet2",2734,"Gen. xxii. 1"), "Questioned"],
+ ["11:5", "Ps 119:62", "Ambrose: “At midnight I will rise and give thanks,” an allegory of night prayer. " + c("Catena","catena",4395,"At midnight I will rise"), "Questioned"]
+]);
+
+// ---------- Ideas ----------
+Scene.cards("ideas", [
+ ["Two prayers side by side", "Luke's lines beside Matthew's. Tap a line to see its Old Testament root, and which words later copies of Luke borrowed."],
+ ["The bread of one day", "Gather today's manna; what is kept overnight spoils (Exod 16:19–20). Then the prayer: “give us day by day.”"],
+ ["Midnight at the door", "A one-room house at night: the family asleep on the platform, the door barred. Each knock wakes another child, until the neighbor gets up and gives “as many as he needs.”"],
+ ["Ask, seek, knock", "Three verbs as three actions from the story: calling out, finding the door in the dark, knocking."],
+ ["Which gift?", "A father's hands hold pairs: loaf or stone, fish or snake, egg or curled-up scorpion. Why does each bad gift look like the good one?"],
+ ["The prayer thread", "Continue the counter from Scene 11: each time Jesus prays, mark it. Here the disciples ask to join in."],
+ ["The Spirit thread", "A light that appears at the baptism (3:22), is promised here (11:13), and is promised again at the end (24:49)."]
+]);
+
+Scene.sources("srcs", {rwp:"Greek of every verse; “keep on giving”; <i>anaideia</i>; the Holy Spirit as the highest good", plummer:"The short text; Father in the Old Testament; <i>epiousios</i>; the parable; Luke's counts (exegesis only)", godet2:"Structure; the short text; Prov 30:8; three loaves; ask, seek, knock (exegesis only)", farrar:"Eighteen Benedictions; <i>epiousios</i>; travel by night; “shamelessness” (exegesis only)", bruce:"The short form; debts and sins; bread baked each morning; the scorpion", calvin1:"Once or twice; each petition; Ps 84:11; Isa 49:15; the Holy Spirit", elt:"Peraea; parallels to Jewish prayer; manna; the parable", esocial:"The Eighteen Benedictions; evening prayer; houses and bolts", easton:"Bed, Bread, Father, Egg, Kingdom of God", catena:"Bede, Augustine, Gregory of Nyssa, Origen, Ambrose", tsk:"Old Testament cross-references", henry:"Manna; the family in one room; “an egg and to bed”", jfb:"John's prayer; travel by night", clarke:"The doxology; the Vulgate's added words", barnes:"The family in one room; the scorpion"});
+Scene.done();
+}
+</script>
+</body>
+</html>

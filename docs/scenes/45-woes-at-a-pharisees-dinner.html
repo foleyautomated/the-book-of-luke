@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 45 breakdown: Woes at a Pharisee's dinner</title>
+<meta name="description" content="Luke 11:37–54: at a Pharisee's breakfast Jesus skips the ritual hand-washing, then pronounces three woes on the Pharisees and three on the lawyers, ending with the blood of the prophets from Abel to Zechariah. Step through the meal, the cup, the six woes and the Hebrew Bible from Genesis to Chronicles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the meal, the cup, six woe tablets, and the Hebrew shelf from Genesis to Chronicles. */
+#pic .bgp{fill:light-dark(#f3ecdc,#221c14)}
+#pic .room{fill:light-dark(#efe4cc,#2b2418);stroke:light-dark(#6d5c3d,#b49c6b);stroke-width:3}
+#pic .tbl{fill:light-dark(#d9c9a3,#3a3021);stroke:light-dark(#8a5a2b,#b98552);stroke-width:2}
+#pic .p{stroke:light-dark(#3b2e17,#fff);stroke-width:1.1}
+#pic .jes{fill:var(--red)}
+#pic .host{fill:var(--c1)}
+#pic .law{fill:var(--c4)}
+#pic .gst{fill:light-dark(#9a8a6c,#8f826a)}
+#pic .jar{fill:light-dark(#cfc6b4,#5c5547);stroke:light-dark(#6d5c3d,#b49c6b);stroke-width:1.5}
+#pic .drop{fill:light-dark(#3d7fb0,#8cc4ec)}
+#pic .ring{fill:none;stroke:var(--red);stroke-width:2;stroke-dasharray:4 3}
+#pic .arrow{fill:none;stroke:var(--red);stroke-width:2;stroke-dasharray:5 4}
+#pic .cupo{fill:light-dark(#e9dfc6,#4a4030);stroke:var(--c3);stroke-width:3}
+#pic .cupi{fill:light-dark(#3b2e17,#120d07);transition:fill .8s}
+#pic .cupi.clean{fill:light-dark(#fffaf0,#e9e0cc)}
+#pic .shine{stroke:var(--c3);stroke-width:2;stroke-linecap:round}
+#pic .wcard rect{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.2;transition:opacity .4s}
+#pic .wcard.hl rect{fill:light-dark(#f1dcc0,#4a3420);stroke:var(--red);stroke-width:2.5}
+#pic .wcard.later{opacity:.28}
+#pic .ico{fill:none;stroke:light-dark(#3b2e17,#e9e0cc);stroke-width:1.6;stroke-linecap:round}
+#pic .icof{fill:light-dark(#3b2e17,#e9e0cc)}
+#pic .leaf{fill:light-dark(#4f7a3a,#8fc27a)}
+#pic .box rect{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .spine{fill:light-dark(#d9c9a3,#3a3021);stroke:light-dark(#8a7552,#8d7a58);stroke-width:.8}
+#pic .spine.hl{fill:var(--red)}
+#pic .stxt{font:600 8.5px Inter,sans-serif;fill:light-dark(#3b2e17,#e9e0cc)}
+#pic .hl + .stxt,#pic .stw{fill:#fff}
+#pic .big{font-size:13.5px;font-weight:700}
+#pic .sm{font-size:10.5px}
+#pic .xs{font-size:9.5px}
+#pic .mut{opacity:.72}
+#pic .q{font:italic 600 13px "EB Garamond",serif}
+#pic .dk{fill:#3b2e17}
+#pic .off{display:none}
+@media(prefers-reduced-motion:no-preference){#pic .mv{transition:transform .9s ease}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 45 of 94</p>
+   <h1>Clean cups, dirty hearts: six woes at a Pharisee's breakfast, and the blood of the prophets from Abel to Zechariah</h1>
+   <p class="lede">A Pharisee invites Jesus to a morning meal and is shocked when he sits down without the ritual hand-washing. Jesus answers with a cup clean outside and full of greed inside, then pronounces three woes on the Pharisees and, when a lawyer protests, three on the lawyers. The blood of every murdered prophet, from the first book of the Hebrew Bible to the last, will be required of this generation. The meal ends with his enemies hunting for a word to use against him.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 11:37–54 (Matthew 23 has similar woes, spoken later in the Temple)</dd>
+    <dt>Setting</dt><dd>A Pharisee's house, at the morning meal; Luke names no town (Edersheim: Peraea)</dd>
+    <dt>People</dt><dd>Jesus; the Pharisee host; lawyers (experts in the Law) and other guests</dd>
+    <dt>When</dt><dd>On the journey to Jerusalem, some months before the crucifixion (AD 33)</dd>
+    <dt>Echoes</dt><dd>Tithes (Leviticus 27:30); Micah 6:8; graves defile (Numbers 19:16); Abel (Genesis 4) to Zechariah (2 Chronicles 24)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A step-through of the scene: the dining room and the water jar; a cup clean outside and dark inside; six woe tablets in two columns of three, Pharisees and lawyers, each with its Old Testament root; and a shelf of the twenty-four books of the Hebrew Bible from Genesis to Chronicles with Abel and Zechariah at the two ends.">
+    <div class="chips" id="views" role="group" aria-label="Jump to a part of the scene">
+     <button type="button" data-n="0">The meal</button>
+     <button type="button" data-n="2">The cup</button>
+     <button type="button" data-n="4">Six woes</button>
+     <button type="button" data-n="10">Genesis to Chronicles</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 380" role="img" aria-label="Schematic pictures that change with each moment: a dining room with a low table, the guests and a stone water jar; a cup with a clean outside and a dark inside; two columns of three woe tablets; and a bookshelf of the Hebrew Bible."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#washing">The washing</a><a href="#woes">Six woes</a><a href="#culture">Culture</a><a href="#graves">Hidden graves</a><a href="#canon">Abel to Zechariah</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#wisdom">The Wisdom of God</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>A washing, a cup, and six woes in two sets of three</h2>
+ <p>“There is a triplet of Woes against the lawyers (vv. 46, 47, 52), as against the Pharisees (42, 43, 44)” (<a class="cite" data-src="plummer" data-line="25317" data-k="triplet of Woes against the lawyers">Plummer</a>). The scene follows the charge that Jesus casts out demons by Beelzebul (<a class="cite" data-src="web" data-line="561">11:15</a>); Jesus “had been casting out a demon,” and his host expected him to purify himself before eating (<a class="cite" data-src="plummer" data-line="25147" data-k="casting out a demon">Plummer</a>). It is “the last address to the Pharisees, recorded in the Gospel of St. Luke” (<a class="cite" data-src="elt" data-line="47182" data-k="last">Edersheim</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>37</b>Now as he spoke, a certain Pharisee asked him to dine with him. He went in and sat at the table. <b>38</b>When the Pharisee saw it, he marveled that he had not first washed himself before dinner. <b>39</b>The Lord said to him, “Now you Pharisees cleanse the outside of the cup and of the platter, but your inward part is full of extortion and wickedness. <b>40</b>You foolish ones, didn’t he who made the outside make the inside also? <b>41</b>But give for gifts to the needy those things which are within, and behold, all things will be clean to you. <b>42</b>But woe to you Pharisees! For you tithe mint and rue and every herb, but you bypass justice and God’s love. You ought to have done these, and not to have left the other undone. <b>43</b>Woe to you Pharisees! For you love the best seats in the synagogues and the greetings in the marketplaces. <b>44</b>Woe to you, scribes and Pharisees, hypocrites! For you are like hidden graves, and the men who walk over them don’t know it.” <b>45</b>One of the lawyers answered him, “Teacher, in saying this you insult us also.” <b>46</b>He said, “Woe to you lawyers also! For you load men with burdens that are difficult to carry, and you yourselves won’t even lift one finger to help carry those burdens. <b>47</b>Woe to you! For you build the tombs of the prophets, and your fathers killed them. <b>48</b>So you testify and consent to the works of your fathers. For they killed them, and you build their tombs. <b>49</b>Therefore also the wisdom of God said, ‘I will send to them prophets and apostles; and some of them they will kill and persecute, <b>50</b>that the blood of all the prophets, which was shed from the foundation of the world, may be required of this generation, <b>51</b>from the blood of Abel to the blood of Zachariah, who perished between the altar and the sanctuary.’ Yes, I tell you, it will be required of this generation. <b>52</b>Woe to you lawyers! For you took away the key of knowledge. You didn’t enter in yourselves, and those who were entering in, you hindered.” <b>53</b>As he said these things to them, the scribes and the Pharisees began to be terribly angry, and to draw many things out of him, <b>54</b>lying in wait for him, and seeking to catch something he might say, that they might accuse him.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="583-L600">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>37</b>And as he spake, a certain Pharisee besought him to dine with him: and he went in, and sat down to meat. <b>38</b>And when the Pharisee saw it, he marvelled that he had not first washed before dinner. <b>39</b>And the Lord said unto him, Now do ye Pharisees make clean the outside of the cup and the platter; but your inward part is full of ravening and wickedness. <b>40</b>Ye fools, did not he that made that which is without make that which is within also? <b>41</b>But rather give alms of such things as ye have; and, behold, all things are clean unto you. <b>42</b>But woe unto you, Pharisees! for ye tithe mint and rue and all manner of herbs, and pass over judgment and the love of God: these ought ye to have done, and not to leave the other undone. <b>43</b>Woe unto you, Pharisees! for ye love the uppermost seats in the synagogues, and greetings in the markets. <b>44</b>Woe unto you, scribes and Pharisees, hypocrites! for ye are as graves which appear not, and the men that walk over them are not aware of them. <b>45</b>Then answered one of the lawyers, and said unto him, Master, thus saying thou reproachest us also. <b>46</b>And he said, Woe unto you also, ye lawyers! for ye lade men with burdens grievous to be borne, and ye yourselves touch not the burdens with one of your fingers. <b>47</b>Woe unto you! for ye build the sepulchres of the prophets, and your fathers killed them. <b>48</b>Truly ye bear witness that ye allow the deeds of your fathers: for they indeed killed them, and ye build their sepulchres. <b>49</b>Therefore also said the wisdom of God, I will send them prophets and apostles, and some of them they shall slay and persecute: <b>50</b>That the blood of all the prophets, which was shed from the foundation of the world, may be required of this generation; <b>51</b>From the blood of Abel unto the blood of Zacharias, which perished between the altar and the temple: verily I say unto you, It shall be required of this generation. <b>52</b>Woe unto you, lawyers! for ye have taken away the key of knowledge: ye entered not in yourselves, and them that were entering in ye hindered. <b>53</b>And as he said these things unto them, the scribes and the Pharisees began to urge him vehemently, and to provoke him to speak of many things: <b>54</b>Laying wait for him, and seeking to catch something out of his mouth, that they might accuse him.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="583-L600">Source text</a> · <a class="cite" data-src="grc" data-line="583-L600">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 37–38</div><h3>The skipped washing</h3><p>Invited to breakfast, Jesus sits down without the ritual washing of hands. His host is astonished but says nothing.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 39–41</div><h3>The cup</h3><p>Clean outside, full of greed inside. God made both. Give what is in the dish to the poor, and all is clean.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 42–44</div><h3>Three woes on the Pharisees</h3><p>Herbs tithed but justice and God's love skipped; the best seats loved; hidden graves that defile.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 45–52</div><h3>Three woes on the lawyers</h3><p>“You insult us too.” Burdens not lifted; tombs for murdered prophets, from Abel to Zechariah; the key of knowledge taken away.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 53–54</div><h3>The hunt begins</h3><p>Furious, the scribes and Pharisees press him with questions, lying in wait to catch a word they can use.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A third meal with Pharisees, and the first open break</h2>
+ <p>Luke alone has three meals in Pharisees' houses: Simon's (<a class="cite" data-src="web" data-line="360">7:36</a>, Scene 27), this one, and the Sabbath meal of <a class="cite" data-src="web" data-line="704">14:1</a> (Scene 53). Jesus speaks “with all due freedom but without breach of the courtesies of life”; if a break came, “it was their fault, not His” (<a class="cite" data-src="bruce" data-line="13571" data-k="all due freedom">Bruce</a>; <a class="cite" data-src="bruce" data-line="13576" data-k="their fault, not His">Bruce</a>).</p>
+ <h3>Was the invitation a trap? The sources differ</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c4)"><h3>A plot</h3><p>“There is little doubt that... he did it with a malignant intention” (<a class="cite" data-src="barnes" data-line="3842" data-k="malignant intention">Barnes</a>). He invited Jesus with his colleagues “with the most malevolent intention” (<a class="cite" data-src="godet2" data-line="3802" data-k="most  malevolent  intention">Godet</a>). “The Pharisee's feast had been a base plot to entrap Jesus” (<a class="cite" data-src="farrar" data-line="13319" data-k="base  plot  to  entrap">Farrar</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><span class="tag yes">What the evidence favors</span><h3>Not a plot</h3><p>“This man's wonder is evidence that his invitation was not a plot”: he was not expecting any breach (<a class="cite" data-src="plummer" data-line="25151" data-k="not a plot to">Plummer</a>). “Absolutely no evidence that... the invitation of the Pharisee had been hypocritically given” (<a class="cite" data-src="elt" data-line="47213" data-k="hypocritically given">Edersheim</a>).</p></div>
+  <div class="card" style="--k:var(--c1)"><h3>Unknown</h3><p>“We know not the mind of this Pharisee; but, whatever it was, Christ knew it: if he meant ill, he shall know Christ does not fear him; if well, he shall know Christ is willing to do him good” (<a class="cite" data-src="henry" data-line="1656" data-k="very civilly invited">Henry</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Pharisees and lawyers</h3>
+   <p>Pharisee means “Separatists” (<a class="cite" data-src="easton" data-line="13862" data-k="Separatists">Easton</a>). Their three marks: eat nothing untithed, keep the purity laws, and keep apart from non-Pharisees; “it is exactly to these three things our Lord adverts” (<a class="cite" data-src="elt" data-line="47484" data-k="three distinctions of a Pharisee">Edersheim</a>; <a class="cite" data-src="elt" data-line="47489" data-k="exactly to these three things">Edersheim</a>). Lawyers were experts in the Law, the same as scribes: “The functions of the 'lawyer' and 'scribe' were identical” (<a class="cite" data-src="easton" data-line="10757" data-k="identical">Easton</a>), and most were Pharisees (<a class="cite" data-src="easton" data-line="15912" data-k="belonged to the sect of the">Easton</a>). “The Pharisees were only a religious party; but the scribes... formed a profession strictly so called” (<a class="cite" data-src="godet2" data-line="4009" data-k="profession  strictly  so  called">Godet</a>). “They were the 'divines,' the 'theologians' of that day. Hence the man's reproach” (<a class="cite" data-src="farrar" data-line="13238" data-k="divines">Farrar</a>).</p></div>
+  <div><h3>One occasion or two?</h3>
+   <p>Matthew 23 has similar woes in the Temple in the last week. Most sources think Jesus said such things twice. Augustine: “similar discourses, of which Matthew has given one, Luke the other” (<a class="cite" data-src="catena" data-line="4741" data-k="similar discourses">Augustine, in the Catena</a>). Robertson: Matthew 23 “was simply the culmination of previous conflicts such as this one” (<a class="cite" data-src="rwp" data-line="7357" data-k="culmination of previous conflicts">Robertson</a>). Plummer: that Luke “gives two denunciations is against the theory that only one was uttered” (<a class="cite" data-src="plummer" data-line="25570" data-k="two denunciations is against the theory">Plummer</a>; <a class="cite" data-src="web" data-line="993">20:46</a>). Calvin thinks Luke “introduced here what was spoken at another time,” but has “no great objection” to two occasions (<a class="cite" data-src="calvin2" data-line="6582" data-k="I do not think it probable that">Calvin</a>; <a class="cite" data-src="calvin3" data-line="4254" data-k="repeated the same discourses on various occasions">Calvin</a>). The concrete details (a breakfast, a host's surprise, a lawyer's protest) and the different wording favor two occasions.</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Which Zechariah?</h3>
+   <p>The priest Zechariah son of Jehoiada, stoned “at the commandment of the king in the court of Yahweh's house” under King Joash (<a class="cite" data-src="chr2" data-line="11" data-k="2 Chronicles 24:20-22">2 Chronicles 24:20–22</a>; <a class="cite" data-src="easton" data-line="18645" data-k="son or grandson of Jehoiada">Easton</a>). Not the prophet: “we nowhere read that he was slain” (<a class="cite" data-src="calvin3" data-line="3955" data-k="There is no probability in the opinion">Calvin</a>). Not John the Baptist's father, though a legend in the Catena says so (<a class="cite" data-src="catena" data-line="4727" data-k="Zacharias, the father of John">Gregory of Nyssa, in the Catena</a>). Luke names no father; for Matthew's “son of Barachiah,” Calvin suggests a surname of honor for Jehoiada, Godet a grandfather (<a class="cite" data-src="calvin3" data-line="3969" data-k="in token of respect">Calvin</a>; <a class="cite" data-src="godet2" data-line="4254" data-k="grandfather">Godet</a>).</p></div>
+  <div><h3>“Required of this generation”</h3>
+   <p>“The reference is specially to the destruction of Jerusalem” (<a class="cite" data-src="plummer" data-line="25440" data-k="destruction of Jerusalem (xxi. 32)">Plummer</a>). “Their destruction by the Romans was so terrible that it might well be reckoned the completing of God's vengeance” (<a class="cite" data-src="henry" data-line="1682" data-k="destruction by the Romans">Henry</a>). Jerusalem fell in AD 70, about eight to twelve years after Luke wrote. Josephus reported 97,000 taken captive (<a class="cite" data-src="rwp" data-line="11278" data-k="97,000">Robertson</a>); Luke's own prophecy of the siege is in Scene 77 (<a class="cite" data-src="web" data-line="1017">21:20</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="washing" class="band"><div class="wrap">
+ <h2>Water to the wrist: a rite of the elders, not a law of Moses</h2>
+ <p>The host was not worried about germs. “This practice is expressly admitted to have been, not a Law of Moses, but a tradition of the elders” (<a class="cite" data-src="elt" data-line="37275" data-k="not a Law of Moses, but a tradition of">Edersheim</a>); “not enjoined by the Law but by tradition, which the Pharisees tried to make binding upon all” (<a class="cite" data-src="plummer" data-line="25149" data-k="not enjoined by the Law but by tradition">Plummer</a>).</p>
+ <div class="odds">
+  <div style="--k:var(--c4)"><div class="big">¼ log</div><p>The least water allowed: “a measure equal to one and a half egg-shells,” poured on hands “lifted up, so as to make the water run to the wrist” (<a class="cite" data-src="elt" data-line="37332" data-k="half egg-shells">Edersheim</a>; <a class="cite" data-src="elt" data-line="37335" data-k="run to the wrist">Edersheim</a>).</p></div>
+  <div style="--k:var(--c1)"><div class="big">2</div><p>Washings at a feast in the Talmud: one hand on arrival, both hands after lying down at table (<a class="cite" data-src="elt" data-line="47287" data-k="As the guests enter">Edersheim</a>).</p></div>
+  <div style="--k:var(--red)"><div class="big">0</div><p>Times Moses commanded it. Hillel and Shammai fixed the rule “immediately before Christ” (<a class="cite" data-src="elt" data-line="37412" data-k="Hillel and Shammai, the two great rival">Edersheim</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>How seriously it was taken</h3>
+   <p>“To neglect it was like being guilty of gross carnal defilement.... Bread eaten with unwashen hands was as if it had been filth,” and a rabbi who scorned it “was actually buried in excommunication” (<a class="cite" data-src="elt" data-line="37277" data-k="guilty of gross">Edersheim</a>; <a class="cite" data-src="elt" data-line="37281" data-k="buried in excommunication">Edersheim</a>). “The Rabbins put the act of eating with unwashed hands in the same category as the sin of impurity” (<a class="cite" data-src="godet2" data-line="3820" data-k="same  category">Godet</a>). Farrar repeats a story that Rabbi Akiba would rather die of thirst than skip it, and that the Talmud placed a demon on unwashed hands (<a class="cite" data-src="farrar" data-line="13105" data-k="Akhibha">Farrar</a>). The rule began “to ensure that sacred offerings should not be eaten in defilement” (<a class="cite" data-src="elt" data-line="37291" data-k="sacred offerings should not be eaten in">Edersheim</a>).</p></div>
+  <div><h3>Why Jesus skipped it</h3>
+   <p>“When the water for purification was presented to Him, Jesus would either refuse it; or... He would omit to do so” (<a class="cite" data-src="elt" data-line="47423" data-k="water for purification was presented">Edersheim</a>). It was “a protest against the attempt to 'bind burdens' upon men, and to substitute trivialities for the weightier matters of the Law” (<a class="cite" data-src="plummer" data-line="25160" data-k="protest against the attempt">Plummer</a>). “He declines to observe it, in order to show that God sets very little value on outward cleanness” (<a class="cite" data-src="calvin2" data-line="6528" data-k="declines to observe it">Calvin</a>). Washing itself was sensible, since people ate with their fingers; “but the Pharisees made it a matter of ceremony” (<a class="cite" data-src="barnes" data-line="3862" data-k="knives and forks">Barnes</a>). To the host it was “an insult to himself, a defiance of Jewish Law” (<a class="cite" data-src="elt" data-line="47443" data-k="insult to himself">Edersheim</a>).</p></div>
+ </div>
+ <h3>The cup and the platter</h3>
+ <p>Vessels were washed by rule too (Mark 7:4): Sadducees jeered that the Pharisees “would wash the Sun itself if they could get the opportunity” (<a class="cite" data-src="farrar" data-line="13120" data-k="wash  the  Sun  itself">Farrar</a>). “Woe to the hypocrisy which, caring for the outside, heeded not whether that which filled the cup and platter had been procured by extortion” (<a class="cite" data-src="elt" data-line="57412" data-k="outward purity of vessels">Edersheim</a>). Henry: like a servant handing his master a cup “clean wiped from all the dust on the outside, but within full of cobwebs and spiders” (<a class="cite" data-src="henry" data-line="1662" data-k="cobwebs and spiders">Henry</a>). Jesus' answer: “Did not God, who made the material universe, make men's souls also?” (<a class="cite" data-src="plummer" data-line="25207" data-k="material universe">Plummer</a>).</p>
+</div></section>
+
+<section id="woes" class="band"><div class="wrap">
+ <h2>Six woes, two sets of three: each with its target and its Old Testament root</h2>
+ <p>Godet pairs the sets: the Pharisees' hypocrisy, vainglory and contagious influence; the lawyers' literalism, “Persecuting Orthodoxy,” and “Monopoly of Theology” (<a class="cite" data-src="godet2" data-line="3825" data-k="vain">Godet</a>; <a class="cite" data-src="godet2" data-line="4068" data-k="Persecuting  Orthodoxy">Godet</a>; <a class="cite" data-src="godet2" data-line="4260" data-k="Monopoly  of  Theology">Godet</a>). Farrar: “tyrannical insincerity (46), persecuting rancour (47—51), and theological arrogance and exclusiveness (52)” (<a class="cite" data-src="farrar" data-line="13241" data-k="tyrannical  insincerity">Farrar</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Woe</th><th>The practice</th><th>What it shows</th><th>Old Testament root</th></tr></thead>
+  <tbody id="woetable"></tbody>
+ </table></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Herbs on the scale, seats at the front, greetings in the street</h2>
+ <div class="two">
+  <div><h3>Tithing mint, rue and every herb</h3>
+   <p>The Law: “All the tithe of the land... is Yahweh's” (<a class="cite" data-src="lev" data-line="1684" data-k="Leviticus 27:30">Leviticus 27:30</a>); “You shall surely tithe all the increase of your seed” (<a class="cite" data-src="deut" data-line="348" data-k="Deuteronomy 14:22">Deuteronomy 14:22</a>). Mint is “having a sweet smell”; rue, *Ruta graveolens*, “has a powerful scent” (<a class="cite" data-src="easton" data-line="11958" data-k="having a sweet smell">Easton</a>; <a class="cite" data-src="easton" data-line="15258" data-k="Ruta graveolens">Easton</a>). <b>Did the Law require herbs?</b> Godet: the Pharisees extended it to “mint, rue, and herbs, of which the law had said nothing” (<a class="cite" data-src="godet2" data-line="3947" data-k="Every  Israelite  was  required">Godet</a>); Farrar: the Law named “corn, wine, oil, and cattle” (<a class="cite" data-src="farrar" data-line="17163" data-k="corn,  wine,  oil,  and  cattle">Farrar</a>); the Talmud lists rue as needing no tithe (<a class="cite" data-src="plummer" data-line="25261" data-k="Rue is mentioned in the">Plummer</a>). Easton and JFB read herb-tithing into the Law, “interpreted rigidly” (<a class="cite" data-src="easton" data-line="11964" data-k="Deut. 14:22">Easton</a>; <a class="cite" data-src="jfb" data-line="1380" data-k="rounding on Le 27:30">JFB</a>). Either way, some rabbis tithed “even the leaves and stalks,” and the Talmud told of a rabbi's donkey that refused untithed corn (<a class="cite" data-src="elt" data-line="57397" data-k="leaves and stalks">Edersheim</a>; <a class="cite" data-src="elt" data-line="57403" data-k="ass of a certain Rabbi">Edersheim</a>). Calvin: zeal “at the least possible expense” (<a class="cite" data-src="calvin3" data-line="3425" data-k="at the least possible expense">Calvin</a>).</p></div>
+  <div><h3>The best seats</h3>
+   <p>The congregation faced the ark of scrolls; “the rulers of the synagogue,' Rabbis, distinguished Pharisees, and others, who sought honour of men, claimed 'the chief seats,' which were placed with their backs to the ark, and facing the worshippers” (<a class="cite" data-src="esocial" data-line="7130" data-k="with their backs to the ark">Edersheim</a>; <a class="cite" data-src="elt" data-line="23896" data-k="with their back to the Ark">Edersheim</a>). “This semi-circular bench faced the congregation” (<a class="cite" data-src="rwp" data-line="7361" data-k="semi-circular bench">Robertson</a>).</p>
+   <h3>The greetings</h3>
+   <p>Failing to greet a rabbi by title could bring “the heaviest punishment”; two great rabbis complained when hailed only with “May your peace be great,' without the addition My masters'” (<a class="cite" data-src="elt" data-line="57257" data-k="respectful salutation by the title Rabbi">Edersheim</a>; <a class="cite" data-src="elt" data-line="57261" data-k="May your peace be great">Edersheim</a>). Henry: “It is not sitting uppermost, or being greeted, that is reproved, but loving it” (<a class="cite" data-src="henry" data-line="1668" data-k="It is not sitting uppermost">Henry</a>).</p>
+   <h3>Burdens and one finger</h3>
+   <p>The lawyers' “pettifogging interpretations of the written law in their oral teaching (later written down as Mishna and then as Gemarah)” (<a class="cite" data-src="rwp" data-line="7409" data-k="pettifogging">Robertson</a>). “They did bind on heavy burdens, but they never loosed one” (<a class="cite" data-src="elt" data-line="47520" data-k="They did bind on heavy burdens">Edersheim</a>). The verb “touch” is a physician's word for feeling a sore place “very gently” (<a class="cite" data-src="hobart" data-line="5476" data-k="technical medical term">Hobart</a>; <a class="cite" data-src="rwp" data-line="7415" data-k="A physician would understand">Robertson</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="graves" class="band"><div class="wrap">
+ <h2>Hidden graves defile the people who trust them; whitewashed tombs hide rot</h2>
+ <p>“Whoever in the open field touches... a grave, shall be unclean seven days” (<a class="cite" data-src="num" data-line="810" data-k="Numbers 19:11-16">Numbers 19:16</a>). So graves were whitewashed as a warning (<a class="cite" data-src="easton" data-line="7599" data-k="which were whitewashed">Easton</a>), every year “a month before the Passover,” because pilgrims “might have contracted uncleanness' by unwitting contact with such graves” (<a class="cite" data-src="etemple" data-line="5841" data-k="it was ordered that all sepulchres">Edersheim, The Temple</a>). Jesus' picture in Luke is the grave nobody marked.</p>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">Luke 11:44 · hidden graves</div><div class="s">“You are like hidden graves, and the men who walk over them don't know it.”</div><p class="src">“People mixed freely with Pharisees, believing them to be good men, and unconsciously became infected with their vices, just as they sometimes walked over a hidden grave and were polluted without knowing it” (<a class="cite" data-src="plummer" data-line="25300" data-k="unconsciously became infected">Plummer</a>). “Men think they have to do with saints” (<a class="cite" data-src="godet2" data-line="3983" data-k="men  think  they  have  to  do  with  saints">Godet</a>).</p></div>
+  <div style="--k:var(--c1)"><div class="lbl">Matthew 23:27 · whitewashed tombs</div><div class="s">Tombs that “appear beautiful outward” but are “full of dead men's bones.”</div><p class="src">“The Pharisees are compared to the whitewashed graves, which look clean and are inwardly foul” (<a class="cite" data-src="plummer" data-line="25303" data-k="whitewashed graves, which look">Plummer</a>). “A different illustration from Mt 23:27” (<a class="cite" data-src="jfb" data-line="1394" data-k="contract ceremonial defilement">JFB</a>). Edersheim ties it to the “annually-whited sepulchres” (<a class="cite" data-src="elt" data-line="57422" data-k="annually-whited sepulchres">Edersheim</a>).</p></div>
+ </div>
+ <p><b>A city built on graves.</b> Farrar suggests Jesus may have had Tiberias in mind, Herod Antipas' new capital, built over an old cemetery (<a class="cite" data-src="farrar" data-line="13202" data-k="Tiberias">Farrar</a>). Josephus: Herod knew “that to make this place a habitation was to transgress the Jewish ancient laws, because many sepulchers were to be here taken away, in order to make room for the city” (<a class="cite" data-src="jos" data-line="10158" data-k="many sepulchers were to be here taken away">Josephus</a>). Edersheim's verdict on Pharisaism: “the greatest impurity - the defilement of graves, only covered up, not to be seen of men!” (<a class="cite" data-src="elt" data-line="47505" data-k="defilement of graves">Edersheim</a>).</p>
+</div></section>
+
+<section id="canon" class="band"><div class="wrap">
+ <h2>From the first book to the last: Abel in Genesis, Zechariah in Chronicles</h2>
+ <p>Christian Bibles end the Old Testament with Malachi. The Hebrew Bible of Jesus' day had three parts, “the Law, the Prophets, and the (sacred) Writings,” counted as twenty-four books (<a class="cite" data-src="elt" data-line="2925" data-k="Unlike the Hebrew arrangement">Edersheim</a>; <a class="cite" data-src="elt" data-line="2928" data-k="twenty-four">Edersheim</a>); the risen Jesus names the same three parts in <a class="cite" data-src="web" data-line="1215">24:44</a> (Scene 93). It began with Genesis and ended with Chronicles. Abel is the first murder in the first book; Zechariah the last in the last book. “From Abel to Zechariah” means “every murdered prophet in the whole Bible.”</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Genesis 4:8–10 · the first murder</span><q>Cain “rose up against Abel, his brother, and killed him.” “The voice of your brother's blood cries to me from the ground.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Both deaths cry to God to require the blood</div>
+  <div class="end"><span class="r">2 Chronicles 24:20–22 · the last</span><q>“They... stoned him with stones at the commandment of the king in the court of Yahweh's house.” “May Yahweh look at it, and repay it.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="gen" data-line="382" data-k="Genesis 4:8-10">Genesis 4:8–10</a> · <a class="cite" data-src="chr2" data-line="11" data-k="2 Chronicles 24:20-22">2 Chronicles 24:20–22</a></p>
+ <div class="two">
+  <div><h3>What the sources say</h3>
+   <ul>
+    <li>“The blood of Abel is the first shed in the Old Testament (Gen. 4:10), that of Zacharias the last in the O.T. canon which ended with Chronicles” (<a class="cite" data-src="rwp" data-line="7464" data-k="first shed in the Old Testament">Robertson</a>).</li>
+    <li>“The first and last murders in the O.T., which in the Jewish Canon ends with Chronicles” (<a class="cite" data-src="plummer" data-line="25442" data-k="murders in the O.T., which in the Jewish Canon">Plummer</a>).</li>
+    <li>“As Chronicles probably formed the last book of the Jewish canon, this murder, the last related in the O. T., was the natural counterpart to that of Abel” (<a class="cite" data-src="godet2" data-line="4244" data-k="Chronicles  probably  formed  the  last  book">Godet</a>).</li>
+    <li>“Drawn from the first and last historical books of the O. T.” (<a class="cite" data-src="farrar" data-line="13301" data-k="first  and  last  historical  books">Farrar</a>).</li>
+   </ul></div>
+  <div><h3>Not the last in time</h3>
+   <p>“Chronologically the murder of Uriah by Jehoiakim (Jer. 26:23) was later, but this climax is from Genesis to II Chronicles” (<a class="cite" data-src="rwp" data-line="7466" data-k="Chronologically the murder">Robertson</a>; <a class="cite" data-src="plummer" data-line="25447" data-k="Uriah by Jehoiakim">Plummer</a>). The two ends were chosen because both cry for justice: “In both cases the [requiring] is indicated” (<a class="cite" data-src="plummer" data-line="25444" data-k="Chronicles. In both cases">Plummer</a>). Henry on 2 Chronicles: “as Abel's blood cried against Cain” (<a class="cite" data-src="chr2" data-line="57" data-k="as Abel's blood cried against Cain">Henry on 2 Chronicles</a>). Bede: “Abel was a shepherd, Zacharias a Priest,” one killed in a field and one in the Temple court (<a class="cite" data-src="catena" data-line="4725" data-k="Abel was a shepherd, Zacharias a Priest">Bede, in the Catena</a>).</p>
+   <p class="src">The order of the books on the shelf in the centerpiece is from my own knowledge; the archive supports the three parts, the twenty-four books and Chronicles last. <span class="flag">Not from the archive</span></p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>An unnamed house on the road, with the Temple court and a city of graves in its sayings</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the places connected with the scene, plotted by latitude and longitude: Tiberias, Peraea and Jerusalem"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. Coordinates are approximate and from my own knowledge; Peraea is a region, and the dot only marks its middle. The town of the meal is unknown. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="wisdom" class="band"><div class="wrap">
+ <h2>“The Wisdom of God said”: God's settled purpose, spoken by Jesus</h2>
+ <p>The words are found nowhere in the Old Testament: “There is no book to which it can refer” (<a class="cite" data-src="rwp" data-line="7432" data-k="There is no book to which it can">Robertson</a>). Matthew 23:34 has simply “I send.”</p>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c3)"><h3>God's counsel</h3><p>“God in His wisdom said.... Jesus here speaks with confident knowledge of the Divine counsels” (<a class="cite" data-src="plummer" data-line="25396" data-k="confident know">Plummer</a>). Calvin: “God is here represented as speaking in the person of his Wisdom,” summing up many warnings (<a class="cite" data-src="calvin3" data-line="3803" data-k="person of his Wisdom">Calvin</a>).</p></div>
+  <div class="card" style="--k:var(--red)"><h3>Jesus himself</h3><p>“The wisdom of God is Christ” (<a class="cite" data-src="catena" data-line="4715" data-k="The wisdom of God is Christ">Ambrose, in the Catena</a>). “Undoubtedly meant the Saviour himself” (<a class="cite" data-src="barnes" data-line="3944" data-k="not written in the Old Testament">Barnes</a>). JFB: “Christ, stepping majestically into the place of God” (<a class="cite" data-src="jfb" data-line="1406" data-k="stepping majestically">JFB</a>). Plummer objects: “Nowhere does He style Himself 'the Wisdom of God'” (<a class="cite" data-src="plummer" data-line="25381" data-k="does He style Himself">Plummer</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>Proverbs 1, or the prophets' story</h3><p>Godet: Wisdom's rejected cry in Proverbs 1:20–31 is “the passage which Jesus seems to me to quote” (<a class="cite" data-src="godet2" data-line="4193" data-k="This  is  the  passage  which  Jesus">Godet</a>). Farrar: “a general paraphrase of the tenor of several O. T. passages,” especially 2 Chronicles 24 and 36 (<a class="cite" data-src="farrar" data-line="13269" data-k="general  paraphrase">Farrar</a>). A lost book is “still less probable” (<a class="cite" data-src="plummer" data-line="25386" data-k="lost book">Plummer</a>).</p></div>
+ </div>
+ <p><b>What the evidence favors.</b> Not a quotation, but Jesus announcing God's purpose with authority. Whether “Wisdom” names God's counsel or Jesus himself, the sources do not settle; Matthew's “I send” shows that Jesus is the one who carries it out.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The Law, the prophets' summary, and the Bible's first and last murders; two predictions</h2>
+ <p>Nothing is quoted word for word. The Law supplies the tithe and the uncleanness of graves; Micah supplies the summary of true religion; Genesis and Chronicles supply the two ends of the line of murdered prophets.</p>
+ <h3>All the Old Testament links</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Predictions made in this scene</h3>
+ <div class="then">
+  <div><div class="lbl">11:49 · “prophets and apostles... they will kill and persecute”</div><div class="s">Fulfilled in Acts: Stephen stoned, James killed, the apostles flogged.</div><p class="src">Barnes lists “Acts 7:52,59; Jas 5:10; Acts 12:2” (<a class="cite" data-src="barnes" data-line="3948" data-k="2Chr 36:15,16">Barnes</a>); TSK lists Acts 7:57–60 and 12:1–2 (<a class="cite" data-src="tsk" data-line="1147" data-k="**11:49**">TSK</a>)</p></div>
+  <div><div class="lbl">11:50–51 · “it will be required of this generation”</div><div class="s">Fulfilled in the siege and fall of Jerusalem, AD 70.</div><p class="src"><a class="cite" data-src="plummer" data-line="25440" data-k="destruction of Jerusalem (xxi. 32)">Plummer</a>; <a class="cite" data-src="henry" data-line="1682" data-k="destruction by the Romans">Henry</a></p></div>
+ </div>
+ <p class="src">Neither prediction is in <code>data/luke-predictions.tsv</code>. Also cited by the sources but not in the archive's Old Testament files: Psalm 5:9, Proverbs 1:20–31, Jeremiah 26:23, Zechariah 1:1, Deuteronomy 26:12–15.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>A Pharisee invited Jesus to a morning meal. Jesus sat down without the ritual hand-washing, and his host was shocked.</li>
+  <li>The washing was not about germs and not in the Law of Moses: it was the recent “tradition of the elders,” treated as a test of holiness. Jesus skipped it on purpose.</li>
+  <li>The cup: clean outside, full of greed inside. God made the inside too. Give what is in your dish to the poor, and all is clean.</li>
+  <li>Three woes on the Pharisees: herbs tithed but justice and God's love skipped; the best seats loved; hidden graves that defile people unawares.</li>
+  <li>“You insult us too.” Three woes on the lawyers: burdens they won't lift a finger to carry; tombs for prophets their fathers killed; the key of knowledge taken away.</li>
+  <li>Abel to Zechariah is Genesis to Chronicles, the first and last books of the Hebrew Bible: every murdered prophet. The blood was required of that generation; Jerusalem fell in AD 70.</li>
+  <li>Jesus did not condemn tithing or the Law: “You ought to have done these, and not to have left the other undone.”</li>
+  <li>The meal ended with his enemies lying in wait to catch him in his words.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 11:37–54, especially (1) how widely the hand-washing rule was kept in Jesus' day; (2) whether the Law required tithes of herbs; (3) the meaning of <i>ta enonta</i> in 11:41; (4) the Tiberias suggestion for 11:44; (5) the identity of “the Wisdom of God”; (6) the order of the Hebrew canon in the first century and whether Chronicles was already last; (7) “son of Barachiah” in Matthew 23:35; (8) one occasion or two. No Evidence Unseen page was fetched for this scene.</li>
+  <li><b>From my own knowledge, not the archive:</b> the order of the twenty-four books on the shelf; the link of Proverbs 25:6–7 to 11:43; the contrast with Scene 2's Zechariah; all map coordinates.</li>
+  <li><b>Not verified:</b> Edersheim's placing of the meal in Peraea and on a Sabbath; the Tiberias allusion; Farrar's stories of Akiba and the demon on unwashed hands; Farrar's “commission of enquiry” from Jerusalem.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="45-woes-at-a-pharisees-dinner.md">Scene 45 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 45. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece ----------
+const WOES = [
+ {x:10, y:40, t:"Tithing herbs", s:"skip justice, God's love", r:"Lev 27:30 · Mic 6:8", ico:"herb"},
+ {x:10, y:114, t:"The best seats", s:"and market greetings", r:"Prov 25:6–7", ico:"seat"},
+ {x:10, y:188, t:"Hidden graves", s:"walked over unawares", r:"Num 19:16", ico:"grave"},
+ {x:214, y:40, t:"Heavy burdens", s:"not one finger lifted", r:"Isa 10:1", ico:"load"},
+ {x:214, y:114, t:"Prophets' tombs", s:"for men their fathers slew", r:"Gen 4 · 2 Chr 24", ico:"tomb"},
+ {x:214, y:188, t:"The key taken", s:"no one may enter", r:"Mal 2:7–8", ico:"key"}
+];
+const ICO = {
+ herb:`<path class="ico" d="M0 16 L0 -14"/>${[[-1,-8,-30],[1,-2,30],[-1,4,-30],[1,10,30]].map(([s,y,a]) => `<ellipse class="leaf" cx="${s * 6}" cy="${y}" rx="6" ry="3" transform="rotate(${a} ${s * 6} ${y})"/>`).join("")}<text class="xs" x="8" y="-10">1/10</text>`,
+ seat:`<rect class="icof" x="-16" y="-14" width="32" height="7" rx="2"/>${[-12,-4,4,12].map(x => `<circle class="icof" cx="${x}" cy="10" r="3"/>`).join("")}`,
+ grave:`<path class="ico" d="M-18 0 L18 0 M-14 0 l-2 -4 M-6 0 l1 -4 M6 0 l-1 -4 M14 0 l2 -4"/><rect class="ico" x="-12" y="4" width="24" height="10" stroke-dasharray="3 2"/><circle class="icof" cx="2" cy="-16" r="3"/><path class="ico" d="M2 -13 L2 -5 M2 -5 L-2 0 M2 -5 L6 0"/>`,
+ load:`<circle class="icof" cx="-8" cy="-6" r="3.5"/><path class="ico" d="M-8 -2 L-8 10 M-8 10 L-12 16 M-8 10 L-4 16"/><rect class="icof" x="-14" y="-22" width="16" height="12" rx="2"/><path class="ico" d="M10 4 L18 4" /><circle class="ico" cx="8" cy="4" r="1.5"/>`,
+ tomb:`<path class="ico" d="M-14 14 L-14 -2 Q0 -18 14 -2 L14 14 Z"/><rect class="icof" x="-4" y="4" width="8" height="10"/>`,
+ key:`<circle class="ico" cx="-9" cy="0" r="6"/><path class="ico" d="M-3 0 L16 0 M12 0 L12 6 M16 0 L16 6"/>`
+};
+const ROOT = [
+ ["Leviticus 27:30 · Micah 6:8", "“All the tithe of the land... is Yahweh’s.”", "“Act justly, love mercy, walk humbly with your God.”"],
+ ["Proverbs 25:6–7 (my link)", "“Don’t exalt yourself in the presence of the king,", "or claim a place among great men.”"],
+ ["Numbers 19:16", "“Whoever in the open field touches... a grave,", "shall be unclean seven days.”"],
+ ["Isaiah 10:1", "“Woe to those who decree unrighteous decrees,", "and to the writers who write oppressive decrees.”"],
+ ["Genesis 4:10 · 2 Chronicles 24:22", "“Your brother’s blood cries to me from the ground.”", "“May Yahweh look at it, and repay it.”"],
+ ["Malachi 2:7–8", "“The priest’s lips should keep knowledge...", "You have caused many to stumble in the law.”"]
+];
+const BOOKS = [["Law", ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy"]], ["Prophets", ["Joshua","Judges","Samuel","Kings","Isaiah","Jeremiah","Ezekiel","The Twelve"]], ["Writings", ["Psalms","Proverbs","Job","Song of Songs","Ruth","Lamentations","Ecclesiastes","Esther","Daniel","Ezra–Nehemiah","Chronicles"]]];
+let shelf = "", bx = 12, ends = [];
+for (const [g, list] of BOOKS) {
+ const gx = bx;
+ for (const b of list) {
+  const hl = b === "Genesis" || b === "Chronicles";
+  if (hl) ends.push(bx + 7.5);
+  shelf += `<rect class="spine${hl ? " hl" : ""}" x="${bx}" y="118" width="15" height="146" rx="1.5"/><text class="stxt${hl ? " stw" : ""}" transform="translate(${bx + 10.5} 258) rotate(-90)">${b}</text>`;
+  bx += 16;
+ }
+ shelf += `<text class="sm mut" x="${(gx + bx - 1) / 2}" y="280" text-anchor="middle">${g}</text>`;
+ bx += 6;
+}
+const GUEST = {host:[210, 92], l1:[302, 128], l2:[302, 172], p1:[118, 128], p2:[210, 208], jes:[118, 172]};
+const HUNT = {host:[300, 300], l1:[362, 296], l2:[386, 330], p1:[304, 346], p2:[350, 360], jes:[344, 326]};
+const gcls = {host:"host", l1:"law", l2:"law", p1:"gst", p2:"gst", jes:"jes"};
+
+$("pic").innerHTML = `
+ <rect class="bgp" x="0" y="0" width="420" height="380"/>
+ <g id="mealG">
+  <path class="room" d="M330 268 L20 268 L20 40 L400 40 L400 268 L370 268"/>
+  <text class="xs mut" x="350" y="262" text-anchor="middle">door</text>
+  <rect class="tbl" x="150" y="112" width="120" height="78" rx="10"/>
+  <text class="sm mut" x="210" y="155" text-anchor="middle">morning meal</text>
+  <g id="jarG"><path class="jar" d="M48 214 Q40 244 56 262 L84 262 Q100 244 92 214 Z"/><rect class="jar" x="54" y="206" width="32" height="8" rx="2"/>
+   <g id="drops">${[[60,196],[70,188],[80,196]].map(p => `<ellipse class="drop" cx="${p[0]}" cy="${p[1]}" rx="2.4" ry="3.6"/>`).join("")}</g>
+   <text class="xs" x="70" y="282" text-anchor="middle">stone water jar</text></g>
+  <circle id="jarRing" class="ring off" cx="70" cy="232" r="36"/>
+  <path id="jarArrow" class="arrow off" d="M104 176 Q96 196 92 206"/>
+  ${Object.keys(GUEST).map(k => `<g id="g_${k}" class="mv"><circle class="p ${gcls[k]}" r="9"/></g>`).join("")}
+  <text id="lblHost" class="sm" x="210" y="72" text-anchor="middle">Pharisee host</text>
+  <text id="lblLaw" class="sm" x="330" y="154">lawyers</text>
+  <text id="lblJes" class="sm" x="96" y="176" text-anchor="end">Jesus</text>
+  <text id="thinks" class="q off" x="228" y="66">?!</text>
+  <g id="huntTxt" class="off"><text class="q" x="24" y="300">“lying in wait for him, and seeking</text><text class="q" x="24" y="318">to catch something he might say”</text><text class="xs mut" x="24" y="338">The hunt: thēreusai, “to catch in hunting”</text></g>
+ </g>
+ <g id="cupG" class="off">
+  <ellipse class="cupo" cx="150" cy="238" rx="86" ry="12"/>
+  <path class="cupo" d="M84 82 L216 82 L194 226 L106 226 Z"/>
+  <path id="cupIn" class="cupi" d="M96 94 L204 94 L185 214 L115 214 Z"/>
+  <text id="inTxt1" class="sm stw" x="150" y="148" text-anchor="middle">extortion</text>
+  <text id="inTxt2" class="sm stw" x="150" y="164" text-anchor="middle">and wickedness</text>
+  ${[[74,100,64,96],[72,140,60,140],[76,180,64,186],[226,100,236,96],[226,140,240,140],[222,180,234,186]].map(l => `<line class="shine" x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}"/>`).join("")}
+  <text class="xs" x="150" y="70" text-anchor="middle">outside: washed and gleaming</text>
+  <text class="xs" x="150" y="268" text-anchor="middle">cup and platter (11:39)</text>
+  <g id="almsG" class="off">
+   <path class="arrow" d="M210 140 Q260 120 300 140"/>
+   ${[[320,150],[344,160],[368,150]].map(p => `<circle class="p gst" cx="${p[0]}" cy="${p[1]}" r="8"/>`).join("")}
+   <text class="sm" x="344" y="188" text-anchor="middle">the needy</text>
+   <text class="q" x="24" y="306">“Give for gifts to the needy those things which are within,</text>
+   <text class="q" x="24" y="324">and behold, all things will be clean to you.”</text>
+  </g>
+  <g id="madeG"><text class="q" x="24" y="306">“Didn’t he who made the outside</text><text class="q" x="24" y="324">make the inside also?”</text></g>
+ </g>
+ <g id="woesG" class="off">
+  <text class="big" x="108" y="28" text-anchor="middle">To the Pharisees</text>
+  <text id="lawHead" class="big" x="312" y="28" text-anchor="middle">To the lawyers</text>
+  ${WOES.map((w, i) => `<g class="wcard" id="w${i}"><rect x="${w.x}" y="${w.y}" width="196" height="66" rx="6"/><g transform="translate(${w.x + 26} ${w.y + 34})">${ICO[w.ico]}</g><text class="sm" x="${w.x + 52}" y="${w.y + 20}" font-weight="700">${i + 1} · ${w.t}</text><text class="xs" x="${w.x + 52}" y="${w.y + 37}">${w.s}</text><text class="xs mut" x="${w.x + 52}" y="${w.y + 54}" font-style="italic">${w.r}</text></g>`).join("")}
+  <g class="box"><rect x="10" y="264" width="400" height="108" rx="6"/><text id="rt0" class="sm mut" x="22" y="286"></text><text id="rt1" class="q" x="22" y="314"></text><text id="rt2" class="q" x="22" y="338"></text></g>
+ </g>
+ <g id="canonG" class="off">
+  <text class="q" x="210" y="34" text-anchor="middle">“from the blood of Abel to the blood of Zechariah”</text>
+  <path class="arrow" d="M${ends[0]} 104 Q210 30 ${ends[1]} 104"/>
+  <circle class="jes" cx="${ends[0]}" cy="108" r="5"/><circle class="jes" cx="${ends[1]}" cy="108" r="5"/>
+  <text class="sm" x="${ends[0] + 2}" y="88" font-weight="700">Abel</text>
+  <text class="sm" x="${ends[1] - 2}" y="88" text-anchor="end" font-weight="700">Zechariah</text>
+  ${shelf}
+  <text class="xs" x="14" y="306" font-weight="700">Genesis 4:10 · the first murder</text>
+  <text class="q" x="14" y="322">“The voice of your brother’s blood cries to me from the ground.”</text>
+  <text class="xs" x="14" y="344" font-weight="700">2 Chronicles 24:22 · the last, in the Temple court</text>
+  <text class="q" x="14" y="360">“May Yahweh look at it, and repay it.”</text>
+ </g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+const place = (pos) => { for (const k in pos) $("g_" + k).style.transform = `translate(${pos[k][0]}px,${pos[k][1]}px)`; };
+const WOE_AT = {4:0, 5:1, 6:2, 7:2, 8:3, 9:4, 11:5};
+const VIEW_OF = i => i <= 1 || i === 12 ? 0 : i <= 3 ? 2 : i === 10 ? 10 : 4;
+
+function scene(i) {
+ show("mealG", i <= 1 || i === 12); show("cupG", i === 2 || i === 3);
+ show("woesG", i in WOE_AT); show("canonG", i === 10);
+ place(i === 12 ? HUNT : GUEST);
+ show("jarRing", i === 1); show("jarArrow", i === 1); show("drops", i !== 12); show("thinks", i === 1);
+ show("huntTxt", i === 12); show("jarG", i !== 12);
+ show("lblHost", i !== 12); show("lblLaw", i !== 12); show("lblJes", i !== 12);
+ show("almsG", i === 3); show("madeG", i === 2);
+ $("cupIn").classList.toggle("clean", i === 3);
+ $("inTxt1").textContent = i === 3 ? "given to" : "extortion";
+ $("inTxt2").textContent = i === 3 ? "the poor" : "and wickedness";
+ for (const t of ["inTxt1", "inTxt2"]) { $(t).classList.toggle("stw", i !== 3); $(t).classList.toggle("dk", i === 3); }
+ if (i in WOE_AT) {
+  const n = WOE_AT[i];
+  for (let k = 0; k < 6; k++) { $("w" + k).classList.toggle("hl", k === n && i !== 7); $("w" + k).classList.toggle("later", k > n); }
+  const r = i === 7 ? ["Luke 11:45 · one of the lawyers", "“Teacher, in saying this", "you insult us also.”"] : ROOT[n];
+  ["rt0", "rt1", "rt2"].forEach((id, j) => { $(id).textContent = (j === 0 && i !== 7 ? "Old Testament root: " : "") + r[j]; });
+ }
+ document.querySelectorAll("#views button").forEach(b => { const on = +b.dataset.n === VIEW_OF(i); b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 37", h:"Invited to breakfast", p:"A Pharisee asks Jesus to the <i>ariston</i>, “the morning meal (breakfast or lunch) after the return from morning prayers in the synagogue.” Other guests include lawyers, experts in the Law. Jesus goes in and reclines at once.", s:c("Robertson","rwp",7278,"morning meal (breakfast or lunch)") + " · " + c("Edersheim","elt",47569,"several at table") + " · " + c("Farrar","farrar",13071,"immediately  He  entered")},
+ {t:"Verse 38", h:"He did not wash first", p:"Each guest was expected to pour water over his hands “so as to make the water run to the wrist,” a rite from “a tradition of the elders,” not from Moses. Jesus sits down without it. The host “marveled,” but said nothing; Jesus read his thoughts.", s:c("Edersheim","elt",37335,"run to the wrist") + " · " + c("Edersheim","elt",37275,"not a Law of Moses, but a tradition of") + " · " + c("Plummer","plummer",25145,"Jesus read his thoughts")},
+ {t:"Verses 39–40", h:"Clean outside, full inside", p:"Jesus takes the cup and platter in front of them. You wash the outside; your “inward part is full of extortion and wickedness.” “Did not God, who made the material universe, make men's souls also?”", s:c("Cyril, in the Catena","catena",4651,"cup and the platter") + " · " + c("Robertson","rwp",7315,"hearts are full of plunder") + " · " + c("Plummer","plummer",25207,"material universe")},
+ {t:"Verse 41", h:"Give what is within", p:"Probably: give the food in your dishes to the poor. “Benevolence is a better way of keeping meals free from defilement than scrupulous cleansing of vessels.” “It is the spirit of love... and not material lustrations, which will purify your banquets.”", s:c("Plummer","plummer",25248,"benevolence is a better way") + " · " + c("Godet","godet2",3927,"spirit  of  love") + " · " + c("Calvin","calvin2",6562,"not water, but liberality")},
+ {t:"Woe 1 · verse 42", h:"Herbs tithed, justice skipped", p:"They tithed even mint and rue, “the most trifling products of the earth,” but passed by justice and the love of God, the two halves of the Law. Tithing is not condemned: “You ought to have done these, and not to have left the other undone.”", s:c("JFB","jfb",1380,"rounding on Le 27:30") + " · " + c("Godet","godet2",3962,"two  parts  of  the  summary") + " · " + c("Plummer","plummer",25278,"Their carefulness about trifles")},
+ {t:"Woe 2 · verse 43", h:"The best seats, the greetings", p:"The chief seats faced the congregation, “with their backs to the ark.” In the market rabbis expected titles. “It is not sitting uppermost, or being greeted, that is reproved, but loving it.”", s:c("Edersheim","esocial",7130,"with their backs to the ark") + " · " + c("Edersheim","elt",57257,"respectful salutation by the title Rabbi") + " · " + c("Henry","henry",1668,"It is not sitting uppermost")},
+ {t:"Woe 3 · verse 44", h:"Hidden graves", p:"Touching a grave made a person unclean for seven days. Unmarked graves defiled people who walked over them unawares, as the Pharisees' influence spread to those who trusted them. (Matthew's tombs are whitewashed; Luke's are hidden.)", s:c("Numbers 19:16","num",810,"Numbers 19:11-16") + " · " + c("Plummer","plummer",25300,"unconsciously became infected") + " · " + c("Godet","godet2",3994,"somewhat  different  application")},
+ {t:"Verse 45", h:"“You insult us too”", p:"A lawyer protests. Most lawyers were Pharisees, so he felt the blow. The verb means “outrageous treatment, a positive insult.” Jesus answers with three woes for the lawyers, as for the Pharisees.", s:c("Robertson","rwp",7388,"positive insult") + " · " + c("Robertson","rwp",7390,"three woes as he had done") + " · " + c("Henry","henry",1674,"call and count reproofs reproaches")},
+ {t:"Woe 4 · verse 46", h:"Burdens and one finger", p:"They loaded people with rules from their oral teaching and would not touch them even with a finger. The verb is a physician's word for feeling a sore place “very gently.” “They did bind on heavy burdens, but they never loosed one.”", s:c("Robertson","rwp",7409,"pettifogging") + " · " + c("Hobart","hobart",5476,"technical medical term") + " · " + c("Edersheim","elt",47520,"They did bind on heavy burdens")},
+ {t:"Woe 5 · verses 47–48", h:"Tombs for murdered prophets", p:"“Your fathers killed; ye bury; therefore ye continue and finish their work.” Honoring dead prophets while rejecting living ones is “a hypocrisy which costs little.”", s:c("Godet","godet2",4097,"fathers  killed ;  ye  bury") + " · " + c("Calvin","calvin3",3701,"costs little to profess warm") + " · " + c("Bruce","bruce",13864,"Tomb-building in honour of dead")},
+ {t:"Verses 49–51", h:"From Abel to Zechariah", p:"The Hebrew Bible began with Genesis and ended with Chronicles. Abel is its first murder; Zechariah, stoned in the Temple court, its last: “the first and last murders in the O.T., which in the Jewish Canon ends with Chronicles.” All that blood “will be required of this generation.” (The order of books on the shelf is from my own knowledge.)", s:c("Plummer","plummer",25442,"murders in the O.T., which in the Jewish Canon") + " · " + c("Robertson","rwp",7464,"first shed in the Old Testament") + " · " + c("2 Chronicles 24","chr2",11,"2 Chronicles 24:20-22")},
+ {t:"Woe 6 · verse 52", h:"The key taken away", p:"The scribes held the Scriptures, which open the door to knowledge of God. “They then locked the door and hid the key to the house of knowledge,” and stopped those who were trying to go in.", s:c("Plummer","plummer",25456,"The key which opens the door") + " · " + c("Robertson","rwp",7481,"locked") + " · " + c("Godet","godet2",4279,"The  key  is  the  Scriptures")},
+ {t:"Verses 53–54", h:"Lying in wait", p:"The meal breaks up. His enemies follow him out, “terribly angry,” firing questions to catch a careless answer: “to ensnare, to catch in hunting, to hunt.” “A scene of violence, perhaps unique, in the life of Jesus.”", s:c("Plummer","plummer",25483,"In their vehemence") + " · " + c("Robertson","rwp",7515,"to catch in hunting") + " · " + c("Godet","godet2",4316,"scene  of  violence,  perhaps  unique")}
+], scene, {unit:"Moment", next:"Next moment"});
+
+for (const b of document.querySelectorAll("#views button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => steps.show(+b.dataset.n));
+}
+scene(steps.index);
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["37", "“to dine”", "<i>aristēsēi</i>", "The morning meal, not the evening dinner. " + c("Plummer","plummer",25140,"breakfast or lunch is meant")],
+ ["38", "“washed”", "<i>ebaptisthē</i>", "Literally “baptized”: here “applied to the hands,” a ceremonial dipping. " + c("Robertson","rwp",7288,"ebaptisth")],
+ ["39", "“platter”", "<i>pinax</i>", "The dish; Matthew has “side-dish.” " + c("Robertson","rwp",7310,"The platter (tou pinakos)")],
+ ["39", "“extortion”", "<i>harpagē</i>", "Plunder, from <i>harpazō</i>, to seize. " + c("Robertson","rwp",7315,"hearts are full of plunder")],
+ ["40", "“foolish ones”", "<i>aphrones</i>", "“A strong word,” nearly confined to Luke and Paul. " + c("Plummer","plummer",25200,"A strong word")],
+ ["41", "“those things which are within”", "<i>ta enonta</i>", "“Not clear what it means. Probably, give as alms the things within the dishes.” " + c("Robertson","rwp",7325,"This precise phrase only")],
+ ["42", "“tithe”", "<i>apodekatoute</i>", "“Take a tenth off.” " + c("Robertson","rwp",7334,"Take a tenth off")],
+ ["42", "“rue”", "<i>pēganon</i>", "A strong-smelling garden herb; Matthew has anise. " + c("Easton","easton",15258,"Ruta graveolens")],
+ ["42", "“God's love”", "<i>agapē</i>", "“Here only does Lk. use the word.” " + c("Plummer","plummer",25274,"Here only does Lk. use the word")],
+ ["42", "“ought”", "<i>edei</i>", "“Owed, not paid.” " + c("Robertson","rwp",7343,"owed, not paid")],
+ ["43", "“best seats”", "<i>prōtokathedria</i>", "“This semi-circular bench faced the congregation.” " + c("Robertson","rwp",7361,"semi-circular bench")],
+ ["44", "“hidden”", "<i>adēla</i>", "Not plain to see; people “walk over the tombs without knowing it.” " + c("Robertson","rwp",7374,"walk over the tombs without knowing it")],
+ ["45", "“insult”", "<i>hybrizeis</i>", "“A positive insult.” " + c("Robertson","rwp",7388,"positive insult")],
+ ["46", "“difficult to carry”", "<i>dysbastakta</i>", "Probably only here in the New Testament. " + c("Plummer","plummer",25325,"occurs here")],
+ ["46", "“lift” (touch)", "<i>prospsauete</i>", "A medical word for feeling gently. " + c("Hobart","hobart",5476,"technical medical term")],
+ ["48", "“consent”", "<i>syneudokeite</i>", "“Full approval,” as Saul approved Stephen's death. " + c("Robertson","rwp",7419,"full approval")],
+ ["50", "“required”", "<i>ekzētēthēi</i>", "“Requiring as a debt the blood of the prophets.” " + c("Robertson","rwp",7447,"quiring as a debt")],
+ ["51", "“sanctuary”", "<i>oikos</i>", "“Literally, between the altar and the house.” " + c("Robertson","rwp",7472,"between the altar and the house")],
+ ["52", "“key of knowledge”", "<i>kleis tēs gnōseōs</i>", "“The key which opens the door to knowledge.” " + c("Plummer","plummer",25456,"The key which opens the door")],
+ ["53", "“draw many things out”", "<i>apostomatizein</i>", "“To ply with questions... to catechize.” " + c("Robertson","rwp",7503,"catechize")],
+ ["54", "“to catch”", "<i>thēreusai</i>", "“To catch in hunting, to hunt.” " + c("Robertson","rwp",7515,"to catch in hunting")]
+]);
+
+// ---------- Six woes table ----------
+Scene.rows("woetable", [
+ ["<b>1 · Pharisees</b><br>11:42", "Tithing mint, rue and every herb", "Exactness in trifles, neglect of “justice and God's love.” " + c("Calvin","calvin3",3425,"at the least possible expense"), "Lev 27:30; Deut 14:22; Micah 6:8 " + c("Micah","mic",236,"Micah 6:8") + " " + c("JFB","jfb",1382,"Mi 6:6-8")],
+ ["<b>2 · Pharisees</b><br>11:43", "Loving the best seats and greetings", "Pride: love of honor from men. " + c("Edersheim","elt",57257,"respectful salutation by the title Rabbi"), "Prov 25:6–7 " + c("Proverbs","prov",290,"Proverbs 25:6-7") + " <span class='flag'>My observation</span>"],
+ ["<b>3 · Pharisees</b><br>11:44", "Being hidden graves", "Their influence spreads uncleanness to people who trust them. " + c("Plummer","plummer",25300,"unconsciously became infected"), "Num 19:16 " + c("Numbers","num",810,"Numbers 19:11-16")],
+ ["<b>4 · Lawyers</b><br>11:46", "Loading burdens, lifting no finger", "Rules for others, none for themselves. " + c("Henry","henry",1678,"with both hands to dispense"), "Isa 10:1 " + c("Isaiah","isa",1014,"Isaiah 10:1-2") + " " + c("Farrar","farrar",13249,"write  grievousness")],
+ ["<b>5 · Lawyers</b><br>11:47–51", "Building the prophets' tombs", "Honoring dead prophets, rejecting living ones. " + c("Ambrose, in the Catena","catena",4711,"not the building but the imitation"), "Gen 4:8–10; 2 Chr 24:20–22; 36:15–16 " + c("Genesis","gen",382,"Genesis 4:8-10") + " " + c("2 Chronicles","chr2",160,"2 Chronicles 36:15-16")],
+ ["<b>6 · Lawyers</b><br>11:52", "Taking away the key of knowledge", "Keeping the Scriptures' meaning from the people. " + c("Farrar","farrar",13307,"selfish  exclusiveness"), "Mal 2:7–8 " + c("Malachi","mal",89,"Malachi 2:7-8") + " " + c("Farrar","farrar",13311,"Ye  have  caused  many  to")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Tiberias", lon:35.531, lat:32.794, r:"Herod Antipas' capital on the Sea of Galilee, built over graves; Farrar thinks Jesus may have had it in mind at 11:44. " + c("Farrar","farrar",13202,"Tiberias") + "; " + c("Josephus","jos",10158,"many sepulchers were to be here taken away"), o:[10,4,"start"]},
+ {n:"Peraea (region)", lon:35.68, lat:32.05, r:"East of the Jordan. Edersheim thinks Jesus was there, and calls this “the second recorded Peræan Discourse.” Not stated by Luke. " + c("Edersheim","elt",47179,"Peræan Discourse"), o:[10,4,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The Temple court “between the altar and the sanctuary,” where Zechariah was stoned. There were “no graves in Jerusalem except those of the kings”; the so-called Tombs of the Prophets on the Mount of Olives are not the ones meant. " + c("2 Chronicles 24","chr2",11,"2 Chronicles 24:20-22") + "; " + c("Easton","easton",7603,"no graves in Jerusalem") + "; " + c("Plummer","plummer",25355,"enigma to travellers"), o:[-10,4,"end"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God made the inside too.", "“God, who made the body, made the soul also; the purification of the one cannot therefore, in His eyes, be a substitute for the other.” " + c("Godet","godet2",3886,"God,  who  made") + " Augustine: they washed daily “as if a daily washing could be a cleansing of the heart.” " + c("Augustine, in the Catena","catena",4649,"daily washing")],
+ ["Love, not water, makes a meal clean.", "“It is not water, but liberality... that cleanses both men and food.” " + c("Calvin","calvin2",6562,"not water, but liberality") + " Alms do not buy pardon: “This saying by no means includes the idea of the merit of works.” " + c("Godet","godet2",3933,"merit  of  works") + "; " + c("Calvin","calvin2",6572,"satisfactions")],
+ ["Do the great things without leaving the small undone.", "“There is no need for one set of duties to jostle out another.” " + c("JFB","jfb",1384,"no need for one set of duties") + " “He will in no wise break the old legal mould, provided it is not kept at the expense of its contents.” " + c("Godet","godet2",3964,"break  the  old  legal")],
+ ["Hypocrisy spreads like hidden uncleanness.", "Jesus “by this figure describes the moral fact which He elsewhere designates as the leaven of the Pharisees,” the next scene's warning. " + c("Godet","godet2",3977,"leaven  of  the  Pharisees") + "; " + c("12:1","web",604)],
+ ["Teachers must carry what they teach.", "“As often also as the teacher does what he teaches, he lightens the load.” " + c("Theophylact, in the Catena","catena",4703,"lightens the load")],
+ ["Honoring dead prophets is no substitute for hearing living ones.", "“It is a hypocrisy which costs little to profess warm regard for those who are now silent.” " + c("Calvin","calvin3",3701,"costs little to profess warm") + " Ambrose: “not the building but the imitation of their deeds is looked upon as a crime.” " + c("Ambrose, in the Catena","catena",4711,"not the building but the imitation")],
+ ["One generation answers for repeating its fathers' sin.", "“There is an affinity of wickedness between them and Cain.” " + c("Calvin","calvin3",3921,"affinity of wickedness") + " God “strikes, not for the present wickedness only, but for all which preceded,” unless a people decisively breaks away. " + c("Godet","godet2",4212,"does  not") + "; " + c("Godet","godet2",4231,"decided")],
+ ["Jesus speaks for God.", "Whether “the Wisdom of God” is God's counsel or Jesus himself, Jesus announces God's purpose “with confident knowledge of the Divine counsels.” " + c("Plummer","plummer",25396,"confident know") + "; " + c("JFB","jfb",1406,"stepping majestically")],
+ ["A faithful guest does not flatter.", "“He spared him by reproof, that when corrected He might spare him in the judgment.” " + c("Augustine, in the Catena","catena",4655,"He spared him by reproof") + " If the break came, “it was their fault, not His.” " + c("Bruce","bruce",13576,"their fault, not His")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Was the host upset that Jesus had dirty hands?", "No. The washing was a religious rite from the tradition of the elders, not hygiene.", c("Edersheim","elt",37275,"not a Law of Moses, but a tradition of") + "; " + c("Plummer","plummer",25149,"not enjoined by the Law but by tradition")],
+ ["Why didn't Jesus just wash, to be polite?", "He skipped it on purpose, to protest against making man-made rules a test of holiness.", c("Plummer","plummer",25160,"protest against the attempt") + "; " + c("Henry","henry",1658,"therefore Christ would not do it")],
+ ["Was the dinner a trap?", "The sources disagree. The host's surprise suggests he expected nothing; the anger came after the woes.", c("Plummer","plummer",25151,"not a plot to") + "; " + c("Godet","godet2",3802,"most  malevolent  intention")],
+ ["Wasn't Jesus rude to his host?", "He told hard truths at the table, for the host's good.", c("Barnes","barnes",3868,"procured by dishonesty") + "; " + c("Bruce","bruce",13571,"all due freedom")],
+ ["What does “give what is within as alms” mean?", "Probably: give the food in your dishes to the poor. Love, not water, makes a meal clean.", c("Plummer","plummer",25248,"benevolence is a better way") + "; " + c("Clarke","clarke",2986,"very difficult")],
+ ["Did Jesus say tithing was wrong?", "No: “You ought to have done these.” He condemned skipping justice and the love of God.", c("Plummer","plummer",25278,"Their carefulness about trifles")],
+ ["Did the Law say to tithe herbs?", "Godet and Farrar say no; Easton and JFB read it into the Law. Some rabbis argued even over stalks.", c("Godet","godet2",3947,"Every  Israelite  was  required") + "; " + c("Easton","easton",11964,"Deut. 14:22") + "; " + c("Farrar","farrar",13170,"tithing  the  seeds  of  potherbs")],
+ ["Why would walking over a grave matter?", "Touching a grave made a person unclean for seven days, unable to share in Temple worship until purified.", c("Numbers 19:16","num",810,"Numbers 19:11-16") + "; " + c("Robertson","rwp",7368,"seven days (Num. 19:16)")],
+ ["Isn't it “whitewashed tombs”?", "That is Matthew 23. Luke's graves are hidden and defile people who don't know they're there.", c("Plummer","plummer",25303,"whitewashed graves, which look")],
+ ["Who were the lawyers?", "Experts in the Law of Moses, the same as scribes; most were Pharisees.", c("Easton","easton",15915,"interchangeable") + "; " + c("Theophylact, in the Catena","catena",4699,"Lawyers were different from the Pharisees")],
+ ["Why Abel and Zechariah?", "First and last murders in the Hebrew Bible, which runs from Genesis to Chronicles.", c("Robertson","rwp",7464,"first shed in the Old Testament") + "; " + c("Godet","godet2",4240,"first  and  last  examples  of  martyrdoms")],
+ ["Wasn't Zechariah John the Baptist's father?", "No. A legend says so, but Luke means the priest's son stoned under King Joash.", c("Gregory of Nyssa, in the Catena","catena",4727,"Zacharias, the father of John") + "; " + c("Easton","easton",18645,"son or grandson of Jehoiada")],
+ ["How is that fair to one generation?", "They were repeating their fathers' sin and about to kill the Messiah and his apostles.", c("Calvin","calvin3",3921,"affinity of wickedness") + "; " + c("Clarke","clarke",3028,"capable of murdering a prophet")],
+ ["Did it happen?", "Jerusalem and the Temple fell to Rome in AD 70, within that generation.", c("Plummer","plummer",25440,"destruction of Jerusalem (xxi. 32)") + "; " + c("Henry","henry",1682,"destruction by the Romans")],
+ ["What is “the key of knowledge”?", "The true understanding of Scripture, which leads to God; the scribes kept it from the people.", c("Plummer","plummer",25456,"The key which opens the door") + "; " + c("JFB","jfb",1410,"the only key to open heaven")],
+ ["What happened after?", "His enemies pressed him with questions, hunting for a word to accuse him with.", c("Robertson","rwp",7509,"lie in ambush") + "; " + c("Theophylact, in the Catena","catena",4747,"concerning Caesar")]
+]);
+
+// ---------- Callbacks ----------
+const ot = (name, key, line, k) => "<br><span class='src'>" + c(name, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["11:51", "Genesis 4:8–10 and 2 Chronicles 24:20–22" + ot("Genesis","gen",382,"Genesis 4:8-10") + ot("2 Chronicles","chr2",11,"2 Chronicles 24:20-22"), "The first and last murders in the Hebrew Bible's order. Both cry for the blood to be required. " + c("Plummer","plummer",25444,"Chronicles. In both cases") + "; " + c("Henry on 2 Chronicles","chr2",57,"as Abel's blood cried against Cain") + "; " + c("Henry on Genesis","gen",425,"Abel's blood cried for vengeance"), "In the index as figure; better called person or event named"],
+ ["11:49–50", "2 Chronicles 36:15–16" + ot("2 Chronicles","chr2",160,"2 Chronicles 36:15-16"), "God sent messengers, “but they mocked the messengers of God... until there was no remedy.” " + c("Barnes","barnes",3948,"2Chr 36:15,16") + "; " + c("Henry on 2 Chronicles","chr2",193,"filled the measure"), "Allusion"],
+ ["11:42", "Leviticus 27:30; Deuteronomy 14:22" + ot("Leviticus","lev",1684,"Leviticus 27:30") + ot("Deuteronomy","deut",348,"Deuteronomy 14:22"), "The tithe of the land is the Lord's: “a yearly rent which the Israelites, as tenants, paid to God.” " + c("JFB on Leviticus","lev",1718,"yearly rent") + "; " + c("Easton","easton",17493,"first Mosaic law"), "Law"],
+ ["11:42", "Micah 6:8" + ot("Micah","mic",236,"Micah 6:8"), "“Act justly, love mercy, walk humbly with your God.” JFB on Micah: summed up “in Lu 11:42, 'the love of God.'” " + c("JFB on Micah","mic",287,"in Lu 11:42") + "; " + c("Henry on Micah","mic",273,"Justice is put before mercy"), "Allusion"],
+ ["11:44", "Numbers 19:16" + ot("Numbers","num",810,"Numbers 19:11-16"), "A grave defiles for seven days; also behind the priest and Levite of 10:31 (Scene 41). " + c("TSK","tsk",1137,"**11:44**"), "Law"],
+ ["11:52", "Malachi 2:7–8" + ot("Malachi","mal",89,"Malachi 2:7-8"), "“The priest's lips should keep knowledge... You have caused many to stumble in the law.” Farrar quotes it here. " + c("Farrar","farrar",13311,"Ye  have  caused  many  to"), "Allusion"],
+ ["11:46", "Isaiah 10:1–2" + ot("Isaiah","isa",1014,"Isaiah 10:1-2"), "“Woe... to the writers who write oppressive decrees.” Farrar: the lawyers “had deserved the Woe pronounced by Isaiah.” " + c("Farrar","farrar",13249,"write  grievousness") + "; " + c("TSK","tsk",1141,"**11:46**"), "Allusion. Not yet in the index"],
+ ["11:41, 46", "Isaiah 58:6–7" + ot("Isaiah","isa",4710,"Isaiah 58:6-7"), "“To undo the straps of the yoke... to distribute your bread to the hungry.” " + c("TSK","tsk",1131,"**11:41**") + "; " + c("Barnes","barnes",3928,"Is 58:6"), "Allusion. Not yet in the index"],
+ ["11:43", "Proverbs 25:6–7" + ot("Proverbs","prov",290,"Proverbs 25:6-7"), "Don't claim the place of honor; indexed for 14:8–10 (Scene 53). " + c("TSK","tsk",1135,"14:7-11") + " <span class='flag'>My observation</span>", "Allusion. Not yet in the index"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The silent gasp", "Guests pour water to the wrist; Jesus sits down without it. A thought bubble over the host; Jesus answers it aloud."],
+ ["Two cups", "A cup that gleams outside; tap it to see the inside. Hand its contents to a poor man at the door, and the table brightens."],
+ ["Six woe tablets", "Two columns of three, each with an icon and its Old Testament root to collect."],
+ ["The hidden field", "Cross a field where graves hide under the grass; step on one and you are “unclean seven days.” Then see the tombs whitewashed before Passover."],
+ ["Genesis to Chronicles", "A shelf of twenty-four books in Hebrew order. Light Abel's book at one end and Zechariah's at the other."],
+ ["Collectibles", "A third “meal” card after Scenes 20 and 27; a “Zechariah” card linked to Scene 2's priest; an “Abel to Zechariah” card for the Emmaus payoff (Scenes 92–93)."]
+]);
+
+// ---------- Sources ----------
+Scene.sources("srcs", {
+ web:"The passage; 6:23, 7:36, 11:15, 12:1, 14:1, 20:46, 21:20, 24:44", kjv:"The passage", grc:"The passage in Greek",
+ rwp:"Greek words; the morning meal; dipping; seats; hidden graves; Abel to Zechariah; the hunt",
+ plummer:"The host's surprise; protest; alms; tithes; graves; the triplets; Wisdom of God; first and last murders; AD 70",
+ godet2:"Structure; the host; soul and body; herbs; graves; scribes; tombs; Proverbs 1; Chronicles last; key",
+ farrar:"Ablutions; tithing stalks; Tiberias; divines; Isaiah 10:1; Malachi 2:8; first and last books",
+ bruce:"Table talk; their fault, not His; tomb-building",
+ calvin2:"Washings; liberality; alms not satisfactions; one occasion", calvin3:"Tithes; tombs; Wisdom; Cain; Zechariah and Barachiah",
+ henry:"The guest; cobwebs; seats; burdens; AD 70", jfb:"Tithes; Micah 6:8; graves; Wisdom; key", clarke:"Alms; two meanings of required", barnes:"A plot; hand-washing; Wisdom; Acts",
+ catena:"Augustine, Cyril, Ambrose, Bede, Theophylact, Gregory of Nyssa, Basil",
+ tsk:"Cross-references",
+ elt:"The chapter on this meal; hand-washing rules; marks of a Pharisee; tithing; seats; greetings; Hebrew canon",
+ etemple:"Whitening graves before Passover", esocial:"Chief seats",
+ jos:"Tiberias built over graves", easton:"Pharisees, Scribes, Lawyer, Tithe, Mint, Rue, Grave, Zechariah", hobart:"<i>prospsauō</i>",
+ gen:"Genesis 4", lev:"Leviticus 27:30", num:"Numbers 19", deut:"Deuteronomy 14:22", chr2:"2 Chronicles 24, 36", prov:"Proverbs 25:6–7", isa:"Isaiah 10:1; 58:6–7", mic:"Micah 6:8", mal:"Malachi 2:7–8"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

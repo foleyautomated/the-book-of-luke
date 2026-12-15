@@ -28,8 +28,13 @@ Points the scene writers raised that need a decision or a cross-scene fix. The r
 | 9:51 | Isa 50:7 | Shared idiom; "allusion (messianic)" more exact | 38 |
 | 10:19 | Gen 3:15 | Sources call it a foretaste; "allusion" or "pattern" fits better than fulfillment | 40 |
 | 10:28 | Lev 18:5 | An echo in Jesus' own words; "allusion", not "quote" | 41 |
-| 10:… | (more to come) | | |
+| 12:32 | Dan 7:18 | Listed as fulfillment; no source links them; a promise, so "echo" | 47 |
+| 12:19 | Isa 22:13 | Only TSK; Farrar reads it as a contrast | 47 |
+| 12:49 | Isa 66:15–16 | No source links it; Edersheim says the fire is not judgment | 48 |
+| 11:50–51 | Gen 4:8–10; 2 Chr 24:20–22 | "person or event named" fits better than "figure" | 45 |
+| 11:29–30 | Jonah 1:17 | In Luke the sign is Jonah himself; Jonah 1:17–2:10 with 3:1–4 fits better | 44 |
+| … | (more to come) | | |
 
 ## Predictions to add
 
-- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40).
+- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45).

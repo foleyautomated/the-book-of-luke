@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 47 breakdown: the inheritance dispute, the rich fool, and do not worry</title>
+<meta name="description" content="Luke 12:13–34: Jesus refuses to divide a family estate, warns against every kind of greed, tells of a farmer who built bigger barns and died that night, and tells his disciples to consider the ravens and the lilies and store their treasure in heaven. Watch the barns go up as the night falls.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the rich man's estate from day to night and on to dawn. */
+#pic .sky{transition:fill .6s}
+#pic[data-t=day] .sky{fill:light-dark(#d6e6f0,#1c2a38)}
+#pic[data-t=dusk] .sky{fill:light-dark(#f0d2b0,#3a2a2e)}
+#pic[data-t=night] .sky{fill:light-dark(#26304a,#070a12)}
+#pic[data-t=dawn] .sky{fill:light-dark(#ece3d2,#2a2433)}
+#pic .hill{fill:light-dark(#b9c7a0,#2f3a28)}
+#pic .ground{fill:light-dark(#d2bd8a,#3b3222)}
+#pic .stalk{stroke:light-dark(#9c8a4a,#8c7a40);stroke-width:2;stroke-linecap:round}
+#pic .rich .stalk{stroke:light-dark(#b0861a,#e0b440)}
+#pic .ear{fill:light-dark(#c9961c,#e8b64a)}
+#pic .barn{fill:light-dark(#9a5b3a,#7a4a32);stroke:light-dark(#5a321e,#c79a6a);stroke-width:1.5}
+#pic .roof{fill:light-dark(#6b3a24,#5a3524);stroke:light-dark(#5a321e,#c79a6a);stroke-width:1.5}
+#pic .door{fill:light-dark(#4a2816,#2a160c)}
+#pic .gone .barn,#pic .gone .roof,#pic .gone .door{fill:none;stroke:var(--mute);stroke-dasharray:4 4}
+#pic .plan .barn,#pic .plan .roof,#pic .plan .door{fill:none;stroke:light-dark(#3b2e17,#efe2c2);stroke-dasharray:6 4}
+#pic .heap{fill:light-dark(#e2bf5c,#b8952f);stroke:light-dark(#9c7a20,#e8cc70);stroke-width:1}
+#pic .man,#pic .heir{stroke:light-dark(#2a2018,#f3ead8);stroke-width:2.6;fill:none;stroke-linecap:round}
+#pic .sun{fill:var(--c4)}
+#pic .moon{fill:#f4efdc}
+#pic .star{fill:#fff}
+#pic .bird{stroke:light-dark(#1d1820,#eee8f0);stroke-width:2.4;fill:none;stroke-linecap:round}
+#pic .lily{fill:var(--red)}
+#pic .oven{fill:light-dark(#b87a4a,#8a5a38);stroke:light-dark(#5a321e,#c79a6a)}
+#pic .flame{fill:var(--c2)}
+#pic .purse{fill:var(--c4);stroke:light-dark(#3b2e17,#fff);stroke-width:1.5}
+#pic .glow{fill:none;stroke:var(--c4);stroke-width:2;stroke-dasharray:3 5}
+#pic .sheep{fill:#fff;stroke:light-dark(#3b2e17,#bbb);stroke-width:1.2}
+#pic .q{font:700 30px "EB Garamond",serif;fill:var(--red)}
+#pic .box{fill:light-dark(#fffaf0,#2c251b);opacity:.92}
+#pic .cnt{font:700 21px Inter,sans-serif;fill:light-dark(#3b2e17,#efe2c2)}
+#pic .cnt tspan.k{fill:var(--red)}
+#pic .lbl{font:600 12.5px Inter,sans-serif;fill:light-dark(#3b2e17,#efe2c2)}
+#pic .skylbl{font:600 13px Inter,sans-serif;fill:light-dark(#3b2e17,#f4efdc)}
+#pic[data-t=night] .skylbl{fill:#f4efdc}
+#pic .div{stroke:var(--red);stroke-width:2;stroke-dasharray:6 4}
+#pic .fx{transition:opacity .5s}
+#pic .off{opacity:0}
+#pic .dim{opacity:.35}
+#shares{display:flex;gap:4px;margin:10px 0 6px;flex-wrap:wrap}
+#shares span{flex:1 1 34px;min-width:34px;height:40px;border-radius:4px;background:var(--panel);border:1px solid var(--rule);display:grid;place-items:center;font:600 12px Inter,sans-serif}
+#shares span.eld{background:var(--c1);color:#fff;border-color:var(--c1)}
+@media(prefers-reduced-motion:reduce){#pic .fx,#pic .sky{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 47 of 94</p>
+   <h1>Bigger barns and one more night: a life is not what you own</h1>
+   <p class="lede">A man in the crowd wants Jesus to make his brother split the family land. Jesus refuses to be his judge, warns against every kind of greed, and tells of a farmer who planned bigger barns and many easy years, and died that night. Then he tells his disciples not to worry: God feeds the ravens and clothes the lilies, and the Father is glad to give his little flock the kingdom.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 12:13–34</dd>
+    <dt>Setting</dt><dd>The crowd of 12:1, on the journey to Jerusalem; Luke names no place (Edersheim: Peraea)</dd>
+    <dt>People</dt><dd>A man and his absent brother, the crowd, the disciples; in the parable, a rich farmer and God</dd>
+    <dt>When</dt><dd>Late in the journey; Edersheim reads the flowers as early December (late AD 32 on the project's dating)</dd>
+    <dt>Echoes</dt><dd>Exodus 2:14; Deuteronomy 21:17; Psalms 39:6 and 49; Ecclesiastes 2:18–23; Job 38:41 and Psalm 147:9; 1 Kings 10 and 17; Isaiah 40:6–8; Daniel 7:18 (questioned)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The rich man's estate, step by step, from a sunny harvest to night and the next dawn">
+    <p class="src" style="margin:0 0 8px">Step through the parable and the teaching that follows. Watch the barns, the sky and the farmer's “I” and “my.”</p>
+    <svg id="pic" viewBox="0 0 620 360" role="img" aria-label="A schematic farm: a grain field on the left, two small barns on the right, the farmer standing between them, and a sky that changes from day to dusk to night and dawn. As the steps go on, heaps of grain pile up, the old barns are pulled down, two big barns rise, night falls, question marks appear over the barns, and finally ravens fly, red lilies bloom in the field, and a purse shines in the sky."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#inherit">Inheritance</a><a href="#ledgers">Two ledgers</a><a href="#culture">Culture</a><a href="#views">Where sources differ</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p id="textintro"></p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>13</b>One of the multitude said to him, “Teacher, tell my brother to divide the inheritance with me.” <b>14</b>But he said to him, “Man, who made me a judge or an arbitrator over you?” <b>15</b>He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.” <b>16</b>He spoke a parable to them, saying, “The ground of a certain rich man produced abundantly. <b>17</b>He reasoned within himself, saying, ‘What will I do, because I don’t have room to store my crops?’ <b>18</b>He said, ‘This is what I will do. I will pull down my barns, build bigger ones, and there I will store all my grain and my goods. <b>19</b>I will tell my soul, “Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.”’ <b>20</b>“But God said to him, ‘You foolish one, tonight your soul is required of you. The things which you have prepared—whose will they be?’ <b>21</b>So is he who lays up treasure for himself, and is not rich toward God.” <b>22</b>He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear. <b>23</b>Life is more than food, and the body is more than clothing. <b>24</b>Consider the ravens: they don’t sow, they don’t reap, they have no warehouse or barn, and God feeds them. How much more valuable are you than birds! <b>25</b>Which of you by being anxious can add a cubit to his height? <b>26</b>If then you aren’t able to do even the least things, why are you anxious about the rest? <b>27</b>Consider the lilies, how they grow. They don’t toil, neither do they spin; yet I tell you, even Solomon in all his glory was not arrayed like one of these. <b>28</b>But if this is how God clothes the grass in the field, which today exists and tomorrow is cast into the oven, how much more will he clothe you, O you of little faith? <b>29</b>“Don’t seek what you will eat or what you will drink; neither be anxious. <b>30</b>For the nations of the world seek after all of these things, but your Father knows that you need these things. <b>31</b>But seek God’s Kingdom, and all these things will be added to you. <b>32</b>“Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom. <b>33</b>Sell what you have and give gifts to the needy. Make for yourselves purses which don’t grow old, a treasure in the heavens that doesn’t fail, where no thief approaches and no moth destroys. <b>34</b>For where your treasure is, there will your heart be also.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="616-L637">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>13</b>And one of the company said unto him, Master, speak to my brother, that he divide the inheritance with me. <b>14</b>And he said unto him, Man, who made me a judge or a divider over you? <b>15</b>And he said unto them, Take heed, and beware of covetousness: for a man’s life consisteth not in the abundance of the things which he possesseth. <b>16</b>And he spake a parable unto them, saying, The ground of a certain rich man brought forth plentifully: <b>17</b>And he thought within himself, saying, What shall I do, because I have no room where to bestow my fruits? <b>18</b>And he said, This will I do: I will pull down my barns, and build greater; and there will I bestow all my fruits and my goods. <b>19</b>And I will say to my soul, Soul, thou hast much goods laid up for many years; take thine ease, eat, drink, and be merry. <b>20</b>But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided? <b>21</b>So is he that layeth up treasure for himself, and is not rich toward God. <b>22</b>And he said unto his disciples, Therefore I say unto you, Take no thought for your life, what ye shall eat; neither for the body, what ye shall put on. <b>23</b>The life is more than meat, and the body is more than raiment. <b>24</b>Consider the ravens: for they neither sow nor reap; which neither have storehouse nor barn; and God feedeth them: how much more are ye better than the fowls? <b>25</b>And which of you with taking thought can add to his stature one cubit? <b>26</b>If ye then be not able to do that thing which is least, why take ye thought for the rest? <b>27</b>Consider the lilies how they grow: they toil not, they spin not; and yet I say unto you, that Solomon in all his glory was not arrayed like one of these. <b>28</b>If then God so clothe the grass, which is to day in the field, and to morrow is cast into the oven; how much more will he clothe you, O ye of little faith? <b>29</b>And seek not ye what ye shall eat, or what ye shall drink, neither be ye of doubtful mind. <b>30</b>For all these things do the nations of the world seek after: and your Father knoweth that ye have need of these things. <b>31</b>But rather seek ye the kingdom of God; and all these things shall be added unto you. <b>32</b>Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom. <b>33</b>Sell that ye have, and give alms; provide yourselves bags which wax not old, a treasure in the heavens that faileth not, where no thief approacheth, neither moth corrupteth. <b>34</b>For where your treasure is, there will your heart be also.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="616-L637">Source text</a> · <a class="cite" data-src="grc" data-line="616-L637">Greek (Majority Text)</a></p></div>
+ </div>
+ <p id="textnote"></p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 13–15 · to the man and the crowd</div><h3>“Who made me a judge?”</h3><p>A man asks Jesus to make his brother divide the inheritance. Jesus refuses the role and warns everyone against every kind of greed: life is not made of possessions.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 16–21 · a parable</div><h3>The rich fool</h3><p>A farmer's land yields more than his barns can hold. He plans bigger barns and many easy years. God says: tonight your soul is required. Whose will it all be?</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 22–31 · to the disciples</div><h3>Ravens and lilies</h3><p>Don't worry about food or clothes. God feeds ravens that have no barn and clothes wild flowers better than Solomon. Seek his kingdom; the rest will be added.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 32–34 · to the little flock</div><h3>Treasure in heaven</h3><p>The Father is glad to give them the kingdom. So sell, give to the poor, and store treasure where no thief or moth can reach. The heart follows the treasure.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Asked to act as a rabbi-judge in a family quarrel, Jesus refuses the office and answers the greed</h2>
+ <div class="two"><div id="hist1"></div><div id="hist2"></div></div>
+ <h3>Was the man's claim fair? Three readings</h3>
+ <div class="cards" id="claim"></div>
+</div></section>
+
+<section id="inherit" class="band"><div class="wrap">
+ <h2>The eldest son took a double share: how Jewish law divided an estate</h2>
+ <p id="inhintro"></p>
+ <div class="chips" id="sons" role="group" aria-label="Number of sons"><button type="button" data-n="2" class="on" aria-pressed="true">2 sons</button><button type="button" data-n="3" aria-pressed="false">3 sons</button><button type="button" data-n="5" aria-pressed="false">5 sons</button><button type="button" data-n="9" aria-pressed="false">9 sons</button></div>
+ <div id="shares" aria-live="polite"></div>
+ <p id="sharetext"></p>
+ <div class="cards" id="inhcards"></div>
+</div></section>
+
+<section id="ledgers" class="band"><div class="wrap">
+ <h2>Two ledgers: what the fool stored, and what is “rich toward God”</h2>
+ <p id="ledintro"></p>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Treasure for himself (vv. 16–21)</div><div class="s">“My crops, my barns, my grain, my goods, my soul”</div><ul id="led1"></ul></div>
+  <div style="--k:var(--c3)"><div class="lbl">Rich toward God (vv. 21, 31–34)</div><div class="s">“A treasure in the heavens that doesn’t fail”</div><ul id="led2"></ul></div>
+ </div>
+ <div class="odds" id="counts"></div>
+ <p class="src" id="countnote"></p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Underground granaries, unclean ravens, wild anemones and grass for the oven: the props of the story</h2>
+ <div class="cards" id="cult"></div>
+</div></section>
+
+<section id="views" class="band"><div class="wrap">
+ <h2>Where the sources differ, and what the evidence favors</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Question</th><th>Views and who holds them</th><th>The evidence favors</th></tr></thead>
+  <tbody id="viewrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>No place named: somewhere on the road, perhaps in Peraea beyond the Jordan</h2>
+ <p id="geointro"></p>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, Gadara, Peraea, Jericho, Bethany and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The coordinates are modern map figures, and the dot for Peraea marks a region, not a town. Luke names no place for this scene. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Moses refused, Solomon outshone, ravens fed: the Old Testament behind the barns</h2>
+ <p id="prointro"></p>
+ <div class="ledger">
+  <div class="end"><span class="r">Ecclesiastes 2:18–19 · Solomon’s lament</span><q>“I must leave it to the man who comes after me. Who knows whether he will be a wise man or a fool?”</q></div>
+  <div class="mid"><div class="arrow">→</div>Wealth stored up goes to someone else</div>
+  <div class="end"><span class="r">Luke 12:20</span><q>“The things which you have prepared—whose will they be?”</q></div>
+ </div>
+ <p class="src" id="ledgersrc"></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Questioned, and not yet in the index</h3>
+ <ul id="questioned"></ul>
+ <h3>Predictions made in this scene</h3>
+ <p id="preds"></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big" id="take"></ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 12:13–34, especially (1) inheritance practice and whether rabbis commonly arbitrated estates; (2) whether the man's claim was likely just; (3) the impersonal “they demand”; (4) life-span or stature in v. 25; (5) which flower the “lilies” are; (6) the two senses of <i>meteōrizesthe</i> (v. 29); (7) how Luke 12:22–34 relates to Matthew 6; (8) how literally “sell what you have” applied; (9) the place (Peraea or Judea) and the season.</li>
+  <li><b>From my own knowledge, not the archive:</b> the counts of “I” and “my” in the WEB and of first-person verbs and <i>mou</i> in the Greek; the word link between <i>merizō</i> (vv. 13–14), <i>merimnaō</i> (v. 22) and Martha's <i>meris</i> (10:42); the echo of the hoarded manna (Exodus 16:19–20); the link from Deuteronomy 15:7–11 to v. 33; what Numbers 27:8–11 says (Easton cites it, but it is not in the archive); that Sirach predates Jesus; the map coordinates; the schematic drawing of the farm; the year AD 32.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="47-the-rich-fool-do-not-worry.md">Scene 47 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 47. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+const put = (id, h) => { $(id).innerHTML = h; };
+const P = (t, s) => `<p>${t}${s ? ` <span class="src">${s}</span>` : ""}</p>`;
+
+// ---------- Centerpiece: the farm ----------
+const pic = $("pic");
+{
+ let h = `<rect class="sky" x="0" y="0" width="620" height="232"/>`;
+ h += `<g id="sun" class="fx"><circle class="sun" cx="110" cy="80" r="22"/></g>`;
+ h += `<g id="moon" class="fx off"><circle class="moon" cx="520" cy="58" r="18"/><circle cx="528" cy="52" r="15" class="sky"/></g>`;
+ h += `<g id="stars" class="fx off">` + [[60,40],[140,70],[210,30],[300,58],[380,24],[440,80],[590,36],[250,100],[160,120],[470,130]].map(s => `<circle class="star" cx="${s[0]}" cy="${s[1]}" r="1.8"/>`).join("") + `</g>`;
+ h += `<path class="hill" d="M0 232 Q120 176 240 214 T460 200 T620 214 V232 H0Z"/>`;
+ h += `<rect class="ground" x="0" y="230" width="620" height="130"/>`;
+ // field: plain and rich
+ let plain = "", rich = "";
+ for (let r = 0; r < 5; r++) for (let k = 0; k < 13; k++) {
+  const x = 26 + k * 21 + (r % 2) * 10, y = 262 + r * 20;
+  plain += `<line class="stalk" x1="${x}" y1="${y}" x2="${x}" y2="${y - 9}"/>`;
+  rich += `<line class="stalk" x1="${x}" y1="${y}" x2="${x}" y2="${y - 17}"/><ellipse class="ear" cx="${x}" cy="${y - 20}" rx="2.6" ry="5"/>`;
+ }
+ h += `<g id="plain" class="fx">${plain}</g><g id="rich" class="fx rich off">${rich}</g>`;
+ // inheritance overlay
+ h += `<g id="inh" class="fx"><line class="div" x1="207" y1="240" x2="207" y2="352"/><rect class="box" x="30" y="236" width="150" height="22" rx="4"/><text class="lbl" x="105" y="252" text-anchor="middle">elder: 2 shares</text><rect class="box" x="216" y="236" width="96" height="22" rx="4"/><text class="lbl" x="264" y="252" text-anchor="middle">younger: 1</text></g>`;
+ // lilies and oven
+ h += `<g id="lilies" class="fx off">` + [[40,300],[90,330],[150,284],[198,318],[250,296],[286,340],[120,346],[230,350]].map(p => `<circle class="lily" cx="${p[0]}" cy="${p[1]}" r="4.5"/><circle class="lily" cx="${p[0] + 5}" cy="${p[1] - 3}" r="3"/>`).join("") + `</g>`;
+ h += `<g id="oven" class="fx off"><path class="oven" d="M14 352 V330 Q14 312 34 312 Q54 312 54 330 V352 Z"/><path class="flame" d="M28 330 q6 -12 6 -2 q4 -8 6 2 q-6 8 -12 0Z"/><text class="lbl" x="62" y="350">oven</text></g>`;
+ // barns
+ const barn = (x, w, ht, base) => `<rect class="barn" x="${x}" y="${base - ht}" width="${w}" height="${ht}"/><path class="roof" d="M${x - 6} ${base - ht} L${x + w / 2} ${base - ht - w * 0.32} L${x + w + 6} ${base - ht}Z"/><rect class="door" x="${x + w / 2 - w * 0.13}" y="${base - ht * 0.55}" width="${w * 0.26}" height="${ht * 0.55}"/>`;
+ h += `<g id="old" class="fx">${barn(392, 52, 36, 310)}${barn(458, 52, 36, 310)}</g>`;
+ h += `<g id="new" class="fx off">${barn(372, 104, 84, 312)}${barn(492, 104, 84, 312)}</g>`;
+ h += `<g id="heaps" class="fx off"><ellipse class="heap" cx="400" cy="326" rx="30" ry="12"/><ellipse class="heap" cx="462" cy="330" rx="34" ry="13"/><ellipse class="heap" cx="530" cy="326" rx="30" ry="12"/><ellipse class="heap" cx="586" cy="330" rx="26" ry="11"/><ellipse class="heap" cx="430" cy="316" rx="20" ry="9"/><ellipse class="heap" cx="500" cy="318" rx="22" ry="9"/></g>`;
+ h += `<text id="barnlbl" class="lbl" x="490" y="350" text-anchor="middle">his barns</text>`;
+ h += `<g id="q" class="fx off"><text class="q" x="424" y="214" text-anchor="middle">?</text><text class="q" x="544" y="214" text-anchor="middle">?</text></g>`;
+ h += `<g id="heirs" class="fx off"><g class="heir"><circle cx="338" cy="300" r="5"/><path d="M338 305 V322 M338 322 l-5 10 M338 322 l5 10 M338 310 l10 -4 M338 310 l-7 7"/></g><g class="heir"><circle cx="362" cy="300" r="5"/><path d="M362 305 V322 M362 322 l-5 10 M362 322 l5 10 M362 310 l-10 -4 M362 310 l7 7"/></g><text class="lbl" x="350" y="350" text-anchor="middle">the heirs</text></g>`;
+ // farmer and feast
+ h += `<g id="man" class="fx"><g class="man"><circle cx="346" cy="282" r="7"/><path d="M346 289 V314 M346 314 l-7 14 M346 314 l7 14 M346 296 l12 6 M346 296 l-11 8"/></g></g>`;
+ h += `<g id="feast" class="fx off"><rect class="barn" x="310" y="318" width="26" height="4"/><path class="roof" d="M316 318 v-8 h6 v8Z"/><circle class="heap" cx="330" cy="314" r="4"/></g>`;
+ // ravens, purse, flock
+ h += `<g id="ravens" class="fx off">` + [[190,70],[240,52],[290,86],[150,104]].map(b => `<path class="bird" d="M${b[0] - 12} ${b[1]} q6 -9 12 0 q6 -9 12 0"/>`).join("") + `</g>`;
+ h += `<g id="purse" class="fx off"><circle class="glow" cx="300" cy="80" r="44"/><path class="purse" d="M284 70 q16 -10 32 0 l6 34 q-22 10 -44 0Z"/><path class="purse" d="M290 70 q10 -14 20 0" fill="none"/><text class="skylbl" x="300" y="148" text-anchor="middle">a treasure in the heavens</text><text class="skylbl" x="300" y="166" text-anchor="middle">no thief · no moth</text></g>`;
+ h += `<g id="flock" class="fx off">` + [[120,300],[140,306],[160,298],[132,320],[154,318],[176,312]].map(s => `<ellipse class="sheep" cx="${s[0]}" cy="${s[1]}" rx="9" ry="6"/>`).join("") + `<text class="lbl" x="150" y="342" text-anchor="middle">little flock</text></g>`;
+ // counter
+ h += `<g id="count" class="fx off"><rect class="box" x="10" y="10" width="270" height="40" rx="6"/><text class="cnt" x="22" y="37" id="cnt"></text></g>`;
+ h += `<text id="tonight" class="skylbl fx off" x="600" y="110" text-anchor="end">this night</text>`;
+ pic.innerHTML = h;
+}
+const CNT = [null, null, [2, 1], [5, 4], [6, 5], [6, 5], [6, 5], null, null];
+const SKY = ["day", "day", "day", "day", "dusk", "night", "night", "dawn", "day"];
+const vis = (id, on) => $(id).classList.toggle("off", !on);
+function draw(i) {
+ pic.dataset.t = SKY[i];
+ vis("sun", SKY[i] === "day" || SKY[i] === "dusk" || SKY[i] === "dawn");
+ $("sun").querySelector("circle").setAttribute("cy", SKY[i] === "dusk" ? 168 : SKY[i] === "dawn" ? 150 : 80);
+ vis("moon", SKY[i] === "night"); vis("stars", SKY[i] === "night"); vis("tonight", i === 5);
+ vis("inh", i === 0);
+ vis("plain", i === 0 || i >= 7); vis("rich", i >= 1 && i <= 6);
+ vis("heaps", i === 2);
+ vis("old", i <= 3); $("old").classList.toggle("gone", i === 3);
+ vis("new", i >= 3); $("new").classList.toggle("plan", i === 3); $("new").classList.toggle("dim", i >= 7);
+ vis("man", i <= 4); vis("feast", i === 4);
+ vis("q", i === 6); vis("heirs", i === 6);
+ vis("ravens", i === 7); vis("lilies", i === 7); vis("oven", i === 7);
+ vis("purse", i === 8); vis("flock", i === 8);
+ $("barnlbl").textContent = i <= 2 ? "his barns" : i === 3 ? "pull down, build bigger" : i >= 7 ? "" : "bigger barns, all full";
+ vis("count", !!CNT[i]);
+ if (CNT[i]) $("cnt").innerHTML = `<tspan class="k">“I”</tspan> ×${CNT[i][0]}   <tspan class="k">“my”</tspan> ×${CNT[i][1]}`;
+}
+const M = [
+ {t:"Verses 13–15", h:"“Tell my brother to divide the inheritance”",
+  p:"A voice from the crowd: he wants a ruling against his brother, not arbitration. The law gave the eldest a double share (Deuteronomy 21:17): with two sons, two-thirds and one-third. Jesus answers with Moses' rejected question, “Man, who made me a judge?”, and turns to the crowd: “Beware! Keep yourselves from covetousness,” <i>pleonexia</i>, the “greedy desire for more.”",
+  s:c("Robertson","rwp",7668,"does not ask for arbitration") + " · " + c("Robertson","rwp",7671,"two-thirds to the elder") + " · " + c("Plummer","plummer",25941,"familiar to this intruder") + " · " + c("Robertson","rwp",7682,"greedy desire for more")},
+ {t:"Verse 16", h:"The ground produced abundantly",
+  p:"Luke's verb <i>euphoreō</i>, “bore well,” is found elsewhere only in medical writers and Josephus. Nothing suggests the farmer was dishonest: his riches came “in the most innocent way.” Edersheim: the crop was “evidently beyond its former yield,” and the harvest “was not reaped” yet.",
+  s:c("Robertson","rwp",7703,"medical writers and Josephus") + " · " + c("Hobart","hobart",9613,"Hippocrates, and Galen only") + " · " + c("Farrar","farrar",13622,"most innocent way") + " · " + c("Edersheim","elt",49204,"surveying his land") + " · " + c("Edersheim","elt",49211,"not reaped")},
+ {t:"Verse 17", h:"“What will I do?”",
+  p:"He thinks it over and over (the imperfect tense: “his continued cogitations”). Gregory the Great: “O adversity, the child of plenty.” Henry: the poorest beggar “could not have said a more anxious word.” Count the words: “What will <b>I</b> do, because <b>I</b> don't have room to store <b>my</b> crops?”",
+  s:c("Robertson","rwp",7707,"continued cogitations") + " · " + c("Gregory","catena",4903,"child of plenty") + " · " + c("Henry","henry",1744,"poorest beggar")},
+ {t:"Verse 18", h:"“I will pull down my barns, and build bigger ones”",
+  p:"“First with emphasis: he is eager to set to work.” The barns (<i>apothēkai</i>) were granaries, often dug underground. Calvin does not fault him for storing grain, “but because his ravenous desire, like a deep whirlpool, swallows up and devours many barns.” Farrar: “all my goods,” “with no mention of the poor.”",
+  s:c("Plummer","plummer",26022,"eager to set to work") + " · " + c("Easton","easton",2049,"usually under ground") + " · " + c("Calvin","calvin2",6029,"does not expressly condemn") + " · " + c("Farrar","farrar",13646,"no mention of the poor")},
+ {t:"Verse 19", h:"“Soul, take your ease, eat, drink, and be merry”",
+  p:"Four commands with no “and”: “The asyndeton ... shows his eagerness.” Robertson calls it “thoroughly Epicurean, for his soul feeds on his goods.” Unlike the drinkers of Isaiah 22:13, who eat because “tomorrow we die,” he eats because he expects “many years.” In three verses he has said “I” six times and “my” five times.",
+  s:c("Robertson","rwp",7729,"asyndeton") + " · " + c("Robertson","rwp",7728,"thoroughly Epicurean") + " · " + c("Farrar","farrar",13675,"Epicureans") + " · " + c("Plummer","plummer",26015,"my barns, my goods") + ' · <span class="flag">Count: my observation</span>'},
+ {t:"Verse 20", h:"“You foolish one, tonight your soul is required of you”",
+  p:"<i>Aphrōn</i>, “for lack of sense.” “Tonight” stands first, against “many years.” The Greek says “they are demanding thy soul”: a common impersonal plural, which Robertson says the rabbis used “to avoid saying ‘God.’” The soul he spoke to as his own “is only lent him.”",
+  s:c("Robertson","rwp",7736,"lack of sense") + " · " + c("Plummer","plummer",26071,"emphatic") + " · " + c("Robertson","rwp",7739,"Plural active present") + " · " + c("Hobart","hobart",8219,"diseases demanding") + " · " + c("Robertson","rwp",7750,"avoid saying") + " · " + c("Godet","godet2",4823,"only lent him")},
+ {t:"Verses 20–21", h:"“Whose will they be?”",
+  p:"The barns are full and the owner is gone. Solomon had said it: “I must leave it to the man who comes after me. Who knows whether he will be a wise man or a fool?” The heirs may quarrel over it, like the brothers in the crowd. “So is he who lays up treasure for himself, and is not rich toward God.”",
+  s:c("Ecclesiastes 2:18","eccl",24,"must leave it") + " · " + c("Psalm 39:6","ps",1583,"heaps up") + " · " + c("Henry","henry",1762,"Eccl. ii. 18, 19") + " · " + c("Robertson","rwp",7753,"only wealth that matters") + ' · <span class="flag">The heirs in the picture: my observation</span>'},
+ {t:"Verses 22–31", h:"Consider the ravens; consider the lilies",
+  p:"To the disciples: don't worry. Ravens, birds the Law called unclean, “neither sow nor reap,” have no barn, and God feeds them. Wild flowers, perhaps the red anemone, outshine “Solomon in all his glory,” and tomorrow the dried grass fuels the oven. Godet: the ravens know nothing of all the fool's labors, “and yet they live!”",
+  s:c("TSK","tsk",1207,"selected by our Lord as being unclean") + " · " + c("Godet","godet2",4884,"ravens know nothing") + " · " + c("Easton","easton",11005,"lily of the field") + " · " + c("Plummer","plummer",26252,"Wood being scarce")},
+ {t:"Verses 32–34", h:"“Don't be afraid, little flock”",
+  p:"A handful of disciples among “hostile myriads.” The Father is glad to give them the kingdom; so they can sell, give alms, and make purses that don't wear out. “Wealth stored up in this world has many enemies; that which is stored in heaven is safe from them all.” Where the treasure is, the heart goes.",
+  s:c("Godet","godet2",4995,"critical position") + " · " + c("Calvin","calvin1",14580,"undeserved mercy") + " · " + c("Plummer","plummer",26389,"many enemies") + " · " + c("Plummer","plummer",26391,"drawn heavenwards")}
+];
+Scene.stepper("steps", M, i => draw(i), {unit:"Step", next:"Next", prev:"Previous"});
+
+// ---------- Text ----------
+put("textintro", "The crowd hears a warning against greed (vv. 13–21); the disciples hear a cure for worry (vv. 22–34). The parable's props come back in the teaching: the fool's barns are the barn the ravens lack, and his “soul” is the “life” the disciples must not worry about. " + c("Robertson","rwp",7718,"My barns") + " · " + c("Plummer","plummer",26126,"store-chamber, and barn") + " · " + c("Plummer","plummer",26152,"reference to the parable"));
+put("textnote", "<b>Parallels.</b> Matthew 6:19–21 and 6:25–33 (the Sermon on the Mount) have the teaching on treasure and worry; Mark has none of it. Only Luke has the inheritance dispute, the rich fool, the ravens (Matthew: “the birds”), verse 26, the “little flock” and “Sell what you have.” Robertson: “Jesus would naturally repeat his favourite sayings like other popular preachers and teachers.” " + c("Robertson","rwp",7772,"corresponds to Matt. 6:25-33") + " · " + c("Farrar","farrar",13620,"peculiar to") + " · " + c("Robertson","rwp",7786,"has simply") + " · " + c("Robertson","rwp",7847,"no parallel") + " · " + c("Robertson","rwp",7770,"repeat his favourite sayings"));
+
+// ---------- History ----------
+put("hist1", "<h3>A rabbi asked to settle a will</h3>" +
+ P("“Appeals to Rabbis for such purposes seem to have been not infrequent.” The man hoped “the authority of the Great Rabbi of Nazareth might be used for his own selfish purposes.” The request itself shows how far Jesus' name had spread: “Christ must have attracted and deeply moved multitudes, or His interposition would not have been sought.”", c("Bruce","bruce",14271,"appeals to Rabbis") + " · " + c("Edersheim","elt",49163,"Great Rabbi of Nazareth") + " · " + c("Edersheim","elt",49166,"deeply moved multitudes")) +
+ P("Farrar calls it “the most foolish and unwarrantable interpellation ever made to our Lord.” Jesus had just been speaking of persecution, courts and the Holy Spirit (12:4–12). The trials of 12:11 “may have suggested this application to Jesus.”", c("Farrar","farrar",13568,"most foolish") + " · " + c("Bruce","bruce",14261,"tribunals in ver. 11")));
+put("hist2", "<h3>Why Jesus refused</h3>" +
+ P("Edersheim: Jesus had “no legal authority for interfering,” and the law of inheritance “was so clearly defined, and, we may add, so just,” that a fair claim had no need of him. He would have refused “to interfere in purely civil disputes, with which the established tribunals were sufficient to deal.” Plummer: “Jesus abstains from invading the office of constituted authorities,” as when he sent lepers to the priests.", c("Edersheim","elt",49172,"no legal authority") + " · " + c("Edersheim","elt",49183,"civil disputes") + " · " + c("Plummer","plummer",25938,"constituted authorities")) +
+ P("Calvin gives three reasons: the Jews expected a Messiah with “an earthly kingdom,” and he would not feed that error; he was sent as a teacher, “not a magistrate to divide inheritances”; and the man was “a pretended disciple, whose mind was entirely occupied with lands or money.” The refusal does not bar Christians from being judges: Christ argues “from his own calling.”", c("Calvin","calvin2",5929,"earthly kingdom") + " · " + c("Calvin","calvin2",5942,"distinction between the political") + " · " + c("Calvin","calvin2",5966,"pretended disciple") + " · " + c("Calvin","calvin2",5972,"his own calling")));
+Scene.cards("claim", [
+ ["Probably fair", "Plummer: “probably not” an unjust claim on his brother, “but he was certainly making an unjust claim on Jesus.” The parable's farmer is not called dishonest either. Clarke guesses the elder brother “wished to keep the whole to himself.” " + c("Plummer","plummer",25919,"probably not") + " · " + c("Plummer","plummer",26000,"unjustly acquired") + " · " + c("Clarke","clarke",3134,"eldest had a double portion")],
+ ["Probably greedy", "Edersheim: perhaps the younger brother wanted “half of that additional portion which, by law, came to the eldest son.” Henry: “not a lawful desire of getting his own, but a sinful desire of getting more than his own.” Barnes: “no just claim.” " + c("Edersheim","elt",49177,"younger brother") + " · " + c("Henry","henry",1728,"Ben-hamesen") + " · " + c("Barnes","barnes",4112,"no just claim")],
+ ["What the text shows", "Jesus does not rule on the claim. He goes straight to the motive: “Beware! Keep yourselves from covetousness.” Godet even allows “Take heed [to this man] and beware,” as if Jesus held him up as the example. Luke leaves the merits open. " + c("Godet","godet2",4789,"Take heed") + " · " + c("Plummer","plummer",25965,"unreasonable request")]
+]);
+
+// ---------- Inheritance ----------
+put("inhintro", "Deuteronomy 21:17: the father “shall acknowledge the firstborn ... by giving him a double portion of all that he has; for he is the beginning of his strength.” Edersheim's note gives the Mishnah's method: count one part per son plus one extra, and the eldest takes two parts. Pick a family. " + c("Deuteronomy 21:17","deut",779,"double portion") + " · " + c("Edersheim","elt",49516,"six parts"));
+const sons = [...$("sons").querySelectorAll("button")];
+function shares(n) {
+ const parts = n + 1;
+ $("shares").innerHTML = Array.from({length: parts}, (_, k) => `<span class="${k < 2 ? "eld" : ""}">${k < 2 ? "eldest" : "son " + k}</span>`).join("");
+ const frac = {2:"two-thirds", 3:"one-half", 5:"one-third", 9:"one-fifth"}[n];
+ $("sharetext").innerHTML = `${n} sons: the estate is cut into ${parts} parts. The eldest takes 2 (${frac} of the estate); each younger son takes 1. ` + (n === 2 ? "Robertson and Bruce: “two-thirds to the elder, one-third to the younger.” " + c("Robertson","rwp",7671,"two-thirds to the elder") + " · " + c("Bruce","bruce",14259,"two-thirds to the elder") : n === 5 || n === 9 ? "Edersheim's own examples. " + c("Edersheim","elt",49517,"six parts") : "Barnes: the eldest “had two shares, or twice as much as any other child.” " + c("Barnes","barnes",4116,"two shares"));
+ sons.forEach(b => { const on = +b.dataset.n === n; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+ Scene.linkCites($("sharetext"));
+}
+sons.forEach(b => b.addEventListener("click", () => shares(+b.dataset.n)));
+shares(2);
+Scene.cards("inhcards", [
+ ["A share with duties", "Godet: the eldest “received a double portion of the inheritance, burdened with the obligation of supporting his mother and unmarried sisters.” The younger sons' share “was sometimes paid in money,” as with the prodigal son (15:12). " + c("Godet","godet2",4726,"civil law of the") + " · " + c("Godet","godet2",4731,"paid in money")],
+ ["Limits", "The double share “did not apply to a posthumous son, nor yet in regard to the mother's property, nor to any increase or gain that might have accrued since the father's death.” Doubtful claims were simply divided. " + c("Edersheim","elt",49520,"important limitations") + " · " + c("Edersheim","elt",49515,"Baba B. ix. 2")],
+ ["A right, not a favor", "Easton: “Succession to property was a matter of right and not of favour,” regulated by Deuteronomy 21:17 and Numbers 27:8–11 (which deal with daughters when there is no son). Henry on Deuteronomy: the law “restrains men from disinheriting their eldest sons out of mere caprice.” " + c("Easton","easton",8075,"matter of right") + " · " + c("Henry on Deuteronomy 21","deut",796,"disinheriting") + ' <span class="flag">Numbers 27: not in the archive</span>']
+]);
+
+// ---------- Ledgers ----------
+put("ledintro", "Jesus closes the parable with two kinds of wealth: treasure “for himself” and being “rich toward God.” Verse 33 shows what the second looks like. " + c("Godet","godet2",4839,"God's creditor") + " · " + c("Bede","catena",4931,"distribute his possessions"));
+put("led1", [
+ "Grain and goods for “many years,” planned before the harvest was even in. " + c("Edersheim","elt",49216,"still unreaped"),
+ "Bigger barns, with no thought of the poor: Basil, “Your barns, if you will, are the home of the poor.” " + c("Basil","catena",4905,"home of the poor"),
+ "A soul told to “eat, drink, be merry”: “you speak from your belly, not from your soul.” " + c("Basil","catena",4917,"speak from your belly"),
+ "Fruits he called his own, “as if he thought that he had not obtained them from God.” " + c("Cyril","catena",4907,"fruits of his own labors"),
+ "All of it left behind that night, to heirs he could not choose. " + c("Henry","henry",1762,"rather have burned it")
+].map(x => `<li>${x}</li>`).join(""));
+put("led2", [
+ "Possessions sold and given as alms (v. 33): “He who giveth to the poor lendeth to the Lord.” " + c("Godet","godet2",4838,"lendeth"),
+ "Purses that don't grow old, “not of gold, but of grace in the heart and good works in the life.” " + c("Henry","henry",1801,"bags that wax not old"),
+ "Trust in God's providence, “whether they are rich or poor.” " + c("Calvin","calvin2",6065,"rich according to God"),
+ "A treasure no thief approaches and no moth destroys. " + c("Calvin","calvin1",14066,"giving up their happiness to moths"),
+ "A heart drawn heavenward, because the heart follows the treasure. " + c("Plummer","plummer",26391,"drawn heavenwards")
+].map(x => `<li>${x}</li>`).join(""));
+put("counts", `<div style="--k:var(--c2)"><div class="big">6 × “I”</div><p>in the farmer's three sentences (vv. 17–19, WEB)</p></div><div style="--k:var(--c2)"><div class="big">5 × “my”</div><p>crops, barns, grain, goods, soul</p></div><div style="--k:var(--c3)"><div class="big">0</div><p>mentions of God, family or the poor in his plans</p></div><div style="--k:var(--red)"><div class="big">1 night</div><p>against “many years”</p></div>`);
+put("countnote", "Plummer: “Note the repetition of <i>mou</i>: ‘my fruits, my barns, my goods, my soul.’” Farrar: “This touch is evidently intended and is most vividly natural.” Godet counts “the four <i>mou</i>” in vv. 17–18. Edersheim: “God was not in all his thoughts.” " + c("Plummer","plummer",26015,"my barns, my goods") + " · " + c("Farrar","farrar",13632,"vividly natural") + " · " + c("Godet","godet2",4822,"the four") + " · " + c("Edersheim","elt",49221,"God was not in all his thoughts") + ' <span class="flag">The counts are mine (WEB); the Majority Text has five <i>mou</i> and eight first-person verbs</span>');
+
+// ---------- Culture ----------
+Scene.cards("cult", [
+ ["Granaries", "<i>Apothēkē</i>, from “to lay by,” is “a granary or storehouse.” Easton: grain was stored “usually under ground, although also sometimes above ground (Luke 12:18).” Henry: he might have added “a bay or two,” but chose to pull down and rebuild. " + c("Robertson","rwp",7718,"My barns") + " · " + c("Easton","easton",2049,"usually under ground") + " · " + c("Henry","henry",1750,"bay or two")],
+ ["Nabal, “Fool”", "Robertson, Plummer and Farrar compare Nabal (1 Samuel 25), who said “my bread, and my water, and my flesh” and died after a feast. Farrar: Jesus “evidently referred mentally” to him; Plummer: “it is too much to say that there is an evident reference.” " + c("Robertson","rwp",7711,"Nabal") + " · " + c("Farrar","farrar",13620,"peculiar to") + " · " + c("Plummer","plummer",26019,"too much") + ' <span class="flag">1 Samuel 25: not in the archive</span>'],
+ ["Ravens", "The Hebrew <i>'oreb</i> “covers the whole of the crow tribe,” a scavenger. Leviticus 11:15 lists ravens as unclean, and the Treasury thinks Jesus chose them “as being unclean.” Matthew says only “birds.” " + c("Plummer","plummer",26166,"whole of the crow tribe") + " · " + c("TSK","tsk",1207,"selected by our Lord as being unclean") + " · " + c("Henry on 1 Kings 17","kgs1",470,"unclean creatures")],
+ ["Do ravens abandon their chicks?", "Theophylact repeats an old belief that ravens “neglect their young,” and Calvin reports that “Some think” so. Plummer: “it is a fable ... The raven is very careful of its young; and God feeds both old and young.” " + c("Theophylact","catena",4959,"young of the ravens") + " · " + c("Calvin","calvin1",14437,"deserted by their parents") + " · " + c("Plummer","plummer",26169,"it is a fable")],
+ ["A cubit", "The forearm, “mother of the arm,” about 20 inches (“20.24 inches for the ordinary cubit”). Whether it is added to height or to life-span: see below. " + c("Easton","easton",4150,"mother of the arm") + " · " + c("Easton","easton",4157,"20.24 inches")],
+ ["The lilies", "<i>Krinon</i> was a general word; the Hebrew <i>shushan</i> covered “the tulip, iris, anemone, gladiolus, ranunculus.” Spring brought “a million flowers ... poppies, pimpernels, anemones.” Edersheim: the Mishnah calls one field flower the “royal lily.” " + c("Easton","easton",10977,"shushan") + " · " + c("Smith","smith",7104,"a million flowers") + " · " + c("Edersheim","elt",31931,"royal lily")],
+ ["Grass for the oven", "“Wood being scarce in Palestine, grass is commonly used as fuel.” Household ovens were “like large jars made of earthenware or copper,” heated inside “with wood ... or grass.” Smith: “very little grass that lasts through the summer.” " + c("Plummer","plummer",26252,"Wood being scarce") + " · " + c("Easton","easton",13277,"large jars") + " · " + c("Smith","smith",4608,"no turf in Palestine")],
+ ["Solomon's glory", "“During his long reign of forty years the Hebrew monarchy gained its highest splendour.” The Queen of Sheba saw his table, servants and “their clothing,” and “there was no more spirit in her.” Eusebius: God gives flowers “dyes far superior to gold and purple.” " + c("Easton","easton",16442,"highest splendour") + " · " + c("1 Kings 10:5","kgs1",187,"food of his table") + " · " + c("Eusebius","catena",4977,"dyes far superior")],
+ ["Purses and moths", "The <i>ballantion</i> was a bag carried at the girdle. The moth went for clothes, and fine clothes were “a favourite form of wealth in the East.” Clarke quotes Plautus: “I am here; but my heart is at home, i.e. with my money.” " + c("Barnes","barnes",4280,"attached to their girdles") + " · " + c("Plummer","plummer",26364,"costly garments") + " · " + c("Clarke","clarke",3244,"Plautus")],
+ ["Jewish sayings", "Edersheim calls the parable “a barbed arrow ... out of the Jewish quiver, but directed by the Hand of the Lord.” The Talmud: “Repent the day before thy death.” Rabbi Simeon, a century later: “Hast thou ... seen a beast or a bird which has a trade? Still they are nourished.” " + c("Edersheim","elt",49246,"barbed arrow") + " · " + c("Edersheim","elt",49248,"Repent the day before thy death") + " · " + c("Edersheim","esocial",4957,"Rabbi Simeon, the son of Eleazer")]
+]);
+
+// ---------- Views ----------
+Scene.rows("viewrows", [
+ ["Who are “they” who demand his soul (v. 20)?", "<b>A way of saying God:</b> Robertson (“to avoid saying ‘God’”), Godet (“neither murderers nor angels”), Calvin (“used indefinitely”), Farrar (“impersonal, as often in Hebrew”). <b>Angels:</b> Henry (“evil angels”), Chrysostom (“dread powers”). " + c("Robertson","rwp",7750,"avoid saying") + " · " + c("Godet","godet2",4828,"indefinite pron") + " · " + c("Calvin","calvin2",6049,"used indefinitely") + " · " + c("Farrar","farrar",13688,"impersonal") + " · " + c("Henry","henry",1756,"evil angels") + " · " + c("Chrysostom","catena",4925,"dread powers"), "The impersonal plural, which Luke uses elsewhere (6:38; 16:9): God is the one demanding. " + c("Robertson","rwp",7749,"common enough")],
+ ["A cubit to height or to life-span (v. 25)?", "<b>Life-span:</b> Plummer (“It was prolongation of life that the anxiety of the rich fool failed to secure”), Eusebius. <b>Stature:</b> Godet, Farrar, Chrysostom. Bruce weighs both. Henry: “one cubit, or one inch ... one year or one hour.” " + c("Plummer","plummer",26191,"prolongation of life") + " · " + c("Eusebius","catena",4965,"prefixed limit") + " · " + c("Godet","godet2",4922,"ordinary sense of stature") + " · " + c("Farrar","farrar",13759,"is probably right") + " · " + c("Bruce","bruce",14400,"length of") + " · " + c("Henry","henry",1785,"one inch"), "Life-span: the parable is about a life cut short, and v. 26 calls it “the least” thing. The Greek allows either."],
+ ["Which flower are the “lilies” (v. 27)?", "<b>Red anemone:</b> Godet, Easton (Tristram), Edersheim (“chiefly the anemones”). <b>Scarlet martagon lily:</b> Easton, Plummer. <b>White or red lily:</b> Godet. <b>A general word:</b> Farrar, Plummer, Edersheim. " + c("Godet","godet2",4932,"red anemone") + " · " + c("Easton","easton",11009,"most natural flower") + " · " + c("Edersheim","elt",31935,"whole wild flora") + " · " + c("Plummer","plummer",26226,"scarlet Martagon") + " · " + c("Farrar","farrar",13761,"perfectly general"), "A general word for bright wild flowers; the red anemone is the likeliest single flower, without certainty."],
+ ["“Neither be anxious” or “be not lifted up” (v. 29)?", "<b>Tossed in suspense:</b> Plummer (“ships tossing at sea”), Farrar (“like boats in the offing”), Robertson, Clarke. <b>Lifted up, ambitious:</b> Edersheim, the Vulgate, Calvin, Augustine. Bruce: usage favors the second, but the first “is a finer thought.” " + c("Plummer","plummer",26274,"ships tossing at sea") + " · " + c("Farrar","farrar",13775,"like boats in the offing") + " · " + c("Robertson","rwp",7825,"probably true here") + " · " + c("Edersheim","elt",47810,"neither be ye uplifted") + " · " + c("Calvin","calvin1",14538,"be not lifted on high") + " · " + c("Bruce","bruce",14496,"tempest-tossed vessels"), "“Anxious suspense” fits the verse about food and drink; Edersheim's reading fits the contrast with “the nations.” Both are defensible."],
+ ["What is “rich toward God” (v. 21)?", "<b>Rich in what pleases God:</b> Plummer, Henry (“rich in faith ... rich in good works”). <b>Treasure deposited with God by giving:</b> Godet (“To become God's creditor”), Bruce, Bede. <b>Trusting God:</b> Calvin. " + c("Plummer","plummer",26098,"pleasing to Him") + " · " + c("Henry","henry",1768,"rich in faith") + " · " + c("Godet","godet2",4839,"God's creditor") + " · " + c("Bruce","bruce",14375,"laid up with God") + " · " + c("Calvin","calvin2",6065,"rich according to God"), "Jesus explains it himself in v. 33: give alms and make “a treasure in the heavens.” The views fit together."],
+ ["“Sell what you have”: for everyone (v. 33)?", "<b>A principle:</b> Plummer (“not that it may be kept literally”), Calvin (“must not be literally interpreted”), Robertson. <b>A command for that moment:</b> Edersheim (“that particular period”), Godet, Barnes. <b>Almsgiving as a work of mercy:</b> Chrysostom (“no sin which almsgiving does not avail to blot out”). " + c("Plummer","plummer",26343,"kept literally") + " · " + c("Calvin","calvin1",14095,"literally interpreted") + " · " + c("Edersheim","elt",47839,"only recorded by St. Luke") + " · " + c("Godet","godet2",5032,"personal emancipation") + " · " + c("Chrysostom","catena",5021,"almsgiving"), "A real, costly command, not a ban on owning things; v. 34 gives its purpose, the giver's heart. Catholic (the <i>Catena</i>) and Protestant (Calvin) emphases both appear."]
+]);
+
+// ---------- Geography ----------
+put("geointro", "Luke gives no place for 12:1–13:9. Edersheim sets the discourse among “Peræan disciples,” east of the Jordan, after a visit to Jerusalem, and reads the flowers as early December there. G. A. Smith hears the wealth of the Galilee lakeshore in “the stories of the pulling down of barns and the building of greater.” " + c("Edersheim","elt",47791,"Peræan disciples") + " · " + c("Edersheim","elt",47807,"beginning of December") + " · " + c("Smith","smith",20228,"pulling down of"));
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"On the busy Galilee shore. Smith sees its world of “opulent householders” and “well-appointed villas” in parables like this one. Shown for comparison. " + c("Smith","smith",20229,"barns and the building of greater"), o:[-10,4,"end"]},
+ {n:"Gadara", lon:35.68, lat:32.65, r:"One of the Greek towns above the lake, with “great Greek villas on the heights.” The wealth the parable pictures. " + c("Smith","smith",20214,"great Greek villas"), o:[10,4,"start"]},
+ {n:"Peraea", lon:35.68, lat:32.0, r:"The region east of the Jordan where Edersheim places this discourse; the dot marks the region, not a town. " + c("Edersheim","elt",47791,"Peræan disciples"), o:[10,4,"start"]},
+ {n:"Jericho", lon:35.444, lat:31.857, r:"On the road from the Jordan up to Jerusalem; Jesus passes through it later on the journey (19:1).", o:[-10,-4,"end"]},
+ {n:"Bethany", lon:35.262, lat:31.771, r:"Martha and Mary's village (Scene 42), where Martha was “anxious and troubled” with the same verb as v. 22. " + c("10:41","web",542), o:[10,16,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The goal of the journey begun at 9:51.", o:[-10,-6,"end"]}
+], {route:["Peraea","Jericho","Bethany","Jerusalem"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["A life is not made of possessions.", "Edersheim: a man's life “is sustained by that which he needs and uses; the rest, the super-abundance, forms no part of his life.” Godet: to enjoy money “there is a condition, viz. life, and this condition is not guaranteed by money.” " + c("Edersheim","elt",49191,"which he needs and uses") + " · " + c("Godet","godet2",4796,"not guaranteed by money")],
+ ["The fool's sin was a life without God, not theft.", "Farrar: his riches came “in the most innocent way. His crime was his greedy and callous selfishness.” JFB: “Nothing else is laid to his charge.” Plummer: amassing wealth “without reference to the God who bestows it” is greed, and greed is folly. " + c("Farrar","farrar",13622,"most innocent way") + " · " + c("JFB","jfb",1470,"Nothing else is laid to his charge") + " · " + c("Plummer","plummer",26100,"Amassing wealth")],
+ ["Jesus' kingdom does not run on lawsuits.", "He refused the civil judge's role. Calvin: he would not countenance the hope of “an earthly kingdom.” Henry: “It is a spiritual kingdom, and not of this world.” " + c("Calvin","calvin2",5929,"earthly kingdom") + " · " + c("Henry","henry",1730,"spiritual kingdom")],
+ ["Greed and worry grow from one root.", "Henry: having warned the rich, Jesus warns the poor disciples of “another branch of covetousness,” anxious care. Plummer: “covetousness and hoarding are the result of want of trust in God.” Calvin: “unbelief is the mother” of all excessive care. " + c("Henry","henry",1779,"another branch of covetousness") + " · " + c("Plummer","plummer",26122,"want of trust in God") + " · " + c("Calvin","calvin1",14412,"unbelief is the mother")],
+ ["Not a ban on work.", "Chrysostom: “Take no thought, are not the same as do no work.” Calvin: Christ forbids “only what arises from distrust.” " + c("Chrysostom","catena",4941,"not the same as do no work") + " · " + c("Calvin","calvin1",14392,"does not forbid every kind of care")],
+ ["God provides from the greater to the less.", "He gave life and body; he will give food and clothes. He feeds unclean birds and clothes weeds bound for the fire; how much more his children. “The kingdom; grand word; then why not bread?” " + c("Plummer","plummer",26158,"He who gave the greater") + " · " + c("JFB","jfb",1484,"grand word") + " · " + c("Farrar","farrar",13809,"How much more shall He give you bread")],
+ ["Seek the kingdom, and the rest is added.", "Godet: as “earthly blessings were given to the young Solomon over and above the wisdom which alone he had asked.” Bede: “make eternity our aim, the present life our business.” " + c("Godet","godet2",4985,"young Solomon") + " · " + c("Bede","catena",5007,"eternity our aim")],
+ ["The kingdom is a gift to a small, frightened flock.", "Edersheim: “Small and despised though it be in the eyes of men, the ‘little flock’ is unspeakably noble.” Calvin: it flows “from the fountain of undeserved mercy.” " + c("Edersheim","elt",47830,"Good Shepherd") + " · " + c("Calvin","calvin1",14580,"undeserved mercy")],
+ ["Giving moves the heart.", "“Heaven is not to be bought with money; but, by almsgiving, what would be a hindrance is made a help.” Treasure is stored in heaven so “that the hearts of those who bestow it may be drawn heavenwards.” " + c("Plummer","plummer",26362,"not to") + " · " + c("Plummer","plummer",26391,"drawn heavenwards")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why didn't Jesus help the man get his share?", "The courts handled inheritance, and Jesus would not act as a civil judge or let people think his kingdom was political. He answered the man's greed instead.", c("Edersheim","elt",49183,"civil disputes") + " · " + c("Plummer","plummer",25938,"constituted authorities") + " · " + c("Calvin","calvin2",5929,"earthly kingdom")],
+ ["How did inheritance work?", "The firstborn got a double share (Deuteronomy 21:17), and had to support his mother and unmarried sisters. With two sons: two-thirds and one-third.", c("Robertson","rwp",7671,"two-thirds to the elder") + " · " + c("Godet","godet2",4726,"civil law of the")],
+ ["Why does “who made me a judge” sound familiar?", "It echoes the Hebrew who rejected Moses: “Who made you a prince and a judge over us?” (Exodus 2:14). Plummer: words “which may have been familiar to this intruder.”", c("Exodus 2:14","exod",41,"prince and a judge") + " · " + c("Plummer","plummer",25941,"familiar to this intruder") + " · " + c("JFB","jfb",1458,"repudiating the office")],
+ ["What was wrong with building bigger barns?", "Not storage. He treated the harvest as his alone, gave nothing, never thought of God, and planned years he did not have.", c("Calvin","calvin2",6029,"does not expressly condemn") + " · " + c("Edersheim","elt",49221,"God was not in all his thoughts")],
+ ["Why is he called a fool?", "<i>Aphrōn</i> means “without sense.” He fed his soul on grain and forgot it could be taken that night. JFB: “Thy soul shall be required” answers his “I will say to my soul.”", c("Robertson","rwp",7736,"lack of sense") + " · " + c("JFB","jfb",1474,"in opposition to his own treatment")],
+ ["How did God speak to him?", "Plummer: it is a parable, so the question is “futile.” Godet: an inward warning; Edersheim: “unspoken words of fact,” sudden death itself.", c("Plummer","plummer",26069,"parable, not history") + " · " + c("Godet","godet2",4824,"warning which he hears") + " · " + c("Edersheim","elt",49235,"unspoken words of fact")],
+ ["Is “eat, drink and be merry” from the Bible?", "Isaiah 22:13 has “Let's eat and drink, for tomorrow we will die.” Farrar: the fool shares their motive but not their reason; he expects “many years.”", c("Isaiah 22:13","isa",1394,"eat and drink") + " · " + c("Farrar","farrar",13675,"Epicureans")],
+ ["Why ravens?", "Unclean birds and scavengers that never store food, yet Scripture says God feeds them (Job 38:41; Psalm 147:9). Matthew says “birds.”", c("TSK","tsk",1207,"selected by our Lord as being unclean") + " · " + c("Plummer","plummer",26163,"Ravens are mentioned nowhere else")],
+ ["Did God feed anyone else by ravens?", "Elijah, at the brook Cherith (1 Kings 17:4–6). Henry: one meal at a time, “to teach him not to take thought for the morrow.”", c("TSK","tsk",1207,"1Ki 17:1-6") + " · " + c("Henry on 1 Kings 17","kgs1",470,"unclean creatures")],
+ ["Why would grass go into an oven?", "Wood was scarce; dried grass and stalks heated the clay ovens.", c("Plummer","plummer",26252,"Wood being scarce") + " · " + c("Easton","easton",7587,"fuel for the oven")],
+ ["Does Jesus mean nobody should plan or work?", "No. He forbids worry born of distrust, not labor.", c("Chrysostom","catena",4941,"not the same as do no work") + " · " + c("Calvin","calvin1",14387,"calling requires")],
+ ["Is “little flock” a double diminutive?", "Clarke and JFB say so (“little little flock”). Robertson and Plummer say <i>poimnion</i> is not a diminutive, so “little” is a plain fact about a small band.", c("Clarke","clarke",3230,"little little flock") + " · " + c("Robertson","rwp",7844,"not superfluous") + " · " + c("Plummer","plummer",26334,"not a diminutive")],
+ ["Did Jesus say all this twice?", "Matthew has much of it in the Sermon on the Mount. Robertson: Jesus repeated favorite sayings; Edersheim: this is a separate, later discourse.", c("Robertson","rwp",7770,"repeat his favourite sayings") + " · " + c("Edersheim","elt",47824,"after the Jerusalem visit")]
+]);
+
+// ---------- Prophecy ----------
+put("prointro", "Nothing in this passage is quoted as fulfilled. The Old Testament stands behind it as law (the double share), as echo (Moses' rejected judgeship, the Psalms and Ecclesiastes on wealth left behind), and as picture (ravens, grass, Solomon). The index lists one row as fulfillment (Daniel 7:18); it is questioned below.");
+put("ledgersrc", c("Ecclesiastes 2:18–23","eccl",16,"Ecclesiastes 2:18-23") + " · " + c("Plummer","plummer",26091,"Eccles. ii. 18-23") + " · " + c("Barnes","barnes",4178,"Eccl 2:18,19") + " · " + c("Henry","henry",1762,"Eccl. ii. 18, 19"));
+const R = (ref, src) => `${ref}<br><span class='src'>${src}</span>`;
+Scene.rows("callbacks", [
+ ["12:13", R("Deut 21:15–17", c("Deuteronomy","deut",769,"Deuteronomy 21:15-17")), "The firstborn's “double portion of all that he has,” the law behind the dispute. " + c("21:17","deut",779,"double portion") + ' <span class="flag">Not yet in the index for 12:13</span>', "Law"],
+ ["12:14", R("Exod 2:14", c("Exodus","exod",33,"Exodus 2:14")), "“Who made you a prince and a judge over us?” Jesus' question is “literally repudiating the office which Moses assumed.” " + c("JFB","jfb",1458,"repudiating the office") + " · " + c("Robertson","rwp",7675,"Ex. 2:14") + " · " + c("Farrar","farrar",13581,"evident allusion"), "Allusion"],
+ ["12:15", R("Ps 49:16–17", c("Psalms","ps",1796,"Psalm 49:16-17")), "“When he dies he will carry nothing away.” Bruce: the parable teaches “the lesson of Ps. xlix.” Henry on the Psalm names “that rich fool.” " + c("49:17","ps",1805,"carry nothing away") + " · " + c("Bruce","bruce",14289,"lesson of Ps. xlix") + " · " + c("Henry on Psalm 49","ps",1852,"rich fool"), "Allusion"],
+ ["12:16–21", R("Eccl 2:18–23", c("Ecclesiastes","eccl",16,"Ecclesiastes 2:18-23")), "Toil left to “the man who comes after me,” wise or fool; “even in the night his heart takes no rest.” " + c("2:23","eccl",29,"in the night") + " · " + c("Plummer","plummer",26091,"Eccles. ii. 18-23"), "Allusion"],
+ ["12:19", R("Isa 22:13", c("Isaiah","isa",1386,"Isaiah 22:13")), "“Let's eat and drink, for tomorrow we will die.” A contrast: the fool expects many years. " + c("Farrar","farrar",13676,"for to morrow we die") + " · " + c("TSK","tsk",1197,"22:13"), "Allusion (contrast)"],
+ ["12:20", R("Ps 39:6", c("Psalms","ps",1575,"Psalm 39:6")), "“He heaps up, and doesn't know who shall gather.” " + c("39:6","ps",1583,"heaps up") + " · " + c("JFB","jfb",1476,"Psa 39:6") + " · " + c("Farrar","farrar",13690,"He heapeth up riches"), "Allusion"],
+ ["12:20", R("Job 27:8", c("Job","job",311,"Job 27:8")), "“When God takes away his life.” Farrar gives it for “they”: “Some say God (Job xxvii. 8).” " + c("27:8","job",319,"God takes away his life") + " · " + c("Farrar","farrar",13685,"Job xxvii. 8") + " · " + c("Henry on Job 27","job",340,"Thy soul shall be required"), "Allusion"],
+ ["12:24", R("Job 38:41; Ps 147:9", c("Job","job",412,"Job 38:41") + " · " + c("Psalms","ps",4528,"Psalm 147:9")), "“Who provides for the raven his prey?”; “and for the young ravens when they call.” " + c("Job 38:41","job",420,"provides for the raven") + " · " + c("Ps 147:9","ps",4536,"young ravens") + " · " + c("Barnes","barnes",4228,"Job 38:41") + " · " + c("Calvin","calvin1",14435,"young ravens"), "Allusion"],
+ ["12:24", R("1 Kgs 17:4–6; Lev 11:15", c("1 Kings","kgs1",443,"1 Kings 17:1")), "Elijah fed by ravens, birds the Law forbade as food. " + c("TSK","tsk",1207,"1Ki 17:1-6") + " · " + c("Henry on 1 Kings 17","kgs1",470,"unclean creatures") + ' <span class="flag">Not yet in the index; verses 4–6 and Lev 11:15 not in the archive</span>', "Figure (Elijah thread)"],
+ ["12:27", R("1 Kgs 10:1–13", c("1 Kings","kgs1",174,"1 Kings 10:1-13")), "Solomon's house, table and servants' clothing left the Queen of Sheba breathless; one wild flower outdoes it. " + c("10:5","kgs1",187,"food of his table") + " · " + c("Farrar","farrar",13765,"Solomon in all his glory"), "Figure"],
+ ["12:28", R("Isa 40:6–8", c("Isaiah","isa",2637,"Isaiah 40:3-8")), "“All flesh is like grass ... The grass withers, the flower fades.” Farrar: “The common Scripture symbol for evanescence.” " + c("40:6","isa",2651,"All flesh is like grass") + " · " + c("Farrar","farrar",13768,"symbol for"), "Allusion"],
+ ["12:32", R("Isa 40:11; Ps 23:1", c("Isaiah","isa",2795,"Isaiah 40:11") + " · " + c("Psalms","ps",620,"Psalm 22:1-23:5")), "“He will feed his flock like a shepherd”; “Yahweh is my shepherd; I shall lack nothing.” Henry on Isaiah: “the little flock.” " + c("Barnes","barnes",4274,"Is 40:11") + " · " + c("Plummer","plummer",26331,"Ps. xxiii. 1") + " · " + c("Henry on Isaiah 40","isa",2826,"little flock") + ' <span class="flag">Not yet in the index for 12:32</span>', "Figure"],
+ ["12:32", R("Dan 7:18", c("Daniel","dan",571,"Daniel 7:18")), "“The saints of the Most High will receive the kingdom.” " + c("7:18","dan",579,"saints of the Most High") + " · " + c("JFB on Daniel 7","dan",612,"the saints") + ' <span class="flag">Questioned: no source in the archive makes the link</span>', "Index: fulfillment; better an echo"],
+ ["12:33", R("Deut 15:7–11", c("Deuteronomy","deut",437,"Deuteronomy 15:7-11")), "“You shall surely open your hand to your brother, to your needy, and to your poor.” " + c("15:11","deut",449,"open your hand") + " · " + c("Easton","easton",868,"Deut. 15:7") + ' <span class="flag">My link; not yet in the index</span>', "Law"]
+]);
+put("questioned", [
+ "<b>Daniel 7:18 at 12:32 as fulfillment.</b> The check file shows no support, and no commentator in the archive links the two. Both speak of God's people being given the kingdom, and Luke uses Daniel 7 again at 22:29–30, but Jesus here makes a promise, not a fulfillment claim. Better an echo.",
+ "<b>Isaiah 22:13 at 12:19.</b> Only the Treasury cites it, and Farrar's point is a contrast: the fool counts on many years, not on dying tomorrow. " + c("Farrar","farrar",13676,"for to morrow we die"),
+ "<b>Not yet in the index:</b> Deuteronomy 21:15–17 (12:13); 1 Kings 17:4–6 with Leviticus 11:15 (12:24); 1 Samuel 25, Nabal (12:17–20); Ecclesiastes 5:10, “He that loveth silver shall not be satisfied with silver” (12:17); Genesis 41:47–49, Joseph's storehouses (12:16); Daniel 5, Belshazzar's last night (12:20); 1 Kings 3:11–13 (12:31); Isaiah 40:11 and Psalm 23:1 (12:32); Deuteronomy 15:7–11 (12:33); Exodus 20:17, the tenth commandment (12:15). " + c("Farrar","farrar",13628,"He that loveth silver") + " · " + c("TSK","tsk",1191,"41:47-49") + " · " + c("Henry","henry",1750,"Belshazzar") + " · " + c("TSK","tsk",1221,"1Ki 3:11-13") + " · " + c("Barnes","barnes",4130,"tenth commandment"),
+ "<b>A possible echo, my observation:</b> manna kept overnight “bred worms and became foul” (Exodus 16:20). No source links it to the barns. " + c("Exodus 16:20","exod",2127,"bred worms") + ' <span class="flag">My observation</span>',
+ "<b>Looked for and not found:</b> any archive source tying Ecclesiastes 8:15 or Daniel 4:30 to this passage."
+].map(x => `<li>${x}</li>`).join(""));
+put("preds", "None. The promises of vv. 31–32 point beyond the Gospel. After Pentecost the first disciples sold their goods for the needy (Acts 2:44–45); Farrar: the command “was taken very literally by the early Church.” " + c("Farrar","farrar",13811,"very literally"));
+
+// ---------- Takeaways ----------
+Scene.points("take", [
+ ["Jesus would not be a judge of estates.", "A man tried to use him in a family land dispute; Jesus answered with Moses' rejected question and refused the office. " + c("Plummer","plummer",25938,"constituted authorities")],
+ ["The law gave the eldest a double share, with duties.", "Jesus spoke past the quarrel to the greed under it: “Beware of every kind of covetousness.” " + c("Godet","godet2",4726,"civil law of the")],
+ ["A life is not what you own.", "The rich farmer was no thief. His plans had no God, no poor and no end, full of “I” and “my.” " + c("Farrar","farrar",13622,"most innocent way")],
+ ["“This night.”", "He planned for many years and did not have one more day; his goods would go to others, as Ecclesiastes and the Psalms warned. Being “rich toward God” means storing treasure with God by giving. " + c("Godet","godet2",4839,"God's creditor")],
+ ["Consider the ravens and the lilies.", "God feeds birds the Law called unclean and clothes wild flowers headed for the oven. He will provide for his children. " + c("Godet","godet2",4885,"surer guarantee")],
+ ["Worry adds nothing, not even the least span of life.", "Seek God's kingdom, and the needs will be added, as they were to Solomon. " + c("Godet","godet2",4985,"young Solomon")],
+ ["The little flock can afford to give.", "Their Father is glad to give them the kingdom, so they can sell, give alms and keep treasure where no thief or moth can reach. Where the treasure is, the heart goes. " + c("Plummer","plummer",26391,"drawn heavenwards")]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The barns at nightfall", "Play through the farmer's year: bumper crop, heaps, old barns down, new barns up, the feast at dusk. A counter ticks each “I” and “my.” Then the lamps go out: “this night.”"],
+ ["Whose will they be?", "Next morning the barns stand full, and two heirs begin the same quarrel as the man in the crowd. The story loops back to v. 13."],
+ ["Divide the estate", "A puzzle on Deuteronomy 21:17: split land for two, three or five sons, then meet the eldest's duty to his mother and sisters."],
+ ["Two ledgers", "Sort items into “treasure for himself” and “rich toward God”: grain, barns, alms, a purse that doesn't wear out."],
+ ["Consider", "A field walk: a raven that neither sows nor stores, a red anemone beside a sketch of Solomon's court, a woman gathering dried grass for her oven."],
+ ["Elijah's ravens", "A collectible in the Elijah thread: the prophet at Cherith, fed by the bird the Law called unclean."],
+ ["The little flock", "The disciples as a small flock on a hillside among thousands, with the line “your Father's good pleasure.”"]
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words; the two-thirds share; Exodus 2:14; “my ... my”; “they demand”; ravens; Luke's unique details",
+ plummer:"The claim; constituted authorities; “my” repeated; Nabal; rich toward God; ravens and the fable; life-span; lilies; grass as fuel; selling possessions",
+ godet2:"Structure; the eldest's duties; judge and divider; the soul lent; “they”; ravens and the parable; stature; anemone; Solomon's wisdom; little flock",
+ farrar:"The interruption; Exodus 2:14; Nabal; Epicureans; “they”; lilies; oven; Isaiah 40",
+ bruce:"Rabbis as arbiters; Psalm 49; rich toward God; life-span; <i>meteōrizesthe</i>",
+ calvin2:"Why Jesus refused; the barns; “they”; rich toward God",
+ calvin1:"Care and distrust; ravens; little flock and grace; selling possessions",
+ elt:"Inheritance law; the Great Rabbi; the unreaped harvest; Jewish parallels; Peraea and December; lilies; the little flock",
+ esocial:"Rabbi Simeon on birds without a trade",
+ easton:"Heir; Barn; Cubit; Lily; Grass; Oven; Moth; Alms; Solomon",
+ smith:"Galilee's wealth; wild flowers; grass that withers",
+ henry:"The man's motive; Moses; stewards; Nabal; evil angels; two branches of covetousness",
+ jfb:"The intrusion; Exodus 2:14; Psalm 39:6; “the kingdom ... why not bread”",
+ clarke:"Inheritance; Epicureans; “little little flock”; Plautus",
+ barnes:"Inheritance shares; underground granaries; cross-references",
+ catena:"Ambrose, Theophylact, Bede, Basil, Gregory, Cyril, Chrysostom, Eusebius, Augustine",
+ tsk:"Cross-references; the raven as unclean; Elijah's ravens",
+ hobart:"<i>Euphoreō</i>, <i>apaiteō</i>"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
