@@ -120,6 +120,7 @@ Start the file `# Scene N: Title (Luke c:v–v)` followed by the at-a-glance tab
 
 Things to carry through every scene:
 - **Parallels in Matthew, Mark and John**: note them briefly and what only Luke has.
+- **Read the notes of the scene before yours** (and any scene your brief names), if they exist, so you build on them instead of repeating them. Don't cover the scenes on either side.
 - **Links to other scenes** in Luke (earlier predictions now fulfilled, themes from "Patterns worth building on" in `scenes.md`: Temple bookends, Elijah and Elisha, paired men and women, meals, Emmaus as the payoff).
 - **Luke the physician**: Hobart and Robertson on medical words, where relevant.
 - **Geography**: every named place, with what the sources say about it.
@@ -127,6 +128,7 @@ Things to carry through every scene:
 ## 6. Before you finish
 
 1. Run `python tools/site/check_scene.py N` and fix everything it reports. Rerun until it prints OK.
-2. Open the page's logic in your head once more: every element id used in the script exists in the HTML; every `c(...)` call has four arguments on one line.
-3. Reread the page as the player: is anything unexplained, unsourced, or padded? Cut padding.
-4. Report: the two file paths, the centerpiece you built, anything flagged as not from the archive, any callback you added or questioned, and anything you could not verify.
+2. Run `python -I tools/site/check_quotes.py N`. It lists quoted passages whose wording differs from the archive, with the archive's own text beside each. Fix every real misquote (copy the archive's words, or drop the quotation marks and paraphrase). Scan errors you silently repaired, your own phrases and short word meanings can stay.
+3. Open the page's logic in your head once more: every element id used in the script exists in the HTML; every `c(...)` call has four arguments on one line.
+4. Reread the page as the player: is anything unexplained, unsourced, or padded? Cut padding.
+5. Report, in under 300 words: the two file paths, the checker's final line, the centerpiece you built, anything flagged as not from the archive, any callback you added or questioned, and anything you could not verify.
