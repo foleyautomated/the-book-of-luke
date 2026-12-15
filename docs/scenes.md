@@ -10,6 +10,8 @@ This breaks Luke into **94 scenes** grouped into **7 narrative arcs**. A new sce
 
 Verse ranges follow standard English versification (WEB / ESV / NIV agree throughout Luke).
 
+**Scene studies** (full context write-ups, one per scene) are in [docs/scenes/](scenes/). Done so far: [Scene 1](scenes/01-prologue.md).
+
 ---
 
 ## Arc 1: Prologue and Birth Stories (1:1–2:52)

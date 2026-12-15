@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 1 breakdown</title>
+<meta name="claude:search" content="A detailed study page for the prologue of Luke's Gospel (Luke 1:1-4), planned as the first scene of a Bible-teaching game. Tap the words of the Greek sentence on a scroll to read what each means, then read the historical, cultural, geographical and theological background, common questions, takeaways, game ideas and sources. Styled like a rubricated manuscript in deep purple, white and vermilion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141017);--ink:light-dark(#1d1820,#eee8f0);--mute:light-dark(#5d5563,#b5aabb);
+--rule:light-dark(#e4dde6,#3a3140);--panel:light-dark(#f6f2f7,#1e1823);
+--purple:light-dark(#4b1d4f,#2b1130);--onp:#f4ecf5;--onpm:#d7c4da;
+--red:light-dark(#c2361c,#ff7f62);
+--c1:light-dark(#7a2f80,#d58bdb);--c2:light-dark(#b0461f,#ff9b78);--c3:light-dark(#0e6b6b,#5fd0cc);--c4:light-dark(#8a5d00,#e8b64a);
+--papyrus:light-dark(#efe3c6,#2a241a);--pink:light-dark(#3b2e17,#efe2c2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"EB Garamond",Georgia,serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:600}
+h3{font-size:22px;font-weight:600;margin-top:1.2em}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--red)}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--purple);color:var(--onp)}
+.hero a{color:#ffb7a4}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.kicker{color:var(--onpm);margin:0 0 .6em;font-size:15px}
+.lede{font-size:19px;color:var(--onp);max-width:44ch}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid #ffffff33;font-size:15px}
+.facts dt{color:var(--onpm)}.facts dd{margin:0}
+.scroll-sheet{background:var(--papyrus);color:var(--pink);border-radius:6px;padding:clamp(18px,3vw,30px);box-shadow:0 14px 0 -6px #00000033;position:relative}
+.scroll-sheet::before,.scroll-sheet::after{content:"";position:absolute;left:-8px;right:-8px;height:14px;border-radius:7px;background:light-dark(#c9b68a,#4a3f2c)}
+.scroll-sheet::before{top:-7px}.scroll-sheet::after{bottom:-7px}
+.greek{font-family:"EB Garamond",Georgia,serif;font-size:clamp(20px,2.3vw,25px);line-height:1.75;margin:4px 0 14px}
+.cl{border-bottom:3px solid;padding-bottom:1px}
+.cl1{border-color:var(--c1)}.cl2{border-color:var(--c2)}.cl3{border-color:var(--c3)}.cl4{border-color:var(--c4)}
+.vn{font-family:Inter,sans-serif;font-size:13px;vertical-align:super;color:var(--mute);margin-right:2px}
+.w{font:inherit;color:inherit;background:none;border:0;padding:0 1px;cursor:pointer;border-radius:3px;text-decoration:underline dotted 1.5px;text-underline-offset:5px}
+.w:hover{background:light-dark(#00000012,#ffffff18)}
+.w:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.w.on{background:var(--red);color:#fff;text-decoration:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;margin:0 0 14px}
+.legend span::before{content:"";display:inline-block;width:14px;height:3px;margin-right:6px;vertical-align:middle;background:var(--k)}
+.gloss{background:var(--bg);color:var(--ink);border-radius:6px;padding:16px 18px;margin-top:6px}
+.gloss .gk{font-family:"EB Garamond",serif;font-size:26px;font-weight:600}
+.gloss .tr{color:var(--mute);font-style:italic;margin-left:8px}
+.gloss .en{font-weight:700;margin:2px 0 6px}
+.gloss p{margin:0;font-size:15.5px}
+.gnav{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px;color:var(--mute)}
+button.nb{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+button.nb:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.nav{position:static;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:4px 18px;overflow-x:auto;padding:12px max(5vw,16px);font-size:14.5px;white-space:nowrap}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--red)}
+section{border-bottom:1px solid var(--rule)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(18px,3vw,36px)}
+.quote{font-family:"EB Garamond",serif;font-size:20px;line-height:1.55;margin:0;padding:0}
+.quote b{font-family:Inter,sans-serif;font-size:12.5px;color:var(--red);vertical-align:super;margin:0 3px 0 6px}
+.src{font-size:14px;color:var(--mute);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:18px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:18px 18px 20px;border-top:6px solid var(--k);background:var(--panel)}
+.step+.step{border-left:1px solid var(--bg)}
+.step .v{font-size:13.5px;color:var(--mute)}
+.step h3{margin:.2em 0 .3em;font-size:24px}
+.step p{font-size:15.5px;margin:0}
+.tl{margin:22px 0 6px;position:relative}
+.tlrow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.track{position:relative;height:22px;background:var(--panel);border-radius:3px}
+.bar{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--c3)}
+.bar.key{background:var(--red)}.bar.after{background:var(--mute)}
+.axis{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:12px;font-size:13px;color:var(--mute)}
+.ticks{position:relative;height:18px}.ticks span{position:absolute;transform:translateX(-50%)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:14px}
+.card{background:var(--panel);border-radius:6px;padding:18px}
+.card h3{margin-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:20px;background:var(--bg);margin-bottom:8px}
+.tag.yes{color:var(--c3)}.tag.no{color:var(--mute)}.tag.fun{color:var(--c4)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+.tick{color:var(--c3);font-weight:700}.cross{color:var(--mute)}
+.map{width:100%;height:auto;display:block;background:var(--panel);border-radius:6px}
+.map text{font:13px Inter,sans-serif;fill:var(--ink)}
+.map .sub{fill:var(--mute);font-size:12px}
+.map .grid{stroke:var(--rule);stroke-width:1}
+.map .route{stroke:var(--c3);stroke-width:2.5;fill:none;stroke-dasharray:6 5}
+ol.big{padding-left:1.3em;margin:0}ol.big li{margin:0 0 .7em;max-width:66ch}
+ol.big li::marker{font-family:"EB Garamond",serif;font-weight:700;color:var(--red)}
+details{border-bottom:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;font-size:17px}
+summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+details p{margin:0 0 .6em}
+.who{font-size:14px;color:var(--mute)}
+.ledger{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;margin:16px 0}
+@media(max-width:640px){.ledger{grid-template-columns:minmax(0,1fr)}.ledger .arrow{transform:rotate(90deg);justify-self:center}}
+.ledger .end{background:var(--purple);color:var(--onp);border-radius:6px;padding:16px 18px}
+.ledger .end .r{font-size:13.5px;color:var(--onpm)}
+.ledger .end q{font-family:"EB Garamond",serif;font-size:21px;display:block;margin-top:4px}
+.ledger .mid{font-size:14px;color:var(--mute);text-align:center;max-width:16em}
+.arrow{font-size:26px;color:var(--red)}
+.style{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:14px}
+.style div{border-radius:6px;padding:16px 18px;background:var(--panel)}
+.style .lbl{font-size:13.5px;color:var(--mute)}
+.style .s{font-family:"EB Garamond",serif;font-size:19px;margin-top:6px}
+.flag{font-size:12.5px;font-weight:600;color:var(--c4);white-space:nowrap}
+.scrollx{overflow-x:auto}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+a.cite{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-underline-offset:2px}
+a.cite:hover{color:var(--red)}
+.textlinks{font-size:14px;color:var(--mute);margin-top:4px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 1 of 94</p>
+   <h1>Luke's prologue: why you can be certain</h1>
+   <p class="lede">Before the story starts, Luke tells his reader Theophilus why to trust it. It is careful history built on eyewitnesses, written "so that you may know the certainty" of what you were taught. His first theme is fulfillment: God keeping his promises.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 1:1–4, one Greek sentence</dd>
+    <dt>Author</dt><dd>Luke, a Gentile physician and Paul's companion</dd>
+    <dt>Reader</dt><dd>Theophilus, "most excellent," already taught the faith</dd>
+    <dt>Written</dt><dd>Late 50s – c. AD 62, before Jerusalem fell in AD 70</dd>
+    <dt>Setting</dt><dd>No scene: Luke speaks directly to the reader</dd>
+    <dt>OT callbacks</dt><dd>None directly; this opens the fulfillment theme</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="scroll-sheet" aria-label="The Greek text of Luke 1:1-4">
+    <div class="legend">
+     <span style="--k:var(--c1)">v1 others have written</span>
+     <span style="--k:var(--c2)">v2 from eyewitnesses</span>
+     <span style="--k:var(--c3)">v3 so I too have written</span>
+     <span style="--k:var(--c4)">v4 so you may be certain</span>
+    </div>
+    <div class="greek" id="greek"></div>
+    <div class="gloss" id="gloss" aria-live="polite"></div>
+    <div class="gnav">
+     <button class="nb" id="prev" type="button">Previous word</button>
+     <button class="nb" id="next" type="button">Next word</button>
+     <span id="count"></span>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">Four moves</a><a href="#history">History</a><a href="#theophilus">Theophilus</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The World English Bible is public domain and is the planned on-screen text. The KJV is the wording the older commentaries in our archive quote.</p>
+ <div class="two">
+  <div>
+   <h3>World English Bible</h3>
+   <p class="quote"><b>1</b>Since many have undertaken to set in order a narrative concerning those matters which have been fulfilled among us, <b>2</b>even as those who from the beginning were eyewitnesses and servants of the word delivered them to us, <b>3</b>it seemed good to me also, having traced the course of all things accurately from the first, to write to you in order, most excellent Theophilus; <b>4</b>that you might know the certainty concerning the things in which you were instructed.</p>
+   <p class="textlinks"><a class='cite' data-src='web' data-line='5'>Source text</a></p>
+  </div>
+  <div>
+   <h3>King James Version</h3>
+   <p class="quote"><b>1</b>Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us, <b>2</b>Even as they delivered them unto us, which from the beginning were eyewitnesses, and ministers of the word; <b>3</b>It seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, most excellent Theophilus, <b>4</b>That thou mightest know the certainty of those things, wherein thou hast been instructed.</p>
+   <p class="textlinks"><a class='cite' data-src='kjv' data-line='5'>Source text</a> · <a class='cite' data-src='grc' data-line='5'>Greek (Majority Text)</a></p>
+  </div>
+ </div>
+ <p class="src">Note the KJV's "most surely believed" where the WEB has "fulfilled." The Greek verb can mean either "fully accomplished" or "fully believed." Most modern translations prefer "fulfilled," which fits Luke's theme.</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>One sentence, four moves</h2>
+ <p>The whole prologue is a single carefully built Greek sentence. <a class='cite' data-src='rwp' data-line='710' data-q='splendid literary'>Robertson</a> says no Greek writer surpasses it, Herodotus, Thucydides and Polybius included. It moves in four steps, from earlier accounts to the reader's certainty.</p>
+ <div class="steps">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 1</div><h3>Others have written</h3><p>"Many" have already compiled orderly accounts of what was "fulfilled among us." Luke does not criticize them; he joins them.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 2</div><h3>From eyewitnesses</h3><p>Those accounts rest on people who saw it "from the beginning" and served the message. Luke places himself among those who received it.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 3</div><h3>So I too have written</h3><p>Having followed everything closely and accurately, back to the earliest events, Luke writes an orderly account for Theophilus.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 4</div><h3>So you may be certain</h3><p>The goal is <i>asphaleia</i>, firm ground, for what Theophilus has already been taught. It is the stated purpose of the whole Gospel.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Luke wrote within 30 years of the events</h2>
+ <div class="two">
+  <div>
+   <h3>The author</h3>
+   <p>Neither book names its author, but the early church agreed it was <b>Luke</b>: Irenaeus, Origen, Eusebius and Jerome all say so (<a class='cite' data-src='barnes' data-line='17'>Barnes</a>; <a class='cite' data-src='jfb' data-line='15'>Jamieson-Fausset-Brown</a>).</p>
+   <p>Paul calls him "the beloved physician" (Col 4:14) and a fellow worker (Philem 24), and late in life writes "only Luke is with me" (2 Tim 4:11). In Colossians 4:10–14 Paul lists his Jewish co-workers first and names Luke afterwards. So Luke is probably <b>the only Gentile author in the Bible</b>. Tradition makes him a native of Antioch in Syria (<a class='cite' data-src='jfb' data-line='15'>Eusebius in JFB</a>; <a class='cite' data-src='barnes' data-line='33'>Jerome in Barnes</a>).</p>
+   <p>In Acts the narrative switches from "they" to <b>"we"</b> (16:10–17; 20:5–21:18; 27:1–28:16): Luke was there. Luke and Acts together are <b>more than a quarter of the New Testament</b>, more than any other author wrote (<a class='cite' data-src='rwp' data-line='275' data-q='freedman'>Robertson</a>).</p>
+  </div>
+  <div>
+   <h3>How he gathered it</h3>
+   <p>Luke was not an eyewitness himself (v. 2; <a class='cite' data-src='barnes' data-line='55'>Barnes</a>). He collected testimony from those who were. His best opportunity was the two years Paul was held at Caesarea (Acts 24:27), when Luke was in Judea among people who had known Jesus (<a class='cite' data-src='rwp' data-line='335' data-q='two years in Caesarea'>Robertson</a>).</p>
+   <p>Possible sources Luke could have talked to:</p>
+   <ul>
+    <li><b>Mary</b>, who "kept all these sayings" (2:19, 51) and was with the disciples after the resurrection (Acts 1:14).</li>
+    <li><b>Joanna</b>, wife of Herod's steward, named only by Luke (8:3; 24:10). <span class="flag">My suggestion, not from the archive</span></li>
+    <li><b>James</b>, the Lord's brother, whom Luke and Paul visited in Jerusalem (Acts 21:18). <span class="flag">My suggestion, not from the archive</span></li>
+   </ul>
+  </div>
+ </div>
+ <h3>Timeline (dates approximate)</h3>
+ <div class="tl" id="timeline"></div>
+ <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+ <p class="src">The dates follow the project's <a href="../dating.md">dating framework</a>. <a class='cite' data-src='eu' data-line='0'>Evidence Unseen</a> dates Luke to the late 50s; <a class='cite' data-src='rwp' data-line='342' data-q='first Roman imprisonment'>Robertson</a> to AD 59–62. Because Acts ends with Paul alive in Rome, the Gospel, which came first (Acts 1:1), was written before Paul's death and before AD 70.</p>
+</div></section>
+
+<section id="theophilus" class="band"><div class="wrap">
+ <h2>Theophilus: a real reader who stands for every reader</h2>
+ <p>The name means "loved by God" or "friend of God." Luke addresses both of his books to him (Luke 1:3; Acts 1:1).</p>
+ <div class="cards">
+  <div class="card"><span class="tag yes">Majority view</span><h3>A real man of rank</h3><p><a class='cite' data-src='plummer' data-line='1694' data-q='Sophron'>Plummer</a>, <a class='cite' data-src='ramsay' data-line='1309'>Ramsay</a>, <a class='cite' data-src='henry' data-line='18'>Henry</a> and <a class='cite' data-src='jfb' data-line='41'>Jamieson-Fausset-Brown</a> all hold this. The name was common. The title "most excellent" (<i>kratiste</i>) is the one Luke uses for the governors Felix and Festus (Acts 23:26; 24:3; 26:25). <a class='cite' data-src='ramsay' data-line='1317'>Ramsay argues</a> that it marks a Roman of equestrian rank, the class just below senators. From the way Luke describes Roman-style houses and roadside stops near Rome, <a class='cite' data-src='ramsay' data-line='1309'>Ramsay suggests</a> Theophilus lived in Rome.</p></div>
+  <div class="card"><span class="tag no">Ancient alternative</span><h3>A symbol for every believer</h3><p>Origen and Ambrose read the name as "everyone God loves" (<a class='cite' data-src='plummer' data-line='1714' data-q='symbolize the true disciple'>Plummer's note</a>), so the Gospel is addressed to any reader who loves God. <a class='cite' data-src='catena' data-line='49' data-q='pledge entrusted'>Theophylact</a> says the same in the Catena Aurea. <a class='cite' data-src='henry' data-line='18'>Henry</a> keeps this as a secondary application.</p></div>
+  <div class="card"><span class="tag fun">Fun fact, not a theory to teach</span><h3>A high priest named Theophilus</h3><p>Josephus records that the governor Vitellius removed the high priest Jonathan and gave the office to his brother <b>Theophilus son of Annas</b>, around AD 37 (<a class='cite' data-src='josephus' data-line='10641'><i>Antiquities</i> 18.5.3</a>). A few modern writers suggest he was Luke's reader. Most scholars doubt it, because a "most excellent" Gentile is the more natural reading.</p></div>
+ </div>
+ <p class="src" style="margin-top:14px">Best synthesis: a real man, written to as a representative of every Gentile believer who wants certainty. Plummer calls him <a class='cite' data-src='plummer' data-line='1708' data-q='representative Gentile convert'>"a representative Gentile convert"</a>.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Luke opens his Gospel the way serious ancient historians opened theirs</h2>
+ <p>Educated Greek authors opened their works with a short formal preface. Luke's has every standard element, which tells an educated reader: <i>this is history, written to the standards of history.</i></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Element of a formal preface</th><th>Where Luke has it</th><th>Seen in</th></tr></thead>
+  <tbody id="preface"></tbody>
+ </table></div>
+ <div class="two" style="margin-top:22px">
+  <div><h3>Patrons and dedications</h3><p>Books were often dedicated to a person of standing, who might pay for copies and pass the book around. Josephus dedicated <i>Against Apion</i> to "most excellent Epaphroditus." He then opened its second volume by recapping the first, exactly as Luke does in Acts 1:1–2. <a class='cite' data-src='ramsay' data-line='1454'>Ramsay discusses Epaphroditus</a>. <span class="flag">Against Apion is not in the archive yet</span></p></div>
+  <div><h3>"Catechized"</h3><p>Theophilus "was instructed" (<i>katēchēthēs</i>): he had been taught by word of mouth, like the new converts who received spoken instruction before baptism. Our words "catechism" and "catechumen" come from this verb. Luke offers the full, orderly account behind those lessons.</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Four cities frame Luke's world</h2>
+ <div class="two">
+  <div>
+   <svg class="map" id="map" viewBox="0 0 640 400" role="img" aria-label="Positions of Rome, Philippi, Troas, Antioch, Caesarea and Jerusalem plotted by latitude and longitude"></svg>
+   <p class="src">The cities are plotted to scale by longitude and latitude. Coastlines are left out. The dashed line is the route of Paul's last journey to Rome.</p>
+  </div>
+  <div>
+   <table class="stack"><thead><tr><th>Place</th><th>Role in Luke's story</th></tr></thead><tbody id="places"></tbody></table>
+  </div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>Five truths the prologue teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>No Old Testament callbacks, but the fulfillment theme starts here</h2>
+ <p>These four verses have no Old Testament quotations or allusions, and the project's index lists none. That's deliberate: this is the only part of Luke written in the style of Greek literature, not the style of Scripture. Two things here still feed the prophecy system.</p>
+ <h3>1. "Fulfilled among us" opens the callback ledger</h3>
+ <div class="ledger">
+  <div class="end"><div class="r">Luke 1:1 · the ledger opens</div><q>"those matters which have been fulfilled among us"</q></div>
+  <div class="mid"><span class="arrow" aria-hidden="true">→</span><br>Each callback the player finds between them is an entry in the ledger: 471 links to 31 Old Testament books, in tiers from explicit fulfillment to echo</div>
+  <div class="end"><div class="r">Luke 24:44 · the ledger closes</div><q>"all things which are written in the law of Moses, the prophets, and the psalms concerning me must be fulfilled"</q></div>
+ </div>
+ <h3>2. The style changes at verse 5</h3>
+ <p>Right after the prologue, Luke switches to the most Hebrew-flavored Greek in the New Testament, which sounds like the Greek Old Testament. The signal is that the story picks up where the Old Testament left off. Scene 2 opens like an Old Testament story: a righteous, childless couple (compare Genesis 18 and 1 Samuel 1), a priest in the Temple and an angel.</p>
+ <div class="style">
+  <div><div class="lbl">Luke 1:1–4 · the polished Greek of a historian</div><div class="s">"Since many have undertaken to set in order a narrative…"</div></div>
+  <div><div class="lbl">Luke 1:5 · Old Testament–style storytelling</div><div class="s">"There was in the days of Herod, the king of Judea, a certain priest named Zacharias…"</div></div>
+ </div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Luke was a Gentile doctor and Paul's companion, who researched and wrote about AD 57–62.</li>
+  <li>He built his account on eyewitness testimony and wrote it as careful history.</li>
+  <li>He wrote to Theophilus, and to every reader, so that they could be <b>certain</b>.</li>
+  <li>His first theme is <b>fulfillment</b>: God is keeping his promises.</li>
+  <li>Luke and Acts are one two-part work, more than a quarter of the New Testament.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <p>Every source name on this page is a link. Opened from the project folder it goes to the line in the archive file; on the published page it goes to a public online copy of the same text (for scanned books, a search for the passage).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file · online copy</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check or add</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock (IVP New Testament Commentary) and Keener (<i>IVP Bible Background Commentary</i>) on Luke 1:1–4, especially Greco-Roman prefaces and the identity of Theophilus.</li>
+  <li><b>Add to the archive:</b> Josephus, <i>Against Apion</i>, and the preface to Dioscorides' <i>Materia Medica</i>. Both are public domain and are standard comparisons for Luke's preface. The points above that rely on them come from my own knowledge.</li>
+  <li><b>From my own knowledge, not the archive:</b> Joanna and James as people Luke might have interviewed.</li>
+ </ul>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 1. The Bible text is the World English Bible and the King James Version, both public domain. Generated from <code>docs/scenes/01-prologue.md</code>.</div></footer>
+
+<script>
+{
+// Sources. Each citation on the page is <a class="cite" data-src=KEY data-line=N data-q=PHRASE>.
+// Opened from the repo (file:), a link goes to the archive file; on the web it goes to a public copy.
+const AO = (id, q) => `https://archive.org/details/${id}/mode/2up` + (q ? `?q=${encodeURIComponent(q)}` : "");
+const SRC = {
+ rwp:      {n:"Robertson, Word Pictures (1930)", f:"archive/luke/commentary/robertson-word-pictures-luke.txt", web:q => AO("wordpicturesinne0002arch", q), u:"Greek words, medical vocabulary, style, dating (AD 59–62)"},
+ plummer:  {n:"Plummer, ICC", f:"archive/luke/commentary/plummer-icc-luke.txt", web:q => AO("criticalexegetic0000alfr_a6o4", q), u:"Theophilus as a real, representative convert; §5 Object and Plan", line:1688},
+ ramsay:   {n:"Ramsay, Was Christ Born at Bethlehem?", f:"archive/context/ramsay-was-christ-born-at-bethlehem.txt", web:() => "https://ccel.org/ccel/ramsay/bethlehem/bethlehem.iii.iii.html", u:"\"Most excellent\" as a mark of equestrian rank; Theophilus possibly in Rome; Epaphroditus", line:1309},
+ josephus: {n:"Josephus, Antiquities 18.5.3", f:"archive/context/josephus-antiquities-books-14-18-20.txt", web:() => "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm#link182HCH0005", u:"High priest Theophilus son of Annas", line:10641},
+ jfb:      {n:"Jamieson-Fausset-Brown", f:"archive/luke/commentary/jamieson-fausset-brown.md", web:() => "https://biblehub.com/commentaries/jfb/luke/1.htm", u:"Luke as a Gentile; date AD 50–60; kratiste; \"catechized\"", line:12},
+ barnes:   {n:"Barnes, Notes", f:"archive/luke/commentary/albert-barnes.md", web:() => "https://biblehub.com/commentaries/barnes/luke/1.htm", u:"Testimony of the Fathers; Luke not an eyewitness", line:9},
+ clarke:   {n:"Clarke, Commentary", f:"archive/luke/commentary/adam-clarke.md", web:() => "https://biblehub.com/commentaries/clarke/luke/1.htm", u:"Traditions about Luke; Luke's ordering", line:7},
+ henry:    {n:"Matthew Henry", f:"archive/luke/commentary/matthew-henry.md", web:() => "https://biblehub.com/commentaries/mhc/luke/1.htm", u:"Inspiration and the human author; Theophilus", line:7},
+ catena:   {n:"Aquinas, Catena Aurea", f:"archive/luke/commentary/catena-aurea-aquinas.md", web:q => AO("catenaaureacomme03thom", q), u:"Origen, Ambrose, Bede, Cyril and Theophylact on the preface", line:7},
+ web:      {n:"World English Bible", f:"archive/luke/text/web.md", web:() => "https://ebible.org/eng-web/LUK01.htm", u:"On-screen text", line:5},
+ kjv:      {n:"King James Version", f:"archive/luke/text/kjv.md", web:() => "https://ebible.org/kjv/LUK01.htm", u:"The wording the older commentaries quote", line:5},
+ grc:      {n:"Greek Majority Text", f:"archive/luke/text/greek-majority-text.md", web:() => "https://ebible.org/grcmt/LUK01.htm", u:"The Greek on the scroll", line:5},
+ eu:       {n:"Evidence Unseen", web:() => "https://evidenceunseen.com/new-testament/luke", u:"Late-50s date; Luke as a first-class historian"}
+};
+const LOCAL = location.protocol === "file:";
+function href(k, line, q) {
+ const s = SRC[k];
+ return LOCAL && s.f ? `../../${s.f}` + (line ? `#L${line}` : "") : s.web(q);
+}
+function linkCites(root) {
+ for (const el of root.querySelectorAll("a.cite:not([href])")) {
+  const k = el.dataset.src, s = SRC[k], line = +el.dataset.line || 0;
+  el.href = href(k, line, el.dataset.q);
+  el.target = "_blank"; el.rel = "noopener";
+  el.title = s.f ? `${s.n}: ${s.f}${line ? ", line " + line : ""}` : s.n;
+ }
+}
+const W = [
+ {g:"Ἐπειδήπερ",t:"epeidēper",e:"Since, inasmuch as",v:1,n:"Used only here in the New Testament. It is a formal literary word and sets a cultured, historian's tone from the first word.",s:"<a class='cite' data-src='rwp' data-line='531' data-q='epeideper'>Robertson</a>"},
+ {g:"ἐπεχείρησαν",t:"epecheirēsan",e:"have undertaken",v:1,n:"Literally \"put their hand to.\" Hippocrates and Galen open their medical works with the same verb. Luke isn't criticizing earlier writers; he is joining them.",s:"<a class='cite' data-src='rwp' data-line='539' data-q='epicheired'>Robertson</a>"},
+ {g:"ἀνατάξασθαι διήγησιν",t:"anataxasthai diēgēsin",e:"to set in order a narrative",v:1,n:"An orderly, connected account, not loose anecdotes. Plummer: they had produced \"something more than mere notes or anecdotes.\"",s:"<a class='cite' data-src='rwp' data-line='552' data-q='anataxasthai'>Robertson</a>, <a class='cite' data-src='plummer' data-line='6414' data-q='mere notes'>Plummer</a>"},
+ {g:"πεπληροφορημένων",t:"peplērophorēmenōn",e:"fulfilled, fully accomplished",v:1,n:"\"Brought to completion.\" Luke's first theme is fulfillment, which the game treats as the opening of the prophecy ledger. The KJV reads \"most surely believed,\" since the verb can also mean \"fully persuaded.\"",s:"<a class='cite' data-src='rwp' data-line='576' data-q='peplerophoremenon'>Robertson</a>; <a class='cite' data-src='catena' data-line='21' data-q='full manifestation'>Origen (Catena Aurea)</a>"},
+ {g:"παρέδοσαν",t:"paredosan",e:"delivered, handed down",v:2,n:"Passed down as tradition. Paul uses the same verb for the gospel facts he passed on (1 Cor 15:3). Robertson notes that here \"tradition\" means dependable handing-down, not legend.",s:"<a class='cite' data-src='rwp' data-line='602' data-q='Delivered unto us'>Robertson</a>"},
+ {g:"αὐτόπται",t:"autoptai",e:"eyewitnesses",v:2,n:"\"Those who saw with their own eyes.\" Used only here in the New Testament. It is the root of our word \"autopsy\" and was a term medical writers liked.",s:"<a class='cite' data-src='rwp' data-line='621' data-q='autoptai'>Robertson</a>"},
+ {g:"ὑπηρέται",t:"hypēretai",e:"servants, attendants",v:2,n:"An attendant who serves. Luke uses the same word for the synagogue attendant who takes the scroll from Jesus (4:20) and for Paul's commission (Acts 26:16). The witnesses served a message that was not their own.",s:"<a class='cite' data-src='rwp' data-line='627' data-q='ministers'>Robertson</a>"},
+ {g:"παρηκολουθηκότι",t:"parēkolouthēkoti",e:"having traced, followed closely",v:3,n:"To follow something closely. Galen uses it for investigating symptoms. Luke claims thorough knowledge before he began writing.",s:"<a class='cite' data-src='rwp' data-line='652' data-q='Having traced the course'>Robertson</a>"},
+ {g:"ἄνωθεν",t:"anōthen",e:"from the first",v:3,n:"Back to the earliest events: the birth stories (1:5–2:52) that only Luke tells. The same word can mean \"from above,\" and some Fathers saw a double meaning.",s:"<a class='cite' data-src='rwp' data-line='674' data-q='anothen'>Robertson</a>; <a class='cite' data-src='jfb' data-line='37'>JFB</a>"},
+ {g:"ἀκριβῶς",t:"akribōs",e:"accurately",v:3,n:"Precisely, down to the fine details.",s:"<a class='cite' data-src='rwp' data-line='672' data-q='Akribos'>Robertson</a>"},
+ {g:"καθεξῆς",t:"kathexēs",e:"in order",v:3,n:"An orderly sequence, mainly chronological but grouped by topic in places, especially the journey to Jerusalem (9:51–19:27).",s:"<a class='cite' data-src='rwp' data-line='676' data-q='kathexes'>Robertson</a>; <a class='cite' data-src='jfb' data-line='39'>JFB</a>; <a class='cite' data-src='clarke' data-line='20'>Clarke</a>"},
+ {g:"κράτιστε",t:"kratiste",e:"most excellent",v:3,n:"A title for high-ranking Romans. Luke uses it for the governors Felix (Acts 23:26; 24:3) and Festus (Acts 26:25). Ramsay takes it as a mark of equestrian rank.",s:"<a class='cite' data-src='ramsay' data-line='1317'>Ramsay</a>; <a class='cite' data-src='jfb' data-line='41'>JFB</a>; <a class='cite' data-src='henry' data-line='18'>Henry</a>"},
+ {g:"Θεόφιλε",t:"Theophile",e:"Theophilus",v:3,n:"\"Loved by God\" or \"friend of God.\" A real person, probably a Gentile of rank, who also stands for every reader.",s:"<a class='cite' data-src='plummer' data-line='1694' data-q='Sophron'>Plummer</a>; <a class='cite' data-src='plummer' data-line='1714' data-q='symbolize the true disciple'>Origen and Ambrose</a>"},
+ {g:"ἐπιγνῷς",t:"epignōs",e:"you might know fully",v:4,n:"Full knowledge, added to what Theophilus already had.",s:"<a class='cite' data-src='rwp' data-line='694' data-q='epignois'>Robertson</a>"},
+ {g:"κατηχήθης",t:"katēchēthēs",e:"you were instructed",v:4,n:"Taught by word of mouth. It is the root of \"catechism\" and \"catechumen.\" Theophilus had already been taught the basics.",s:"<a class='cite' data-src='rwp' data-line='702' data-q='catechists'>Robertson</a>; <a class='cite' data-src='jfb' data-line='47'>JFB</a>"},
+ {g:"ἀσφάλειαν",t:"asphaleian",e:"certainty, security",v:4,n:"From sphallō, \"to totter,\" with a negative prefix, so firm ground that does not totter. This is the purpose of the whole Gospel. Plummer: Theophilus will know his faith has \"an impregnable historical foundation.\"",s:"<a class='cite' data-src='rwp' data-line='696' data-q='asphaleian'>Robertson</a>, quoting <a class='cite' data-src='plummer' data-line='6577' data-q='impregnable'>Plummer</a>"}
+];
+// Greek of Luke 1:1-4; [n] marks a word in W (index n). Each line is one clause.
+const G = [
+ "Ἐπειδήπερ[0] πολλοὶ ἐπεχείρησαν[1] ἀνατάξασθαι[2] διήγησιν[2] περὶ τῶν πεπληροφορημένων[3] ἐν ἡμῖν πραγμάτων,",
+ "καθὼς παρέδοσαν[4] ἡμῖν οἱ ἀπ’ ἀρχῆς αὐτόπται[5] καὶ ὑπηρέται[6] γενόμενοι τοῦ λόγου,",
+ "ἔδοξε κἀμοὶ παρηκολουθηκότι[7] ἄνωθεν[8] πᾶσιν ἀκριβῶς[9] καθεξῆς[10] σοι γράψαι, κράτιστε[11] Θεόφιλε,[12]",
+ "ἵνα ἐπιγνῷς[13] περὶ ὧν κατηχήθης[14] λόγων τὴν ἀσφάλειαν.[15]"
+];
+const greek = document.getElementById("greek");
+greek.innerHTML = G.map((line, i) =>
+ `<span class="vn">${i+1}</span><span class="cl cl${i+1}">` +
+ line.split(" ").map(tok => {
+  const m = tok.match(/^(.*?)\[(\d+)\]$/);
+  if (!m) return tok;
+  const word = m[1].replace(/[,.]$/, ""), punct = m[1].slice(word.length);
+  return `<button type="button" class="w" data-i="${m[2]}">${word}</button>${punct}`;
+ }).join(" ") + "</span>"
+).join(" ");
+const gloss = document.getElementById("gloss"), count = document.getElementById("count");
+let cur = 3;
+function show(i) {
+ cur = (i + W.length) % W.length;
+ const w = W[cur];
+ gloss.innerHTML = `<div><span class="gk">${w.g}</span><span class="tr">${w.t}</span></div><div class="en">“${w.e}” · verse ${w.v}</div><p>${w.n}</p><p class="src">Source: ${w.s}</p>`;
+ linkCites(gloss);
+ for (const b of greek.querySelectorAll(".w")) b.classList.toggle("on", +b.dataset.i === cur);
+ count.textContent = `Word ${cur+1} of ${W.length}`;
+}
+greek.addEventListener("click", e => { const b = e.target.closest(".w"); if (b) show(+b.dataset.i); });
+document.getElementById("prev").addEventListener("click", () => show(cur - 1));
+document.getElementById("next").addEventListener("click", () => show(cur + 1));
+greek.addEventListener("keydown", e => {
+ if (e.key === "ArrowRight") { show(cur + 1); greek.querySelector(`.w[data-i="${cur}"]`).focus(); e.preventDefault(); }
+ if (e.key === "ArrowLeft") { show(cur - 1); greek.querySelector(`.w[data-i="${cur}"]`).focus(); e.preventDefault(); }
+});
+show(3);
+
+// Timeline, AD 25-75
+const T0 = 25, T1 = 75, pct = y => ((y - T0) / (T1 - T0) * 100).toFixed(2);
+const TL = [
+ {l:"Jesus' ministry", a:29, b:33, k:""},
+ {l:"Crucifixion, AD 33", a:32.7, b:33.3, k:"key"},
+ {l:"Luke joins Paul", a:49, b:50, k:""},
+ {l:"Paul held at Caesarea", a:57, b:59, k:""},
+ {l:"Paul in Rome", a:60, b:62, k:""},
+ {l:"Luke written", a:57, b:62, k:"key"},
+ {l:"Fall of Jerusalem", a:70, b:70.6, k:"after"}
+];
+document.getElementById("timeline").innerHTML = TL.map(r =>
+ `<div class="tlrow"><span>${r.l}</span><div class="track"><div class="bar ${r.k}" style="left:${pct(r.a)}%;width:${Math.max(1.2, pct(r.b) - pct(r.a))}%"></div></div></div>`).join("");
+document.getElementById("ticks").innerHTML = [30,40,50,60,70].map(y => `<span style="left:${pct(y)}%">AD ${y}</span>`).join("");
+
+// Preface elements
+const P = [
+ ["Mentions earlier accounts","v1: \"many have undertaken\"","Greek historians, medical writers"],
+ ["Claims eyewitness sources","v2: \"eyewitnesses… from the beginning\"","Thucydides, Polybius"],
+ ["Describes the author's research","v3: \"traced the course of all things accurately\"","Thucydides; Dioscorides*"],
+ ["Promises an orderly account","v3: \"to write to you in order\"","Polybius"],
+ ["Dedicates the work to a named person","v3: \"most excellent Theophilus\"","Josephus*, Dioscorides*"],
+ ["States the purpose","v4: \"that you might know the certainty\"","Most formal prefaces"]
+];
+document.getElementById("preface").innerHTML = P.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("") +
+ `<tr><td colspan="3" class="src">* Josephus' <i>Against Apion</i> and Dioscorides' <i>Materia Medica</i> are not in the archive yet; these comparisons come from my own knowledge. <a class='cite' data-src='rwp' data-line='710' data-q='splendid literary'>Robertson</a> (in the archive) names Herodotus, Thucydides and Polybius.</td></tr>`;
+
+// Map: plot by lon/lat
+const PL = [
+ {n:"Rome",lon:12.5,lat:41.9,r:"End of Acts; Paul under house arrest (AD 60–62). Possibly where Theophilus lived (<a class='cite' data-src='ramsay' data-line='1309'>Ramsay</a>).",d:"dx:8,dy:-8"},
+ {n:"Philippi",lon:24.3,lat:41.0,r:"The first \"we\" passage ends here (Acts 16), and Luke rejoins Paul here (Acts 20:6).",d:""},
+ {n:"Troas",lon:26.2,lat:39.75,r:"Luke joins Paul: the first \"we\" in Acts (16:10).",d:""},
+ {n:"Antioch",lon:36.2,lat:36.2,r:"Luke's traditional hometown (<a class='cite' data-src='jfb' data-line='15'>Eusebius</a>, <a class='cite' data-src='barnes' data-line='33'>Jerome</a>); the first church with many Gentiles (Acts 11:19–26).",d:""},
+ {n:"Caesarea",lon:34.9,lat:32.5,r:"Paul held here for two years (Acts 24:27): Luke's chance to do research in Judea.",d:""},
+ {n:"Jerusalem",lon:35.2,lat:31.8,r:"Where the Gospel begins (1:5) and ends (24:53), and where Acts begins.",d:""}
+];
+const X = lon => 40 + (lon - 10) / 30 * 560, Y = lat => 40 + (44 - lat) / 14 * 320;
+const map = document.getElementById("map");
+let svg = "";
+for (let lon = 10; lon <= 40; lon += 5) svg += `<line class="grid" x1="${X(lon)}" y1="30" x2="${X(lon)}" y2="370"/><text class="sub" x="${X(lon)}" y="388" text-anchor="middle">${lon}°E</text>`;
+for (let lat = 32; lat <= 44; lat += 4) svg += `<line class="grid" x1="30" y1="${Y(lat)}" x2="610" y2="${Y(lat)}"/><text class="sub" x="4" y="${Y(lat) + 4}">${lat}°N</text>`;
+const route = ["Caesarea","Rome"].map(n => PL.find(p => p.n === n));
+svg += `<path class="route" d="M${X(route[0].lon)},${Y(route[0].lat)} Q${X(24)},${Y(34)} ${X(route[1].lon)},${Y(route[1].lat)}"/>`;
+const off = {Rome:[10,-10,"start"],Philippi:[-10,-10,"end"],Troas:[10,16,"start"],Antioch:[10,-8,"start"],Caesarea:[-10,0,"end"],Jerusalem:[10,14,"start"]};
+for (const p of PL) {
+ const [dx, dy, a] = off[p.n];
+ svg += `<circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="6" fill="var(--red)"/><text x="${X(p.lon) + dx}" y="${Y(p.lat) + dy}" text-anchor="${a}" font-weight="600">${p.n}</text>`;
+}
+map.innerHTML = svg;
+document.getElementById("places").innerHTML = PL.map(p => `<tr><td><b>${p.n}</b></td><td>${p.r}</td></tr>`).join("");
+
+// Theology
+const TH = [
+ ["Faith rests on facts.","Luke offers certainty (<i>asphaleia</i>) through checked history, not mystical experience. Christianity stands or falls on real events (1 Cor 15:14–17)."],
+ ["Inspiration works through research.","Luke researched and wrote as a careful historian, and Scripture's writers were also \"moved by the Holy Spirit\" (2 Pet 1:21; 2 Tim 3:16). <a class='cite' data-src='henry' data-line='20'>Henry</a>: Luke was moved \"as a reasonable creature, and not as a mere machine.\" <a class='cite' data-src='catena' data-line='45' data-q='predisposes the wills'>Ambrose</a>: \"it seemed good to me\" does not deny that it seemed good to God."],
+ ["Eyewitness testimony is the foundation.","\"Eyewitnesses… from the beginning\" (v. 2). The theme of witness runs through to the end (24:48; Acts 1:8, 21–22)."],
+ ["The word is something you serve.","The witnesses were \"servants of the word\": the message was not their invention. <a class='cite' data-src='catena' data-line='33' data-q='he agrees with John'>Cyril</a> and Ambrose heard an echo of John 1:14: \"the Word became flesh… we saw his glory.\""],
+ ["Everything is fulfillment.","Luke's first subject is \"the things fulfilled among us.\" Before the story begins, he frames all of it as God completing what he promised, a claim that returns at 24:44."]
+];
+document.getElementById("theo").innerHTML = TH.map(t => `<li><b>${t[0]}</b> ${t[1]}</li>`).join("");
+
+// Questions
+const QA = [
+ ["If Luke was inspired, why did he need to research?","God inspired Scripture through human authors, using their gifts, research and style. Luke's care is part of how God worked, not a sign that God was absent.","<a class='cite' data-src='henry' data-line='20'>Henry</a>; <a class='cite' data-src='catena' data-line='45' data-q='predisposes the wills'>Ambrose (Catena Aurea)</a>"],
+ ["Who were the \"many\" who wrote before Luke?","Unknown. Many think Mark was one, along with collections of Jesus' sayings and accounts now lost. Ambrose and Bede thought Luke meant heretical gospels, but those were written later (<a class='cite' data-src='rwp' data-line='545' data-q='apocryphal gospels'>Robertson</a>). Luke doesn't attack the earlier accounts; he builds on them.","<a class='cite' data-src='rwp' data-line='534' data-q='polloi'>Robertson</a>; <a class='cite' data-src='jfb' data-line='39'>JFB</a>; Catena Aurea (<a class='cite' data-src='catena' data-line='13' data-q='Basilides'>Ambrose</a>, <a class='cite' data-src='catena' data-line='15' data-q='manifold heresies'>Bede</a>)"],
+ ["Was Luke one of Jesus' disciples?","No. He says he received the facts from eyewitnesses (v. 2). Old traditions make him one of the 70 or the unnamed Emmaus disciple, but his own words argue against both.","<a class='cite' data-src='barnes' data-line='41'>Barnes</a> (against); <a class='cite' data-src='clarke' data-line='12'>Clarke</a> and <a class='cite' data-src='henry' data-line='11'>Henry</a> (report the traditions)"],
+ ["Was Theophilus a real person?","Almost certainly: the name was common and the title fits a real official. He also stands for every reader who wants certainty.","<a class='cite' data-src='plummer' data-line='1694' data-q='Sophron'>Plummer</a>; <a class='cite' data-src='ramsay' data-line='1317'>Ramsay</a>; <a class='cite' data-src='plummer' data-line='1714' data-q='symbolize the true disciple'>Origen and Ambrose</a> (symbolic)"],
+ ["Does \"in order\" mean strictly chronological?","Orderly and mostly chronological, but grouped by topic in places, especially the long journey to Jerusalem (9:51–19:27).","<a class='cite' data-src='rwp' data-line='676' data-q='kathexes'>Robertson</a>; <a class='cite' data-src='jfb' data-line='39'>JFB</a>; <a class='cite' data-src='clarke' data-line='20'>Clarke</a>"],
+ ["Can we trust Luke's history?","Sir William Ramsay set out as a skeptic and became convinced, from archaeology, that Luke was a first-rate historian. Evidence Unseen makes the same case.","Ramsay, via <a class='cite' data-src='rwp' data-line='462' data-q='greatest of all historians'>Robertson</a> (the skeptic story itself is in Ramsay books not yet archived); <a class='cite' data-src='eu' data-line='0'>Evidence Unseen</a>"]
+];
+document.getElementById("qa").innerHTML = QA.map((q, i) => `<details${i === 0 ? " open" : ""}><summary>${q[0]}</summary><p>${q[1]}</p><p class="who">Sources: ${q[2]}</p></details>`).join("");
+
+// Game ideas
+const ID = [
+ ["The player as Theophilus","Luke writes to \"you.\" The game could open with a letter addressed to the player. That would make the purpose of 1:4, that you may know the certainty, the purpose of the game itself."],
+ ["The investigator's notebook","Luke \"traced the course of all things accurately.\" The player could gather eyewitness accounts (Mary, Joanna, the shepherds, the apostles) as the story unlocks, showing how Luke's information was sourced."],
+ ["The style change","The narration could shift audibly or visually at 1:5, from the polished voice of a Greek historian to the voice of an Old Testament storyteller. The change is real in the Greek."],
+ ["Collectible Greek words","Words like autoptai (autopsy), katēchēthēs (catechism) and asphaleia (certainty) link English words the player knows to Luke's Greek. The scroll at the top of this page is a prototype."]
+];
+document.getElementById("ideas").innerHTML = ID.map(d => `<div class="card"><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join("");
+
+document.getElementById("srcs").innerHTML = Object.entries(SRC).map(([k, s]) =>
+ `<tr><td>${s.n}</td><td>${s.f ? `<a href="${LOCAL ? "../../" + s.f : s.web("")}" target="_blank" rel="noopener"><code>${s.f}</code></a>` : ""}${s.f ? " · " : ""}<a href="${s.web("")}" target="_blank" rel="noopener">online copy</a></td><td>${s.u}</td></tr>`).join("");
+linkCites(document);
+}
+</script>
+</body>
+</html>
