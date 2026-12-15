@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 37 breakdown: The boy with a spirit, the second prediction, who is greatest</title>
+<meta name="description" content="Luke 9:37–50: below the mountain Jesus heals a boy his disciples could not, tells them he will be handed over to men, sets a child beside him to answer their quarrel about greatness, and tells John not to stop an outsider. Walk from the mountain to the house, with the Old Testament echo of each moment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: from the mountain to the plain to the house, step by step, with an Old Testament echo for each step. */
+#pic .mt{fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-opacity:.45;stroke-width:1.5}
+#pic .gnd{stroke:currentColor;stroke-opacity:.35;stroke-width:1.2}
+#pic .fig{stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+#pic .hd{fill:currentColor}
+#pic .robe{fill:light-dark(#fffdf4,#3a3528);stroke:var(--red);stroke-width:1.5}
+#pic .jhd{fill:var(--red)}
+#pic .path,#pic .road{stroke:currentColor;stroke-width:1.4;fill:none;stroke-dasharray:3 4;opacity:.6}
+#pic .house{fill:var(--panel);stroke:currentColor;stroke-opacity:.6;stroke-width:1.4}
+#pic .dot{fill:currentColor;opacity:.35}
+#pic .lab{font-size:10.5px;opacity:.8}
+#pic .say{font-weight:700;font-size:11.5px}
+#pic .echo{fill:var(--panel);stroke:var(--rule)}
+#pic .et{font-size:10.5px}
+#pic .eh{font-size:10.5px;font-weight:700}
+#pic .walk,#pic .below,#pic .home,#pic .sick,#pic .well,#pic .fail,#pic .ray,#pic .hands,#pic .veil,#pic .rank,#pic .hon,#pic .ring,#pic .out,#pic .south,#pic .back{opacity:0;transition:opacity .45s}
+#pic.s-walk .walk,#pic.s-below .below,#pic.s-home .home,#pic.s-sick .sick,#pic.s-well .well,#pic.s-fail .fail,#pic.s-ray .ray,#pic.s-hands .hands,#pic.s-veil .veil,#pic.s-rank .rank,#pic.s-hon .hon,#pic.s-ring .ring,#pic.s-out .out,#pic.s-south .south,#pic.s-back .back{opacity:1}
+#pic .fail path{stroke:var(--red);stroke-width:2.4}
+#pic .ray line{stroke:var(--c4);stroke-width:2;stroke-linecap:round}
+#pic .hands path{fill:none;stroke:var(--red);stroke-width:1.8}
+#pic .veil rect{fill:var(--panel);fill-opacity:.88;stroke:var(--mute);stroke-dasharray:3 3}
+#pic .hon circle{fill:none;stroke:var(--red);stroke-width:1.6;stroke-dasharray:4 3}
+#pic .ring circle{fill:none;stroke:var(--c2);stroke-width:1.6;stroke-dasharray:5 4}
+#pic .south path,#pic .back path{stroke:var(--red);stroke-width:1.8;fill:none}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick{cursor:pointer}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic *{transition:none!important}}
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:14px}
+.views>div{border-radius:6px;padding:14px 16px;background:var(--panel);border-top:6px solid var(--k)}
+.views .who{font:700 12px Inter,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:.05em}
+.views h3{margin:.2em 0 .4em}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 37 of 94</p>
+   <h1>Down from the glory: the disciples fail, Jesus heals, and the least is the one who is great</h1>
+   <p class="lede">The morning after the Transfiguration, Jesus comes down to a crowd and a father whose only son is seized by a spirit. The nine disciples could not help. Jesus heals the boy and gives him back to his father, and while everyone marvels at the majesty of God he tells the Twelve he will be handed over to men. They don't understand; they argue about which of them is greatest; they try to stop an outsider who uses his name. Jesus sets a little child beside him. So ends the ministry in Galilee.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 9:37–50</dd>
+    <dt>Setting</dt><dd>Below the mountain (unnamed; probably near Hermon); then, by Matthew and Mark, the road through Galilee and a house in Capernaum</dd>
+    <dt>People</dt><dd>Jesus; the Twelve, with John speaking; a father and his only son; a great crowd; a little child; a man casting out demons in Jesus' name</dd>
+    <dt>When</dt><dd>“The next day” after the Transfiguration; the last year of the ministry, about AD 32</dd>
+    <dt>Echoes</dt><dd>Deuteronomy 32:5 (“a perverse and crooked generation”); Numbers 11:26–29 (Eldad and Medad: “forbid them!”); Moses coming down Sinai; Elijah and Elisha giving a child back. Predicts Luke 22:47–54</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene in eleven steps, from the mountain to the plain to a house, each with an Old Testament echo">
+    <svg id="pic" viewBox="0 0 360 300" role="group" aria-label="A schematic picture. On the left a mountain with a path down to a plain. On the plain: Jesus, a father and his son, the nine disciples and a crowd. On the right a road leads to a house where Jesus sets a child beside him. A strip at the bottom shows the Old Testament echo of each step. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#three">Three accounts</a><a href="#boy">The boy</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#arc">Arc 3</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>“Majesty” (9:43) is <i>megaleiotēs</i>, “greatness,” the word Peter uses for the Transfiguration (2 Peter 1:16) (<a class="cite" data-src="rwp" data-line="6073" data-k="majesty of God (epi">Robertson</a>). The KJV's “sink down” is not in the Greek, which says “put into your ears” (<a class="cite" data-src="rwp" data-line="6093" data-k="No word like">Robertson</a>). Verse 43 is split badly: its second half begins the next section (<a class="cite" data-src="rwp" data-line="6079" data-k="poor verse divisions">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>37</b>On the next day, when they had come down from the mountain, a great multitude met him. <b>38</b>Behold, a man from the crowd called out, saying, “Teacher, I beg you to look at my son, for he is my only born child. <b>39</b>Behold, a spirit takes him, he suddenly cries out, and it convulses him so that he foams; and it hardly departs from him, bruising him severely. <b>40</b>I begged your disciples to cast it out, and they couldn’t.” <b>41</b>Jesus answered, “Faithless and perverse generation, how long shall I be with you and bear with you? Bring your son here.” <b>42</b>While he was still coming, the demon threw him down and convulsed him violently. But Jesus rebuked the unclean spirit, healed the boy, and gave him back to his father. <b>43</b>They were all astonished at the majesty of God. But while all were marveling at all the things which Jesus did, he said to his disciples, <b>44</b>“Let these words sink into your ears, for the Son of Man will be delivered up into the hands of men.” <b>45</b>But they didn’t understand this saying. It was concealed from them, that they should not perceive it, and they were afraid to ask him about this saying. <b>46</b>An argument arose among them about which of them was the greatest. <b>47</b>Jesus, perceiving the reasoning of their hearts, took a little child, and set him by his side, <b>48</b>and said to them, “Whoever receives this little child in my name receives me. Whoever receives me receives him who sent me. For whoever is least among you all, this one will be great.” <b>49</b>John answered, “Master, we saw someone casting out demons in your name, and we forbade him, because he doesn’t follow with us.” <b>50</b>Jesus said to him, “Don’t forbid him, for he who is not against us is for us.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="473-L486">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>37</b>And it came to pass, that on the next day, when they were come down from the hill, much people met him. <b>38</b>And, behold, a man of the company cried out, saying, Master, I beseech thee, look upon my son: for he is mine only child. <b>39</b>And, lo, a spirit taketh him, and he suddenly crieth out; and it teareth him that he foameth again, and bruising him hardly departeth from him. <b>40</b>And I besought thy disciples to cast him out; and they could not. <b>41</b>And Jesus answering said, O faithless and perverse generation, how long shall I be with you, and suffer you? Bring thy son hither. <b>42</b>And as he was yet a coming, the devil threw him down, and tare him. And Jesus rebuked the unclean spirit, and healed the child, and delivered him again to his father. <b>43</b>And they were all amazed at the mighty power of God. But while they wondered every one at all things which Jesus did, he said unto his disciples, <b>44</b>Let these sayings sink down into your ears: for the Son of man shall be delivered into the hands of men. <b>45</b>But they understood not this saying, and it was hid from them, that they perceived it not: and they feared to ask him of that saying. <b>46</b>Then there arose a reasoning among them, which of them should be greatest. <b>47</b>And Jesus, perceiving the thought of their heart, took a child, and set him by him, <b>48</b>And said unto them, Whosoever shall receive this child in my name receiveth me: and whosoever shall receive me receiveth him that sent me: for he that is least among you all, the same shall be great. <b>49</b>And John answered and said, Master, we saw one casting out devils in thy name; and we forbad him, because he followeth not with us. <b>50</b>And Jesus said unto him, Forbid him not: for he that is not against us is for us.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="473-L486">Source text</a> · <a class="cite" data-src="grc" data-line="473-L486">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>“Against us” or “against you”?</h3>
+ <p>The WEB and KJV follow the later manuscripts in 9:50: “not against us is for us,” as in Mark. The older manuscripts read “not against <i>you</i> is for <i>you</i>.” In the Greek of the time the two pronouns “were often pronounced alike,” so copyists swapped them easily (<a class="cite" data-src="rwp" data-line="6189" data-k="Against you is for you">Robertson</a>; <a class="cite" data-src="rwp" data-line="6191" data-k="pronounced alike">Robertson</a>). Godet and Edersheim prefer “you,” “the better reading in St. Luke” (<a class="cite" data-src="godet1" data-line="21238" data-k="against you, is for you">Godet</a>; <a class="cite" data-src="elt" data-line="42600" data-k="better reading in St. Luke">Edersheim</a>). In 9:48 the older reading is “this one <i>is</i> great,” not “shall be” (<a class="cite" data-src="farrar" data-line="11544" data-k="is great (">Farrar</a>; <a class="cite" data-src="plummer" data-line="22005" data-k="Already ipso facto">Plummer</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 37–40</div><h3>A crowd and a failure</h3><p>Down from the mountain, a father begs Jesus to look at his only son. The disciples could not cast the spirit out.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 41–43a</div><h3>Healed and given back</h3><p>“Faithless and perverse generation ... Bring your son here.” Jesus rebukes the spirit, heals the boy, gives him back. All marvel at God's majesty.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 43b–45</div><h3>Into the hands of men</h3><p>While all marvel, he tells the Twelve he will be handed over. They don't understand; it was hidden from them.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 46–48</div><h3>The child beside him</h3><p>They argue about who is greatest. He sets a child at his side: receive the least, and you receive me.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 49–50</div><h3>The outsider</h3><p>John: we stopped a man using your name. Jesus: “Don't forbid him.” Moses had said the same to Joshua.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The morning after the glory, a crowd, scribes, and nine disciples who could not</h2>
+ <div class="two">
+  <div><h3>Glory above, failure below</h3>
+   <p>Only Luke says they came down “on the next day,” which shows the vision was at night (<a class="cite" data-src="rwp" data-line="6009" data-k="On the next day">Robertson</a>). Edersheim: “It was the early dawn of another summer's day” (<a class="cite" data-src="elt" data-line="41921" data-k="early dawn">Edersheim</a>). Plummer: “The moral contrast between the peace and glory on the mount and the struggle and failure down below is intense”; Raphael painted both in one picture, “his last work” (<a class="cite" data-src="plummer" data-line="21715" data-k="moral contrast">Plummer</a>; <a class="cite" data-src="plummer" data-line="21717" data-k="Raffaelle">Plummer</a>). Three pictures in one frame: “Christ and the saints in glory; the chosen three blinded by the light; the remaining nine baffled by the powers of darkness” (<a class="cite" data-src="plummer" data-line="21722" data-k="three pictures">Plummer</a>).</p>
+   <p>Farrar: the spirit of Jesus “was wrung by the contrast ... between the peace and glory which He had left on the mountain, and this scene of weak faith, abject misery, and bitter opposition” (<a class="cite" data-src="farrar" data-line="11455" data-k="wrung by the contrast">Farrar</a>; <a class="cite" data-src="godet1" data-line="20932" data-k="What a contrast">Godet</a>; <a class="cite" data-src="elt" data-line="42048" data-k="terrible contrast">Edersheim</a>).</p></div>
+  <div><h3>The scribes' hour</h3>
+   <p>Mark says scribes were arguing with the disciples. Calvin: the scribes took the case as “a plausible occasion for giving annoyance,” and when the disciples failed, “the scribes raise the shout of victory” (<a class="cite" data-src="calvin2" data-line="13005" data-k="plausible occasion">Calvin</a>; <a class="cite" data-src="calvin2" data-line="13009" data-k="shout of victory">Calvin</a>). Edersheim: they “had tracked the Lord and come upon His weakest disciples in the hour of their greatest weakness” (<a class="cite" data-src="elt" data-line="42052" data-k="weakest disciples">Edersheim</a>). Plummer: “The hierarchy sometimes attacked Jesus through His disciples” (<a class="cite" data-src="plummer" data-line="21788" data-k="attacked Jesus through">Plummer</a>).</p>
+   <p><b>Why the nine failed.</b> Jesus had given them “power and authority over all demons” (<a class="cite" data-src="web" data-line="437">9:1</a>). Matthew records the reason: little faith (<a class="cite" data-src="farrar" data-line="11451" data-k="deficient faith">Farrar</a>). Edersheim: they “repeated forms of exorcism, tried to imitate their Master,” but “that kind' could not come out but by prayer'” (<a class="cite" data-src="elt" data-line="42092" data-k="forms of exorcism">Edersheim</a>; <a class="cite" data-src="elt" data-line="42100" data-k="by prayer">Edersheim</a>). Plummer: “this one failure was exceptional” (<a class="cite" data-src="plummer" data-line="21766" data-k="exceptional">Plummer</a>).</p></div>
+ </div>
+ <h3>Like Moses coming down the mountain</h3>
+ <div class="views">
+  <div style="--k:var(--c1)"><div class="who">Henry</div><h3>Disorder below</h3><p>Jesus “found things in some disorder among his disciples, though not so bad as Moses did when he came down from the mount”: the golden calf. <a class="cite" data-src="henry" data-line="1300" data-k="not so bad as Moses">Henry</a></p></div>
+  <div style="--k:var(--c4)"><div class="who">Edersheim</div><h3>Doubting his return</h3><p>“It reminds us of Israel's temptation in the wilderness, and we should scarcely wonder, if they had even questioned the return of Jesus, as they of old did that of Moses.” <a class="cite" data-src="elt" data-line="42062" data-k="temptation in the wilderness">Edersheim</a></p></div>
+  <div style="--k:var(--c2)"><div class="who">Farrar</div><h3>A face still shining?</h3><p>The crowd's amazement (Mark 9:15) was “perhaps due to some lingering radiance and majesty which clung to Him,” like Moses' face (Exodus 34:30). Godet prefers a simpler reason: he arrived at the height of the uproar. <a class="cite" data-src="farrar" data-line="11415" data-k="lingering radiance">Farrar</a> · <a class="cite" data-src="exod" data-line="3766" data-k="Exodus 34:28-35">Exodus 34:28–35</a> · <a class="cite" data-src="godet1" data-line="20895" data-k="violent scene">Godet</a></p></div>
+ </div>
+ <p class="src"><span class="flag">Not from the archive</span> The archive's Exodus file does not include chapter 32 (the golden calf). It is cited here only through Henry.</p>
+</div></section>
+
+<section id="three" class="band"><div class="wrap">
+ <h2>Three Gospels tell it; Luke adds the only child, the father, the hiding and “the least”</h2>
+ <p>Matthew 17:14–23 and 18:1–5 and Mark 9:14–41 tell the same events. Luke leaves out the father's cry for faith, the disciples' private question and Jesus' rebuke of them. Plummer: Luke “omits the rebuke to the disciples, thus again sparing them” (<a class="cite" data-src="plummer" data-line="21825" data-k="sparing them">Plummer</a>). <span class="flag">Not from the archive</span> The summaries of Matthew and Mark are from those Gospels; the archive has them only as the commentators describe them.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew</th><th>Mark</th><th>Luke 9:37–50</th></tr></thead>
+  <tbody id="threerows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="boy" class="band"><div class="wrap">
+ <h2>Epilepsy or a spirit? The sources say a real spirit, working through a real illness</h2>
+ <p>Luke gives the symptoms more exactly than the others: a sudden cry, convulsions, foam, bruising, slow recovery. Hobart: “St. Luke here enters more into the medical details of the case than the other Evangelists” (<a class="cite" data-src="hobart" data-line="3149" data-k="more into the medical details">Hobart</a>). All the archive's sources agree the symptoms are those of epilepsy, and all hold that an evil spirit was really at work. They differ on how the two connect. This page reports them and makes no diagnosis.</p>
+ <div class="views" id="boyviews"></div>
+ <p style="margin-top:16px"><b>What Luke's wording shows.</b> “Jesus rebuked the unclean spirit, healed the boy.” Plummer: “The expulsion of the demon left the boy in a condition which still required healing. Lk. gives each act separately” (<a class="cite" data-src="plummer" data-line="21820" data-k="still required healing">Plummer</a>). The text fits the sources' shared view: a spirit to be driven out, and a body to be healed.</p>
+ <h3>Luke the physician's words</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Word</th><th>Meaning</th><th>Medical use</th></tr></thead>
+  <tbody id="medrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A world of ranks, a child with none, and exorcists of every kind</h2>
+ <div class="two">
+  <div><h3>Ranks in the kingdom</h3>
+   <p>Edersheim: “It was the common Jewish view, that there would be distinctions of rank in the Kingdom of Heaven”; a Rabbinic saying had God assign “booths to each according to his rank” (<a class="cite" data-src="elt" data-line="42513" data-k="common Jewish view">Edersheim</a>; <a class="cite" data-src="elt" data-line="42522" data-k="booths to each">Edersheim</a>). When Rabbi Jochanan ben Zakkai's son was healed through Chanina ben Dosa's prayer, he said Chanina was “like a servant before the King, while I am like a prince before the King” (<a class="cite" data-src="elt" data-line="42528" data-k="Jochanan ben Zakkai">Edersheim</a>).</p>
+   <p>What set off the quarrel? Perhaps the three taken up the mountain: “the recent distinction bestowed on Peter, James, and John” (<a class="cite" data-src="farrar" data-line="11522" data-k="jealous ambition">Farrar</a>; <a class="cite" data-src="elt" data-line="42501" data-k="distinction just bestowed">Edersheim</a>). Perhaps blame for the failure: “It was not owing to my weakness, but another's” (Theophylact) (<a class="cite" data-src="catena" data-line="3745" data-k="not being able to cure the demoniac">Catena</a>). It comes right after the prediction of his death; Calvin: “as if they had received from it unmingled delight ... they immediately enter into a dispute about the highest rank” (<a class="cite" data-src="calvin2" data-line="13410" data-k="dispute about the highest rank">Calvin</a>).</p></div>
+  <div><h3>A child: loved, but without rank</h3>
+   <p>Jewish parents were tender to children. Hebrew has “no fewer than nine different terms” for the stages of childhood; those who named them so closely “must have been fondly attached to their children” (<a class="cite" data-src="esocial" data-line="2853" data-k="nine different terms">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="esocial" data-line="2894" data-k="fondly attached">Edersheim</a>). But a child had no standing: the Mishnah puts a boy “at thirteen years, bound to the commandments” (<a class="cite" data-src="esocial" data-line="2901" data-k="thirteen">Edersheim</a>). Calvin: children “know nothing about being preferred to each other, or about contending for the highest rank” (<a class="cite" data-src="calvin2" data-line="13465" data-k="preferred to each other">Calvin</a>).</p>
+   <p><span class="flag">Not from the archive</span> In the wider Greek and Roman world a small child had no legal standing and little social worth; the archive's sources do not discuss this. The point holds either way: in a quarrel about rank, Jesus chooses the one person who has none, and sets him in “the place of honour” (<a class="cite" data-src="plummer" data-line="21952" data-k="place of honour">Plummer</a>).</p>
+   <p>Who was he? Robertson and Edersheim wonder if he was Peter's child. A late legend says Ignatius of Antioch; Plummer and Farrar reject it (<a class="cite" data-src="elt" data-line="42643" data-k="Peter's little son">Edersheim</a>; <a class="cite" data-src="plummer" data-line="21963" data-k="Ignatius">Plummer</a>; <a class="cite" data-src="farrar" data-line="11534" data-k="St Ignatius">Farrar</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Exorcists everywhere</h3>
+   <p>“It was common among the Jews to attempt exorcism by many different methods” (<a class="cite" data-src="farrar" data-line="11565" data-k="common among the Jews">Farrar</a>). Josephus describes a root called Baaras that, brought to the sick, “quickly drives away those called demons, which are no other than the spirits of the wicked” (<a class="cite" data-src="war" data-line="14487" data-k="drives away those called demons">Josephus</a>). Easton: “professional exorcist abounded,” and many thought “miracles might be wrought by invoking the divine name” (<a class="cite" data-src="easton" data-line="6028" data-k="professional exorcist">Easton</a>; <a class="cite" data-src="easton" data-line="6033" data-k="invoking the divine name">Easton</a>).</p></div>
+  <div><h3>A man who used the name of Jesus</h3>
+   <p>The man John stopped used neither roots nor spells but Jesus' name. Edersheim: “A man, who, thus forsaking the methods of Jewish exorcists, owned Jesus in the face of the Jewish world, could not be far from the Kingdom of Heaven” (<a class="cite" data-src="elt" data-line="42581" data-k="methods of Jewish exorcists">Edersheim</a>). Plummer: “the context shows that the exorcist was successful, and therefore sincere.” Contrast the sons of Sceva, who used the name as a charm and were overpowered (Acts 19:13–16) (<a class="cite" data-src="plummer" data-line="22051" data-k="successful">Plummer</a>; <a class="cite" data-src="farrar" data-line="11567" data-k="sons of Sceva">Farrar</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From the foot of the mountain, south through Galilee, to a house in Capernaum</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Mount Hermon, Caesarea Philippi, Capernaum and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The dashed line is the road from the mountain to Capernaum given by Matthew and Mark. <span class="flag">Not from the archive</span> The coordinates, which are approximate. The mountain is not certain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p>Luke names no place. If the Transfiguration was on a height of Hermon (Scene 36), the healing was at its foot, in the far north. Matthew and Mark then take Jesus back through Galilee “with the utmost secresy,” “perhaps along the western bank of the Jordan” (<a class="cite" data-src="farrar" data-line="11503" data-k="northern limits">Farrar</a>; <a class="cite" data-src="farrar" data-line="11505" data-k="western bank">Farrar</a>). The dispute was on the road; the answer came in a house in Capernaum, “probably Peter's” (<a class="cite" data-src="plummer" data-line="21909" data-k="during the journey">Plummer</a>; <a class="cite" data-src="godet1" data-line="21074" data-k="probably Peter's">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Two sayings that seem to clash</h3>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Luke 9:50 · about others</div>
+   <p class="s">“Don't forbid him, for he who is not against us is for us.”</p>
+   <p class="src"><a class="cite" data-src="web" data-line="486">9:50</a></p></div>
+  <div style="--k:var(--red)"><div class="lbl">Luke 11:23 · about yourself</div>
+   <p class="s">“He who is not with me is against me. He who doesn't gather with me scatters.”</p>
+   <p class="src"><a class="cite" data-src="web" data-line="569">11:23</a></p></div>
+ </div>
+ <div class="views" id="twoviews"></div>
+</div></section>
+
+<section id="arc" class="band"><div class="wrap">
+ <h2>Arc 3 closes: Galilee asked “Who is this?” and the answer leads to Jerusalem</h2>
+ <p>Plummer: here ends “the first main portion of the Third Gospel. The solemn maxim stated in ver. 50 makes a good conclusion to the Galilean ministry, and the narrative manifestly makes a new beginning in ver. 51” (<a class="cite" data-src="plummer" data-line="22086" data-k="first main portion">Plummer</a>). Farrar: “It is a great pity that the chapter does not end at this verse” (<a class="cite" data-src="farrar" data-line="11596" data-k="great pity that the chapter">Farrar</a>). <span class="flag">My observation</span> The thread below is my arrangement of Luke's own verses; the sources make the division at 9:50 but not this summary.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Who is this?</th><th>Scene</th></tr></thead>
+  <tbody id="arcrows"></tbody>
+ </table></div>
+ <p>Arc 3 began with Jesus reading Isaiah 61 at Nazareth: “Today, this Scripture has been fulfilled” (<a class="cite" data-src="web" data-line="204">4:21</a>; <a href="14-sermon-at-nazareth.html">Scene 14</a>). It ends with Peter's answer, the Father's voice, and three sayings about Jerusalem: he “must suffer” (9:22), his “exodus” there (9:31), “delivered into the hands of men” (9:44). The disciples still do not understand, still argue about greatness, and are still learning to receive the least. Next, “he intently set his face to go to Jerusalem” (<a class="cite" data-src="web" data-line="487">9:51</a>).</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Moses' words for a faithless generation, Moses' answer to a jealous follower, and a prediction kept for the tomb</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 9:44 · Jesus, in Galilee</span><q>“The Son of Man will be delivered up into the hands of men.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Handed over at the arrest; the angels repeat the words, and the women remember</div>
+  <div class="end"><span class="r">Luke 22:54; 24:6–8</span><q>“They seized him ...” “Remember what he told you when he was still in Galilee.” They remembered his words.</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="480">9:44</a> · <a class="cite" data-src="web" data-line="1085">22:47</a> · <a class="cite" data-src="web" data-line="1092">22:54</a> · <a class="cite" data-src="web" data-line="1177">24:6</a> · <a class="cite" data-src="web" data-line="1178">24:7</a> · <a class="cite" data-src="web" data-line="1179">24:8</a> · <a class="cite" data-src="web" data-line="1216">24:45</a> · <a class="cite" data-src="godet1" data-line="21046" data-k="counsel of God">Godet</a>: “delivered” refers “to the counsel of God, and not to the treachery of Judas.”</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Numbers 11:28–29 · the wilderness, soon after the Exodus (c. 1446 BC)</span><q>“My lord Moses, forbid them!” ... “Are you jealous for my sake? I wish that all Yahweh's people were prophets.”</q></div>
+  <div class="mid"><div class="arrow">→</div>A loyal follower wants to stop God's work outside the group; the master refuses. In Greek, the same verb: <i>kōlyō</i>, “forbid”</div>
+  <div class="end"><span class="r">Luke 9:49–50 · John and Jesus</span><q>“We forbade him, because he doesn't follow with us.” “Don't forbid him.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="num" data-line="259" data-k="Numbers 11:16-29">Numbers 11:16–29</a> · <a class="cite" data-src="plummer" data-line="22058" data-k="reply of Moses">Plummer</a> · <a class="cite" data-src="farrar" data-line="11573" data-k="jealous zeal of Joshua">Farrar</a> · <a class="cite" data-src="num" data-line="358" data-k="not follow Christ because they do not follow him with us">Henry on Numbers</a>: “We must not be forward to condemn and silence those that differ from us, as if they did not follow Christ because they do not follow him with us.” The Exodus date follows the project's <a href="../dating.md">dating</a>.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> The “only son” passages (Genesis 22:2; Zechariah 12:10) are word links, not callbacks: nothing in the scene points to them. TSK's 2 Samuel 24:14 (“let me not fall into the hand of man”) and Plummer's Exodus 17:14 (“put it in the ears”) match words only (<a class="cite" data-src="tsk" data-line="925" data-k="2Sa 24:14">TSK</a>; <a class="cite" data-src="plummer" data-line="21869" data-k="Exod. xvii. 14">Plummer</a>). The index row for Deuteronomy 32:5 is sound; the check file lists only Barnes, but Plummer and Godet support it too.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The morning after the Transfiguration, Jesus came down to a crowd, a desperate father and nine disciples who had failed. Glory above, failure below, as when Moses came down Sinai.</li>
+  <li>The boy was his father's only child. Luke the physician describes the fits closely. Jesus rebuked the spirit, healed the boy, and gave him back to his father, as he gave the widow's son back at Nain.</li>
+  <li>“Faithless and perverse generation” are words from the Song of Moses. Jesus says them of the whole generation, disciples included, and at once says, “Bring your son here.”</li>
+  <li>While everyone marveled at the majesty of God, Jesus told the Twelve: “Put these words into your ears: the Son of Man will be delivered into the hands of men.”</li>
+  <li>They did not understand; it was hidden from them for a time. After the resurrection they remembered his words, and their minds were opened.</li>
+  <li>Right after that, they argued about which of them was greatest. Jesus set a little child beside him: receive the least in my name, and you receive me and the Father. The least is the one who is great.</li>
+  <li>John tried to stop a man casting out demons in Jesus' name. Jesus said, “Don't forbid him,” as Moses told Joshua about Eldad and Medad.</li>
+  <li>“Not against you is for you” (judging others) and “not with me is against me” (judging yourself) do not contradict.</li>
+  <li>The Galilean ministry ends here. It asked “Who is this?” and answered: the Christ of God, the Son, who must suffer. Next, Jerusalem.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 9:37–50, especially whom “faithless and perverse generation” addresses; epilepsy and possession in first-century medicine and belief; whether Luke intends the Sinai pattern for the descent and the Deuteronomy 32:5 echo; who hid the saying (9:45); the status of children in Jewish and Greco-Roman society; the reading “you/us” in 9:50; how 9:50 and 11:23 fit; and 9:50–51 as the turn of the Gospel. Evidence Unseen may have a page on 9:50 and 11:23; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the low legal and social standing of small children in the Greco-Roman world; the year “about AD 32” (calculated from the project's dating); the summaries of Matthew and Mark in the comparison table; Moses' wish answered at Pentecost; the “Who is this?” arrangement of Arc 3; the map coordinates.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet, Farrar and Bruce are used for exegesis only. Bruce's and De Wette's judgment that Luke's version is “inferior” to Matthew's, and Godet's view that Matthew combined sayings from different occasions, are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="37-boy-with-a-spirit-who-is-greatest.md">Scene 37 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 37. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const stand = (x, y, s = 1, cls = "") => `<g class="${cls}"><circle class="hd" cx="${x}" cy="${y}" r="${4 * s}"/><path class="fig" d="M${x} ${y + 4 * s} V${y + 18 * s} M${x} ${y + 9 * s} L${x - 6 * s} ${y + 14 * s} M${x} ${y + 9 * s} L${x + 6 * s} ${y + 14 * s} M${x} ${y + 18 * s} L${x - 5 * s} ${y + 28 * s} M${x} ${y + 18 * s} L${x + 5 * s} ${y + 28 * s}"/></g>`;
+const robed = (x, y, cls) => `<g class="${cls}"><circle class="jhd" cx="${x}" cy="${y}" r="5"/><path class="robe" d="M${x - 5} ${y + 6} L${x + 5} ${y + 6} L${x + 9} ${y + 31} L${x - 9} ${y + 31} Z"/></g>`;
+const pick = (i, x, y, w, h, label) => `<g class="pick" data-i="${i}" tabindex="0" role="button" aria-label="${label}"><rect class="hl" x="${x}" y="${y}" width="${w}" height="${h}" rx="5"/></g>`;
+const nine = [[238,214],[247,214],[256,214],[265,214],[242,222],[251,222],[260,222],[246,230],[255,230]];
+pic.innerHTML =
+ `<polygon class="mt" points="0,242 28,170 62,58 96,130 128,242"/>` +
+ `<text class="lab" x="62" y="50" text-anchor="middle">the mountain</text>` +
+ `<line class="gnd" x1="110" y1="242" x2="360" y2="242"/>` +
+ `<path class="path" d="M64 66 C78 110 92 150 112 190 S148 232 170 240"/>` +
+ `<path class="road" d="M270 240 C286 232 296 218 304 204"/>` +
+ // crowd
+ [[186,204],[196,200],[208,198],[222,198],[236,200],[250,202],[264,204],[276,206],[190,212],[280,214]].map(p => `<circle class="dot" cx="${p[0]}" cy="${p[1]}" r="3"/>`).join("") +
+ // house
+ `<path class="house" d="M268 124 L310 98 L352 124 L352 204 L268 204 Z"/><rect class="house" x="298" y="182" width="14" height="22"/>` +
+ `<text class="lab" x="310" y="92" text-anchor="middle">a house (Mark 9:33)</text>` +
+ // walkers on the path (step 0)
+ `<g class="walk">${stand(80, 104, .7)}${stand(92, 130, .7)}${stand(104, 156, .7)}${robed(118, 172, "")}</g>` +
+ // Jesus on the plain
+ robed(176, 210, "below") +
+ // father, boy sick and well
+ stand(206, 212, 1) +
+ `<g class="sick"><circle class="hd" cx="214" cy="238" r="3.3"/><path class="fig" d="M218 238 H234 M222 238 l2 -4 l2 4 l2 -4 l2 4"/></g>` +
+ stand(219, 220, .72, "well") +
+ `<text class="lab" x="224" y="254" text-anchor="end">father, only son</text>` +
+ // the nine
+ nine.map(p => `<circle class="hd" cx="${p[0]}" cy="${p[1]}" r="2.8"/><path class="fig" d="M${p[0]} ${p[1] + 3} v7"/>`).join("") +
+ `<text class="lab" x="252" y="254" text-anchor="middle">the nine</text>` +
+ `<g class="fail"><path d="M236 208 L268 238 M268 208 L236 238"/></g>` +
+ `<g class="ray">${[[-26,-14],[-18,-24],[0,-30],[18,-24],[26,-14]].map(d => `<line x1="${176 + d[0] * .55}" y1="${206 + d[1] * .55}" x2="${176 + d[0]}" y2="${206 + d[1]}"/>`).join("")}</g>` +
+ `<g class="back"><path d="M186 226 Q198 216 206 228"/><path d="M201 226 L206 229 L207 223"/></g>` +
+ `<g class="hands"><path d="M160 246 q16 10 32 0"/><path d="M162 240 q14 8 28 0"/><text class="lab" x="190" y="188" text-anchor="middle">“into the hands of men”</text></g>` +
+ `<g class="veil"><rect x="230" y="204" width="44" height="34" rx="4"/><text class="lab" x="252" y="225" text-anchor="middle">hidden</text></g>` +
+ // inside the house
+ robed(286, 150, "home") +
+ `<g class="hon">${stand(300, 162, .55)}<circle cx="300" cy="170" r="13"/><text class="lab" x="292" y="120" text-anchor="middle">beside him</text></g>` +
+ `<g class="rank">${stand(322, 140, .6)}${stand(333, 150, .6)}${stand(344, 160, .6)}<path class="fig" d="M316 159 h12 v10 h11 v10 h11"/><text class="lab" x="334" y="134" text-anchor="middle">“greatest?”</text></g>` +
+ // outsider
+ `<g class="out">${stand(320, 212, .75)}<text class="lab" x="320" y="254" text-anchor="middle">in your name</text></g>` +
+ `<g class="ring"><circle cx="252" cy="224" r="27"/><text class="lab" x="252" y="194" text-anchor="middle">“with us”</text></g>` +
+ // south to Jerusalem
+ `<g class="south"><path d="M340 206 C346 222 348 236 350 250"/><path d="M345 245 L350 252 L355 245"/><text class="lab" x="356" y="232" text-anchor="end">to Jerusalem</text></g>` +
+ `<text class="say" id="say1" x="244" y="24" text-anchor="middle"></text><text class="say" id="say2" x="244" y="40" text-anchor="middle"></text>` +
+ `<rect class="echo" x="2" y="262" width="356" height="35" rx="5"/><text class="eh" x="10" y="276">Echo</text><text class="et" id="echo" x="10" y="291"></text>` +
+ pick(0, 30, 56, 96, 150, "Down from the mountain") +
+ pick(1, 196, 206, 30, 50, "The father and his only son") +
+ pick(2, 232, 206, 40, 36, "The nine disciples") +
+ pick(4, 162, 204, 30, 40, "Jesus on the plain") +
+ pick(8, 268, 96, 84, 108, "The house where he set a child beside him") +
+ pick(9, 306, 206, 30, 52, "The man casting out demons in Jesus' name");
+
+const echoes = [
+ "Exodus 34:29 · Moses comes down Sinai, his face shining",
+ "Luke 7:12 · “the only born son of his mother”",
+ "2 Kings 4:31 · Gehazi's staff on the child: “no voice”",
+ "Deuteronomy 32:5 · “a perverse and crooked generation”",
+ "1 Kings 17:23 · Elijah “delivered him to his mother”",
+ "2 Peter 1:16 · “eye-witnesses of His majesty”",
+ "Luke 24:7 · “delivered up into the hands of sinful men”",
+ "Luke 24:45 · “he opened their minds”",
+ "Luke 22:27 · “I am among you as one who serves”",
+ "Numbers 11:29 · “that all Yahweh's people were prophets”",
+ "Luke 24:6 · “Remember what he told you ... in Galilee”",
+];
+const says = [
+ ["“On the next day”", "down from the mountain"],
+ ["“Look at my son:", "he is my only child.”"],
+ ["“I begged your disciples,", "and they couldn't.”"],
+ ["“Faithless and perverse generation,", "how long shall I bear with you?”"],
+ ["Rebuked, healed,", "and given back to his father"],
+ ["All were astonished", "at the majesty of God"],
+ ["“The Son of Man will be delivered", "into the hands of men.”"],
+ ["It was concealed from them;", "they were afraid to ask"],
+ ["“Whoever is least among you all,", "this one is great.”"],
+ ["“Don't forbid him. He who is", "not against us is for us.”"],
+ ["The Galilean ministry ends.", "Next: Jerusalem (9:51)"],
+];
+const moments = [
+ {t:"Verse 37", h:"Down from the mountain, the next day",
+  p:"Only Luke says “on the next day”: the Transfiguration was at night. Plummer: the three “had time to think over what they had seen and heard, before receiving fresh experiences.” A great crowd meets them. <b>Echo:</b> Moses coming down Sinai to the people below. Henry: Jesus found disorder, “though not so bad as Moses did when he came down from the mount.”",
+  s: c("Robertson","rwp",6009,"On the next day") + " · " + c("Plummer","plummer",21736,"time to think over") + " · " + c("Henry","henry",1300,"not so bad as Moses") + " · " + c("Exodus 34:28–35","exod",3766,"Exodus 34:28-35")},
+ {t:"Verses 38–39", h:"“Look at my son: he is my only child”",
+  p:"<i>Epiblepsai</i>, “look upon,” is “common in medical writers for examining carefully the patient”; it also means “to regard with pity.” Only Luke says the boy was an only child, the third time he alone says so (7:12; 8:42). The father describes the fits: a sudden cry, convulsions, foam, slow to leave. Luke's words are the medical writers' words. <b>Echo:</b> the widow's only son at Nain.",
+  s: c("Robertson","rwp",6024,"examining carefully") + " · " + c("Plummer","plummer",21749,"alone in mentioning") + " · " + c("Hobart","hobart",3149,"more into the medical details") + " · " + c("Luke 7:12","web",336)},
+ {t:"Verse 40", h:"“They couldn't”",
+  p:"Jesus had given the Twelve power over all demons (9:1). The nine below had tried and failed, in front of a crowd and of scribes who were taunting them. Edersheim: they “repeated forms of exorcism, tried to imitate their Master.” <b>Echo:</b> Elisha's servant Gehazi laid his master's staff on a dead child, “but there was no voice” (TSK's cross-reference).",
+  s: c("Luke 9:1","web",437) + " · " + c("Farrar","farrar",11417,"taunting the disciples") + " · " + c("Edersheim","elt",42092,"forms of exorcism") + " · " + c("2 Kings 4:8–37","kgs2",307,"2 Kings 4:8-37") + " · " + c("TSK","tsk",917,"**9:40**")},
+ {t:"Verse 41", h:"“Faithless and perverse generation”",
+  p:"Whom does he mean? The sources name the disciples, the scribes, the father, the crowd. Godet: “All these various explanations ... may be maintained”; “generation” is the whole contemporary race. Then at once: “Bring your son here.” <b>Echo:</b> “perverse” (<i>diestrammenē</i>) is the Greek Old Testament's word in the Song of Moses. Jesus had just talked with Moses.",
+  s: c("Godet","godet1",20947,"may be maintained") + " · " + c("Godet","godet1",20957,"Deut. xxxii. 5") + " · " + c("Plummer","plummer",21792,"strong expression") + " · " + c("Deuteronomy 32:5","deut",1996,"Deuteronomy 32:5")},
+ {t:"Verse 42", h:"Rebuked, healed, and given back",
+  p:"As the boy comes, the demon throws him down, “a final assault on his victim.” Jesus rebukes the spirit, heals the boy, “and gave him back to his father”: a “tender touch alone in Luke as in 7:15,” where he gave the widow's son to his mother. <b>Echo:</b> Elijah “delivered him to his mother”; Elisha, “Take up your son.”",
+  s: c("Bruce","bruce",10844,"final assault") + " · " + c("Robertson","rwp",6068,"Tender touch") + " · " + c("1 Kings 17:8–18:1","kgs1",511,"1 Kings 17:8-18:1") + " · " + c("TSK","tsk",921,"1Ki 17:23")},
+ {t:"Verse 43a", h:"All astonished at the majesty of God",
+  p:"<i>Megaleiotēs</i>, “greatness, majesty”: in the New Testament here, Acts 19:27, and 2 Peter 1:16, of the Transfiguration. The “easy victory of Jesus where the nine disciples had failed.” Bruce: Luke “thinks of the majesty of God as immanent in Jesus.” <b>Echo:</b> Peter: “eye-witnesses of His majesty.”",
+  s: c("Robertson","rwp",6072,"easy victory") + " · " + c("Robertson","rwp",6076,"Acts 19:27") + " · " + c("Bruce","bruce",10853,"immanent in Jesus") + " · " + c("JFB","jfb",1075,"eye-witnesses of His majesty")},
+ {t:"Verses 43b–44", h:"“Into the hands of men”",
+  p:"While all marvel, he turns to the Twelve: “You yourselves (whatever others do) put into your ears.” Not men into his hands, but he into theirs. Godet: “delivered” points “to the counsel of God, and not to the treachery of Judas.” <b>Echo:</b> at the tomb the angels quote it back: “delivered up into the hands of sinful men.”",
+  s: c("Robertson","rwp",6092,"Do you (note emphatic") + " · " + c("Henry","henry",1311,"men delivered into his hands") + " · " + c("Godet","godet1",21046,"counsel of God") + " · " + c("Luke 24:7","web",1178)},
+ {t:"Verse 45", h:"Hidden from them, for a time",
+  p:"“It was concealed from them, that they should not perceive it”: Luke alone says so, and “that” states a purpose. Plummer: “They were not allowed to understand the saying then, in order that they might remember it afterwards.” Barnes: it was hidden by their false hopes, “not by God.” They were afraid to ask. <b>Echo:</b> after the resurrection “he opened their minds.”",
+  s: c("Robertson","rwp",6101,"This item only in Luke") + " · " + c("Plummer","plummer",21888,"full telic") + " · " + c("Barnes","barnes",3052,"not by God") + " · " + c("Luke 24:45","web",1216)},
+ {t:"Verses 46–48", h:"Who is greatest? A child beside him",
+  p:"Straight after hearing he will be handed over, they argue about rank. Plummer: their hearts said, “Am not I the greatest?” He sets a little child “by his side,” “the place of honour,” and says: receive him in my name and you receive me, and the Father. “Whoever is least among you all, this one is great.” <b>Echo:</b> at the Last Supper, the same dispute and the same answer.",
+  s: c("Plummer","plummer",21937,"Am not I the") + " · " + c("Plummer","plummer",21952,"place of honour") + " · " + c("Bruce","bruce",10994,"here is the greater one") + " · " + c("Luke 22:24","web",1062) + " · " + c("Luke 22:27","web",1065)},
+ {t:"Verses 49–50", h:"“Don't forbid him”",
+  p:"John, perhaps to change the subject: “we forbade him, because he doesn't follow with us.” Robertson: “a pitiful specimen of partisan narrowness.” Jesus: “Stop hindering him.” <b>Echo:</b> Joshua to Moses about Eldad and Medad: “My lord Moses, forbid them!” Moses: “I wish that all Yahweh's people were prophets.” The same Greek verb.",
+  s: c("Robertson","rwp",6174,"change the subject") + " · " + c("Robertson","rwp",6183,"pitiful specimen") + " · " + c("Plummer","plummer",22058,"reply of Moses") + " · " + c("Numbers 11:16–29","num",259,"Numbers 11:16-29")},
+ {t:"After 9:50", h:"The Galilean ministry ends",
+  p:"Plummer: “the first main portion of the Third Gospel” ends here, and “the narrative manifestly makes a new beginning in ver. 51.” The road now runs to Jerusalem (Scene 38). <b>Echo:</b> “Remember what he told you when he was still in Galilee.”",
+  s: c("Plummer","plummer",22086,"first main portion") + " · " + c("Farrar","farrar",11598,"new phase") + " · " + c("Luke 9:51","web",487) + " · " + c("Luke 24:6","web",1177)},
+];
+const states = [
+ ["walk"],["below","sick"],["below","sick","fail"],["below","sick"],["below","well","back"],["below","well","ray"],
+ ["below","well","hands"],["below","well","veil"],["home","hon","rank"],["home","hon","ring","out"],["home","hon","south"]];
+const all = ["walk","below","home","sick","well","fail","ray","hands","veil","rank","hon","ring","out","south","back"];
+const picks = [...pic.querySelectorAll(".pick")];
+const echo = Scene.$("echo"), say1 = Scene.$("say1"), say2 = Scene.$("say2");
+const steps = Scene.stepper("steps", moments, i => {
+ all.forEach(k => pic.classList.toggle("s-" + k, states[i].includes(k)));
+ echo.textContent = echoes[i];
+ say1.textContent = says[i][0]; say2.textContent = says[i][1];
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Three accounts ----------
+Scene.rows("threerows", [
+ ["<b>When</b>", "Straight after the descent", "Straight after the descent", "“On the next day” " + c("Robertson","rwp",6009,"Alone in Luke")],
+ ["<b>The crowd</b>", "A man kneels to Jesus", "Scribes arguing with the disciples; the crowd amazed to see Jesus", "“A great multitude met him” " + c("Plummer","plummer",21740,"scribes were disputing")],
+ ["<b>The boy</b>", "“Lunatic” (moonstruck)", "A dumb spirit; grinding teeth; wasting; since childhood", "An <b>only</b> child; sudden cries, foam, slow to leave " + c("Godet","godet1",20923,"common symptoms") + " · " + c("Robertson","rwp",6025,"Mine only child")],
+ ["<b>The father</b>", "", "“I believe; help my unbelief”", "Not included " + c("Godet","godet1",20999,"profound")],
+ ["<b>The healing</b>", "Rebuked; healed from that hour", "Rebuked; the boy lies as dead; Jesus lifts him", "Rebuked, healed, and <b>given back to his father</b> " + c("Plummer","plummer",21823,"Lk. alone mentions")],
+ ["<b>The response</b>", "", "", "“All were astonished at the majesty of God” " + c("Plummer","plummer",21825,"peculiar to Lk., who omits")],
+ ["<b>Why they failed</b>", "Little faith; faith like a mustard seed", "“This kind ... by prayer”", "Not included: “thus again sparing them” " + c("Plummer","plummer",21826,"sparing them")],
+ ["<b>The prediction</b>", "Killed, raised the third day; they were very sad", "Killed, rising after three days; they did not understand", "Only the handing over; it “was concealed from them” " + c("Robertson","rwp",6095,"without mention of death") + " · " + c("Robertson","rwp",6101,"This item only in Luke")],
+ ["<b>The child</b>", "“Become as little children”", "On the way, then in the house; the child in his arms", "Set “by his side”; “the least ... is great” " + c("Robertson","rwp",6171,"peculiar to Luke here") + " · " + c("Godet","godet1",21138,"measure of true greatness")],
+ ["<b>The outsider</b>", "", "“No one who does a mighty work in my name can quickly speak evil of me”", "“Don't forbid him” " + c("JFB","jfb",1107,"Two principles of immense importance")],
+]);
+
+// ---------- The boy ----------
+Scene.$("boyviews").innerHTML = [
+ ["var(--c1)", "Hobart, Calvin", "The spirit worked through the disease", "Hobart: epilepsy “would seem ... to have been the disease through which in this instance the devils exerted their power over this child.” Calvin: “as the weakness of his brain and nerves made him liable to epilepsy, Satan availed himself of this for aggravating the disease.” " + c("Hobart","hobart",3001,"describing") + " · " + c("Calvin","calvin2",13045,"weakness of his brain")],
+ ["var(--c4)", "Farrar, Godet", "Two sides of one condition", "Farrar: “a spirit taketh him” is “the supernatural aspect”; Matthew's “lunatic” “the natural aspect.” Godet: “a species of epilepsy,” with the nervous disorder “either the cause or the effect of a mental condition” like the earlier demoniacs. " + c("Farrar","farrar",11446,"supernatural aspect") + " · " + c("Godet","godet1",20900,"species of epilepsy")],
+ ["var(--c2)", "Edersheim, Clarke, Easton", "A real possession", "Edersheim: the symptoms “were those of epilepsy and mania - although both the father and Jesus rightly attributed the disease to demoniac influence”; “a reality, and not accommodation to Jewish views.” Clarke: “Here was a real possession.” Easton lists epilepsy among what demons inflicted. " + c("Edersheim","elt",42076,"epilepsy and mania") + " · " + c("Edersheim","elt",42170,"not accommodation") + " · " + c("Clarke","clarke",2458,"real possession") + " · " + c("Easton","easton",4279,"epilepsy (Mark 9:17-27)")],
+ ["var(--red)", "Hobart, Plummer", "A doctor of Luke's own time", "Aretaeus, “a physician of about St. Luke's time, in treating of Epilepsy, admits the possibility of this disease being produced by demoniacal agency,” a “complete revolution” from Hippocrates, who called the “sacred disease” natural. " + c("Hobart","hobart",3156,"worthy of note that Aretaeus") + " · " + c("Hobart","hobart",3165,"complete revolution") + " · " + c("Plummer","plummer",21768,"Aretseus")],
+].map(v => `<div style="--k:${v[0]}"><div class="who">${v[1]}</div><h3>${v[2]}</h3><p>${v[3]}</p></div>`).join("");
+Scene.rows("medrows", [
+ ["<i>epiblepsai</i> (9:38)", "“look upon”", "Used “of examining the appearance, condition of a patient” " + c("Hobart","hobart",3060,"St. Luke alone uses the word") + " · " + c("Robertson","rwp",6024,"examining carefully")],
+ ["<i>exaiphnēs</i> (9:39)", "“suddenly”", "“applied to sudden crying out—sudden attacks of speechlessness, spasms, paroxysms” " + c("Hobart","hobart",3125,"sudden crying out") + " · " + c("Robertson","rwp",6030,"sudden attacks of disease")],
+ ["<i>meta aphrou</i> (9:39)", "“with foam”", "Used by Hippocrates and Aretaeus “in describing the symptoms of epilepsy”; “a medical item” " + c("Hobart","hobart",3001,"describing") + " · " + c("Robertson","rwp",6037,"medical item")],
+ ["<i>molis apochōrei</i> (9:39)", "“hardly departs”", "Of frequent use in the medical writers; it “means cessation of convulsions” " + c("Hobart","hobart",3153,"considerable time") + " · " + c("Plummer","plummer",21761,"cessation of convulsions")],
+]);
+
+Scene.map("map", [
+ {n:"Mount Hermon?", lon:35.857, lat:33.416, r:"Where most of the sources place the Transfiguration (Scene 36). The healing would be at its foot. <b>Probable, not certain.</b> " + c("Plummer","plummer",21908,"Czesarea"), o:[-10,-8,"end"]},
+ {n:"Caesarea Philippi", lon:35.694, lat:33.248, r:"The district Jesus returns from, by Matthew and Mark. " + c("Plummer","plummer",21908,"Czesarea") + " · " + c("Farrar","farrar",11503,"northern limits"), o:[-10,14,"end"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' “own city” on the lake. The dispute was answered in a house here, “probably Peter's” (Matthew, Mark; Luke does not say). " + c("Easton","easton",3047,"own city") + " · " + c("Godet","godet1",21074,"probably Peter's") + " · " + c("Edersheim","elt",42478,"Mount of Transfiguration to Capernaum"), o:[10,4,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"Where he will be “delivered into the hands of men”; the road there begins at 9:51 (Scene 38). " + c("Luke 9:51","web",487), o:[10,4,"start"]},
+], {route:["Mount Hermon?","Caesarea Philippi","Capernaum"]}, "places");
+document.querySelector("#map .route")?.setAttribute("stroke-dasharray", "6 5");
+
+Scene.points("theo", [
+ ["The majesty of God is seen in Jesus.", "The crowd saw “the majesty of God” in what he did; Peter uses the word for the Transfiguration. JFB: “the divine grandeur of Christ rising upon them daily.” Clarke: “any power inferior to that of God could be of no avail.” " + c("JFB","jfb",1097,"divine grandeur") + " · " + c("Clarke","clarke",2470,"majesty of God") + " · " + c("Bruce","bruce",10853,"immanent in Jesus")],
+ ["Miracles do not save; the cross does.", "Luke sets the prediction inside the wonder. Titus of Bostra: “While all thus were wondering at the miracles, He foretell His passion. For miracles do not save, but the cross conveys the benefit.” Plummer: “He is not going to reign as an earthly king, but to suffer as a criminal.” " + c("Catena","catena",3727,"miracles do not save") + " · " + c("Plummer","plummer",21855,"suffer as a criminal")],
+ ["Handed over by men, and by God.", "“Delivered” is Judas' act and also the Father's purpose. Origen: Judas did it “traitorously, the Father for His mercies' sake.” Plummer: “When His hour was come, the plots against Him were allowed to succeed.” " + c("Catena","catena",3729,"Judas, as he delivered") + " · " + c("Plummer","plummer",21881,"plots against") + " · " + c("Godet","godet1",21046,"counsel of God")],
+ ["Hidden then, so it could be remembered later.", "Plummer: “in order that they might remember it afterwards, and see that Jesus had met His sufferings with full knowledge and free will.” At the tomb, “They remembered his words.” Farrar: their later boldness is “one of the strongest proofs” of the Resurrection. " + c("Plummer","plummer",21888,"full telic") + " · " + c("Luke 24:8","web",1179) + " · " + c("Farrar","farrar",11516,"strongest proofs")],
+ ["The least is the one who is great.", "Plummer: “promotion in the Kingdom depends upon self-abasement”; “He who does the humble work of serving the insignificant is promoted by God.” Godet: to serve the little ones for love of Jesus “is to be on the road towards possessing God most completely.” " + c("Plummer","plummer",21994,"self-abase") + " · " + c("Plummer","plummer",21996,"humble work") + " · " + c("Godet","godet1",21133,"possessing God")],
+ ["Welcome the least, welcome Christ.", "“The honoured disciple is he who welcomes little children, not because he is fond of children, but because they belong to Christ.” Robertson: “Ministry to children is a mark of greatness.” " + c("Plummer","plummer",21979,"honoured disciple is he") + " · " + c("Robertson","rwp",6157,"Ministry to children is a mark")],
+ ["Christ's work is bigger than our group.", "Godet: “The fact of spiritual union with Him takes precedence of social communion with the other disciples.” Calvin's limit: this is not “a loose rein to rash men.” Henry on Numbers: Moses “was of another spirit.” " + c("Godet","godet1",21230,"spiritual union") + " · " + c("Calvin","calvin2",15192,"loose rein") + " · " + c("Henry on Numbers","num",358,"not follow Christ because they do not follow him with us")],
+]);
+Scene.$("twoviews").innerHTML = [
+ ["var(--c1)", "Plummer", "Two tests", "11:23 is “a test by which His disciple is to try himself”; 9:50 “a test by which His disciple is to try others.” " + c("Plummer","plummer",22066,"try himself") + " · " + c("Plummer","plummer",22068,"try others")],
+ ["var(--c4)", "Edersheim", "Against the disciples, or with Christ", "9:50 is about being against the disciples in their work; 11:23 about being with Christ himself, where “neutrality was impossible.” " + c("Edersheim","elt",42605,"twofold") + " · " + c("Edersheim","elt",42616,"neutrality was impossible")],
+ ["var(--c2)", "Godet", "Whose honour is at stake", "Here the grievance is the Twelve's: “he followeth not with us.” In 11:23 “it is the personal honour of Jesus which is at stake.” " + c("Godet","godet1",21246,"grievance") + " · " + c("Godet","godet1",21252,"personal honour")],
+ ["var(--red)", "Farrar, Chrysostom", "Complementary", "Farrar: “The complementary but not contradictory truth.” Chrysostom: in 11:23 Jesus shows “the Devil and the Jews to be opposed to Him”; here, one who cast out devils in his name “is partly on their side.” " + c("Farrar","farrar",11583,"not contradictory") + " · " + c("Chrysostom in the Catena","catena",3767,"Devil and the Jews")],
+].map(v => `<div style="--k:${v[0]}"><div class="who">${v[1]}</div><h3>${v[2]}</h3><p>${v[3]}</p></div>`).join("");
+
+Scene.rows("arcrows", [
+ ["4:36", "“What is this word? For with authority and power he commands the unclean spirits.” " + c("4:36","web",219), "<a href='15-demon-cast-out-in-synagogue.html'>15</a>"],
+ ["5:21", "“Who is this who speaks blasphemies?” " + c("5:21","web",251), "<a href='19-paralytic-lowered-through-the-roof.html'>19</a>"],
+ ["7:16", "“A great prophet has arisen among us!” " + c("7:16","web",340), "<a href='25-widows-son-raised-at-nain.html'>25</a>"],
+ ["7:49", "“Who is this who even forgives sins?” " + c("7:49","web",373), "<a href='27-a-sinful-woman-anoints-jesus.html'>27</a>"],
+ ["8:25", "“Who is this then, that he commands even the winds and the water?” " + c("8:25","web",402), "<a href='30-storm-calmed.html'>30</a>"],
+ ["9:9", "Herod: “who is this about whom I hear such things?” " + c("9:9","web",445), "<a href='33-the-twelve-sent-out-herod-perplexed.html'>33</a>"],
+ ["9:20", "<b>Peter: “The Christ of God.”</b> Then: “The Son of Man must suffer” (9:22). " + c("9:20","web",456) + " · " + c("9:22","web",458), "<a href='35-peters-confession-first-passion-prediction.html'>35</a>"],
+ ["9:35", "<b>The Father: “This is my Son ... Listen to him!”</b> Moses and Elijah speak of his exodus at Jerusalem (9:31). " + c("9:35","web",471) + " · " + c("9:31","web",467), "<a href='36-transfiguration.html'>36</a>"],
+ ["9:44", "<b>“The Son of Man will be delivered up into the hands of men.”</b> " + c("9:44","web",480), "37"],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why couldn't the disciples heal the boy, when Jesus had given them power over demons?", "Matthew records Jesus' answer: little faith. Edersheim: their faith rested on what they had seen; they repeated forms and imitated their Master; “that kind” comes out only by prayer (Mark). Plummer: it was an exception.", c("Farrar","farrar",11451,"deficient faith") + " · " + c("Edersheim","elt",42084,"probatum") + " · " + c("Edersheim","elt",42100,"by prayer") + " · " + c("Plummer","plummer",21766,"exceptional")],
+ ["Who was Jesus speaking to when he said “faithless and perverse generation”?", "The sources divide: the disciples (Meyer; Clarke, per Henry), the scribes (Calvin), the father and the crowd (Chrysostom; Plummer), the people (Olshausen). Godet: all may be maintained, since “generation” means the whole contemporary race, and each group had shown unbelief. The wide reading fits the word best.", c("Godet","godet1",20938,"applied to the disciples") + " · " + c("Godet","godet1",20948,"sufficiently wide") + " · " + c("Plummer","plummer",21780,"addressed to the father") + " · " + c("Calvin","calvin2",13075,"refers to the scribes") + " · " + c("Easton","easton",7126,"the contemporary race")],
+ ["Was Jesus losing patience?", "Not irritation, say the sources. Godet: “It is not an expression of impatience”; after the night on the mountain he felt “a stranger” amid unbelief, almost “home-sick.” Theophylact compares a physician whose patient ignores his orders. And at once: “Bring your son here.”", c("Godet","godet1",20959,"not an expression") + " · " + c("Godet","godet1",20972,"home-sick") + " · " + c("Theophylact in the Catena","catena",3709,"after the manner of a physician")],
+ ["Was the boy epileptic or possessed?", "The sources say both: the symptoms are epilepsy's, and an evil spirit was really at work, through or alongside the illness. Luke records two acts: Jesus rebuked the spirit, then healed the boy. See <a href='#boy'>The boy</a>.", c("Hobart","hobart",3004,"exerted their power") + " · " + c("Edersheim","elt",42077,"rightly attributed") + " · " + c("Plummer","plummer",21820,"still required healing")],
+ ["Why does Luke mention that he was an only child?", "It is the third time Luke alone says so (7:12; 8:42). It shows what the father stood to lose, and Jesus' compassion. Titus of Bostra hears the father say: “There is none other I can expect to be the consolation of my old age.”", c("Robertson","rwp",6025,"Mine only child") + " · " + c("Bruce","bruce",10715,"benevolence of") + " · " + c("Catena","catena",3689,"consolation of my old age")],
+ ["Why did the demon throw him down just as he came?", "Bruce: “a final assault on his victim.” Calvin: as the grace of Christ comes nearer, “the fury of Satan is the more highly excited.”", c("Bruce","bruce",10844,"final assault") + " · " + c("Calvin","calvin2",13094,"sound of a trumpet")],
+ ["Why did Jesus predict his death right when everyone was amazed?", "To keep the disciples from being carried away. Godet: “The Lord desires to suppress this dangerous excitement in the hearts of His disciples.” Plummer: the people were “constantly in an attitude of empty admiration.”", c("Godet","godet1",21030,"dangerous excitement") + " · " + c("Bruce","bruce",10868,"misled by it") + " · " + c("Plummer","plummer",21853,"empty admiration")],
+ ["Who hid the saying from them: God, or their own minds?", "Views: God, for a purpose (Plummer: “prevented by God”; Theophylact); God's providence permitting a blindness that came from their unwillingness (Godet); their own false hopes, “not by God” (Barnes; similarly Henry, and Calvin's “thick veil”). Robertson: “a hard problem.” Luke's “that they should not” states a purpose; it worked through their prejudice.", c("Plummer","plummer",21899,"prevented by God") + " · " + c("Godet","godet1",21064,"providential dispensation") + " · " + c("Barnes","barnes",3052,"not by God") + " · " + c("Calvin","calvin2",13360,"thick veil") + " · " + c("Robertson","rwp",6112,"hard prob")],
+ ["Why were they afraid to ask?", "Reverence, grief, and not wanting their hopes undone. Henry: “lest they should be undeceived and awaked out of their pleasing dream.” Theophylact: “fear is the first step to reverence.”", c("Henry","henry",1311,"pleasing dream") + " · " + c("Catena","catena",3737,"fear is the first step")],
+ ["What started the argument about greatness?", "Perhaps the three taken up the mountain; perhaps blame for the failure; and behind it, the common belief in ranks in the kingdom.", c("Farrar","farrar",11522,"jealous ambition") + " · " + c("Catena","catena",3745,"not being able to cure the demoniac") + " · " + c("Edersheim","elt",42513,"common Jewish view")],
+ ["Does “the least is great” mean the least is the greatest?", "No. Plummer: “Jesus does not say ‘is the greatest’; and He thus gives no encouragement to the desire to be above others.” “It is possible for all in the Kingdom to have this greatness.” “The standard is Christ.”", c("Plummer","plummer",22005,"Jesus does not say") + " · " + c("Plummer","plummer",22009,"The standard")],
+ ["Who was the man casting out demons?", "Unknown. He did not travel with Jesus but used his name, with success. Plummer: “successful, and therefore sincere.” Calvin thinks he acted rashly but God used it to honour Christ's name.", c("Plummer","plummer",22051,"successful") + " · " + c("Calvin","calvin2",15152,"rashly taken")],
+ ["Were the disciples jealous for Jesus or for themselves?", "Plummer: “Jealousy for the credit of their Master.” Calvin and Godet: some of both; “They no longer had the monopoly of the work of Christ.” Ambrose: John “did this from love.”", c("Plummer","plummer",22035,"Jealousy for") + " · " + c("Godet","godet1",21218,"monopoly") + " · " + c("Calvin","calvin2",15171,"sole possessors") + " · " + c("Ambrose in the Catena","catena",3765,"difference between the strong and the weak")],
+ ["“Not against us is for us” here, but “not with me is against me” in 11:23. Which is it?", "Both, about different things. One tests others, the other tests yourself; one is about the disciples' group, the other about Christ himself. See <a href='#theology'>Two sayings</a>.", c("Plummer","plummer",22066,"try himself") + " · " + c("Edersheim","elt",42616,"neutrality was impossible") + " · " + c("Farrar","farrar",11583,"not contradictory")],
+ ["Isn't John the disciple of love?", "Here he is a “Son of Thunder.” Godet: “in a state of great excitement”; in the next scene he and James want to call down fire on a village (9:54).", c("Farrar","farrar",11580,"Son of Thunder") + " · " + c("Godet","godet1",21171,"great excitement") + " · " + c("9:54","web",490)],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["9:41", "Deuteronomy 32:5<br><span class='src'>" + c("Deuteronomy 32:5","deut",1996,"Deuteronomy 32:5") + " · the Song of Moses</span>", "“They are a perverse and crooked generation”; in Greek “a froward and perverse generation.” Luke's “perverse” is the same word. " + c("Deut 32:5, Greek","deut",2008,"froward and perverse generation") + " · " + c("Godet","godet1",20957,"Deut. xxxii. 5") + " · " + c("Plummer","plummer",21792,"strong expression") + " · " + c("Barnes","barnes",3030,"De 32:5"), "Allusion"],
+ ["9:49–50", "Numbers 11:26–29<br><span class='src'>" + c("Numbers 11:16–29","num",259,"Numbers 11:16-29") + "</span>", "Eldad and Medad prophesy in the camp; Joshua: “forbid them!”; Moses: “Are you jealous for my sake?” " + c("Farrar","farrar",11573,"jealous zeal of Joshua") + " · " + c("JFB","jfb",1107,"noble spirit of Moses") + " · " + c("Easton","easton",5524,"Eldad") + " · " + c("JFB on Numbers","num",406,"noble disinterestedness"), "Pattern"],
+ ["9:44", "Fulfilled in Luke<br><span class='src'>" + c("22:47","web",1085) + " · " + c("22:54","web",1092) + "</span>", "“Delivered up into the hands of men” → the arrest; the angels quote it at 24:7. " + c("TSK","tsk",925,"**9:44**"), "Prediction"],
+]);
+Scene.rows("extra", [
+ ["9:37–41", "Exodus 32; 34:29–35<br><span class='src'>" + c("Exodus 34:28–35","exod",3766,"Exodus 34:28-35") + "</span>", "Moses coming down Sinai to the people below. " + c("Henry","henry",1300,"not so bad as Moses") + " · " + c("Edersheim","elt",42064,"that of Moses") + " · " + c("Farrar","farrar",11416,"Ex. xxxiv. 30") + ". Exodus 32 is not in the archive's Exodus file."],
+ ["9:42", "1 Kings 17:23<br><span class='src'>" + c("1 Kings 17:8–18:1","kgs1",511,"1 Kings 17:8-18:1") + "</span>", "Elijah “delivered him to his mother.” The index links this verse to 7:15; Robertson calls 9:42 the same “tender touch.” " + c("1 Kgs 17:23","kgs1",538,"delivered him to his mother") + " · " + c("TSK","tsk",921,"1Ki 17:23") + " · " + c("Robertson","rwp",6068,"Tender touch")],
+ ["9:40, 42", "2 Kings 4:31, 36<br><span class='src'>" + c("2 Kings 4:8–37","kgs2",307,"2 Kings 4:8-37") + "</span>", "Elisha's servant fails with the child; Elisha raises him: “Take up your son.” " + c("2 Kgs 4:31","kgs2",339,"Gehazi went ahead") + " · " + c("TSK","tsk",917,"**9:40**") + " · " + c("TSK","tsk",921,"2Ki 4:36") + " <span class='flag'>My observation</span> TSK gives the cross-references; no commentator develops the failed-servant parallel."],
+ ["9:41", "Numbers 14:11, 27", "God's own “how long?” with the unbelieving generation in the wilderness. Not in the archive's Numbers file. " + c("TSK","tsk",919,"Nu 14:11,27")],
+ ["9:41", "Isaiah 65:2", "God holding out his hands to a rebellious people. Not in the archive's Isaiah file. " + c("Plummer","plummer",21801,"Is. Ixv. 2")],
+ ["9:38", "Genesis 22:2; Judges 11:34; Zechariah 12:10<br><span class='src'>" + c("Genesis 22:2","gen",3229,"Genesis 22:2") + " · " + c("Zechariah 12:10","zech",281,"Zechariah 12:10") + "</span>", "An “only son” or only child. Background only. " + c("Plummer","plummer",21750,"Judg. xi, 34") + " · " + c("Barnes","barnes",3018,"Zech 12:10") + " · " + c("TSK","tsk",913,"**9:38**")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Two levels, one frame", "Raphael put the glory above and the failing disciples below in one painting. A split screen: light on the mountain, noise on the plain, and the player walks from one to the other."],
+ ["The father's description", "The father describes the fits in Luke's own words. Tap each word (suddenly, foam, hardly leaves him) to see how a doctor would have used it."],
+ ["Given back", "A collectible card thread: “he gave him back.” Nain (7:15), Jairus' daughter, this boy, Elijah (1 Kings 17:23) and Elisha (2 Kings 4:36)."],
+ ["Words in your ears", "A saying the player must store without understanding it. It sits locked in the journal and unlocks at the tomb (24:6–8): “Remember what he told you when he was still in Galilee.”"],
+ ["The ladder flips", "The disciples line up by importance. Jesus brings the child to the place beside him, and the ladder turns upside down."],
+ ["Forbid him?", "As John, the player meets the stranger using Jesus' name and chooses. Then Moses' answer to Joshua appears as an Old Testament card, with the same Greek verb."],
+ ["Two sayings, two tests", "A pair of cards for 9:50 and 11:23: one for judging others, one for judging yourself."],
+ ["Arc 3 recap", "Pin the “Who is this?” questions on a map of Galilee where they were asked; then the answers from 9:20 and 9:35; then the road south lights up for Scene 38."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; what is only in Luke; medical words; the reading “you” in 9:50",
+ plummer:"Exegesis only: the contrast; whom “generation” addresses; the hiding; the child; the exorcist; 9:50 and 11:23; the end of the Galilean section",
+ godet1:"Exegesis only: views on “generation”; Deuteronomy 32:5; the excitement; Luke and Matthew on the child; the exorcist; 9:50 and 11:23",
+ farrar:"Exegesis only: the contrast; supernatural and natural aspects; the route; Joshua and Moses; the two sayings",
+ bruce:"Only son; final assault; majesty; the child beside him",
+ calvin2:"The scribes; epilepsy and Satan; the dispute; children; the exorcist",
+ henry:"Moses' descent; the prediction; fear to ask",
+ jfb:"Majesty; “in my name”; Moses' spirit",
+ clarke:"A real possession; majesty",
+ barnes:"The hiding; Deuteronomy 32:5; Zechariah 12:10",
+ catena:"The Fathers on 9:37–50",
+ tsk:"Cross-references",
+ elt:"The descent; the scribes; the failure; epilepsy and possession; ranks in the kingdom; the exorcist; 9:50 and 11:23",
+ esocial:"Children",
+ hobart:"Medical words; Aretaeus on epilepsy",
+ easton:"Daemoniac; Exorcist; Eldad; Generation; Capernaum",
+ war:"The Baaras root against demons",
+ num:"Numbers 11:16–29", deut:"Deuteronomy 32:5", exod:"Exodus 34:28–35", kgs1:"1 Kings 17:23", kgs2:"2 Kings 4:31, 36", gen:"Genesis 22:2", zech:"Zechariah 12:10",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

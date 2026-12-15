@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 41 breakdown: The lawyer's question and the Good Samaritan</title>
+<meta name="description" content="Luke 10:25–37: a lawyer asks Jesus what he must do to inherit eternal life, then “Who is my neighbor?” Jesus answers with the Good Samaritan. Walk the road from Jerusalem down to Jericho, see where each traveler stops or passes by, and compare the plain point with the Fathers' allegory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a side view of the road from Jerusalem down to Jericho, with the travelers placed on it. */
+#pic .sky{fill:light-dark(#f3ecdc,#221c14)}
+#pic .ground{fill:light-dark(#e3d2ad,#3a2f1f)}
+#pic .road{fill:none;stroke:light-dark(#8a6a3a,#c9a56a);stroke-width:3;stroke-linejoin:round}
+#pic .sea{stroke:light-dark(#3d7fb0,#8cc4ec);stroke-width:1.4;stroke-dasharray:6 4}
+#pic .seat{fill:light-dark(#2d6c99,#8cc4ec)}
+#pic .tick{stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1;stroke-dasharray:2 4}
+#pic .pl{font-size:12px;font-weight:600}
+#pic .sm{font-size:10.5px}
+#pic .mut{opacity:.72}
+#pic .lab{font-size:11.5px;font-weight:700}
+#pic .alg{fill:var(--red)}
+#pic .body{stroke-width:3.4;stroke-linecap:round}
+#pic .man{fill:light-dark(#3b2e17,#efe2c2);stroke:light-dark(#3b2e17,#efe2c2)}
+#pic .rob{fill:light-dark(#222,#ddd);stroke:light-dark(#222,#ddd)}
+#pic .pri{fill:var(--c1);stroke:var(--c1)}
+#pic .lev{fill:var(--c4);stroke:var(--c4)}
+#pic .sam{fill:var(--c3);stroke:var(--c3)}
+#pic .don{fill:light-dark(#9a8a6c,#8f826a)}
+#pic .inn rect,#pic .inn path{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#6d5c3d,#b49c6b);stroke-width:1.4}
+#pic .coin{fill:var(--c4);stroke:light-dark(#6d4a00,#ffe08a);stroke-width:1}
+#pic .det{fill:none;stroke-width:1.8;stroke-dasharray:5 4}
+#pic .det.p{stroke:var(--c1)}#pic .det.l{stroke:var(--c4)}
+#pic .ring{fill:none;stroke-width:2;stroke-dasharray:4 3}
+#pic .box rect{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .q{font:italic 600 13px "EB Garamond",serif}
+#pic .care{fill:var(--red);font-size:10.5px;font-weight:700}
+#pic .off{display:none}
+#pic .dim{opacity:.3}
+@media(prefers-reduced-motion:no-preference){#pic .mv{transition:transform .8s ease,opacity .5s}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 41 of 94</p>
+   <h1>Not “Who is my neighbor?” but “Who acted like one?”: the hated Samaritan stops where the priest and the Levite would not</h1>
+   <p class="lede">A lawyer tests Jesus: “What shall I do to inherit eternal life?” Jesus makes him answer from the Law: love God with everything, and your neighbor as yourself. Then the lawyer looks for a limit: “Who is my neighbor?” Jesus answers with a man left half dead on the desert road down to Jericho. Two men of the Temple pass by; a Samaritan, the last man a Jew would expect, binds his wounds and pays for his care. “Which of these three became a neighbor?” The lawyer cannot even say “the Samaritan.” “Go and do likewise.”</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 10:25–37 (the parable only in Luke)</dd>
+    <dt>Setting</dt><dd>On the journey to Jerusalem; the story is set on the road from Jerusalem down to Jericho</dd>
+    <dt>People</dt><dd>Jesus; a lawyer (an expert in the Law of Moses). In the story: a traveler, robbers, a priest, a Levite, a Samaritan, an innkeeper</dd>
+    <dt>When</dt><dd>The last months before the crucifixion; Luke gives no date</dd>
+    <dt>OT callbacks</dt><dd>Deuteronomy 6:5 and Leviticus 19:18 (quoted); Leviticus 18:5; corpse laws (Leviticus 21, Numbers 19); 2 Chronicles 28:15, men of Samaria carry wounded Judeans to Jericho on donkeys</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A side view of the road from Jerusalem down to Jericho, with the travelers of the parable placed along it.">
+    <div class="chips" id="lens" role="group" aria-label="Choose how to read the picture">
+     <button type="button" data-m="0">The story</button>
+     <button type="button" data-m="1">The Fathers' reading</button>
+    </div>
+    <svg id="pic" viewBox="0 0 520 340" role="img" aria-label="Schematic side view, not to scale. The road climbs from Jerusalem over the Mount of Olives, then drops through Bethany and the desert, past an inn about halfway, through the Ascent of Blood and the gorge of the Wadi Qelt, crossing sea level, to Jericho on a plain far below sea level. The steps place a traveler, robbers, a priest, a Levite, a Samaritan with his donkey, and the inn on the road."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#culture">Culture</a><a href="#passby">Why pass by?</a><a href="#medicine">Oil and wine</a><a href="#geography">Geography</a><a href="#reversal">The reversal</a><a href="#theology">Theology</a><a href="#allegory">Two readings</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Two questions, two answers, and a story in between</h2>
+ <p>Round one: “What shall I do?” and the Law's answer. Round two: “Who is my neighbor?” and the story, which ends with Jesus asking the question back. “This parable is peculiar to St. Luke” (<a class="cite" data-src="hobart" data-line="3538" data-k="This parable is peculiar to St. Luke">Hobart</a>). Matthew and Mark tell of a different lawyer in the Temple who asked which commandment was greatest: “Place, introduction, and issue are quite different” (<a class="cite" data-src="plummer" data-line="23562" data-k="here it is practical">Plummer</a>; <a class="cite" data-src="rwp" data-line="6721" data-k="There is no difficulty in the two">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>25</b>Behold, a certain lawyer stood up and tested him, saying, “Teacher, what shall I do to inherit eternal life?” <b>26</b>He said to him, “What is written in the law? How do you read it?” <b>27</b>He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.” <b>28</b>He said to him, “You have answered correctly. Do this, and you will live.” <b>29</b>But he, desiring to justify himself, asked Jesus, “Who is my neighbor?” <b>30</b>Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead. <b>31</b>By chance a certain priest was going down that way. When he saw him, he passed by on the other side. <b>32</b>In the same way a Levite also, when he came to the place and saw him, passed by on the other side. <b>33</b>But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion, <b>34</b>came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him. <b>35</b>On the next day, when he departed, he took out two denarii, gave them to the host, and said to him, ‘Take care of him. Whatever you spend beyond that, I will repay you when I return.’ <b>36</b>Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?” <b>37</b>He said, “He who showed mercy on him.” Then Jesus said to him, “Go and do likewise.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="526-L538">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>25</b>And, behold, a certain lawyer stood up, and tempted him, saying, Master, what shall I do to inherit eternal life? <b>26</b>He said unto him, What is written in the law? how readest thou? <b>27</b>And he answering said, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy strength, and with all thy mind; and thy neighbour as thyself. <b>28</b>And he said unto him, Thou hast answered right: this do, and thou shalt live. <b>29</b>But he, willing to justify himself, said unto Jesus, And who is my neighbour? <b>30</b>And Jesus answering said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead. <b>31</b>And by chance there came down a certain priest that way: and when he saw him, he passed by on the other side. <b>32</b>And likewise a Levite, when he was at the place, came and looked on him, and passed by on the other side. <b>33</b>But a certain Samaritan, as he journeyed, came where he was: and when he saw him, he had compassion on him, <b>34</b>And went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him. <b>35</b>And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee. <b>36</b>Which now of these three, thinkest thou, was neighbour unto him that fell among the thieves? <b>37</b>And he said, He that shewed mercy on him. Then said Jesus unto him, Go, and do thou likewise.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="526-L538">Source text</a> · <a class="cite" data-src="grc" data-line="526-L538">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 25–28</div><h3>The test</h3><p>“What shall I do to inherit eternal life?” Jesus asks what the Law says. The lawyer joins love of God and love of neighbor. “Do this, and you will live.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 29</div><h3>The loophole</h3><p>Wanting to justify himself, he asks where the duty stops: “Who is my neighbor?”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 30–32</div><h3>The road</h3><p>Robbers leave a man half dead. A priest, then a Levite, see him and cross to the other side.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 33–35</div><h3>The Samaritan</h3><p>Moved with compassion, he cleans and binds the wounds, carries him on his own animal to an inn, nurses him, pays, and promises more.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 36–37</div><h3>The question turned</h3><p>“Which of these three became a neighbor?” “He who showed mercy.” “Go and do likewise.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>An expert in the Law, a road of priests, and a people Jews would not name</h2>
+ <h3>Was the lawyer hostile? The sources differ</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--red)"><h3>Setting a trap</h3><p>“The spirit of this lawyer was evil. He wanted to entrap Jesus if possible” (<a class="cite" data-src="rwp" data-line="6700" data-k="lawyer was evil">Robertson</a>). Cyril: he hoped to make Christ say “something against Moses” (<a class="cite" data-src="catena" data-line="4137" data-k="entrap Christ into saying something against Moses">Catena</a>). Calvin: “obstinate and swelled with pride” (<a class="cite" data-src="calvin3" data-line="2057" data-k="obstinate and swelled">Calvin</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><h3>Testing a famous teacher</h3><p>The word “does not imply a sinister attempt to entrap Him” but to “test His ability as a teacher” (<a class="cite" data-src="plummer" data-line="23581" data-k="test His ability as a teacher">Plummer</a>). Edersheim: “the opening of a regular Rabbinic contest,” with “a marked absence of that rancour” (<a class="cite" data-src="elt" data-line="48790" data-k="regular Rabbinic contest">Edersheim</a>; <a class="cite" data-src="elt" data-line="48770" data-k="marked absence of that rancour">Edersheim</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>Mere curiosity</h3><p>Perhaps he wanted “a little talk with him, just as people go to church to hear what the minister will say” (<a class="cite" data-src="henry" data-line="1450" data-k="just as people go to church">Henry</a>). Either way, it was “only one of theoretic, not of practical interest” to him (<a class="cite" data-src="elt" data-line="48784" data-k="theoretic">Edersheim</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>A <i>nomikos</i>: an expert in the Law</h3>
+   <p>“One skilled in the law,” the same as a scribe (<a class="cite" data-src="rwp" data-line="3442" data-k="one skilled in the law">Robertson</a>; <a class="cite" data-src="easton" data-line="10757" data-k="identical">Easton</a>). Rabbis did quote Deuteronomy 6:5 daily and Leviticus 19:18 as a chief rule (Hillel: “What is hateful to thee, that do not to another. This is the whole Law”), but “the two principles... are not enunciated in conjunction by Rabbinism” (<a class="cite" data-src="elt" data-line="48821" data-k="hateful to thee">Edersheim</a>; <a class="cite" data-src="elt" data-line="48825" data-k="not enunciated in conjunction">Edersheim</a>). He may have been repeating Jesus' own teaching, or Jesus “guided the scribe by a few questions” (<a class="cite" data-src="godet2" data-line="2014" data-k="Jesus  guided  the  scribe">Godet</a>).</p></div>
+  <div><h3>Priests and Levites on the Jericho road</h3>
+   <p>Jericho was one of the two “great priest-centres” (<a class="cite" data-src="elt" data-line="8519" data-k="priest-centres">Edersheim</a>). Tradition said half the priests who did not live in Jerusalem “had settled in Jericho”; such statements “must not be taken literally, though no doubt they are substantially correct” (<a class="cite" data-src="etemple" data-line="1907" data-k="about one half of">Edersheim, <i>Temple</i></a>; <a class="cite" data-src="etemple" data-line="1910" data-k="must not be taken literally">Edersheim, <i>Temple</i></a>). After each week of duty they went home, “some to Ophel, some to Jericho” (<a class="cite" data-src="elt" data-line="8724" data-k="Ophel, some to Jericho">Edersheim</a>). Plummer: the priest going home after his turn “is conjecture” (<a class="cite" data-src="plummer" data-line="23773" data-k="is conjecture">Plummer</a>).</p></div>
+ </div>
+ <h3>Samaritans and Jews: centuries of bad blood (dates approximate)</h3>
+ <div class="tl" id="tl"></div><div class="axis"><span></span><div class="ticks" id="tl-ticks"></div></div>
+ <p class="src">Sources for the bars: <a class="cite" data-src="chr2" data-line="107" data-k="2 Chronicles 28:15">2 Chronicles 28:15</a> (Henry dates it <a class="cite" data-src="chr2" data-line="127" data-k="b. c. 738">738 BC</a>); <a class="cite" data-src="easton" data-line="15640" data-k="Esarhaddon">Easton</a> (721 and 677 BC; the Gerizim temple destroyed 130 BC); <a class="cite" data-src="easton" data-line="15648" data-k="refused to allow them">Easton</a> (help refused after the exile; the date range is mine); <a class="cite" data-src="jos" data-line="12891" data-k="quarrel between the Samaritans and the Jews">Josephus</a> (the pilgrims killed; the date, c. AD 51, is mine).</p>
+ <div class="two">
+  <div><h3>Who the Samaritans were</h3>
+   <p>Assyria resettled Samaria with people “from Babylon, from Cuthah” and other places (<a class="cite" data-src="kgs2" data-line="1189" data-k="2 Kings 17:24-41">2 Kings 17:24</a>). They mixed with Israelites who remained and “adopted partly the Jewish religion” (<a class="cite" data-src="easton" data-line="15637" data-k="Samaritans">Easton</a>). Jews called them <i>Cuthim</i> to mark them as foreigners, though they had “a considerable admixture of Israelitish elements” (<a class="cite" data-src="elt" data-line="21877" data-k="Cuthim, by which">Edersheim</a>). They built a rival temple on Mount Gerizim (<a class="cite" data-src="easton" data-line="15651" data-k="Gerizim">Easton</a>).</p></div>
+  <div><h3>Hatred on both sides</h3>
+   <p>Samaritans lit false signal-fires to confuse the feast calendar and “waylaid and killed pilgrims” (<a class="cite" data-src="elt" data-line="22001" data-k="beacon fires">Edersheim</a>; <a class="cite" data-src="elt" data-line="22003" data-k="waylaid and killed">Edersheim</a>). A rabbinic saying: “May I never set eyes on a Samaritan” (<a class="cite" data-src="elt" data-line="22077" data-k="May I never set eyes">Edersheim</a>). Jesus himself was called “a Samaritan” as an insult (<a class="cite" data-src="easton" data-line="15656" data-k="in contempt called">Easton</a>). A Samaritan's testimony “would not have been admitted in a Jewish court of law” (<a class="cite" data-src="farrar" data-line="12352" data-k="whose testimony">Farrar</a>). And just before this, a Samaritan village had turned Jesus away (<a class="cite" data-src="web" data-line="489">9:53</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Where does “neighbor” stop? Many teachers said: at the edge of Israel</h2>
+ <p>Leviticus 19:18 sets “love your neighbor” beside “the children of your people” (<a class="cite" data-src="lev" data-line="1018" data-k="Leviticus 19:17-18">Leviticus 19:17–18</a>). “The Israelites in a later age restricted its meaning as applicable only to their own countrymen” (<a class="cite" data-src="lev" data-line="1074" data-k="restricted its meaning">JFB on Leviticus</a>). So the lawyer's question “was a very real one to a Jew of that age” (<a class="cite" data-src="plummer" data-line="23658" data-k="very real one">Plummer</a>): “here was his loop-hole” (<a class="cite" data-src="rwp" data-line="6753" data-k="loop-hole">Robertson</a>).</p>
+ <div class="then">
+  <div><div class="lbl">Maimonides, quoted by Lightfoot</div><div class="s">“He excepts all Gentiles when he saith, His neighbour.”</div><p class="src"><a class="cite" data-src="plummer" data-line="23660" data-k="he excepts all Gentiles">Plummer</a> · <a class="cite" data-src="henry" data-line="1462" data-k="Dr. Lightfoot quotes">Henry</a></p></div>
+  <div><div class="lbl">The Talmud on Exodus 23:5 (the enemy's donkey)</div><div class="s">Help unload it only “if the beast... belongeth to an Israelite, not if it belong to a Gentile.”</div><p class="src"><a class="cite" data-src="elt" data-line="48884" data-k="belongeth to an Israelite">Edersheim</a></p></div>
+  <div><div class="lbl">What the lawyer wanted</div><div class="s">“His moral duties to be labelled and defined with the Talmudic precision to which ceremonial duties had been reduced.”</div><p class="src"><a class="cite" data-src="farrar" data-line="12262" data-k="labelled">Farrar</a></p></div>
+ </div>
+ <div class="two">
+  <div><h3>The inn and the innkeeper</h3>
+   <p>Luke's word is <i>pandocheion</i>, “receiving all comers,” a larger place than the <i>kataluma</i> of 2:7 (<a class="cite" data-src="rwp" data-line="6828" data-k="caravanserai">Robertson</a>). It was “a real inn, where people were received for payment” (<a class="cite" data-src="godet2" data-line="2149" data-k="a  real  inn">Godet</a>). Edersheim: such khans gave free shelter, but “the host, commonly a non-Israelite, charged for the victuals supplied to man or beast, or for the care taken” (<a class="cite" data-src="elt" data-line="48939" data-k="commonly a non-Israelite">Edersheim</a>).</p></div>
+  <div><h3>Two denarii: two days' pay</h3>
+   <div class="odds" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))">
+    <div style="--k:var(--c4)"><div class="big">2</div><p>denarii: “the amount of a labourer's wages for two days” (<a class="cite" data-src="elt" data-line="48945" data-k="labourer's wages for two days">Edersheim</a>)</p></div>
+    <div style="--k:var(--c3)"><div class="big">“some days”</div><p>“enough for several days' support” (<a class="cite" data-src="jfb" data-line="1256" data-k="several days' support">JFB</a>; <a class="cite" data-src="farrar" data-line="12393" data-k="enough to pay for the man for some">Farrar</a>)</p></div>
+   </div>
+   <p>No source in the archive gives an inn's nightly rate. The weight falls on the promise: “What he had paid was merely by way of pledge. He was a man of his word and known to the innkeeper as reliable” (<a class="cite" data-src="rwp" data-line="6846" data-k="merely by way of pledge">Robertson</a>; <a class="cite" data-src="bruce" data-line="12393" data-k="known as a trusty man">Bruce</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="passby" class="band"><div class="wrap">
+ <h2>Why did the priest and the Levite pass by? Jesus doesn't say, and no reason excuses it</h2>
+ <p>The commentators suggest reasons; the text gives none. Every suggestion runs into the same wall: the Law told them to stop. It “expressly required the opposite treatment even of the beast not only of their brethren, but of their enemy” (<a class="cite" data-src="jfb" data-line="1240" data-k="even of the beast">JFB</a>; <a class="cite" data-src="exod" data-line="3107" data-k="Exodus 23:4-5">Exodus 23:4–5</a>; <a class="cite" data-src="deut" data-line="893" data-k="Deuteronomy 22:4">Deuteronomy 22:4</a>).</p>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c1)"><span class="tag">Robertson, Farrar</span><h3>Fear of corpse defilement</h3><p>He crossed over “to avoid ceremonial contamination with a stranger. A vivid and powerful picture of the vice of Jewish ceremonial cleanliness at the cost of moral principle and duty” (<a class="cite" data-src="rwp" data-line="6795" data-k="ceremonial contamination">Robertson</a>). A priest might not defile himself for any dead but close kin (<a class="cite" data-src="lev" data-line="1092" data-k="Leviticus 21:1-3">Leviticus 21:1–3</a>); touching a body, even “in the open field,” made one unclean seven days (<a class="cite" data-src="num" data-line="824" data-k="in the open field">Numbers 19:16</a>).</p></div>
+  <div class="card" style="--k:var(--red)"><span class="tag">Trench in JFB; Edersheim</span><h3>Fear for their own lives</h3><p>“It is not safe to be lingering here” (<a class="cite" data-src="jfb" data-line="1246" data-k="It is not safe to be lingering here">JFB</a>). Were they to “incur the risk of life, which care of him would involve?” (<a class="cite" data-src="elt" data-line="48923" data-k="risk of life">Edersheim</a>)</p></div>
+  <div class="card" style="--k:var(--c4)"><span class="tag">Trench in JFB</span><h3>He's past help; we'll be blamed</h3><p>“He's past recovery; and then, may not suspicion rest upon ourselves?” (<a class="cite" data-src="jfb" data-line="1246" data-k="had their excuses">JFB</a>)</p></div>
+  <div class="card" style="--k:var(--c3)"><span class="tag">Edersheim</span><h3>Is he even “my neighbor”?</h3><p>“It was the principle of questioning, Who is my neighbour? which led both priest and Levite to such heartless conduct. Who knew what this wounded man was?” (<a class="cite" data-src="elt" data-line="48919" data-k="principle of questioning">Edersheim</a>)</p></div>
+  <div class="card" style="--k:var(--c2)"><span class="tag">Farrar</span><h3>Leaving it to the other</h3><p>“Perhaps the Priest had been aware that a Levite was behind him, and left the trouble to him: and perhaps the Levite said to himself that he need not do what the priest had not thought fit to do” (<a class="cite" data-src="farrar" data-line="12327" data-k="aware that a Levite">Farrar</a>).</p></div>
+  <div class="card"><span class="tag no">“Some,” in Henry</span><h3>In a hurry for the Temple</h3><p>Some think they pleaded “haste to go and attend the temple-service” (<a class="cite" data-src="henry" data-line="1472" data-k="in haste to go and attend the temple-service">Henry</a>). But both were going <i>down</i>, away from Jerusalem (<a class="cite" data-src="plummer" data-line="23771" data-k="his way from Jerusalem">Plummer</a>).</p></div>
+ </div>
+ <p>What the evidence favors: the purity explanation is the one most often given, and it fits the story's point, that the two put rules ahead of mercy. Trench: they “had not learnt what that meaneth, ‘I will have mercy and not sacrifice’” (Hosea 6:6; <a class="cite" data-src="jfb" data-line="1234" data-k="mercy and not sacrifice">JFB</a>). The Levite comes off worse: “This vivid touch shews us the cold curiosity of the Levite” (<a class="cite" data-src="farrar" data-line="12325" data-k="cold curiosity of the Levite">Farrar</a>). <span class="flag">My observation</span> Both men were heading away from their Temple duty, so a week of uncleanness would have cost them little.</p>
+</div></section>
+
+<section id="medicine" class="band"><div class="wrap">
+ <h2>Wine to clean, oil to soothe, a bandage to bind: Luke the physician tells it in doctors' words</h2>
+ <p>“Medical detail that interested Luke” (<a class="cite" data-src="rwp" data-line="6810" data-k="Medical detail that interested Luke">Robertson</a>); “these medical details would be specially interesting to Lk.” (<a class="cite" data-src="plummer" data-line="23818" data-k="medical details would be specially interesting">Plummer</a>). Hobart even suggests Luke “may himself have attended in his professional practice on travellers in a similar case,” since Galen shows the sick often took “refuge in inns” (<a class="cite" data-src="hobart" data-line="3540" data-k="he may himself have attended">Hobart</a>; <a class="cite" data-src="hobart" data-line="3542" data-k="not unusual for persons">Hobart</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke's word</th><th>Meaning</th><th>In the medical writers</th></tr></thead>
+  <tbody id="med"></tbody>
+ </table></div>
+ <div class="two">
+  <div><h3>Why oil and wine?</h3>
+   <p>“Wine and oil were usual remedies for sores, wounds, &amp;c.” (<a class="cite" data-src="hobart" data-line="3614" data-k="Wine and oil were usual remedies">Hobart</a>). Hippocrates: “Bind with soft wool, and sprinkle with wine and oil” (<a class="cite" data-src="rwp" data-line="6815" data-k="Bind with soft wool">Robertson</a>). “Soothing oil, antiseptic alcohol” (<a class="cite" data-src="rwp" data-line="6814" data-k="antiseptic alcohol">Robertson</a>); “the wine to cleanse the wounds, the oil to assuage their smartings” (<a class="cite" data-src="jfb" data-line="1250" data-k="the wine to cleanse the wounds">JFB</a>). Often “mixed and used as a salve for wounds” (<a class="cite" data-src="plummer" data-line="23823" data-k="salve for wounds">Plummer</a>; <a class="cite" data-src="bruce" data-line="12380" data-k="not separately, but mixed">Bruce</a>).</p></div>
+  <div><h3>Where did he get them?</h3>
+   <p>“Oil and wine always formed part of the provision for a journey” (<a class="cite" data-src="godet2" data-line="2147" data-k="provision  for  a  journey">Godet</a>); “taking from his travelling provision wine and oil” (<a class="cite" data-src="elt" data-line="48932" data-k="travelling provision">Edersheim</a>). Bruce pictures a merchant “fully equipped for a long journey,” able to help “if he have the will” (<a class="cite" data-src="bruce" data-line="12368" data-k="fully equipped for a long journey">Bruce</a>). Then he walked: “himself going on foot” (<a class="cite" data-src="jfb" data-line="1252" data-k="himself going on foot">JFB</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Down, down, down: a desert road with a name like “the Ascent of Blood”</h2>
+ <div class="odds" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
+  <div style="--k:var(--c1)"><div class="big">15–21 mi</div><p>The sources' distances: Barnes 15, JFB 19, Plummer 20, Farrar and Edersheim 21 (<a class="cite" data-src="barnes" data-line="3411" data-k="about 15 miles">Barnes</a>; <a class="cite" data-src="jfb" data-line="1228" data-k="nineteen miles">JFB</a>; <a class="cite" data-src="elt" data-line="48897" data-k="twenty-one miles to Jericho">Edersheim</a>)</p></div>
+  <div style="--k:var(--c4)"><div class="big">6 hours</div><p>Jericho was “only about six hours from Jerusalem” on foot (<a class="cite" data-src="elt" data-line="54607" data-k="only about six hours from Jerusalem">Edersheim</a>)</p></div>
+  <div style="--k:var(--red)"><div class="big">3,000+ ft</div><p>The road “descends 3000 feet from the neighbourhood of Bethany” (<a class="cite" data-src="plummer" data-line="23734" data-k="descends 3000 feet">Tristram, in Plummer</a>). From Jerusalem, 2,300 ft above sea (<a class="cite" data-src="smith" data-line="18412" data-k="Jerusalem is 2300 feet above the sea">Smith</a>), to the plain about 1,200 ft below (<a class="cite" data-src="easton" data-line="9308" data-k="1,200 feet below">Easton</a>): about 3,500 ft <span class="flag">My arithmetic</span></p></div>
+ </div>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the road from Jerusalem to Jericho, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Not from the archive</span> The coordinates are mine; the inn of the parable has no certain site.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>What the road was like</h3>
+ <div class="two">
+  <div><p>Smith calls it “the ordinary road from Jerusalem to Jericho,” the shortest, “and therefore the usual pilgrim route in both directions,” and “the path of our Lord and His disciples, when He set His face stedfastly towards Jerusalem” (<a class="cite" data-src="smith" data-line="12017" data-k="The middle route">Smith</a>; <a class="cite" data-src="smith" data-line="12024" data-k="path of our Lord and His disciples">Smith</a>). “A more hot and heavy way it is impossible to conceive: between blistered limestone rocks... without shadow or verdure. There is no water from Jericho till you reach the roots of the Mount of Olives” (<a class="cite" data-src="smith" data-line="12028" data-k="a more hot and heavy way">Smith</a>; <a class="cite" data-src="smith" data-line="12046" data-k="water from Jericho">Smith</a>). Farrar: “It is emphatically mentioned, because there was another road to Jericho which was safer” (<a class="cite" data-src="farrar" data-line="12321" data-k="on that road">Farrar</a>).</p></div>
+  <div><p>Red streaks in the rock “perhaps account for the sanguinary names which attach to the road: the present Red Khan, the Chastel Rouge of the Crusaders, and the Tala'at ed Dumm or Ascent of Blood; but the crimes committed here make these doubly deserved” (<a class="cite" data-src="smith" data-line="12047" data-k="red streaks">Smith</a>; <a class="cite" data-src="smith" data-line="12051" data-k="Ascent of Blood">Smith</a>). It is the Old Testament “ascent of Adummim” on the border of Judah and Benjamin (<a class="cite" data-src="smith" data-line="12075" data-k="Ma'aleh Adumm">Smith</a>). Tristram: near the gorge of Wady Kelt, caves “the resort of freebooters and outlaws,” and “frequent sharp turns of the road afford everywhere safe cover and retreat for robbers” (<a class="cite" data-src="plummer" data-line="23728" data-k="About half-way down the descent">Plummer</a>; <a class="cite" data-src="plummer" data-line="23736" data-k="safe cover">Plummer</a>). A traveler was murdered there in 1820 (<a class="cite" data-src="farrar" data-line="12281" data-k="Henniker">Farrar</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="reversal" class="band"><div class="wrap">
+ <h2>The lawyer asked whom he had to love; Jesus asked who did the loving</h2>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">The lawyer's question (verse 29)</div><div class="s">“Who is my neighbor?”</div><p>Who qualifies? Where may I stop? The neighbor is the <i>object</i> of my duty.</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Jesus' question (verse 36)</div><div class="s">“Which of these three became a neighbor?”</div><p>Who acted? The neighbor is the <i>one who shows mercy</i>. “Became” is <i>gegonenai</i>, “proved neighbour” (<a class="cite" data-src="plummer" data-line="23879" data-k="proved neighbour">Plummer</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><p>“For the question, ‘Who is my neighbour?’ is substituted, ‘To whom am I neighbour?’” (<a class="cite" data-src="plummer" data-line="23869" data-k="To whom am I neighbour">Plummer</a>). “The question now is not Who is my neighbour? but Whose neighbour am I?” (<a class="cite" data-src="elt" data-line="48964" data-k="Whose neighbour am I">Edersheim</a>). Bruce: “neighbour is who neighbour does” (<a class="cite" data-src="bruce" data-line="12409" data-k="neighbour is who neighbour does">Bruce</a>). Wordsworth: “It is not place, but love, which makes neighbourhood” (<a class="cite" data-src="plummer" data-line="23882" data-k="It is not place, but love">Plummer</a>).</p></div>
+  <div><p>JFB: “a most dexterous way of putting the question,” forcing a reply that condemns his own nation's leaders and commends “one of a deeply hated race.” But “it is almost extorted. For he does not answer, ‘The Samaritan’... the circumlocution is significant” (<a class="cite" data-src="jfb" data-line="1260" data-k="dexterous way of putting the question">JFB</a>). “He gulped at the word ‘Samaritan’ and refused to say that” (<a class="cite" data-src="rwp" data-line="6866" data-k="gulped at the word">Robertson</a>). Luther: “He will not name the Samaritan by name, the haughty hypocrite” (<a class="cite" data-src="farrar" data-line="12412" data-k="haughty hypocrite">Farrar</a>). Bruce is kinder: the phrase “really expresses the essence of neighbourhood” (<a class="cite" data-src="bruce" data-line="12423" data-k="expresses the essence of neighbourhood">Bruce</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="allegory" class="band"><div class="wrap">
+ <h2>Two readings: the Fathers saw Christ rescuing Adam; Jesus told the lawyer to go and do likewise</h2>
+ <p>From the early church on, many read every detail as a picture of salvation. Press <b>The Fathers' reading</b> above the picture to relabel it. This is the Fathers' reading, distinct from the point Jesus himself draws in verses 36–37.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>In the story</th><th>In the Fathers' reading</th><th>Who says so</th></tr></thead>
+  <tbody id="alleg"></tbody>
+ </table></div>
+ <h3>How later interpreters judge it</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c1)"><span class="tag">The Fathers (Catena Aurea)</span><h3>The deeper meaning</h3><p>“Christ here fully calls Himself a Samaritan” (<a class="cite" data-src="catena" data-line="4217" data-k="Christ here fully calls Himself a Samaritan">a Greek expositor, in the Catena</a>). Gregory Nazianzen: He “is saluted ‘Samaritan’ and ‘Demoniac,’ but He saves him that went down from Jerusalem” (<a class="cite" data-src="jfb" data-line="1264" data-k="Gregory Nazianzen">JFB</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><span class="tag yes">What the evidence favors</span><h3>A true application, not the meaning</h3><p>“Such things are permissible so long as they are not put forward as the meaning which the Propounder of the Parable designed to teach. That Christ Himself was a unique realization of the Good Samaritan is unquestionable” (<a class="cite" data-src="plummer" data-line="23912" data-k="permissible so long">Plummer</a>; <a class="cite" data-src="plummer" data-line="23914" data-k="unique realization of the Good Samaritan">Plummer</a>). Henry: “applicable to another purpose than that for which it was intended” (<a class="cite" data-src="henry" data-line="1474" data-k="applicable to another purpose">Henry</a>). Farrar: but the two pence as the two Testaments is “extravagance” (<a class="cite" data-src="farrar" data-line="12400" data-k="extravagance">Farrar</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><span class="tag no">Calvin, Clarke, Godet</span><h3>Not the meaning at all</h3><p>“We ought to have a deeper reverence for Scripture than to reckon ourselves at liberty to disguise its natural meaning” (<a class="cite" data-src="calvin3" data-line="2313" data-k="deeper reverence for Scripture">Calvin</a>). Clarke: “certainly does not follow from the text,” though “some simple upright souls have been edified by it” (<a class="cite" data-src="clarke" data-line="2790" data-k="cannot be too strongly reprehended">Clarke</a>). Godet: it “rivalled that of the Gnostics” (<a class="cite" data-src="godet2" data-line="2209" data-k="rivalled">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The lawyer quotes the Law; an old story from Chronicles already sent men of Samaria down to Jericho with the wounded</h2>
+ <p>No prophecy is fulfilled here. Two commandments are quoted outright, and the story turns on other laws of the Old Testament. One Old Testament event is a striking match.</p>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Chronicles 28:15 · reign of Ahaz, c. 735 BC</span><q>“...clothed all who were naked among them, dressed them, gave them sandals, gave them something to eat and to drink, anointed them, carried all the feeble of them on donkeys, and brought them to Jericho, the city of palm trees, to their brothers. Then they returned to Samaria.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Men from Samaria, enemies of Judah, care for wounded Judeans and carry them on donkeys to Jericho</div>
+  <div class="end"><span class="r">Luke 10:33–35</span><q>“...bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="chr2" data-line="115" data-k="carried all the feeble of them on donkeys">2 Chronicles 28:15</a>; JFB on it: “a beautiful incident” (<a class="cite" data-src="chr2" data-line="154" data-k="beautiful incident">JFB</a>). Two cautions. These were Israelites of the northern kingdom, not the later mixed people Jesus' hearers called Samaritans. And no commentator in the archive links this verse to Luke 10; Smith cites it only for Jericho as “the City of Palms” (<a class="cite" data-src="smith" data-line="12131" data-k="2 Chron. xxviii. 15">Smith</a>). <span class="flag">Not from the archive</span> The parallel is the index's, not the commentators'.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">Questioned: the index calls Lev 18:5 at 10:28 a quotation; it is an echo in Jesus' own words. The corpse laws (Lev 21, Num 19) are the commentators' inference about the priest's motive, not something Jesus says.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>An expert in the Law asked, “What shall I do to inherit eternal life?” Jesus sent him to the Law, and he quoted its two great commands: love God with everything (Deuteronomy 6:5) and your neighbor as yourself (Leviticus 19:18).</li>
+  <li>“Do this, and you will live” was true, and that was the problem: no one keeps it perfectly. The lawyer tried to shrink the command by asking where “neighbor” stops. Many teachers then limited it to fellow Jews.</li>
+  <li>The road from Jerusalem down to Jericho ran 15 to 20 miles through bare desert, dropping some 3,000 feet or more, with caves and sharp turns for robbers. One stretch was called the Ascent of Blood.</li>
+  <li>A priest and a Levite, men of the Temple, saw the half-dead man and crossed to the other side. Jesus gives no reason; commentators suggest fear of touching a corpse, fear of robbers, or not wanting trouble. The Law told them to help even an enemy's donkey.</li>
+  <li>A Samaritan, from the people Jews despised most, cleaned and soothed the wounds with wine and oil, bound them up, put the man on his own animal and walked, nursed him at an inn, paid two days' wages, and promised to cover the rest. Luke the physician tells it in doctors' words.</li>
+  <li>Jesus turned the question around: not “Who is my neighbor?” but “Which of these became a neighbor?” The lawyer would not say “the Samaritan,” only “he who showed mercy.” “Go and do likewise.”</li>
+  <li>The parable answers “Who is my neighbor?”, not “How do I earn heaven?” Kindness does not buy salvation, but anyone who loves God will be a neighbor to anyone in need, even an enemy.</li>
+  <li>The early church often read the story as Christ rescuing fallen Adam and bringing him to the inn of the church. That is the Fathers' reading; Jesus' own point is “Go and do likewise.”</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 10:25–37, especially the lawyer's motive and whether a scribe could join Deut 6:5 and Lev 19:18; whether first-century purity rules really explain the priest and Levite (and the rabbinic duty to bury an abandoned corpse, which the archive does not cover); the road's length and drop; what two denarii bought at an inn; how evangelical scholars handle the allegorical reading; whether any scholar links 2 Chronicles 28:15 to the parable; the Khan el Ahmar tradition.</li>
+  <li><b>From my own knowledge, not the archive:</b> the drawing of the road's profile between its two measured ends and the height of the Mount of Olives ridge; the 3,500-foot total (arithmetic); all map coordinates; the date range for the refusal of Samaritan help after the exile and the c. AD 51 date for Josephus' incident; the text of Leviticus 19:34, Hosea 6:6 and Isaiah 1:6; the observation that the priest and Levite were leaving their Temple duty.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="41-the-good-samaritan.md">Scene 41 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 41. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece: the road from Jerusalem down to Jericho ----------
+// Schematic profile: [x, elevation in feet]. Ends from Smith (Jerusalem 2,300) and Easton (plain of Jericho about -1,200); the shape between is drawn by eye.
+const P = [[24,2300],[52,2620],[82,2350],[112,2050],[150,1650],[195,1250],[240,950],[272,820],[296,880],[330,450],[372,-50],[415,-550],[455,-950],[496,-1200]];
+const Y = e => 60 + (2700 - e) * 0.06;
+const yAt = x => { for (let i = 1; i < P.length; i++) if (x <= P[i][0]) { const [x0, e0] = P[i - 1], [x1, e1] = P[i]; return Y(e0 + (e1 - e0) * (x - x0) / (x1 - x0)); } return Y(P[P.length - 1][1]); };
+const road = "M" + P.map(p => `${p[0]},${Y(p[1]).toFixed(1)}`).join(" L");
+const person = (cls) => `<line class="body ${cls}" x1="0" y1="-14" x2="0" y2="-2"/><circle class="${cls}" cx="0" cy="-19" r="5"/>`;
+const label = (id, x, y, plain, alleg, anchor) => `<text id="${id}" class="lab" x="${x}" y="${y}" text-anchor="${anchor || "middle"}" data-p="${plain}" data-a="${alleg}">${plain}</text>`;
+const VX = 215, INN = 280;   // where the man lies; the inn (Khan el Ahmar, about halfway)
+
+$("pic").innerHTML = `
+ <rect class="sky" x="0" y="0" width="520" height="340"/>
+ <line class="tick" x1="320" y1="${Y(2000)}" x2="520" y2="${Y(2000)}"/><text class="sm mut" x="514" y="${Y(2000) - 4}" text-anchor="end">2,000 ft above sea level</text>
+ <path class="ground" d="${road} L496,340 L24,340 Z"/>
+ <path class="road" d="${road}"/>
+ <line class="sea" x1="0" y1="${Y(0)}" x2="520" y2="${Y(0)}"/><text class="sm seat" x="514" y="${Y(0) - 5}" text-anchor="end">sea level</text>
+ ${label("lJer", 6, Y(2300) + 16, "Jerusalem", "Jerusalem: paradise", "start")}
+ <text class="sm mut" x="6" y="${Y(2300) + 28}">about 2,300 ft</text>
+ <text class="sm mut" x="52" y="${Y(2620) - 34}" text-anchor="middle">Mount of Olives</text>
+ <text class="sm mut" x="86" y="${Y(2300) + 20}">Bethany</text>
+ <text class="sm mut" x="300" y="${Y(880) - 52}">Ascent of Blood</text>
+ <text class="sm mut" x="352" y="${yAt(352) + 34}">gorge of the Wadi Qelt</text>
+ ${label("lJcho", 514, 236, "Jericho", "Jericho: our mortality", "end")}
+ <text class="sm mut" x="514" y="248" text-anchor="end">1,200 ft below sea</text>
+ <g id="inn" class="inn mv" transform="translate(${INN},${yAt(INN)})"><rect x="-13" y="-20" width="26" height="18"/><path d="M-16,-20 L0,-31 L16,-20 Z"/>${label("lInn", 0, -36, "inn", "the Church")}</g>
+ <path id="det1" class="det p off" d="M182,${yAt(182)} Q${VX},${yAt(VX) - 44} 250,${yAt(250) - 4}"/>
+ <path id="det2" class="det l off" d="M187,${yAt(187)} Q${VX},${yAt(VX) - 28} 246,${yAt(246) - 2}"/>
+ <g id="rob" class="mv off">${[-16, 0, 16].map(d => `<g transform="translate(${d},0)">${person("rob")}</g>`).join("")}${label("lRob", 0, -30, "robbers", "the devil and his angels")}</g>
+ <g id="pri" class="mv off">${person("pri")}${label("lPri", 0, -28, "priest", "the Law")}<circle id="r1" class="ring off" style="stroke:var(--c1)" cx="0" cy="-12" r="15"/></g>
+ <g id="lev" class="mv off">${person("lev")}${label("lLev", 0, -28, "Levite", "the Prophets")}<circle id="r2" class="ring off" style="stroke:var(--c4)" cx="0" cy="-12" r="15"/></g>
+ <g id="don" class="mv off"><rect class="don" x="-12" y="-15" width="22" height="8" rx="3"/><rect class="don" x="8" y="-21" width="6" height="9" rx="2"/><line class="body rob" x1="-9" y1="-7" x2="-9" y2="0" style="stroke-width:2"/><line class="body rob" x1="6" y1="-7" x2="6" y2="0" style="stroke-width:2"/>${label("lDon", -2, 12, "his own animal", "his flesh")}</g>
+ <g id="man" class="mv">
+  <g id="manUp">${person("man")}</g>
+  <g id="manLie" class="off"><ellipse class="man" cx="2" cy="-3" rx="11" ry="3.2"/><circle class="man" cx="-12" cy="-4" r="4.6"/></g>
+  ${label("lMan", 0, -30, "traveler", "Adam (all of us)")}
+ </g>
+ <g id="sam" class="mv off">${person("sam")}${label("lSam", 0, -28, "Samaritan", "Christ, the “keeper”")}<circle id="r3" class="ring off" style="stroke:var(--c3)" cx="0" cy="-12" r="15"/></g>
+ <g id="care" class="off"><text class="care" x="${VX - 30}" y="${yAt(VX) - 40}">wine</text><text class="care" x="${VX - 4}" y="${yAt(VX) - 52}">oil</text><text class="care" x="${VX + 14}" y="${yAt(VX) - 40}">bandage</text></g>
+ <g id="coins" class="mv off"><circle class="coin" cx="${INN + 22}" cy="${yAt(INN) - 26}" r="5"/><circle class="coin" cx="${INN + 34}" cy="${yAt(INN) - 26}" r="5"/>${label("lCoin", INN + 30, yAt(INN) - 38, "two denarii", "two covenants", "start")}</g>
+ <g id="qbox" class="box off"><rect x="8" y="300" width="504" height="36" rx="5"/><text id="qt1" class="q" x="18" y="315"></text><text id="qt2" class="q" x="18" y="330"></text></g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+const dim = (id, on) => $(id).classList.toggle("dim", !!on);
+const at = (id, x, dy) => { $(id).style.transform = `translate(${x}px,${(yAt(x) + (dy || 0)).toFixed(1)}px)`; };
+const quote = (a, b) => { show("qbox", !!a); $("qt1").textContent = a || ""; $("qt2").textContent = b || ""; };
+const lie = on => { show("manUp", !on); show("manLie", on); };
+const labs = ["lJer", "lJcho", "lInn", "lRob", "lPri", "lLev", "lDon", "lMan", "lSam", "lCoin"];
+function lens(m) {
+ for (const id of labs) { const t = $(id); t.textContent = m ? t.dataset.a : t.dataset.p; t.classList.toggle("alg", !!m); }
+ document.querySelectorAll("#lens button").forEach(b => { const on = +b.dataset.m === m; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
+
+function scene(i) {
+ lens(0);
+ ["rob", "pri", "lev", "sam", "don", "care", "coins", "det1", "det2", "r1", "r2", "r3"].forEach(id => show(id, false));
+ ["rob", "pri", "lev"].forEach(id => dim(id, false));
+ lie(false); at("man", 24); quote(null);
+ if (i === 0) quote("“Teacher, what shall I do to inherit eternal life?”", "“Who is my neighbor?”");
+ if (i === 1) { at("man", 170); quote("“A certain man was going down from Jerusalem to Jericho...”"); }
+ if (i >= 2) { at("man", VX); lie(true); }
+ if (i === 2) { show("rob", true); at("rob", 238, -2); quote("“...who both stripped him and beat him, and departed,", "leaving him half dead.”"); }
+ if (i === 3) { show("pri", true); show("det1", true); at("pri", 252, -4); quote("“When he saw him, he passed by on the other side.”"); }
+ if (i === 4) { show("pri", true); dim("pri", true); at("pri", 340); show("lev", true); show("det2", true); at("lev", 248, -2); quote("“In the same way a Levite also, when he came to the place and saw him,", "passed by on the other side.”"); }
+ if (i >= 5) { show("pri", true); show("lev", true); dim("pri", true); dim("lev", true); at("pri", 400); at("lev", 362); show("sam", true); at("sam", VX + 16); show("don", true); at("don", VX + 34); }
+ if (i === 5) quote("“But a certain Samaritan, as he traveled, came where he was.", "When he saw him, he was moved with compassion.”");
+ if (i === 6) { show("care", true); quote("“...and bound up his wounds, pouring on oil and wine.”"); }
+ if (i >= 7) { lie(false); at("don", INN - 12); at("man", INN - 14, -10); at("sam", INN - 30); }
+ if (i === 7) quote("“He set him on his own animal, brought him to an inn,", "and took care of him.”");
+ if (i === 8) { show("coins", true); quote("“Take care of him. Whatever you spend beyond that,", "I will repay you when I return.”"); }
+ if (i === 9) { ["r1", "r2", "r3"].forEach(id => show(id, true)); dim("pri", false); dim("lev", false); quote("“Which of these three... seemed to be a neighbor?”", "“He who showed mercy on him.”"); }
+ if (i === 10) { show("coins", true); quote("“Go and do likewise.”"); }
+}
+
+const steps = Scene.stepper("steps", [
+ {t:"Verses 25–29", h:"Two questions", p:"An expert in the Law tests Jesus. Jesus makes him answer from the Law: love God, and your neighbor as yourself. “Do this, and you will live.” Wanting to justify himself, the lawyer asks where the duty stops.", s:c("Robertson","rwp",6703,"emphasis on") + " · " + c("Robertson","rwp",6751,"split hairs") + " · " + c("Plummer","plummer",23652,"put himself in the right")},
+ {t:"Verse 30", h:"Going down from Jerusalem", p:"The road climbs over the Mount of Olives, then drops through desert, about 3,000 feet or more, to the plain of Jericho far below sea level. Jesus' hearers knew it: “the usual pilgrim route.”", s:c("Plummer","plummer",23734,"descends 3000 feet") + " · " + c("Smith","smith",12021,"shortest road from Jericho to Jerusalem") + " · " + c("Farrar","farrar",12272,"strictly accurate")},
+ {t:"Verse 30", h:"Robbers, and a man half dead", p:"About halfway down, caves and sharp turns gave “safe cover and retreat for robbers.” They took his clothes as well as his money, beat him, and left him <i>hēmithanē</i>, “half dead,” a word only here in the New Testament.", s:c("Plummer","plummer",23736,"safe cover") + " · " + c("Robertson","rwp",6772,"meanest sort of robbers") + " · " + c("Robertson","rwp",6781,"Half-dead")},
+ {t:"Verse 31", h:"A priest passes on the other side", p:"“By coincidence” a priest comes down the same road, from Jerusalem. He sees, then <i>antiparēlthen</i>: he came alongside and stepped over to the opposite side of the road. Jesus gives no reason.", s:c("Robertson","rwp",6786,"by way of coincidence") + " · " + c("Robertson","rwp",6793,"came") + " · " + c("Plummer","plummer",23771,"his way from Jerusalem")},
+ {t:"Verse 32", h:"A Levite comes, looks, and passes", p:"The same verb again, “a rhetorical monotony”: such is the way of the world. The Levite seems to have come up close and looked first, “a further aggravation.”", s:c("Bruce","bruce",12268,"monotony") + " · " + c("JFB","jfb",1238,"further aggravation") + " · " + c("Plummer","plummer",23783,"more heartless than the priest")},
+ {t:"Verse 33", h:"“But a Samaritan...”", p:"In the Greek the word “Samaritan” comes first. “Of all men in the world to do a neighbourly act!” He “did not sidestep or dodge him.” He is moved with compassion, the verb Luke uses of Jesus at Nain and of the prodigal's father.", s:c("Edersheim","elt",49132,"emphasise the contrast") + " · " + c("Robertson","rwp",6801,"Of all men in") + " · " + c("Robertson","rwp",6804,"sidestep") + " · " + c("Plummer","plummer",23799,"Directly he saw him")},
+ {t:"Verse 34", h:"Wine, oil, a bandage", p:"He does a doctor's work with what travelers carried: wine to clean, oil to soothe, mixed as a salve, and the wounds bound up. Luke uses the medical writers' own words for “bound up,” “wounds” and “pouring on.”", s:c("Hobart","hobart",3614,"Wine and oil were usual remedies") + " · " + c("JFB","jfb",1250,"the wine to cleanse the wounds") + " · " + c("Godet","godet2",2147,"provision  for  a  journey")},
+ {t:"Verse 34", h:"His own animal; the inn", p:"He lifts the man onto his own donkey and walks beside him to an inn. A ruined khan about halfway down, the Khan el Ahmar, is “one of the sites for the Inn of the Good Samaritan.” He nurses him himself that evening.", s:c("Farrar","farrar",12382,"lifting") + " · " + c("Smith","smith",12072,"one of the sites for the Inn of the Good Samaritan") + " · " + c("Edersheim","elt",48941,"tended the wounded")},
+ {t:"Verse 35", h:"Two denarii and a promise", p:"Next morning he gives the innkeeper two denarii, “a labourer's wages for two days,” and promises to repay whatever more is spent. “What he had paid was merely by way of pledge.”", s:c("Edersheim","elt",48945,"labourer's wages for two days") + " · " + c("Robertson","rwp",6846,"merely by way of pledge") + " · " + c("Bruce","bruce",12403,"a regular customer")},
+ {t:"Verses 36–37", h:"Which one became a neighbor?", p:"Jesus turns the lawyer's question around: not whom must I love, but who acted in love? The lawyer “gulped at the word ‘Samaritan’ and refused to say that.” He says, “He who showed mercy.”", s:c("Plummer","plummer",23869,"To whom am I neighbour") + " · " + c("Robertson","rwp",6866,"gulped at the word")},
+ {t:"Verse 37", h:"“Go and do likewise”", p:"A present imperative: keep on doing it, “no single act, but lifelong conduct.” Jesus does not add “and you will live,” as in verse 28: the story is about who my neighbor is, not how to earn eternal life.", s:c("Plummer","plummer",23901,"habitually do likewise") + " · " + c("Godet","godet2",2194,"beneficence  does  not")}
+], scene, {unit:"Moment", next:"Next moment"});
+
+const ALLEG = "Augustine, in the Catena: the man is Adam; Jerusalem the city of peace he fell from; Jericho, which he took to mean “moon,” our mortal life; the robbers the devil and his angels; the priest and Levite the Law and the Prophets, which could not heal; the Samaritan, which he took to mean “keeper,” Christ. Chrysostom: the inn is the Church. Ambrose: the two pence are the two covenants. This is the Fathers' reading, not the point Jesus draws in verse 37. " + c("Augustine","catena",4175,"that man is taken for Adam himself") + " · " + c("Chrysostom","catena",4251,"the Inn is the Church") + " · " + c("Ambrose","catena",4255,"the two pence are the two covenants") + " · " + c("Plummer","plummer",23912,"permissible so long");
+for (const b of document.querySelectorAll("#lens button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => {
+  const m = +b.dataset.m;
+  if (!m) { steps.show(steps.index); return; }
+  scene(9); ["r1", "r2", "r3"].forEach(id => show(id, false)); show("rob", true); dim("rob", true); at("rob", 196, -2); show("coins", true); quote(null); lens(1);
+  steps.custom("The Fathers' reading", "The same picture, read as an allegory", ALLEG + " <span class='src'>Press The story, or Next moment, to return.</span>");
+ });
+}
+lens(0);
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["25", "“lawyer”", "<i>nomikos</i>", "“One skilled in the law,” the same as a scribe. " + c("Robertson","rwp",3442,"one skilled in the law")],
+ ["25", "“tested him”", "<i>ekpeirazōn</i>", "Present participle: “trying to tempt him.” " + c("Robertson","rwp",6694,"trying to tempt him")],
+ ["25", "“what shall I do”", "<i>ti poiēsas</i>", "“By doing what?” as if one heroic act would secure it. " + c("Plummer","plummer",23588,"What heroic act")],
+ ["26", "“How do you read it?”", "<i>pōs anaginōskeis</i>", "A rabbinic formula for asking for a proof text. " + c("Robertson","rwp",6712,"The rabbis had a formula")],
+ ["28", "“Do this”", "<i>touto poiei</i>", "Present imperative: keep on doing it, always. " + c("Robertson","rwp",6737,"keep on doing this")],
+ ["29", "“neighbor”", "<i>plēsion</i>", "“The one who is near.” " + c("Robertson","rwp",6756,"the one who is near")],
+ ["30", "“robbers”", "<i>lēistai</i>", "Bandits, “not petty thieves.” " + c("Robertson","rwp",6771,"not petty")],
+ ["30", "“half dead”", "<i>hēmithanē</i>", "Only here in the New Testament; Galen uses it of travelers. " + c("Hobart","hobart",3544,"half dead")],
+ ["31", "“by chance”", "<i>kata synkyrian</i>", "“By coincidence”: God's providing through circumstances. " + c("Edersheim","elt",48905,"concurrence,' much like")],
+ ["31", "“passed by on the other side”", "<i>antiparēlthen</i>", "Came alongside, then crossed to the opposite side. " + c("Robertson","rwp",6790,"antiparelthen")],
+ ["33", "“moved with compassion”", "<i>esplanchnisthē</i>", "The verb of 7:13 and 15:20. " + c("Greek 7:13","grc",337) + "; " + c("Greek 15:20","grc",761)],
+ ["34", "“inn”", "<i>pandocheion</i>", "“Receiving all comers”: an inn with a host, not just a shelter. " + c("Bruce","bruce",12387,"not merely a khan")],
+ ["35", "“two denarii”", "<i>dyo dēnaria</i>", "Two days' wages for a laborer. " + c("Edersheim","elt",48945,"labourer's wages for two days")],
+ ["36", "“became a neighbor”", "<i>plēsion gegonenai</i>", "“Became neighbour, proved neighbour.” " + c("Plummer","plummer",23879,"proved neighbour")],
+ ["37", "“showed mercy”", "<i>poiēsas to eleos</i>", "A Hebrew-flavored phrase found only in Luke; as in 1:72. " + c("Plummer","plummer",23891,"Hebraistic")]
+]);
+
+// ---------- Medical words ----------
+Scene.rows("med", [
+ ["<i>katadeō</i>, “bound up”", "To bind down a wound", "“Used in medical language of binding up wounds, ulcers, &amp;c.” " + c("Hobart","hobart",3553,"used in medical lan")],
+ ["<i>trauma</i>, “wound”", "A wound", "“The only place in the N. T. where the word” occurs. " + c("Hobart","hobart",3580,"only place in the N. T. where the")],
+ ["<i>epicheō</i>, “pouring on”", "To pour over", "“Of frequent occurrence in the medical writers,” often with oil or wine. " + c("Hobart","hobart",3596,"is of frequent occurrence")],
+ ["<i>hēmithanēs</i>, “half dead”", "Half dead", "Galen of sick travelers reaching an inn. " + c("Hobart","hobart",3544,"half dead")],
+ ["<i>epimeleomai</i>, “take care of”", "To care for", "“The care taken by physicians and others of the sick.” " + c("Hobart","hobart",3665,"care taken by physicians")],
+ ["<i>epanerchomai</i>, “return”", "To come back", "A term for diseases that return. " + c("Hobart","hobart",3693,"technically applied to a class of diseases")],
+ ["<i>periepesen</i>, “fell among”", "Fell in with, was surrounded by", "Hobart lists it; Plummer says it is “incorrect to classify” it as a medical word. " + c("Plummer","plummer",23718,"medical word")]
+]);
+
+// ---------- Timeline ----------
+Scene.timeline("tl", [
+ {l:"Men of Samaria carry Judah's captives to Jericho (2 Chr 28)", a:-740, b:-732},
+ {l:"Samaria falls; Israel deported (721 BC)", a:-724, b:-720, k:"key"},
+ {l:"Assyria settles foreigners in Samaria (677 BC)", a:-680, b:-674},
+ {l:"After the exile, Samaritan help is refused", a:-538, b:-516},
+ {l:"The Gerizim temple destroyed (130 BC)", a:-132, b:-128},
+ {l:"The parable", a:30, b:33, k:"key"},
+ {l:"Samaritans kill Galilean pilgrims (Josephus)", a:49, b:53, k:"after"}
+], -760, 80, [-700, -500, -300, -100, 1]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"Start of the road, about 2,300 feet above sea level. " + c("Smith","smith",18412,"Jerusalem is 2300 feet above the sea"), o:[-10,-10,"end"]},
+ {n:"Bethany", lon:35.262, lat:31.771, r:"On the road over the Mount of Olives; the next scene (10:38) is probably here. " + c("Farrar","farrar",12432,"Undoubtedly Bethany") + " · " + c("Plummer","plummer",23711,"Bethany is on it"), o:[8,18,"start"]},
+ {n:"Khan el Ahmar", lon:35.343, lat:31.818, r:"The Red Khan, below Tala'at ed Dumm, the “Ascent of Blood” (Old Testament Ma'aleh Adummim): “one of the sites for the Inn of the Good Samaritan.” The parable's inn has no certain site. " + c("Smith","smith",12072,"one of the sites for the Inn of the Good Samaritan") + " · " + c("Smith","smith",12075,"Ma'aleh Adumm"), o:[0,-14,"middle"]},
+ {n:"Wadi Qelt", lon:35.414, lat:31.845, r:"The deep gorge whose cave-riddled sides were “the resort of freebooters and outlaws.” " + c("Plummer","plummer",23729,"Wady Kelt"), o:[6,20,"middle"]},
+ {n:"Jericho (Herod's)", lon:35.437, lat:31.853, r:"The New Testament city, “some distance to the south-east of the ancient one”: palms, balsam, Herod's palaces; home to many priests. " + c("Easton","easton",9290,"In New Testament times Jericho") + " · " + c("Smith","smith",12119,"gateway of a province"), o:[10,18,"start"]},
+ {n:"Old Testament Jericho", lon:35.444, lat:31.871, r:"Joshua's Jericho, by Elisha's Fountain; the “city of palm trees” of 2 Chronicles 28:15. " + c("Easton","easton",9258,"Elisha's Fountain") + " · " + c("Smith","smith",12122,"City of Palms"), o:[-8,-10,"end"]}
+], {route:["Jerusalem", "Bethany", "Khan el Ahmar", "Wadi Qelt", "Jericho (Herod's)"]}, "places");
+
+// ---------- Allegory table ----------
+Scene.rows("alleg", [
+ ["The man", "Adam, the human race", c("Augustine","catena",4175,"that man is taken for Adam himself")],
+ ["Jerusalem; going down", "The heavenly city of peace; the fall", c("Augustine","catena",4175,"Jerusalem, the city of peace") + " · " + c("Pseudo-Augustine","catena",4177,"sight of peace")],
+ ["Jericho", "The world, our mortality (taken to mean “moon”)", c("Augustine","catena",4175,"Jericho is interpreted to be the moon")],
+ ["The robbers", "The devil and his angels", c("Augustine","catena",4189,"the devil and his angels")],
+ ["Half dead", "Alive in knowing God, dead in sin", c("Augustine","catena",4191,"leaving him half dead")],
+ ["Priest and Levite", "The Law and the Prophets (Augustine); Aaron and Moses (Chrysostom)", c("Augustine","catena",4207,"By the Priest the Law is signified") + " · " + c("Chrysostom","catena",4203,"Aaron the high priest")],
+ ["The Samaritan", "Christ, the “keeper” (John 8:48)", c("Augustine","catena",4215,"Samaritan is interpreted to be keeper")],
+ ["Oil and wine", "Hope and fervor (Augustine); his blood and the anointing (Chrysostom)", c("Augustine","catena",4233,"oil is the consolation of a good hope") + " · " + c("Chrysostom","catena",4241,"the blood of His passion")],
+ ["His own animal", "Christ's flesh, the incarnation", c("Augustine","catena",4245,"His beast is our flesh")],
+ ["The inn; the innkeeper", "The Church; the Apostle", c("Chrysostom","catena",4251,"the Inn is the Church") + " · " + c("Augustine","catena",4261,"The inn-keeper was the Apostle")],
+ ["Two denarii", "The two covenants (Ambrose); the two commandments of love (Augustine)", c("Ambrose","catena",4255,"the two pence are the two covenants") + " · " + c("Augustine","catena",4257,"two commandments of love")],
+ ["“When I return”", "Christ's return at the judgment", c("Ambrose","catena",4263,"Judgment day")]
+]);
+
+Scene.points("theo", [
+ ["The Law's answer is right, and no one keeps it.", "“There was only one trouble with the lawyer's answer. No one ever did or ever can ‘do’ what the law lays down... To slip once is to fail” (" + c("Robertson","rwp",6739,"only one trouble") + "). “The fault lies not in the doctrine of the Law, but in men” (" + c("Calvin","calvin3",2221,"fault lies not in the") + "). To hear any other answer “would have required a sense of sin” (" + c("Edersheim","elt",48840,"No other answer could have been given") + ")."],
+ ["The parable answers the second question, not the first.", "It “in no way implies that works of benevolence secure eternal life. It is an answer to the new question” (" + c("Plummer","plummer",23675,"not an answer to the original question") + "). That is why Jesus ends with “do likewise” but not “and you will live”: “beneficence does not give life or salvation” (" + c("Godet","godet2",2194,"beneficence  does  not") + ")."],
+ ["A neighbor is anyone in need, and being a neighbor is something you do.", "“To make any person our neighbor... it is enough that he be, a man” (" + c("Calvin","calvin3",2255,"it is enough that he be, a man") + "). “Relationship does not make a neighbor, but compassion” (" + c("Ambrose","catena",4271,"relationship does not make a neighbor") + "). And it runs both ways: if a Samaritan helps a Jew, “a Jew does not well if he refuses in like manner to help a distressed Samaritan” (" + c("Henry","henry",1476,"Christ sends him to school to a Samaritan") + ")."],
+ ["The outsider keeps the Law the insiders break.", "“This ignorant Samaritan naturally... possessed the light which the Rabbins had not found” (" + c("Godet","godet2",2091,"This  ignorant") + "). “Vain is the dignity of the Priesthood, and the knowledge of the Law, unless they are confirmed by good works” (" + c("Cyril","catena",4267,"vain is the dignity of the Priesthood") + "). Luke keeps showing it: the Samaritan leper who alone gives thanks (" + c("17:16","web",826) + "); salvation “not the exclusive privilege of the Jew” (" + c("Plummer","plummer",23674,"exclusive privilege") + ")."],
+ ["Mercy is done, not defined.", "The lawyer began, “What shall I <i>do</i>?” and ends hearing “<i>Do</i> likewise.” His own answer, “he who did mercy,” uses the phrase of Zechariah's song (" + c("1:72","web",76) + "; " + c("Plummer","plummer",23891,"Hebraistic") + "). It is “no single act, but lifelong conduct” (" + c("Plummer","plummer",23902,"lifelong conduct") + "). This parable “has built the world's hospitals” (" + c("Robertson","rwp",6869,"built the world") + ")."],
+ ["A rebuke for James and John, and a pair with Martha and Mary.", "Just before, the disciples wanted fire on a Samaritan village (Scene 38); now a Samaritan is the hero: “a gentle rebuke to James and John” (" + c("Plummer","plummer",23806,"gentle rebuke to James and John") + "). Right after comes Mary at Jesus' feet (Scene 42): “Mere benevolence, such as that of the Samaritan, is not enough. It must be united with... habitual communion with the Divine” (" + c("Plummer","plummer",23941,"Mere benevolence") + "; " + c("Bruce","bruce",12081,"form a pair") + ")."]
+]);
+
+Scene.qa("qa", [
+ ["What is a “lawyer” here?", "Not a courtroom lawyer: an expert in the Law of Moses, the same as a scribe.", c("Easton","easton",10757,"identical") + "; " + c("Robertson","rwp",3442,"one skilled in the law")],
+ ["What was wrong with his first question?", "“What shall I do?” assumes eternal life is earned by some deed.", c("Robertson","rwp",6703,"emphasis on") + "; " + c("Edersheim","elt",48793,"reward of merit")],
+ ["Where do the two commandments come from?", "Deuteronomy 6:5, the <i>Shema</i>, said morning and evening, and Leviticus 19:18.", c("Deuteronomy 6:5","deut",98,"Deuteronomy 6:5") + "; " + c("Leviticus 19:18","lev",1018,"Leviticus 19:17-18") + "; " + c("Godet","godet2",2008,"morning  and")],
+ ["So can we earn eternal life by loving?", "The Law's standard is right, but no one keeps it perfectly. Jesus let the lawyer feel that, and the parable does not teach that kindness earns heaven.", c("Robertson","rwp",6739,"only one trouble") + "; " + c("Plummer","plummer",23675,"not an answer to the original question")],
+ ["How far and how steep was the road?", "The sources say 15 to 21 miles, about six hours on foot, dropping about 3,000 feet or more through desert.", c("Plummer","plummer",23734,"descends 3000 feet") + "; " + c("Edersheim","elt",54607,"only about six hours from Jerusalem")],
+ ["Was the road really dangerous?", "Yes. Caves and sharp turns hid robbers, and one stretch was called the Ascent of Blood. A traveler was murdered there in 1820.", c("Smith","smith",12051,"Ascent of Blood") + "; " + c("Farrar","farrar",12281,"Henniker")],
+ ["Why a priest and a Levite?", "Many priests lived at Jericho and used this road. Those who should have shown mercy first did not.", c("Edersheim, Temple","etemple",1907,"about one half of") + "; " + c("Clarke","clarke",2748,"most obliged to perform works of mercy")],
+ ["Why did they pass by?", "Jesus does not say. Commentators suggest fear of corpse defilement, fear of robbers, or not wanting trouble. The Law told them to help.", c("Robertson","rwp",6795,"ceremonial contamination") + "; " + c("JFB","jfb",1246,"It is not safe to be lingering here") + "; " + c("JFB","jfb",1240,"even of the beast")],
+ ["Why make a Samaritan the hero?", "Jews and Samaritans had hated each other for centuries. He was the last person the lawyer would expect to help a Jew.", c("Barnes","barnes",3475,"most inveterate foes") + "; " + c("Easton","easton",15653,"bitter enmity")],
+ ["Why oil and wine?", "Ordinary first aid: wine to clean, oil to soothe. Travelers carried both.", c("Hobart","hobart",3614,"Wine and oil were usual remedies") + "; " + c("Godet","godet2",2147,"provision  for  a  journey")],
+ ["How much were two denarii?", "Two days' wages for a laborer; enough for some days at the inn.", c("Edersheim","elt",48945,"labourer's wages for two days") + "; " + c("JFB","jfb",1256,"several days' support")],
+ ["Is the inn a real place?", "A ruined khan about halfway down, the Khan el Ahmar, is traditionally shown. The story's site cannot be proved.", c("Smith","smith",12072,"one of the sites for the Inn of the Good Samaritan") + "; " + c("Robertson","rwp",6830,"ruins of two inns")],
+ ["Why didn't the lawyer say “the Samaritan”?", "He could not bring himself to say the hated name. Bruce thinks his phrase still says what makes a neighbor.", c("Plummer","plummer",23887,"avoids using the hateful") + "; " + c("Bruce","bruce",12423,"expresses the essence of neighbourhood")],
+ ["Is the Samaritan really Jesus?", "That is the Fathers' reading. Jesus' own point is “go and do likewise.” Many accept the Christ-reading as an application, not the meaning.", c("Augustine","catena",4215,"Samaritan is interpreted to be keeper") + "; " + c("Plummer","plummer",23914,"unique realization of the Good Samaritan") + "; " + c("Calvin","calvin3",2313,"deeper reverence for Scripture")],
+ ["Did it really happen?", "It is told as a story. Plummer, Clarke and Henry think it may have been a real case; Bruce calls it an example story.", c("Plummer","plummer",23680,"not fiction, but history") + "; " + c("Bruce","bruce",12209,"an example rather than a symbol")]
+]);
+
+Scene.rows("callbacks", [
+ ["10:27", "Deut 6:5<br><span class='src'>" + c("Deuteronomy","deut",98,"Deuteronomy 6:5") + "</span>", "“Love Yahweh your God with all your heart, with all your soul, and with all your might.” The <i>Shema</i>, said twice daily; the Greek Old Testament's “mind” gives Luke's fourth term. " + c("Henry","deut",121,"Blessed are we, who every morning") + " · " + c("Godet","godet2",2019,"translate"), "Quotation"],
+ ["10:27", "Lev 19:18<br><span class='src'>" + c("Leviticus","lev",1018,"Leviticus 19:17-18") + "</span>", "“Love your neighbor as yourself,” in a verse about “the children of your people”: the very limit the lawyer hoped to keep. " + c("JFB on Leviticus","lev",1074,"restricted its meaning"), "Quotation"],
+ ["10:28", "Lev 18:5<br><span class='src'>" + c("Leviticus","lev",983,"Leviticus 18:5") + "</span>", "“Which if a man does, he shall live in them.” Echoed, not quoted. " + c("Plummer","plummer",23645,"Lev. xviii. 5"), "Allusion (index: quotation)"],
+ ["10:31–32", "Lev 21:1–3<br><span class='src'>" + c("Leviticus","lev",1092,"Leviticus 21:1-3") + "</span>", "A priest may not defile himself for the dead except close kin. The usual explanation of the priest's conduct. " + c("Robertson","rwp",6795,"ceremonial contamination"), "Law"],
+ ["10:31–32", "Num 19:11–16<br><span class='src'>" + c("Numbers","num",810,"Numbers 19:11-16") + "</span>", "Touching a body, even “in the open field,” makes one unclean seven days. " + c("Edersheim, Temple","etemple",9525,"For priests and Nazarites"), "Law"],
+ ["10:33", "2 Kgs 17:24–41<br><span class='src'>" + c("2 Kings","kgs2",1189,"2 Kings 17:24-41") + "</span>", "Foreigners from Cuthah and elsewhere settled in Samaria: the origin of the Samaritans and of the Jewish name “Cuthites.” " + c("Farrar","farrar",11723,"Cuthites"), "Background"],
+ ["10:33–35", "2 Chr 28:15<br><span class='src'>" + c("2 Chronicles","chr2",107,"2 Chronicles 28:15") + "</span>", "Men of Samaria clothe, feed, anoint and carry wounded Judeans on donkeys to Jericho. See the ledger above, with its cautions.", "Pattern"],
+ ["10:31–34", "Exod 23:4–5<br><span class='src'>" + c("Exodus","exod",3107,"Exodus 23:4-5") + "</span>", "Help your enemy's fallen donkey: “thou shalt not pass by it” (Greek Old Testament). The rabbis argued over this verse when limiting “neighbor.” " + c("Greek OT","exod",3121,"thou shalt not pass by it") + " · " + c("Edersheim","elt",48881,"Exod. xxiii. 5") + " <span class='flag'>Not yet in the index</span>", "Law"],
+ ["10:31–32", "Deut 22:4<br><span class='src'>" + c("Deuteronomy","deut",893,"Deuteronomy 22:4") + "</span>", "Do not see your brother's donkey fallen by the way “and hide yourself from them.” " + c("JFB","jfb",1240,"De 22:4") + " <span class='flag'>Not yet in the index</span>", "Law"],
+ ["10:37", "Hos 6:6; Mic 6:8<br><span class='src'>" + c("Micah","mic",236,"Micah 6:8") + "</span>", "“I desire mercy, and not sacrifice” (Hosea 6:6, not in the archive's Old Testament files); “to love mercy” (Micah 6:8). " + c("JFB","jfb",1234,"mercy and not sacrifice") + " · " + c("Barnes","barnes",3515,"Hos 6:6, Mic 6:8") + " <span class='flag'>Not yet in the index</span>", "Allusion"],
+ ["10:33", "Isa 58:7<br><span class='src'>" + c("Isaiah","isa",4710,"Isaiah 58:6-7") + "</span>", "“When you see the naked, that you cover him; and that you not hide yourself from your own flesh.” " + c("Farrar","farrar",12319,"Is. Iviii. 7") + " <span class='flag'>Not yet in the index</span>", "Allusion"],
+ ["10:34", "Isa 1:6", "Wounds “not... bandaged, or soothed with oil”: oil as medicine. Not in the archive's Old Testament files. " + c("Easton","easton",13151,"medicinal purposes") + " · " + c("JFB","jfb",1250,"Is 1:6") + " <span class='flag'>Not yet in the index</span>", "Custom"],
+ ["10:29", "Lev 19:34", "Love the foreigner “as yourself,” in the same chapter as 19:18. Not in the archive's Old Testament files. " + c("TSK","tsk",1021,"Le 19:34") + " <span class='flag'>Not yet in the index</span>", "Law"]
+]);
+
+Scene.cards("ideas", [
+ ["The descent", "A side-view walk from Jerusalem down to Jericho: the Mount of Olives, Bethany, the Ascent of Blood, the khan, the Wadi Qelt gorge, the sea-level line, the palms of Jericho. The heat rises as the player goes down."],
+ ["Three travelers, one spot", "Each traveler arrives at the same place. The priest's and Levite's thought bubbles show the excuses the commentators suggest; the Samaritan's says only “moved with compassion.”"],
+ ["First aid in Luke's words", "Clean with wine, soothe with oil, bind, lift onto the donkey. Each step unlocks a “Luke the physician” card with the Greek medical word."],
+ ["The inn ledger", "Two silver denarii on the counter, “two days' wages,” and an open line: “Whatever you spend beyond that, I will repay.”"],
+ ["Flip the question", "A card reads “Who is my neighbor?” The player flips it to “Whose neighbor am I?” Then the lawyer must answer, and refuses to say “Samaritan.”"],
+ ["Two lenses", "A toggle between the story and the Fathers' reading that relabels every figure, with a note that the second is a later Christian meditation."],
+ ["Collectibles", "A <i>Shema</i> card (Deut 6:5); a 2 Chronicles 28:15 “to Jericho on donkeys” card; a Jericho place card that returns with the blind man and Zacchaeus; a “Samaritans in Luke” thread (9:52; 10:33; 17:16)."]
+]);
+
+Scene.sources("srcs", {rwp:"Greek words; the lawyer's loophole; corpse contamination; the medical detail; the inns", plummer:"The lawyer; Maimonides; the road (Tristram); history not fiction; the moral; the allegory", godet2:"Four powers; the parable answers the second question; no “and you will live”", farrar:"The road; robbers; the priest's and Levite's motives; Samaritans; the two pence", bruce:"An example story; the equipped traveler; oil and wine mixed; neighbour is who neighbour does", calvin3:"The Law and justification; every human being a neighbor; against the allegories", elt:"The lawyer; limits on neighbor; the road; the inn; two dinars; priests at Jericho; Samaritans", etemple:"Priests at Jericho; corpse defilement", catena:"The Fathers' allegory and sayings", hobart:"Luke's medical words; oil and wine", smith:"The road; the Ascent of Blood; Khan el Ahmar; Jericho", easton:"Inn, Jericho, Lawyer, Oil, Samaritans", jos:"Jewish–Samaritan violence", jfb:"Motives; oil and wine; the lawyer's evasion", henry:"Motives; the application to Christ", barnes:"Distance; priests at Jericho; Hackett on the road", clarke:"The allegory and its critics", tsk:"Cross-references"});
+Scene.done();
+}
+</script>
+</body>
+</html>

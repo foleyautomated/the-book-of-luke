@@ -1,0 +1,35 @@
+# Review notes from the scene studies
+
+Points the scene writers raised that need a decision or a cross-scene fix. The reference index (`data/luke-ot-references.tsv`) and predictions file (`data/luke-predictions.tsv`) have **not** been edited yet; each scene's notes list its own proposed additions under "Not yet in the index", so those are not repeated here.
+
+## Fix across scenes
+
+- **Moses' date.** Scene 36 labels Moses "c. 1400 BC"; `docs/dating.md` puts the Exodus at c. 1446 BC (and Deuteronomy c. 1406 BC). Align the labels.
+- **Ain Karim / Ein Karem.** Scene 2 says the tradition is not in the archive; Farrar and Plummer mention it (found in Scene 4).
+- **The three names (Scene 2).** Marked as my observation; Farrar reports it (`farrar-cambridge-luke.txt` L3313, found in Scene 5). Can now be cited.
+- **Capernaum.** Scenes 15, 16, 24 flag Tell Hum as the modern consensus; G. A. Smith favored Khan Minyeh. Keep the flags consistent.
+
+## Index entries questioned (consider downgrading or relabeling)
+
+| Luke | Old Testament | Issue | Scene |
+|---|---|---|---|
+| 1:43, 1:56 | 2 Sam 6:9, 11 (ark) | No commentary in the archive supports it | 4 |
+| 2:7 | Isa 1:3 | No commentary support; later Christian association | 6 |
+| 2:8 | Mic 4:8 | In Micah the tower is Zion; background, not allusion | 7 |
+| 2:22 | Mal 3:1 | Luke doesn't quote it; devotional only | 8 |
+| 3:22 | Gen 22:2 | No commentary support; "possible allusion" | 11 |
+| 3:22 | Ps 2:7, Isa 42:1 | "allusion, fulfilled" fits better than "quote" | 11, 36 |
+| 4:34 | 1 Kgs 17:18 | Common idiom; possible echo only | 15 |
+| 4:40 | Isa 53:4 | Matthew draws the link, not Luke | 16 |
+| 5:10 | Jer 16:16 | In Jeremiah the fishers bring judgment; a reversal | 17 |
+| 7:16 | Deut 18:15 | Crowd says "a great prophet"; fulfillment is 9:35 | 25 |
+| 8:44 | Mal 4:2 | Only Henry reports "some" apply it; no Luke commentator | 32 |
+| 9:22 | Isa 53:3 ("rejected") | The verb comes from Ps 118:22; Isaiah gives the pattern | 35 |
+| 9:51 | Isa 50:7 | Shared idiom; "allusion (messianic)" more exact | 38 |
+| 10:19 | Gen 3:15 | Sources call it a foretaste; "allusion" or "pattern" fits better than fulfillment | 40 |
+| 10:28 | Lev 18:5 | An echo in Jesus' own words; "allusion", not "quote" | 41 |
+| 10:… | (more to come) | | |
+
+## Predictions to add
+
+- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40).
