@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 34 breakdown: Feeding of the five thousand</title>
+<meta name="description" content="Luke 9:10–17: near Bethsaida, Jesus feeds five thousand men with five barley loaves and two fish, seated in companies of fifty, with twelve baskets left over. Follow the day from the Twelve's return to the baskets, compare Elisha and Moses, and see the four actions Luke repeats at the Last Supper and Emmaus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the north end of the lake, then the plain with the crowd in companies. */
+#pic .bgp{fill:light-dark(#f3ecdc,#221c14)}
+#pic .land{fill:light-dark(#e8dcc0,#2b2418)}
+#pic .water{fill:light-dark(#c6dfe8,#12313c)}
+#pic .grass{fill:light-dark(#dbe6bf,#1f2b18)}
+#pic .hill{fill:light-dark(#c4d49c,#2d3d22)}
+#pic .river{fill:none;stroke:light-dark(#7fb3c8,#3d7f96);stroke-width:5;stroke-linecap:round}
+#pic .border{fill:none;stroke:var(--purple);stroke-width:1.4;stroke-dasharray:5 4}
+#pic .boatp{fill:none;stroke:var(--c1);stroke-width:2.2;stroke-dasharray:7 5}
+#pic .footp{fill:none;stroke:var(--red);stroke-width:2.2;stroke-dasharray:1 5;stroke-linecap:round}
+#pic .town{fill:light-dark(#d9c9a3,#3a3021);stroke:light-dark(#8a7552,#8d7a58)}
+#pic .p{stroke:light-dark(#3b2e17,#fff);stroke-width:1}
+#pic .jes{fill:var(--red)}
+#pic .dis{fill:var(--c2)}
+#pic .walker{fill:light-dark(#8a7552,#c8b48a)}
+#pic .grp rect{fill:light-dark(#9a8a6c,#8f826a);transition:fill .5s}
+#pic .fed .grp rect{fill:light-dark(#c9a46a,#d9b26a)}
+#pic .loaf{fill:light-dark(#c9a46a,#c99a55);stroke:light-dark(#6d4f22,#f0d39a);stroke-width:1}
+#pic .fish{fill:light-dark(#7d98a3,#a8c3cd);stroke:light-dark(#38505a,#e3f0f5);stroke-width:1}
+#pic .bask{fill:light-dark(#b98552,#8a5a2b);stroke:light-dark(#4f3216,#e0b27c);stroke-width:1.2}
+#pic .weave{fill:none;stroke:light-dark(#4f3216,#e0b27c);stroke-width:.8}
+#pic .sun{fill:light-dark(#e8b84a,#e39a3a)}
+#pic .give{fill:none;stroke:var(--red);stroke-width:1.3;stroke-dasharray:3 3}
+#pic .up{fill:none;stroke:var(--red);stroke-width:1.6}
+#pic .box rect{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .verb{font-weight:700;fill:var(--red)}
+#pic .big{font-size:14px;font-weight:700}
+#pic .sm{font-size:11px}
+#pic .xs{font-size:10px}
+#pic .mut{opacity:.75}
+#pic .q{font:italic 600 13.5px "EB Garamond",serif}
+#pic .gk{font:italic 13px "EB Garamond",serif}
+#pic .off{display:none}
+#pic .col{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .dot{fill:light-dark(#9a8a6c,#8f826a)}
+@media(prefers-reduced-motion:no-preference){#pic .mv{transition:transform .9s ease}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+.verbs td:first-child{white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 34 of 94</p>
+   <h1>Five barley loaves in a deserted place: the shepherd feeds his flock</h1>
+   <p class="lede">The Twelve come back from their mission, and Jesus takes them across the lake to rest. The crowds run round the shore after him. He welcomes them, teaches and heals until evening, then tells his disciples, “You give them something to eat.” Five loaves and two fish feed five thousand men, with twelve baskets left over. It is the only miracle of his ministry that all four Gospels tell.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 9:10–17</dd>
+    <dt>Setting</dt><dd>A grassy “deserted place” near Bethsaida Julias, at the north-east of the lake, in Philip's territory</dd>
+    <dt>People</dt><dd>Jesus; the Twelve; about five thousand men, besides women and children</dd>
+    <dt>When</dt><dd>A spring afternoon shortly before a Passover; about AD 32</dd>
+    <dt>Echoes</dt><dd>Elisha's twenty barley loaves (2 Kings 4:42–44); manna in the wilderness (Exodus 16); Moses' “Where could I get meat?” (Numbers 11)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A schematic picture: first the north end of the lake with Capernaum, the Jordan and Bethsaida Julias; then the grassy plain where the crowd is seated in companies">
+    <div class="chips" id="pics" role="group" aria-label="Compare the meal">
+     <button type="button" data-n="elisha">Elisha's loaves</button>
+     <button type="button" data-n="moses">Moses in the wilderness</button>
+     <button type="button" data-n="verbs">The same four actions</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 380" role="img" aria-label="Schematic, not to scale. In the first two steps: the north shore of the lake, Capernaum on the west, the Jordan entering from the north, Bethsaida Julias on a hill east of the river, and a plain on the north-east shore; a boat route across the water and a walking route round the head of the lake by a ford. In the later steps: the plain, with the crowd shown as a hundred small blocks, each standing for about fifty men, Jesus and the Twelve in front, the sun going down, the bread handed out, and twelve baskets."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#gospels">Four Gospels</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#meals">The four actions</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>A short account told in the order of a meal</h2>
+ <p>Luke's telling is the shortest of the four, and it moves like a meal at a Jewish table: guests welcomed, seated, the host's blessing, the bread broken and served, everyone satisfied, the leftovers gathered. “This is the one miracle which is recorded by all four Evangelists. In all four it is the climax of the ministry” (<a class="cite" data-src="plummer" data-line="21003" data-k="one miracle which is recorded by all four">Plummer</a>). Henry: “the only miracle of our Saviour's that is recorded by all the four evangelists” (<a class="cite" data-src="henry" data-line="1239" data-k="only miracle of our Saviour's">Henry</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>10</b>The apostles, when they had returned, told him what things they had done. He took them and withdrew apart to a desert region of a city called Bethsaida. <b>11</b>But the multitudes, perceiving it, followed him. He welcomed them, spoke to them of God’s Kingdom, and he cured those who needed healing. <b>12</b>The day began to wear away; and the twelve came and said to him, “Send the multitude away, that they may go into the surrounding villages and farms and lodge and get food, for we are here in a deserted place.” <b>13</b>But he said to them, “You give them something to eat.” They said, “We have no more than five loaves and two fish, unless we should go and buy food for all these people.” <b>14</b>For they were about five thousand men. He said to his disciples, “Make them sit down in groups of about fifty each.” <b>15</b>They did so, and made them all sit down. <b>16</b>He took the five loaves and the two fish, and looking up to the sky, he blessed them, broke them, and gave them to the disciples to set before the multitude. <b>17</b>They ate and were all filled. They gathered up twelve baskets of broken pieces that were left over.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="446-L453">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>10</b>And the apostles, when they were returned, told him all that they had done. And he took them, and went aside privately into a desert place belonging to the city called Bethsaida. <b>11</b>And the people, when they knew it, followed him: and he received them, and spake unto them of the kingdom of God, and healed them that had need of healing. <b>12</b>And when the day began to wear away, then came the twelve, and said unto him, Send the multitude away, that they may go into the towns and country round about, and lodge, and get victuals: for we are here in a desert place. <b>13</b>But he said unto them, Give ye them to eat. And they said, We have no more but five loaves and two fishes; except we should go and buy meat for all this people. <b>14</b>For they were about five thousand men. And he said to his disciples, Make them sit down by fifties in a company. <b>15</b>And they did so, and made them all sit down. <b>16</b>Then he took the five loaves and the two fishes, and looking up to heaven, he blessed them, and brake, and gave to the disciples to set before the multitude. <b>17</b>And they did eat, and were all filled: and there was taken up of fragments that remained to them twelve baskets.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="446-L453">Source text</a> · <a class="cite" data-src="grc" data-line="446-L453">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 10</div><h3>The return</h3><p>The apostles report everything they did on their mission. Jesus takes them away by themselves toward Bethsaida.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 11</div><h3>The welcome</h3><p>The crowds find out and follow. He welcomes them, speaks of God's kingdom, and heals those who need it.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 12–13</div><h3>The problem</h3><p>The day is ending, the place is empty. “Send them away.” “You give them something to eat.” Five loaves, two fish.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 14–15</div><h3>The seating</h3><p>About five thousand men. “Make them recline in companies of about fifty.” The disciples obey.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 16–17</div><h3>The meal</h3><p>He takes, looks up, blesses, breaks, and keeps giving. All eat their fill. Twelve baskets of pieces are left.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Out of Herod's land, at the high point of the Galilean ministry</h2>
+ <p>“Henceforward attention is directed more and more to the death which will bring Christ's work to a close” (<a class="cite" data-src="plummer" data-line="21005" data-k="climax of the ministry">Plummer</a>). The miracle stands “at the apogee of the Galilean ministry” (<a class="cite" data-src="godet1" data-line="19316" data-k="apogee of the Galilean ministry">Godet</a>); right after it, in Luke, comes Peter's confession and the first prediction of the cross.</p>
+ <div class="two">
+  <div><h3>Why he withdrew: four reasons that fit together</h3>
+   <ul>
+    <li><b>Luke:</b> to be alone with the Twelve after their report (<a class="cite" data-src="plummer" data-line="21029" data-k="report which the Apostles brought">Plummer</a>), “that He might talk with them of their experiences during their mission” (<a class="cite" data-src="godet1" data-line="19326" data-k="desire for more privacy">Godet</a>).</li>
+    <li><b>Mark:</b> for rest; “there was not even leisure to take food” (<a class="cite" data-src="calvin2" data-line="9283" data-k="leisure to take food">Calvin</a>). “He that hath appointed our man-servant and maid-servant to rest would have his servants to rest too” (<a class="cite" data-src="henry" data-line="1235" data-k="rest too">Henry</a>).</li>
+    <li><b>Matthew:</b> the news of John the Baptist's murder. Godet joins them: the apostles brought that news back, and it made Jesus feel “the approach of His own end” (<a class="cite" data-src="godet1" data-line="19340" data-k="intelligence of the murder of John">Godet</a>).</li>
+    <li><b>Also:</b> the people “might have attempted a rising after the murder of the Baptist” (<a class="cite" data-src="elt" data-line="35996" data-k="leave Capernaum">Edersheim</a>); and he could not go to Jerusalem for the Passover (<a class="cite" data-src="farrar" data-line="10933" data-k="Paschal Feast">Farrar</a>).</li>
+   </ul>
+   <p>Not fear: “Our Lord did not this from fear of death” (<a class="cite" data-src="catena" data-line="3481" data-k="not this from fear of death">Theophylact</a>).</p></div>
+  <div><h3>Philip's town, named for Caesar's daughter</h3>
+   <p>Jesus “chose the place outside the dominions of Antipas, nearest to Capernaum,” “just within the territory of the Tetrarch Philip” (<a class="cite" data-src="elt" data-line="36000" data-k="outside the dominions of Antipas">Edersheim</a>; <a class="cite" data-src="elt" data-line="36003" data-k="territory of the Tetrarch Philip">Edersheim</a>). Josephus: Philip “advanced the village Bethsaida, situate at the lake of Gennesareth, unto the dignity of a city... and called it by the name of Julias, the same name with Cæsar's daughter” (<a class="cite" data-src="jos" data-line="10106" data-k="advanced the village">Josephus</a>); it lay “in the lower Gaulonitis” (<a class="cite" data-src="war" data-line="5841" data-k="lower Gaulonitis">Josephus, <i>War</i></a>). Philip ruled with “moderation and quietness” and “died at Julias” (<a class="cite" data-src="jos" data-line="10541" data-k="moderation and quietness">Josephus</a>; <a class="cite" data-src="jos" data-line="10549" data-k="He died at Julias">Josephus</a>).</p>
+   <h3>A spring day before Passover</h3>
+   <p>John says the Passover was near; Mark, that they sat on “green grass”: “there would have been no ‘green grass’ soon after the Passover” (<a class="cite" data-src="elt" data-line="36024" data-k="soon after the Passover">Edersheim</a>). Many in the crowd may have been pilgrims on their way to Jerusalem (<a class="cite" data-src="elt" data-line="36066" data-k="starting on their journey to">Edersheim</a>). The Treasury dates the chapter “A.D. 32” (<a class="cite" data-src="tsk" data-line="851" data-k="A.D. 32">TSK</a>), one Passover before the crucifixion in AD 33 on this project's dating. Luke's “the day began to wear away” is the Jews' “first evening,” from when the sun began to decline to about three in the afternoon (<a class="cite" data-src="elt" data-line="36176" data-k="first evening">Edersheim</a>).</p></div>
+ </div>
+ <h3>Did it happen? The archive's commentators answer together</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c4)"><h3>“They shared their lunches”</h3><p>“Plainly not what the Evangelists mean... Would such generosity suggest that He was the Messiah, or induce them to try to make Him king?” (<a class="cite" data-src="plummer" data-line="21212" data-k="generosity in giving away the food">Plummer</a>). “The fact is miraculous, or it is nothing” (<a class="cite" data-src="godet1" data-line="19575" data-k="miraculous, or it is nothing">Godet</a>).</p></div>
+  <div class="card" style="--k:var(--c1)"><h3>“A legend copied from Elisha or the manna”</h3><p>Such attempts are “palpable failures”; “the only rational mode of explaining it is on the supposition of its truth” (<a class="cite" data-src="elt" data-line="36028" data-k="miraculous it certainly is">Edersheim</a>; <a class="cite" data-src="elt" data-line="36039" data-k="only rational mode">Edersheim</a>). Four “parallel and yet original narratives” with precise numbers do not look like myth (<a class="cite" data-src="godet1" data-line="19585" data-k="Four parallel and yet original">Godet</a>).</p></div>
+  <div class="card" style="--k:var(--red)"><h3>The telling detail</h3><p>No inventor would have a man who could multiply food at will order the scraps saved: “The possessor of an inexhaustible purse is never represented as being watchful against extravagance” (<a class="cite" data-src="plummer" data-line="21194" data-k="watchful against">Plummer</a>). How it happened is not told: “The manner of the miracle cannot be discerned” (<a class="cite" data-src="plummer" data-line="21163" data-k="manner of the miracle cannot be discerned">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="gospels" class="band"><div class="wrap">
+ <h2>Four tellings, and what only Luke keeps</h2>
+ <p>“Each contributes some special features, and each appears to be to a large extent independent” (<a class="cite" data-src="plummer" data-line="21009" data-k="each appears to be">Plummer</a>). Augustine: Luke “has strung together in one sentence” the answers of Andrew and Philip that John reports separately (<a class="cite" data-src="catena" data-line="3503" data-k="strung together in one sentence">Catena</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Gospel</th><th>What it adds</th></tr></thead>
+  <tbody id="four"></tbody>
+ </table></div>
+ <h3>The “great omission” that follows</h3>
+ <p>After the meal Mark and Matthew tell of the walk on the water, the dispute about washing, the Syrophoenician woman, the feeding of the four thousand, and more (Mark 6:45–8:26). Luke passes straight to Peter's confession (<a class="cite" data-src="plummer" data-line="21228" data-k="omits the sequel of the miracle">Plummer</a>; <a class="cite" data-src="farrar" data-line="11058" data-k="considerable gap">Farrar</a>).</p>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Deliberate · Bruce; Plummer on the four thousand</div><div class="s">Luke chose not to repeat it</div><p>“Avoidance of duplicates with no new lesson (second feeding)” and little room for disputes over Jewish washing “in a Gentile Gospel” (<a class="cite" data-src="bruce" data-line="10403" data-k="avoidance of">Bruce</a>). Luke may have “omitted the feeding of the 4000, because he has recorded the feeding of the 5000” (<a class="cite" data-src="plummer" data-line="1504" data-k="feeding of the 4000">Plummer</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Not in his source · Godet; Meyer and Reuss</div><div class="s">A gap in the account he used</div><p>Early preaching grouped stories in cycles; “an accident of this kind is sufficient to explain the great omission” (<a class="cite" data-src="godet1" data-line="19826" data-k="great omission">Godet</a>). Plummer calls the idea that Luke's copy of Mark lacked the pages “a desperate expedient” (<a class="cite" data-src="plummer" data-line="21242" data-k="desperate expedient">Plummer</a>).</p></div>
+ </div>
+ <p><b>Which the evidence favors:</b> a deliberate choice. Luke already has a feeding to stand for both, and the edges of the gap are joined smoothly (<a class="cite" data-src="bruce" data-line="10321" data-k="unintentional">Bruce</a>). In Luke the next scene even seems to stay in the same place (<a class="cite" data-src="bruce" data-line="10410" data-k="scene remains unchanged">Bruce</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The poor man's bread, a lake relish, a household grace, and a traveler's basket</h2>
+ <div class="odds">
+  <div style="--k:var(--c4)"><div class="big">5 + 2</div><p>Barley loaves and small fish: the party's own food, carried by a boy (<a class="cite" data-src="farrar" data-line="11019" data-k="little boy">Farrar</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">≈100</div><p>Companies of about fifty men each (<a class="cite" data-src="plummer" data-line="21130" data-k="about a hundred companies">Plummer</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">200</div><p>Denarii of bread would not be enough, said Philip; a denarius was a soldier's daily pay (<a class="cite" data-src="easton" data-line="13459" data-k="daily pay of a Roman soldier">Easton</a>).</p></div>
+  <div style="--k:var(--red)"><div class="big">12</div><p>Small wicker baskets, one for each of the Twelve (<a class="cite" data-src="elt" data-line="36308" data-k="had his basket filled">Edersheim</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Barley loaves: the food of the poor</h3>
+   <p>John says the loaves were barley. “Barley loaves (John vi. 9) are the food of the poor” (<a class="cite" data-src="farrar" data-line="11022" data-k="food of the poor">Farrar</a>). “The fare of the Lord and of His followers was the poorest. Indeed, barley-bread was, almost proverbially, the meanest”: the Mishnah's one barley offering was that of a woman accused of adultery, “the food of animals” (<a class="cite" data-src="elt" data-line="36202" data-k="barley-loaves">Edersheim</a>; <a class="cite" data-src="elt" data-line="36205" data-k="Mishnah">Edersheim</a>). Calvin: those who want Christ to provide must learn “to be satisfied with barley-bread” (<a class="cite" data-src="calvin2" data-line="9440" data-k="satisfied with barley-bread">Calvin</a>).</p>
+   <h3>Two small dried fish</h3>
+   <p>John's word <i>opsarion</i> means what was eaten with the bread, “the small, and generally dried or pickled fish... like our ‘sardines’” (<a class="cite" data-src="elt" data-line="36210" data-k="eaten along with the bread">Edersheim</a>). Salting and pickling them “was a special industry among its fishermen”; “millions were caught in the Lake” (<a class="cite" data-src="elt" data-line="36230" data-k="special industry">Edersheim</a>; <a class="cite" data-src="elt" data-line="36237" data-k="millions were caught">Edersheim</a>).</p>
+   <h3>The disciples' own supper</h3>
+   <p>“Evidently this was the food which they had brought for their own supply, and it proves their simplicity of life” (<a class="cite" data-src="farrar" data-line="11019" data-k="little boy">Farrar</a>). They were “not to buy, but to give of their own store!” (<a class="cite" data-src="elt" data-line="36191" data-k="give of their own store">Edersheim</a>). Sent out with “no... bread” (<a class="cite" data-src="web" data-line="439">9:3</a>), they now hear “You give them something to eat” <span class="flag">My observation</span>.</p></div>
+  <div><h3>The head of the house says grace</h3>
+   <p>“This blessing or thanksgiving is the usual grace before meat said by the host or the head of the house. The Talmud says that ‘he who enjoys aught without thanksgiving is as though he robbed God’” (<a class="cite" data-src="plummer" data-line="21156" data-k="usual grace before meat">Plummer</a>). When bread and a relish were eaten, one blessing was said, over the bread (<a class="cite" data-src="elt" data-line="36295" data-k="only one benediction">Edersheim</a>). So the words were almost certainly: “Blessed art Thou, Jehovah our God, King of the world, Who causes to come forth bread from the earth” (<a class="cite" data-src="elt" data-line="36299" data-k="Blessed art Thou">Edersheim</a>). “Blessing denotes thanksgiving” (<a class="cite" data-src="calvin2" data-line="9467" data-k="blessing denotes">Calvin</a>). Luke alone says he blessed <i>them</i>, the loaves (<a class="cite" data-src="plummer" data-line="21164" data-k="Lk. alone mentions that Jesus blessed">Plummer</a>).</p>
+   <h3>Kophinos: a poor traveler's wicker basket</h3>
+   <p>“Small ‘wicker-basket’”; at the four thousand the word is <i>spuris</i>, a “large ‘rope-basket’” (<a class="cite" data-src="easton" data-line="2100" data-k="kophinos, small">Easton</a>). In Jewish writings <i>Kephiphah</i>, “made of wicker or willows,” “considered of the poorest kind” (<a class="cite" data-src="elt" data-line="36310" data-k="Kephiphah">Edersheim</a>). It was “the wallet carried by every travelling Jew, to avoid buying food from Gentiles”; Juvenal mocked Jews for it (<a class="cite" data-src="plummer" data-line="21187" data-k="carried by every travelling Jew">Plummer</a>; <a class="cite" data-src="farrar" data-line="11050" data-k="Every Jew carried such a basket">Farrar</a>). Each word is kept for its own miracle, “remarkable” accuracy (<a class="cite" data-src="farrar" data-line="11054" data-k="accuracy">Farrar</a>).</p>
+   <h3>Reclining in companies</h3>
+   <p>“A row of persons reclining at meals (table company)” (<a class="cite" data-src="rwp" data-line="5684" data-k="table company">Robertson</a>). Mark pictures them on the green grass in “bright Oriental robes of red and blue and yellow,” like flower-beds (<a class="cite" data-src="farrar" data-line="11031" data-k="parterres of flowers">Farrar</a>). The lanes let the apostles “move freely and distribute the food” (<a class="cite" data-src="plummer" data-line="21146" data-k="move freely">Plummer</a>); the order made the number easy to count and the miracle plain (<a class="cite" data-src="calvin2" data-line="9443" data-k="sit down in companies">Calvin</a>). Women and children, by custom, sat apart and were not counted (<a class="cite" data-src="godet1" data-line="19525" data-k="oriental usage">Godet</a>; <a class="cite" data-src="plummer" data-line="21132" data-k="women and children">Plummer</a>). Like Israel's camp in thousands, hundreds and fifties (Exod 18:21)? <span class="flag">My observation</span>; no source says so.</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Luke the physician</h3>
+   <p>“Those who needed healing” uses <i>therapeia</i>, “the usual word in the medical writers for ‘medical treatment’” (<a class="cite" data-src="hobart" data-line="2926" data-k="Luke, ix. 11">Hobart</a>). “Make them recline,” <i>kataklinate</i>: Luke alone uses the verb, and in the active voice it was “the medical term for laying patients, or causing them to lie, in bed” (<a class="cite" data-src="hobart" data-line="5848" data-k="medical term for laying patients">Hobart</a>).</p></div>
+  <div><h3>Nothing wasted</h3>
+   <p>In John, Jesus orders the pieces gathered: “wastefulness even of miraculous plenty is entirely alien to the divine administration” (<a class="cite" data-src="farrar" data-line="11046" data-k="wastefulness">Farrar</a>); “an expression of filial respect for the gift of the Father” (<a class="cite" data-src="godet1" data-line="19555" data-k="filial respect">Godet</a>). The leftovers were “more than twelve times larger” than what the disciples started with (<a class="cite" data-src="calvin2" data-line="9489" data-k="twelve times">Calvin</a>). “Sublimeness of contrast”: the feast to thousands, the poor man's bread, the coarse baskets (<a class="cite" data-src="elt" data-line="36312" data-k="sublimeness of contrast">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Across the Jordan to a green plain by Bethsaida Julias</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the north end of the lake of Galilee, plotted by latitude and longitude, with two routes from Capernaum to the plain of El Batiha: straight across the water, and round by a ford of the Jordan"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline is drawn. The two lines are the boat route (straight) and the walking route by the Jordan ford. Coordinates are approximate and from my own knowledge, not the archive; the ford's position is only estimated from Edersheim's “about two miles” from the river's mouth. The site of Bethsaida is debated.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>Where was Bethsaida?</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c3)"><h3>Near Bethsaida Julias, north-east</h3><p>On “the eastern bank of Jordan, just before that stream enters the Lake” (<a class="cite" data-src="elt" data-line="36005" data-k="eastern bank of Jordan">Edersheim</a>). “This is the Bethsaida to which Jesus withdrew” (<a class="cite" data-src="smith" data-line="20070" data-k="This is the Bethsaida to which Jesus withdrew">Smith</a>). John has him cross “to the other side.” Godet: the western Bethsaida, home of Peter and Andrew, could hardly be “a place of retirement, a desert place” (<a class="cite" data-src="godet1" data-line="19389" data-k="place of retirement">Godet</a>). So <a class="cite" data-src="farrar" data-line="10946" data-k="Bethsaida Julias">Farrar</a>, <a class="cite" data-src="rwp" data-line="5640" data-k="Bethsaida Julias">Robertson</a>, <a class="cite" data-src="easton" data-line="2290" data-k="fed 5,000">Easton</a>.</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>The apostles' home town</h3><p>Theophylact took Luke's Bethsaida as the town “in Galilee, the city of the Apostles Andrew, Peter, and Philip, near the lake of Gennesaret” (<a class="cite" data-src="catena" data-line="3481" data-k="city of the Apostles Andrew, Peter, and Philip">Catena</a>), without separating two towns.</p></div>
+  <div class="card" style="--k:var(--red)"><h3>One Bethsaida or two?</h3><p>Two: a western fishing village at Ain Tabigha and Julias in the east (<a class="cite" data-src="easton" data-line="2283" data-k="west side of the">Easton</a>; <a class="cite" data-src="farrar" data-line="6351" data-k="fishing village">Farrar</a>). One: “It is not, therefore, necessary to demand more than one Bethsaida,” since Galilee “ran right round the lake” (<a class="cite" data-src="smith" data-line="20128" data-k="more than one Bethsaida">Smith</a>; <a class="cite" data-src="smith" data-line="20126" data-k="ran right round the lake">Smith</a>); perhaps the fishing port of “half-heathen Julias” (<a class="cite" data-src="smith" data-line="29855" data-k="half-heathen Julias">Smith</a>).</p></div>
+ </div>
+ <p><b>Which the evidence favors:</b> the feeding was on the north-east shore near Bethsaida Julias; every modern source in the archive agrees. Whether a second, western Bethsaida also existed is open, and modern digs at et-Tell and el-Araj are argued both ways <span class="flag">Not from the archive</span>.</p>
+ <div class="two">
+  <div><h3>A “desert” with much grass</h3>
+   <p>“Desert” means open pasture without towns: Hebrew <i>midbar</i>, “pasture-ground” (<a class="cite" data-src="easton" data-line="4997" data-k="pasture-ground">Easton</a>). By Julias lies “the green, narrow, secluded plain of El Batihah, which exactly meets the description of the Evangelists” (<a class="cite" data-src="farrar" data-line="10965" data-k="El Batihah">Farrar</a>). “The level plain on the east of the Jordan, the Butaiha, so fertile that some have claimed it for Gennesaret, still helps us to understand how there was much grass in the place” (<a class="cite" data-src="smith" data-line="20075" data-k="the Butaiha">Smith</a>).</p></div>
+  <div><h3>A race round the head of the lake</h3>
+   <p>“Only a sail of six miles,” so the crowd “went on foot round the head of the lake” (<a class="cite" data-src="farrar" data-line="10977" data-k="sail of six miles">Farrar</a>), as quick by land as by sea (<a class="cite" data-src="godet1" data-line="19431" data-k="as quickly by land">Godet</a>). They crossed by a ford “about two miles from where the river enters the Lake”; “about a mile further, on that wide expanse of grass, would be the scene of the great miracle” (<a class="cite" data-src="elt" data-line="36082" data-k="ford">Edersheim</a>; <a class="cite" data-src="elt" data-line="36084" data-k="wide expanse of grass">Edersheim</a>). Some got there before Jesus (<a class="cite" data-src="elt" data-line="36063" data-k="reached the place before Jesus">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>The shepherd welcomes, teaches, heals, and feeds, through his disciples' hands</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="meals" class="band"><div class="wrap">
+ <h2>Took, blessed, broke, gave: a meal Luke will set again</h2>
+ <p>Jesus acts as the head of a Jewish household saying grace (<a class="cite" data-src="elt" data-line="36273" data-k="head of the household">Edersheim</a>). Luke uses the same chain of actions twice more: at the Last Supper and at Emmaus. The Treasury links all three (<a class="cite" data-src="tsk" data-line="869" data-k="22:19; 24:30">TSK</a>); Plummer and Edersheim connect the blessing to the Lord's Supper (<a class="cite" data-src="plummer" data-line="21160" data-k="eucharist">Plummer</a>; <a class="cite" data-src="elt" data-line="36276" data-k="Holy Eucharist">Edersheim</a>).</p>
+ <div class="scrollx"><table class="stack verbs">
+  <thead><tr><th>Meal</th><th>Took</th><th>Blessed / gave thanks</th><th>Broke</th><th>Gave</th></tr></thead>
+  <tbody id="verbs"></tbody>
+ </table></div>
+ <div class="then">
+  <div><div class="lbl">Luke 9:12, 14 · near Bethsaida</div><div class="s">“The day began to wear away”... “Make them recline.”</div><ul><li><i>klinein</i>, the day bending down: Luke alone uses it this way (<a class="cite" data-src="rwp" data-line="5651" data-k="Luke alone">Robertson</a>)</li><li><i>kataklinate</i>, a verb only Luke uses (<a class="cite" data-src="plummer" data-line="21140" data-k="peculiar to Lk. in N.T.">Plummer</a>)</li></ul></div>
+  <div><div class="lbl">Luke 24:29–30 · Emmaus</div><div class="s">“The day is almost over”... “When he had reclined at table with them.”</div><ul><li><i>kekliken</i>: Plummer names 24:29 as the one other place (<a class="cite" data-src="plummer" data-line="21083" data-k="intransitively (xxiv. 29)">Plummer</a>)</li><li><i>kataklithēnai</i>, the same verb (<a class="cite" data-src="grc" data-line="1201">24:30</a>); the imperfect “gave,” “Comp. xxiv. 30” (<a class="cite" data-src="plummer" data-line="21174" data-k="Continued giving them">Plummer</a>)</li></ul></div>
+ </div>
+ <p>At Emmaus “he was recognized by them in the breaking of the bread” (<a class="cite" data-src="web" data-line="1206">24:35</a>). Luke does not say those two had been here; that the familiar actions are what they knew is <span class="flag">My observation</span>. Edersheim sees a chain of three suppers, this one, the four thousand, and the Last Supper, “each leading up, as it were, to the other” (<a class="cite" data-src="elt" data-line="40136" data-k="three Suppers">Edersheim</a>).</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>What God did through Moses and Elisha, Jesus does with his own hands</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Kings 4:42–44 · Elisha, 9th century BC</span><q>“Twenty loaves of barley... ‘What, should I set this before a hundred men?’... They ate and had some left over.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Barley bread, an order to give it, a helper's objection, a crowd fed, food left over</div>
+  <div class="end"><span class="r">Luke 9:13–17</span><q>“We have no more than five loaves and two fish... They ate and were all filled. They gathered up twelve baskets.”</q></div>
+ </div>
+ <p>Elisha: five men to a loaf. Jesus: a thousand men to a loaf, with twelve baskets over <span class="flag">My observation</span> (arithmetic from the texts). JFB on 2 Kings: “This was not a miracle of Elisha, but only a prediction of one by the word of the Lord. Thus it differed widely from those of Christ” (<a class="cite" data-src="kgs2" data-line="894" data-k="not a miracle of Elisha">JFB on 2 Kings</a>). Clarke: “It was God, not the prophet, who fed one hundred men” (<a class="cite" data-src="kgs2" data-line="959" data-k="God, not the prophet">Clarke on 2 Kings</a>). Henry: “the bread increased in the eating”; “Christ's feeding his hearers was a miracle far beyond this” (<a class="cite" data-src="kgs2" data-line="812" data-k="bread increased in the eating">Henry on 2 Kings</a>). Edersheim cautions that Jewish thinking did not regard Elisha as “specially the type of the Messiah” (<a class="cite" data-src="elt" data-line="36367" data-k="precedent of Elisha">Edersheim</a>): the pattern is for Luke's readers.</p>
+ <div class="then">
+  <div><div class="lbl">Numbers 11:22 · Moses</div><div class="s">“Shall all the fish of the sea be gathered together for them, to be sufficient for them?”</div><ul><li>God's answer: “Has Yahweh's hand grown short?” (<a class="cite" data-src="num" data-line="275" data-k="grown short">Numbers 11:23</a>)</li><li>Cited at Luke 9:13 (<a class="cite" data-src="tsk" data-line="863" data-k="Nu 11:21-23">TSK</a>; <a class="cite" data-src="farrar" data-line="11000" data-k="five loaves and two fishes">Farrar</a>)</li></ul></div>
+  <div><div class="lbl">Luke 9:13 · the Twelve</div><div class="s">“We have no more than five loaves and two fish, unless we should go and buy food for all these people.”</div><ul><li>Not sarcasm but “perplexity” (<a class="cite" data-src="plummer" data-line="21116" data-k="not sarcasm">Plummer</a>)</li><li>“Ye are to find food for them, not they” (<a class="cite" data-src="plummer" data-line="21112" data-k="find food for them">Plummer</a>)</li></ul></div>
+ </div>
+ <p>The manna: “I will rain bread from the sky for you” (<a class="cite" data-src="exod" data-line="2111" data-k="rain bread from the sky">Exodus 16:4</a>). The people expected the Messiah to bring it back, “for, all that the first deliverer Moses had done, the second - Messiah - would also do” (<a class="cite" data-src="elt" data-line="38418" data-k="first deliverer Moses">Edersheim</a>). Gregory of Nyssa: here “neither the heaven rained manna, nor the earth brought forth corn,” but the blessing poured from God's own store (<a class="cite" data-src="catena" data-line="3517" data-k="neither the heaven rained manna">Catena</a>). In John the crowd says, “This is truly the Prophet” (<a class="cite" data-src="elt" data-line="36321" data-k="truly the Prophet">Edersheim</a>), the prophet like Moses of Deuteronomy 18:15.</p>
+ <h3>All the Old Testament links</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">No prophecy is quoted or claimed as fulfilled in this scene, and no prediction is made. The index marks Exodus 16 as unsupported; the archive does support it (Gregory of Nyssa, Edersheim).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>This is the only miracle of Jesus' ministry that all four Gospels tell. It is the high point of his work in Galilee; after it he begins to speak of the cross.</li>
+  <li>Jesus took the Twelve, just back from their mission, to a quiet place near Bethsaida Julias, across the Jordan in Philip's land, away from Herod Antipas after John's murder. The crowds ran round the head of the lake and got there anyway.</li>
+  <li>He welcomed them, taught about God's kingdom, and healed them until late afternoon. When the Twelve wanted to send the people away, he said, “You give them something to eat.”</li>
+  <li>They had five loaves and two fish: barley bread, the food of the poor, and small dried fish from the lake.</li>
+  <li>He had the men recline in companies of about fifty: about a hundred groups, five thousand men, besides women and children.</li>
+  <li>He took the bread, looked up, blessed, broke, and kept handing it to the disciples, as the head of a Jewish household said grace. Luke repeats those actions at the Last Supper and at Emmaus.</li>
+  <li>All ate their fill, and the Twelve each filled a small wicker traveler's basket with what was left.</li>
+  <li>The scene echoes Elisha's twenty barley loaves and Moses' manna in the wilderness. Jesus does far more, as God's shepherd feeding his flock.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 9:10–17, especially (1) Bethsaida Julias and the one-or-two Bethsaidas debate, with the excavations at et-Tell and el-Araj; (2) the text of 9:10; (3) how strongly Luke intends the Elisha and Moses patterns; (4) the first-century form of the blessing over bread; (5) the kophinos as a Jewish traveler's basket; (6) the reasons for Luke's omission of Mark 6:45–8:26; (7) the link of the four actions to the Last Supper and Emmaus.</li>
+  <li><b>From my own knowledge, not the archive:</b> all map coordinates and the ford's position; that et-Tell lies about two kilometers from today's shore; the excavations at et-Tell and el-Araj; the date as one Passover before AD 33; the Exodus 18 suggestion for the companies of fifty; the links to Psalm 23, Ezekiel 34:15 and 1 Kings 17; the contrast with “take no bread” (9:3); the Elisha ratio; that the Emmaus pair recognized familiar actions.</li>
+  <li><b>Not verified:</b> Edersheim's Thursday and his reconstruction of Jesus' thoughts that day; the distance of Julias from the lake (the archive gives two miles, and three or four); which Julia the town was named for.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="34-feeding-of-the-five-thousand.md">Scene 34 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 34. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece ----------
+const NS = 100; // crowd groups, each about fifty men
+let seed = 7;
+const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+const scatter = [], grid = [];
+for (let i = 0; i < NS; i++) {
+ let x, y;
+ do { x = 44 + rnd() * 340; y = 76 + rnd() * 196; } while (Math.abs(x - 210) < 60 && y > 250);
+ scatter.push([x, y]);
+ grid.push([66 + (i % 10) * 32, 84 + Math.floor(i / 10) * 19]);
+}
+const ring = n => Array.from({length: n}, (_, i) => { const a = Math.PI * (0.05 + 0.9 * i / (n - 1)); return [210 - 30 * Math.cos(a), 300 - 16 * Math.sin(a)]; });
+const DIS = {
+ near: ring(12),
+ aisles: Array.from({length: 12}, (_, i) => [[82, 146, 210, 242, 306, 338][i % 6], i < 6 ? 131.5 : 207.5]),
+ baskets: Array.from({length: 12}, (_, i) => [86 + i * 22, 334])
+};
+const P = (cls, r) => `<circle class="p ${cls}" cx="0" cy="0" r="${r}"/>`;
+const loaf = (x, y) => `<ellipse class="loaf" cx="${x}" cy="${y}" rx="7" ry="4.5"/>`;
+const fish = (x, y) => `<path class="fish" d="M${x - 9} ${y} Q${x - 2} ${y - 5} ${x + 5} ${y} Q${x - 2} ${y + 5} ${x - 9} ${y} Z M${x + 5} ${y} L${x + 10} ${y - 4} L${x + 10} ${y + 4} Z"/>`;
+const basket = (x, y) => `<g transform="translate(${x},${y})"><path class="bask" d="M-8 -6 L8 -6 L6 6 L-6 6 Z"/><path class="weave" d="M-7 -2 L7 -2 M-6.5 2 L6.5 2 M-3 -6 L-2.5 6 M2 -6 L2 6"/></g>`;
+const town = (x, y) => [[0, 0], [11, -3], [4, 8], [15, 7]].map(d => `<rect class="town" x="${x + d[0] - 6}" y="${y + d[1] - 5}" width="9" height="7"/>`).join("");
+// points along the walking route, for the step-two crowd
+const bez = (p0, p1, p2, t) => [(1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]];
+const walkers = [];
+for (let k = 0; k < 9; k++) walkers.push(bez([156, 196], [214, 140], [300, 104], 0.15 + k * 0.1));
+for (let k = 0; k < 6; k++) walkers.push(bez([304, 100], [334, 140], [352, 184], 0.1 + k * 0.17));
+const VERBS = ["took", "looked up", "blessed", "broke", "gave"];
+
+$("pic").innerHTML = `
+ <rect class="bgp" x="0" y="0" width="420" height="380"/>
+ <g id="mapv">
+  <rect class="land" x="0" y="0" width="420" height="380"/>
+  <path class="water" d="M0 262 Q60 206 150 216 Q240 230 300 222 Q360 214 420 232 L420 380 L0 380 Z"/>
+  <text class="sm mut" x="210" y="330" text-anchor="middle">the Lake of Galilee (north end)</text>
+  <path class="river" d="M302 0 Q290 60 305 108 Q318 164 300 222"/>
+  <path class="border" d="M294 0 Q282 60 297 108 Q310 164 292 222"/>
+  <text class="sm" x="314" y="30">Jordan</text>
+  <text class="sm mut" x="16" y="58">Galilee: Herod Antipas</text>
+  <text class="sm mut" x="412" y="58" text-anchor="end">Gaulonitis: Philip</text>
+  ${town(144, 198)}<text class="sm" x="150" y="186" text-anchor="middle">Capernaum</text>
+  <text class="xs mut" x="70" y="226" text-anchor="middle">Ain Tabigha</text><circle cx="88" cy="214" r="2.5" class="dot"/>
+  ${town(346, 116)}<text class="sm" x="412" y="98" text-anchor="end">Bethsaida Julias</text><text class="xs mut" x="412" y="110" text-anchor="end">on a hill (et-Tell)</text>
+  <circle cx="304" cy="100" r="3.5" fill="var(--red)"/><text class="xs" x="296" y="92" text-anchor="end">ford</text>
+  <ellipse class="grass" cx="362" cy="198" rx="54" ry="18"/><text class="xs" x="362" y="202" text-anchor="middle">the plain</text>
+  <g id="routes" class="off">
+   <path class="boatp" d="M160 226 Q250 272 338 228"/>
+   <path class="footp" d="M156 196 Q214 140 300 104 Q334 140 352 184"/>
+   <text class="xs" x="250" y="268" text-anchor="middle" fill="var(--c1)">by boat (Mark, John)</text>
+   <text class="xs" x="196" y="132" fill="var(--red)">on foot, round the head of the lake</text>
+   <path d="M330 232 L346 232 L342 238 L334 238 Z" fill="light-dark(#8a5a2b,#b98552)"/>
+   ${walkers.map(w => `<circle class="walker" cx="${w[0].toFixed(1)}" cy="${w[1].toFixed(1)}" r="2.6"/>`).join("")}
+  </g>
+  <g id="villages"><path class="boatp" d="M20 150 Q70 140 124 166" style="stroke:var(--c2)"/><text class="xs" x="16" y="140">from the villages (9:6)</text></g>
+ </g>
+ <g id="plain" class="off">
+  <rect class="grass" x="0" y="0" width="420" height="380"/>
+  <path class="hill" d="M0 0 L420 0 L420 46 Q320 70 210 50 Q100 30 0 58 Z"/>
+  <text class="xs mut" x="210" y="40" text-anchor="middle">hillside</text>
+  <g id="sun" class="mv" style="transform:translate(380px,26px)"><circle class="sun" cx="0" cy="0" r="12"/></g>
+  <path class="water" d="M0 70 Q44 190 0 330 Z"/>
+  <text class="xs mut" x="4" y="346">the lake</text>
+  <g id="crowd">${scatter.map((s, i) => `<g class="grp mv" id="g${i}" style="transform:translate(${s[0].toFixed(1)}px,${s[1].toFixed(1)}px)"><rect x="-6" y="-4" width="12" height="8" rx="2"/></g>`).join("")}</g>
+  <g id="gives" class="off"></g>
+  <g id="food" class="off">${[0, 1, 2, 3, 4].map(k => loaf(172 + k * 15, 330)).join("")}${fish(250, 330)}${fish(266, 338)}<text class="sm" x="215" y="352" text-anchor="middle">five loaves · two fish</text></g>
+  <g id="baskets" class="off">${DIS.baskets.map(b => basket(b[0], b[1] + 18)).join("")}<text class="sm" x="207" y="372" text-anchor="middle">twelve baskets of broken pieces</text></g>
+  <g id="upl" class="off"><path class="up" d="M210 290 L210 266 M204 272 L210 264 L216 272"/></g>
+  <g id="dis">${DIS.near.map((d, i) => `<g class="mv" id="d${i}" style="transform:translate(${d[0].toFixed(1)}px,${d[1].toFixed(1)}px)">${P("dis", 4.5)}</g>`).join("")}</g>
+  <g id="jes" transform="translate(210,300)">${P("jes", 7)}</g>
+  <g id="verbs" class="off">${VERBS.map((v, i) => `<text class="verb" id="v${i}" x="${44 + i * 82}" y="70" text-anchor="middle">${v}</text>`).join("")}</g>
+  <text id="count" class="sm off" x="210" y="275" text-anchor="middle">each block ≈ 50 men · ≈ 100 companies · ≈ 5,000 men</text>
+ </g>
+ <g id="qbox" class="off box"><rect x="10" y="300" width="400" height="46" rx="6"/><text id="qt1" class="q" x="22" y="319"></text><text id="qt2" class="q" x="22" y="337"></text></g>
+ <text class="big" id="cap" x="12" y="24"></text>
+ <g id="demo" class="off"></g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+const at = (id, x, y) => { $(id).style.transform = `translate(${x}px,${y}px)`; };
+const quote = (a, b, top) => { show("qbox", !!a); $("qbox").setAttribute("transform", top ? "translate(0,-212)" : ""); $("qt1").textContent = a || ""; $("qt2").textContent = b || ""; };
+
+function scene(i) {
+ show("demo", false);
+ document.querySelectorAll("#pics button").forEach(b => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
+ const map = i < 2;
+ show("mapv", map); show("plain", !map);
+ quote(null);
+ $("cap").textContent = ["", "", "a deserted place", "the day wears away", "", "companies of about fifty", "", ""][i];
+ if (map) {
+  show("routes", i === 1); show("villages", i === 0);
+  $("cap").textContent = i === 0 ? "the Twelve come back" : "";
+  return;
+ }
+ const seated = i >= 5;
+ for (let k = 0; k < NS; k++) at("g" + k, ...(seated ? grid[k] : scatter[k]));
+ const dpos = i >= 7 ? DIS.baskets : i >= 6 ? DIS.aisles : DIS.near;
+ dpos.forEach((d, k) => at("d" + k, d[0], d[1]));
+ at("sun", i >= 3 ? 400 : 380, i >= 3 ? 64 : 26);
+ show("food", i === 4 || i === 6); show("count", i === 5);
+ show("verbs", i === 6); show("upl", i === 6); show("gives", i === 6); show("baskets", i === 7);
+ $("crowd").classList.toggle("fed", i >= 6);
+ if (i === 6) {
+  $("gives").innerHTML = DIS.aisles.map(d => `<path class="give" d="M210 300 L${d[0]} ${d[1]}"/>`).join("");
+  $("cap").textContent = "";
+ }
+ if (i === 3) quote("“Send the multitude away... for we are here", "in a deserted place.”", true);
+ if (i === 4) quote("“You give them something to eat.”", "“We have no more than five loaves and two fish.”", true);
+ if (i === 7) $("cap").textContent = "all ate and were filled";
+}
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 10", h:"The Twelve come back to Capernaum", p:"They have been out in the villages preaching and healing (9:6). Now they tell Jesus everything they did; the verb means to carry a story through to the end. Luke “does not often call the Twelve” apostles: here they have just been “sent.”", s:c("Robertson","rwp",5635,"carry a narrative through to the end") + " · " + c("Plummer","plummer",21016,"does not often call the Twelve") + " · " + c("Plummer","plummer",21029,"report which the Apostles brought")},
+ {t:"Verses 10–11", h:"Across the water, and the crowd runs round", p:"Jesus takes them “apart” toward Bethsaida, out of Herod Antipas's territory into Philip's. The others say they went by boat; the crowds saw and went on foot round the head of the lake, wading a ford of the Jordan. It is about six miles by water, and some got there first.", s:c("Edersheim","elt",36000,"outside the dominions of Antipas") + " · " + c("Farrar","farrar",10977,"sail of six miles") + " · " + c("Edersheim","elt",36082,"ford") + " · " + c("Smith","smith",20074,"fords over Jordan")},
+ {t:"Verse 11", h:"He welcomed them", p:"The rest he wanted is gone, but “he gave them a welcome,” as Capernaum had welcomed him (8:40). He goes on teaching about God's kingdom and goes on healing: both verbs are imperfect. The “desert” is green pasture in spring, the grassy plain of El Batiha by Julias.", s:c("Plummer","plummer",21069,"He gave them a welcome") + " · " + c("Robertson","rwp",5644,"continued healing") + " · " + c("Farrar","farrar",10965,"El Batihah") + " · " + c("Easton","easton",4997,"pasture-ground")},
+ {t:"Verse 12", h:"The day bends toward evening", p:"<i>Klinein</i>, “to bend”: the sun is going down. The Twelve want the crowd sent off to the villages to find lodging and provisions; only Luke has them worry about the lodging too. It is the Jews' “first evening,” mid-afternoon.", s:c("Robertson","rwp",5648,"To wear away") + " · " + c("Bruce","bruce",10266,"solicitous") + " · " + c("Edersheim","elt",36176,"first evening")},
+ {t:"Verse 13", h:"“You give them something to eat”", p:"The “you” is emphatic: “Ye are to find food for them, not they.” The disciples answer in perplexity, not sarcasm. All they have is the party's own supper: five barley loaves, the food of the poor, and two small dried fish.", s:c("Plummer","plummer",21112,"find food for them") + " · " + c("Plummer","plummer",21116,"not sarcasm") + " · " + c("Farrar","farrar",11022,"food of the poor") + " · " + c("Edersheim","elt",36210,"eaten along with the bread")},
+ {t:"Verses 14–15", h:"About five thousand men, in companies of fifty", p:"“Make them recline” in table companies. Each block in the picture is one company: about a hundred of them. The lanes let the Twelve move and serve; the order made the crowd easy to count and the miracle plain. Women and children sat apart and were not counted.", s:c("Plummer","plummer",21130,"about a hundred companies") + " · " + c("Plummer","plummer",21146,"move freely") + " · " + c("Calvin","calvin2",9443,"sit down in companies") + " · " + c("Godet","godet1",19525,"oriental usage")},
+ {t:"Verse 16", h:"Took, looked up, blessed, broke, and kept giving", p:"As the head of a household says grace: “Blessed art Thou... Who causes to come forth bread from the earth.” Luke alone says he blessed <i>them</i>, the loaves. “Gave” is imperfect: he kept on giving, and the Twelve kept carrying it to the companies. When the food multiplied, no one says.", s:c("Edersheim","elt",36299,"Blessed art Thou") + " · " + c("Plummer","plummer",21164,"Lk. alone mentions that Jesus blessed") + " · " + c("Robertson","rwp",5691,"kept on giving") + " · " + c("Farrar","farrar",11040,"act of breaking")},
+ {t:"Verse 17", h:"All filled, and twelve baskets over", p:"They ate “and were filled, all; not merely a matter of each getting a morsel.” Then each of the Twelve filled a <i>kophinos</i>, the small wicker basket every Jewish traveler carried. Press the buttons above to compare Elisha, Moses, and the meals still to come.", s:c("Bruce","bruce",10304,"were filled, all") + " · " + c("Edersheim","elt",36308,"had his basket filled") + " · " + c("Plummer","plummer",21187,"carried by every travelling Jew")}
+], scene, {unit:"Moment", next:"Next moment"});
+
+// The three comparisons
+const panel = `<rect class="bgp" x="0" y="0" width="420" height="380"/>`;
+const dots = (x0, y0, n, cols, gap, r, cls) => Array.from({length: n}, (_, k) => `<circle class="${cls}" cx="${x0 + (k % cols) * gap}" cy="${y0 + Math.floor(k / cols) * gap}" r="${r}"/>`).join("");
+const blocks = (x0, y0) => Array.from({length: 100}, (_, k) => `<rect class="dot" x="${x0 + (k % 10) * 15}" y="${y0 + Math.floor(k / 10) * 9}" width="11" height="6" rx="1.5"/>`).join("");
+const PICS = {
+ elisha: [panel + `<rect class="col" x="10" y="36" width="194" height="300" rx="6"/><rect class="col" x="216" y="36" width="194" height="300" rx="6"/>
+  <text class="big" x="107" y="58" text-anchor="middle">Elisha · 2 Kings 4</text><text class="big" x="313" y="58" text-anchor="middle">Jesus · Luke 9</text>
+  ${Array.from({length: 20}, (_, k) => loaf(40 + (k % 5) * 33, 80 + Math.floor(k / 5) * 14)).join("")}<text class="sm" x="107" y="146" text-anchor="middle">20 barley loaves</text>
+  ${[0, 1, 2, 3, 4].map(k => loaf(253 + k * 30, 94)).join("")}<text class="sm" x="313" y="146" text-anchor="middle">5 loaves, 2 fish</text>
+  ${dots(62, 162, 100, 10, 9.5, 2.6, "dot")}<text class="sm" x="107" y="270" text-anchor="middle">100 men</text>
+  ${blocks(240, 162)}<text class="sm" x="313" y="270" text-anchor="middle">5,000 men (each block ≈ 50)</text>
+  <text class="sm" x="107" y="292" text-anchor="middle">“some left over”</text>${Array.from({length: 12}, (_, k) => basket(246 + (k % 6) * 22, 292 + Math.floor(k / 6) * 18)).join("")}
+  <text class="q" x="107" y="356" text-anchor="middle">5 men to a loaf</text><text class="q" x="313" y="356" text-anchor="middle">1,000 men to a loaf</text>`,
+  "Elisha's loaves · 2 Kings 4:42–44", "A man brings Elisha “twenty loaves of barley.” “Give to the people.” His servant: “What, should I set this before a hundred men?” They ate and had some left over. The steps match Luke's; the scale does not. JFB: Elisha only spoke God's word, “thus it differed widely from those of Christ.” Each square on the right stands for a company of about fifty. " + c("2 Kings","kgs2",748,"2 Kings 4:42-5:15") + " · " + c("JFB on 2 Kings","kgs2",894,"not a miracle of Elisha") + " · " + c("TSK","tsk",863,"2Ki 4:42,43")],
+ moses: [panel + `<g class="box"><rect x="14" y="40" width="392" height="70" rx="6"/></g><text class="sm mut" x="26" y="58">Exodus 16 · Israel hungry in the wilderness</text><text class="q" x="26" y="80">“I will rain bread from the sky for you.”</text><text class="q" x="26" y="98">“In the morning bread to satisfy you.”</text>
+  <g class="box"><rect x="14" y="122" width="392" height="88" rx="6"/></g><text class="sm mut" x="26" y="140">Numbers 11:21–23 · Moses with 600,000 men</text><text class="q" x="26" y="162">“Shall all the fish of the sea be gathered</text><text class="q" x="26" y="180">together for them?” · “Has Yahweh's hand</text><text class="q" x="26" y="198">grown short?”</text>
+  <g class="box"><rect x="14" y="222" width="392" height="70" rx="6" style="stroke:var(--red)"/></g><text class="sm mut" x="26" y="240">Luke 9:12–13 · the Twelve, 5,000 men</text><text class="q" x="26" y="262">“We are here in a deserted place.”</text><text class="q" x="26" y="280">“We have no more than five loaves and two fish.”</text>
+  <text class="sm" x="210" y="322" text-anchor="middle">“All that the first deliverer Moses had done,</text><text class="sm" x="210" y="338" text-anchor="middle">the second - Messiah - would also do.” (Edersheim)</text>`,
+  "Moses in the wilderness · Exodus 16; Numbers 11", "God fed Israel with manna in the wilderness for forty years. When he promised them meat, Moses asked where it could come from, even “all the fish of the sea.” The disciples stand where Moses stood. The crowd in John says, “This is truly the Prophet,” the prophet like Moses. " + c("Exodus","exod",2111,"rain bread from the sky") + " · " + c("Numbers","num",274,"all the fish of the sea") + " · " + c("Edersheim","elt",38418,"first deliverer Moses") + " · " + c("Edersheim","elt",36321,"truly the Prophet")],
+ verbs: [panel + `<text class="big" x="210" y="44" text-anchor="middle">Luke's Greek, three meals</text>
+  ${[["9:16", "near Bethsaida", ["labōn", "eulogēsen", "kateklasen", "edidou"]], ["22:19", "the Last Supper", ["labōn", "eucharistēsas", "eklasen", "edōken"]], ["24:30", "Emmaus", ["labōn", "eulogēsen", "klasas", "epedidou"]]].map((r, k) => `<g class="box"><rect x="10" y="${62 + k * 74}" width="400" height="62" rx="6"/></g><text class="sm" x="22" y="${82 + k * 74}"><tspan font-weight="700">${r[0]}</tspan> · ${r[1]}</text>${r[2].map((w, j) => `<text class="gk" x="${50 + j * 100}" y="${108 + k * 74}" text-anchor="middle">${w}</text>`).join("")}`).join("")}
+  ${["took", "blessed / thanked", "broke", "gave"].map((w, j) => `<text class="xs mut" x="${50 + j * 100}" y="296" text-anchor="middle">${w}</text>`).join("")}
+  <text class="sm" x="210" y="326" text-anchor="middle">Also at Emmaus: “the day is almost over” (24:29, <tspan class="gk">klinein</tspan>)</text>
+  <text class="sm" x="210" y="344" text-anchor="middle">and “he reclined” (24:30, <tspan class="gk">kataklinō</tspan>), as in 9:12 and 9:14.</text>`,
+  "The same four actions · 9:16, 22:19, 24:30", "Took, blessed (or gave thanks), broke, gave: the grace of a Jewish host. Luke uses the chain here, at the Last Supper, and at Emmaus, where “he was recognized by them in the breaking of the bread.” At Emmaus even the verbs for the setting day and for reclining come back. " + c("Greek 9:16","grc","452") + " · " + c("Greek 24:30","grc","1201") + " · " + c("Plummer","plummer",21083,"intransitively (xxiv. 29)") + " · " + c("TSK","tsk",869,"22:19; 24:30")]
+};
+const NAMES = {elisha:"Elisha's loaves", moses:"Moses in the wilderness", verbs:"The same four actions"};
+for (const b of document.querySelectorAll("#pics button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => {
+  const n = PICS[b.dataset.n];
+  document.querySelectorAll("#pics button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+  $("demo").innerHTML = n[0];
+  show("demo", true);
+  steps.custom(n[1], NAMES[b.dataset.n], n[2] + " <span class='src'>Press Next moment to return to the story.</span>");
+ });
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["10", "“told him”", "<i>diēgēsanto</i>", "Told the whole story through to the end. " + c("Robertson","rwp",5635,"carry a narrative through to the end")],
+ ["10", "“withdrew apart”", "<i>hypechōrēsen kat' idian</i>", "Luke does not say by land or by sea; the others say by boat. " + c("Bruce","bruce",10200,"by land or by sea")],
+ ["10", "“a city called Bethsaida”", "<i>Bēthsaida</i>", "“Fisher-town.” Naming it is “peculiar to Luke.” The manuscripts vary between “a city” and “a desert place.” " + c("Robertson","rwp",5640,"Bethsaida Julias") + "; " + c("Plummer","plummer",21051,"ingenious")],
+ ["11", "“He welcomed them”", "<i>apodexamenos</i>", "“He gave them a welcome,” though they spoiled his retreat. Only Luke has it. " + c("Plummer","plummer",21069,"He gave them a welcome")],
+ ["11", "“those who needed healing”", "<i>therapeia</i>", "The medical writers' word for treatment. " + c("Hobart","hobart",2926,"Luke, ix. 11")],
+ ["12", "“began to wear away”", "<i>klinein</i>", "To bend or bow down: decline, recline, clinic. Used this way only by Luke, here and 24:29. " + c("Robertson","rwp",5648,"To wear away") + "; " + c("Plummer","plummer",21083,"intransitively (xxiv. 29)")],
+ ["12", "“lodge”", "<i>katalyō</i>", "To break a journey; related to the “inn” of 2:7. " + c("Robertson","rwp",5655,"kataluma, inn")],
+ ["12", "“food”", "<i>episitismos</i>", "Provisions for a journey; only here in the New Testament. " + c("Robertson","rwp",5665,"provisions for a journey")],
+ ["13", "“You give them”", "<i>dote autois hymeis</i>", "Emphatic “you”: “Ye are to find food for them.” " + c("Plummer","plummer",21112,"find food for them")],
+ ["14", "“men”", "<i>andres</i>", "Men, not people: women and children were not counted. " + c("Plummer","plummer",21132,"women and children")],
+ ["14", "“make them sit down”", "<i>kataklinate</i>", "“Make them recline.” Only Luke uses the verb (also 24:30). " + c("Plummer","plummer",21140,"peculiar to Lk. in N.T.") + "; " + c("Hobart","hobart",5843,"He alone of the")],
+ ["14", "“in groups”", "<i>klisiai</i>", "Table companies; literally “dining-parties.” " + c("Farrar","farrar",11033,"dining-parties")],
+ ["16", "“he blessed them”", "<i>eulogēsen autous</i>", "Luke alone: he blessed the loaves. " + c("Bruce","bruce",10296,"by the blessing made them sufficient")],
+ ["16", "“gave”", "<i>edidou</i>", "Imperfect: kept on giving. " + c("Robertson","rwp",5691,"kept on giving")],
+ ["17", "“were all filled”", "<i>echortasthēsan</i>", "The verb of the Beatitude, “you will be filled” (6:21). " + c("Plummer","plummer",17380,"fodder")],
+ ["17", "“baskets”", "<i>kophinoi</i>", "Small wicker baskets carried by Jewish travelers. " + c("Robertson","rwp",5699,"Twelve baskets") + "; " + c("Easton","easton",2100,"kophinos, small")]
+]);
+
+// ---------- Four Gospels ----------
+Scene.rows("four", [
+ ["<b>Mark 6:30–44</b>", "Rest for the apostles; the boat; the crowd running ahead; compassion on “sheep not having a shepherd”; two hundred denarii; green grass; hundreds and fifties, like garden-beds. " + c("Calvin","calvin2",9281,"Apostles assembled to Jesus") + "; " + c("Farrar","farrar",11030,"St Peter")],
+ ["<b>Matthew 14:13–21</b>", "The news of John's death; “besides women and children.” " + c("Calvin","calvin2",9278,"besides women and children")],
+ ["<b>John 6:1–15</b>", "Passover near; Philip and Andrew; a boy with five barley loaves and two small fish; “gave thanks”; gather the pieces; “This is truly the Prophet”; they try to make him king. " + c("Edersheim","elt",36194,"five barley loaves and two small fishes") + "; " + c("Edersheim","elt",36499,"make Him King")],
+ ["<b>Luke 9:10–17</b>", "Only Luke names Bethsaida, says “he welcomed them,” that he spoke of God's kingdom, that the disciples worried about lodging, groups of fifty only, and “he blessed <i>them</i>.” He leaves out the grass, the boat and the money. " + c("Bruce","bruce",10300,"only trait added by Lk.") + "; " + c("Plummer","plummer",21134,"says nothing about the grass") + "; " + c("Calvin","calvin2",9402,"concerning the Kingdom of God")]
+]);
+
+// ---------- Four actions ----------
+Scene.rows("verbs", [
+ ["<b>9:16</b> · near Bethsaida " + c("Greek","grc","452"), "<i>labōn</i>", "<i>eulogēsen</i>", "<i>kateklasen</i>", "<i>edidou</i>, kept giving"],
+ ["<b>22:19</b> · the Last Supper " + c("Greek","grc","1057"), "<i>labōn</i>", "<i>eucharistēsas</i>", "<i>eklasen</i>", "<i>edōken</i>"],
+ ["<b>24:30</b> · Emmaus " + c("Greek","grc","1201"), "<i>labōn</i>", "<i>eulogēsen</i>", "<i>klasas</i>", "<i>epedidou</i>, kept giving"]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' base; the starting point, though Luke does not name it. " + c("Edersheim","elt",35996,"leave Capernaum"), o:[-10,14,"end"]},
+ {n:"Ain Tabigha", lon:35.549, lat:32.873, r:"Where Easton and Farrar put a second, western Bethsaida, home of Peter, Andrew and Philip. " + c("Easton","easton",2283,"west side of the") + "; " + c("Farrar","farrar",6351,"fishing village"), o:[-10,4,"end"]},
+ {n:"Jordan ford", lon:35.627, lat:32.919, r:"Approximate. Where the crowd from Capernaum crossed, “about two miles from where the river enters the Lake.” " + c("Edersheim","elt",36082,"ford"), o:[-10,-4,"end"]},
+ {n:"Bethsaida Julias", lon:35.630, lat:32.910, r:"Philip's town on a hill east of the Jordan, rebuilt and renamed for Caesar's daughter; ruins at et-Tell. " + c("Josephus","jos",10106,"advanced the village") + "; " + c("Easton","easton",2292,"two miles up"), o:[10,4,"start"]},
+ {n:"El-Araj", lon:35.618, lat:32.894, r:"Shore ruins that Buhl and Schumacher thought might be Julias's port, the fishermen's Bethsaida. " + c("Smith","smith",29855,"half-heathen Julias"), o:[-10,12,"end"]},
+ {n:"Plain of El Batiha", lon:35.645, lat:32.875, r:"The grassy plain east of the Jordan's mouth: the likely scene. " + c("Farrar","farrar",10965,"El Batihah") + "; " + c("Smith","smith",20075,"the Butaiha"), o:[10,4,"start"]},
+ {n:"Magdala", lon:35.517, lat:32.825, r:"On the west shore, in Herod Antipas's Galilee.", o:[10,4,"start"]},
+ {n:"Tiberias", lon:35.531, lat:32.794, r:"Antipas's capital. Jesus withdrew from Herod's jurisdiction. " + c("Smith","smith",20123,"Herod's jurisdiction"), o:[10,4,"start"]}
+], {routes:[["Capernaum","Plain of El Batiha"],["Capernaum","Jordan ford","Plain of El Batiha"]]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The shepherd feeds the flock.", "Mark says he had compassion because they were “as sheep not having a shepherd.” Christ “includes within his duties as a shepherd the care even of their bodies.” " + c("Calvin","calvin2",9428,"feeding souls") + " Luke shows it in four verbs: he welcomes, teaches, heals, feeds. Clarke counts “five grand effects of Divine grace.” " + c("Clarke","clarke",2342,"five grand effects")],
+ ["“You give them”: the work passes through the disciples.", "“In their hands the astonishing increase might take place... Christ determined that his power should be handled by them.” " + c("Calvin","calvin2",9453,"astonishing increase") + " Chrysostom: he served “by the hands of His disciples, so honoring them.” " + c("Chrysostom","catena",3515,"by the hands of His disciples") + " “Those that have but a little, let them do what they can with that little.” " + c("Henry","henry",1239,"that is the way to make it more")],
+ ["Word and bread together.", "He taught of God's kingdom, healed, then fed: “a literal fulfilment” of “seek first the kingdom.” " + c("Plummer","plummer",21163,"manner of the miracle cannot be discerned") + "; " + c("Calvin","calvin2",9430,"confirms his own saying") + " He does in front of the Twelve what he sent them to do (" + c("9:2","web","438") + ") <span class='flag'>My observation</span>."],
+ ["Thanks over a little.", "“To bless God for a little is the way to obtain much.” " + c("Godet","godet1",19538,"bless God for a little") + " “This blessing is the means of the miracle.” " + c("Plummer","plummer",21159,"means of the") + " He looked up “to make men believe that He came from the Father.” " + c("Chrysostom","catena",3511,"came from the Father")],
+ ["The Creator, using what was there.", "“He did not create food for the multitude out of what did not exist,” showing he is “the same who said, Let the earth bring forth.” " + c("Chrysostom","catena",3515,"Let the earth bring forth") + " Every harvest is the same gift, slower: “the food which we eat proceeds from his grace.” " + c("Calvin","calvin2",9503,"multiplies the corn")],
+ ["Enough, and more.", "“They not only ate, but were satisfied,—all of them; and not only so, but there was something over.” " + c("Plummer","plummer",21198,"Note the climax") + " “In our Father's house there is bread enough, and to spare.” " + c("Henry","henry",1239,"bread enough, and to spare") + " Mary sang that God fills the hungry (" + c("1:53","web","57") + "); Jesus promised the hungry would be filled (" + c("6:21","web","293") + ")."],
+ ["Greater than Moses and Elisha.", "The crowd: “This is truly the Prophet, ‘the coming One,’” answering the Baptist's question (7:19). " + c("Edersheim","elt",36321,"truly the Prophet") + " “As the first Deliverer brought down the Manna, so the Messiah.” " + c("Edersheim","elt",10440,"first Deliverer brought down the Manna")],
+ ["The wrong kind of king.", "In John they try to make him king by force; they wanted a kingdom of “miraculous wilderness-banquets.” " + c("Edersheim","elt",38355,"wilderness-banquets") + " Using the word Messiah “would lead to revolution as was plain after the feeding of the five thousand.” " + c("Robertson","rwp",5757,"feeding of the five") + " Luke moves straight to the question “Who do the crowds say that I am?” and the cross."],
+ ["What the numbers mean, and don't.", "Edersheim notes five as the books of Moses and twelve as the tribes, but “we would not by any means press it.” " + c("Edersheim","elt",40153,"We would not by any means press it") + " The Fathers read freely: the five loaves of the Law, the twelve baskets of the apostles or the tribes. " + c("Theophylact","catena",3537,"five loaves of the Mosaic law") + "; " + c("Ambrose","catena",3543,"each of the tribes")],
+ ["A Catholic and a Protestant note.", "Ambrose: first the wounds are healed by forgiveness, “afterwards the nourishment of the heavenly table should plentifully abound.” " + c("Ambrose","catena",3531,"order of the mystery") + " Calvin: we may not expect this method always, but Christ “will never permit his own people to want the necessaries of life.” " + c("Calvin","calvin2",9435,"no right, indeed")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why is this miracle in all four Gospels?", "It was the high point of the Galilean ministry: a public sign before thousands, after which Jesus turns toward the cross.", c("Plummer","plummer",21005,"climax of the ministry") + "; " + c("Godet","godet1",19304,"entire Galilean ministry")],
+ ["Where did it happen?", "On the grassy plain at the north-east of the lake, near Bethsaida Julias, just east of the Jordan's mouth, in Philip's territory.", c("Edersheim","elt",36005,"eastern bank of Jordan") + "; " + c("Smith","smith",20075,"the Butaiha")],
+ ["Was there more than one Bethsaida?", "Perhaps. Easton, Edersheim and Farrar think the fishermen's home was a second one on the west shore; G. A. Smith thinks one is enough.", c("Easton","easton",2295,"one Bethsaida built on both sides") + "; " + c("Smith","smith",20128,"more than one Bethsaida") + "; " + c("Edersheim","elt",36007,"other Fisher-town")],
+ ["How did the crowd get there first?", "It is about six miles by boat; on foot round the head of the lake, by a Jordan ford, is about as quick.", c("Farrar","farrar",10977,"sail of six miles") + "; " + c("Godet","godet1",19431,"as quickly by land")],
+ ["Why “desert” if there was grass?", "“Desert” means open country without towns, often pasture. It was spring, before the Passover.", c("Easton","easton",4997,"pasture-ground") + "; " + c("Edersheim","elt",36024,"soon after the Passover")],
+ ["What were the loaves like?", "Barley loaves, according to John: the cheapest bread, the food of the poor.", c("Farrar","farrar",11022,"food of the poor") + "; " + c("Edersheim","elt",36204,"almost proverbially")],
+ ["What kind of fish?", "Small fish, probably dried or pickled, eaten with bread as a relish; the lake was full of them.", c("Edersheim","elt",36210,"eaten along with the bread")],
+ ["How many people were there?", "About five thousand men, plus women and children who were not counted.", c("Plummer","plummer",21132,"women and children") + "; " + c("Farrar","farrar",11025,"Besides women and children")],
+ ["Why groups of fifty?", "So the food could be served and the people counted, and so everyone saw what happened. Godet: an order fit for God's banquet.", c("Plummer","plummer",21146,"move freely") + "; " + c("Godet","godet1",19511,"order worthy of the God")],
+ ["What did Jesus say over the bread?", "Probably the Jewish grace: “Blessed art Thou, Jehovah our God, King of the world, Who causes to come forth bread from the earth.”", c("Edersheim","elt",36299,"Blessed art Thou") + "; " + c("Plummer","plummer",21156,"usual grace before meat")],
+ ["How did the food multiply?", "No Gospel says. The verbs suggest only that it happened between the breaking and the handing out.", c("Farrar","farrar",11040,"act of breaking") + "; " + c("Plummer","plummer",21163,"manner of the miracle cannot be discerned")],
+ ["Didn't people just share their own food?", "No Gospel says so, and it would not explain why they wanted to make him king.", c("Plummer","plummer",21212,"generosity in giving away the food")],
+ ["What were the baskets?", "Small wicker baskets Jewish travelers carried to keep their food clean; one for each of the Twelve.", c("Plummer","plummer",21187,"carried by every travelling Jew") + "; " + c("Edersheim","elt",36310,"Kephiphah")],
+ ["Why save the scraps?", "Waste does not fit God's giving, and the leftovers were a proof that remained.", c("Farrar","farrar",11046,"wastefulness") + "; " + c("Calvin","calvin2",9496,"striking proof")],
+ ["Is this like anything in the Old Testament?", "Elisha fed a hundred men with twenty barley loaves and had some left over; God fed Israel with manna in the wilderness.", c("2 Kings","kgs2",748,"2 Kings 4:42-5:15") + "; " + c("Exodus","exod",2098,"Exodus 16:1-17:7")],
+ ["What happened next?", "Luke goes straight to Peter's confession. The others tell of the crowd wanting to make him king, the walk on the water, and more.", c("Plummer","plummer",21228,"omits the sequel of the miracle") + "; " + c("Edersheim","elt",36499,"make Him King")]
+]);
+
+// ---------- Callbacks ----------
+const ot = (name, key, line, k) => "<br><span class='src'>" + c(name, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["9:12–17", "2 Kings 4:42–44" + ot("2 Kings","kgs2",748,"2 Kings 4:42-5:15"), "Twenty barley loaves feed a hundred men, “and had some left over.” " + c("TSK","tsk",871,"2Ki 4:44") + "; " + c("Farrar","farrar",11045,"2 K. iv. 43") + "; " + c("Clarke on 2 Kings","kgs2",959,"God, not the prophet"), "Pattern (in the index). Elijah–Elisha thread"],
+ ["9:12–17", "Exodus 16" + ot("Exodus","exod",2098,"Exodus 16:1-17:7"), "Bread from heaven in the wilderness; “he who gathered little had no lack.” " + c("Exodus 16:18","exod",2125,"had nothing over") + "; " + c("Gregory of Nyssa","catena",3517,"neither the heaven rained manna"), "Pattern (in the index; marked unsupported, but the archive supports it)"],
+ ["9:13", "Numbers 11:13" + ot("Numbers","num",217,"Numbers 11:13"), "“Where could I get meat to give all these people?” " + c("JFB on Numbers","num",253,"clamorous demands"), "Pattern (in the index)"],
+ ["9:13", "Numbers 11:21–23" + ot("Numbers","num",259,"Numbers 11:16-29"), "“Shall all the fish of the sea be gathered together for them?” " + c("TSK","tsk",863,"Nu 11:21-23") + "; " + c("Farrar","farrar",11000,"five loaves and two fishes"), "Not yet in the index"],
+ ["9:11–17", "Psalm 23:1–5" + ot("Psalms","ps",620,"Psalm 22:1-23:5"), "“I shall lack nothing. He makes me lie down in green pastures... You prepare a table before me.” " + c("Henry on Psalm 23","ps",863,"Thou preparest a table") + " <span class='flag'>My observation</span>", "Not yet in the index"],
+ ["9:11–15", "Ezekiel 34:13–15" + ot("Ezekiel","ezek",1018,"Ezekiel 34:11-16"), "“I myself will be the shepherd of my sheep, and I will cause them to lie down.” Barnes and the Treasury cite Ezek 34:25 at “desert place.” " + c("Barnes","barnes",2904,"Eze 34:25") + "; " + c("Ezekiel 34:15","ezek",1031,"cause them to lie down"), "Not yet in the index. The verbal link is my observation"],
+ ["9:17", "Isaiah 25:6" + ot("Isaiah","isa",1979,"Isaiah 25:6-9"), "“A feast of choice meat” for all peoples. Edersheim compares “this Messianic feast” with the “banquet of the latter days.” " + c("Edersheim","elt",36317,"Messianic feast"), "Not yet in the index (indexed for 13:29, 14:15, 22:16)"],
+ ["9:17", "Psalm 107:9" + ot("Psalms","ps",3212,"Psalm 107:9-10"), "“He fills the hungry soul with good.” " + c("TSK","tsk",871,"Ps 107:9") + "; " + c("Barnes","barnes",2916,"Ps 107:9"), "Not yet in the index (indexed for 1:53)"],
+ ["(John 6:14)", "Deuteronomy 18:15" + ot("Deuteronomy","deut",644,"Deuteronomy 18:15"), "“A prophet... like me”: the crowd in John says, “This is truly the Prophet.” " + c("Edersheim","elt",36321,"truly the Prophet"), "Not yet in the index for this scene (indexed for 9:35)"],
+ ["9:12", "Psalm 78:19–20", "“Can God prepare a table in the wilderness?” Not in the archive's Old Testament files. " + c("TSK","tsk",861,"Ps 78:19,20"), "Not yet in the index"],
+ ["9:17", "Psalm 132:15" + ot("Psalm 131:15 LXX","ps",4341,"satisfy her poor with bread"), "“I will satisfy her poor with bread.” Cited by Henry on Elisha's meal. " + c("Henry on 2 Kings","kgs2",812,"satisfy her poor with bread"), "Not yet in the index"],
+ ["9:13", "1 Kings 17:8–16" + ot("1 Kings","kgs1",511,"1 Kings 17:8-18:1"), "Elijah's jar of flour that did not run out, named at Nazareth (4:25–26). <span class='flag'>My observation</span>", "Not yet in the index. Elijah–Elisha thread"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The report", "Start in Capernaum as the Twelve come in from the villages, each with a story; then the boat is pushed off."],
+ ["Two routes", "Cross by boat while a line of people runs round the shore and wades the Jordan ford. Who gets there first?"],
+ ["The empty basket", "As one of the Twelve, check the party's food: five barley loaves and two dried fish in a wicker <i>kophinos</i>. Then: “You give them something to eat.”"],
+ ["Count the crowd", "Seat a scattered crowd in companies of fifty with lanes between them, then count the companies."],
+ ["Pass the bread", "Carry bread from Jesus to a company and come back to find his hands full again. The player never sees the moment it multiplies."],
+ ["The grace", "Hear the Jewish blessing over bread and keep it as a card; it lights up again at the Last Supper and at Emmaus."],
+ ["Then and now", "Side-by-side cards: Elisha's twenty loaves, Moses and “all the fish of the sea,” Jesus' five loaves."],
+ ["Collectibles", "A “meal” card for the set that runs to Emmaus; an Elijah–Elisha card; a shepherd card for Psalm 23 and Ezekiel 34; a “four actions” card."]
+]);
+
+// ---------- Sources ----------
+Scene.sources("srcs", {
+ web:"The passage; 1:53, 6:21, 9:2, 9:3, 24:35", kjv:"The passage", grc:"The passage in Greek; 22:19, 24:30",
+ rwp:"Greek words: <i>klinein</i>, <i>episitismos</i>, <i>klisiai</i>, <i>edidou</i>, <i>kophinoi</i>",
+ plummer:"All four Gospels; the grace; women and children; baskets; Emmaus wording; the omission",
+ godet1:"Why Jesus withdrew; the two Bethsaidas; the order of the feast; the blessing; the omission",
+ farrar:"Bethsaida Julias and El Batihah; barley loaves; the boy; baskets; the gap",
+ bruce:"Only-Luke details; the omission as deliberate",
+ calvin2:"The withdrawal; the shepherd; the companies; the blessing; leftovers",
+ henry:"Rest; order; “bread enough, and to spare”", clarke:"Five effects of grace", barnes:"Cross-references",
+ catena:"Augustine, Chrysostom, Cyril, Gregory of Nyssa, Ambrose, Theophylact",
+ tsk:"Cross-references; “A.D. 32”",
+ elt:"Bethsaida Julias, the ford, the plain; Passover; barley and fish; the grace; baskets; manna; three suppers",
+ jos:"Philip's Julias; Philip's rule and death", war:"Julias in Lower Gaulonitis",
+ smith:"Bethsaida; the Butaiha plain; one Bethsaida or two",
+ easton:"Bethsaida, Basket, Desert, Penny",
+ hobart:"<i>therapeia</i>; <i>kataklinō</i>",
+ kgs2:"2 Kings 4:42–44", exod:"Exodus 16", num:"Numbers 11", ps:"Psalms 23, 107, 132", ezek:"Ezekiel 34", isa:"Isaiah 25:6", deut:"Deuteronomy 18:15", kgs1:"1 Kings 17"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

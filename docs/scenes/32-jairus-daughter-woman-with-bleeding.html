@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 32 breakdown: Jairus' daughter and the woman with bleeding</title>
+<meta name="description" content="Luke 8:40–56: on the way to a ruler's dying daughter, Jesus is stopped by an unclean woman who touches his tassel and is healed; the delay costs the father his child, but Jesus says “Only believe” and raises her. Step through the story inside a story, from the shore to the closed room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the road from the shore to Jairus' house, and the story inside a story. */
+#pic .sm{font-size:10px;opacity:.78}
+#pic .lab{font-size:11px;opacity:.85}
+#pic .big{font-weight:700;font-size:12px}
+#pic .bd{font-size:10.5px}
+#pic .road{stroke:currentColor;stroke-width:2;opacity:.35;fill:none}
+#pic .wave{stroke:var(--c3);stroke-width:1.4;fill:none;opacity:.7}
+#pic .wall{fill:light-dark(#fffaf0,#2c241a);stroke:currentColor;stroke-width:2}
+#pic .room{fill:light-dark(#f7efe0,#30281d);stroke:currentColor;stroke-width:1.4}
+#pic .bed{fill:currentColor;opacity:.25}
+#pic .p circle{fill:currentColor}
+#pic .p path{stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+#pic .j{color:var(--red)}
+#pic .r{color:var(--c2)}
+#pic .w{color:var(--c1)}
+#pic .x{color:var(--c4)}
+#pic .g{color:var(--c3)}
+#pic .m{color:var(--c2);opacity:.75}
+#pic .d{color:var(--mute)}
+#pic .dot{fill:currentColor;opacity:.35}
+#pic .dot.d{fill:var(--mute);opacity:.8}
+#pic .note{font-size:12px;fill:var(--c4)}
+#pic .mv{transition:transform .7s ease,opacity .4s}
+#pic .gone{opacity:0;pointer-events:none}
+#pic .faded{opacity:.3}
+#pic .say{font:700 11.5px Inter,sans-serif}
+#pic .say.j{fill:var(--red)}
+#pic .say.r{fill:var(--c2)}
+#pic .say.w{fill:var(--c1)}
+#pic .say.x{fill:var(--c4)}
+#pic .say.g{fill:var(--c3)}
+#pic .st{font-weight:700}
+#pic .st.dying{fill:var(--c4)}
+#pic .st.dead{fill:var(--mute)}
+#pic .st.alive{fill:var(--c3)}
+#pic .st.healed{fill:var(--c1)}
+#pic .delay{fill:var(--red);opacity:.55;transition:width .6s ease}
+#pic .sep{stroke:currentColor;stroke-width:1;opacity:.25}
+#pic .seg{fill:none;stroke:currentColor;stroke-width:1.4;opacity:.45;transition:opacity .4s}
+#pic .seg.hold{stroke-dasharray:4 3}
+#pic .seg.on{opacity:1;stroke:var(--red);stroke-width:2.2}
+#pic .seg.wt{stroke:var(--c1)}
+#pic .box{fill:none;stroke:currentColor;stroke-width:1.4;opacity:.45;transition:opacity .4s}
+#pic .box.on{opacity:1;stroke:var(--red);stroke-width:2}
+#pic .opt{opacity:0;transition:opacity .45s}
+#pic .opt.vis{opacity:1}
+#pic .opt:not(.vis){pointer-events:none}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.1;stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .mv,#pic .opt,#pic .seg,#pic .box,#pic .delay{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 32 of 94</p>
+   <h1>An interrupted errand: the unclean woman healed on the way, the dead girl raised at the end</h1>
+   <p class="lede">A synagogue ruler begs Jesus to come to his dying only daughter, twelve years old. On the way a woman who has bled for twelve years, unclean by the Law and penniless from doctors, touches the tassel of his cloak and is healed. Jesus stops until she tells everyone, and calls her “Daughter.” The delay costs the father his child. “Don't be afraid. Only believe.” In a closed room Jesus takes the dead girl's hand: “Child, arise!” Her spirit returns, and he tells them to give her something to eat.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 8:40–56 (also Mark 5:21–43; Matthew 9:18–26)</dd>
+    <dt>Setting</dt><dd>The shore at Capernaum, a crowded street, and Jairus' house: the courtyard of mourners and the girl's room</dd>
+    <dt>People</dt><dd>Jesus; the crowd; Jairus, ruler of the synagogue; his daughter and her mother; a woman ill for twelve years; Peter, John and James; a messenger; the mourners</dd>
+    <dt>When</dt><dd>On the return from the Gerasene shore (Scene 31); ministry begins about AD 29 (or AD 26–27)</dd>
+    <dt>Echoes</dt><dd>Leviticus 15:25–27 (her uncleanness); Numbers 15:38–39 (the tassel); Elijah and Elisha raise dead children in closed rooms (1 Kings 17; 2 Kings 4)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene in eleven steps, from the shore to Jairus' house, with the story-inside-a-story structure below">
+    <svg id="pic" viewBox="0 0 360 340" role="group" aria-label="Top: a schematic road from the lake shore on the left to Jairus' house on the right. The house has a courtyard and, inside, the girl's room with her bed. Jesus, Jairus, the disciples and the crowd move along the road; a woman comes up behind; a messenger comes from the house; mourners fill the courtyard. Status lines show the girl dying, dead, then alive, and how long the delay has run. Bottom: a diagram of the story inside a story, Jairus' request, the woman's healing, and the girl raised, with a board comparing the woman and the girl. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#culture">Culture</a><a href="#physician">Luke the physician</a><a href="#words">Words</a><a href="#pairs">Two daughters</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Luke tells two stories as one: the father's request (verses 40–42), the woman (43–48), and the father's house (49–56). The KJV's “border of his garment” and the WEB's “fringe of his cloak” translate <i>kraspedon</i>, which means the tassel at a corner of the cloak (<a class="cite" data-src="plummer" data-line="20606" data-k="The tassel” rather">Plummer</a>). The words “who had spent all her living on physicians” (verse 43) are missing in some of the oldest manuscripts (<a class="cite" data-src="rwp" data-line="5500" data-k="Westcott and Hort reject">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>40</b>When Jesus returned, the multitude welcomed him, for they were all waiting for him. <b>41</b>Behold, a man named Jairus came. He was a ruler of the synagogue. He fell down at Jesus’ feet and begged him to come into his house, <b>42</b>for he had an only born daughter, about twelve years of age, and she was dying. But as he went, the multitudes pressed against him. <b>43</b>A woman who had a flow of blood for twelve years, who had spent all her living on physicians and could not be healed by any, <b>44</b>came behind him and touched the fringe of his cloak. Immediately the flow of her blood stopped. <b>45</b>Jesus said, “Who touched me?” When all denied it, Peter and those with him said, “Master, the multitudes press and jostle you, and you say, ‘Who touched me?’” <b>46</b>But Jesus said, “Someone did touch me, for I perceived that power has gone out of me.” <b>47</b>When the woman saw that she was not hidden, she came trembling; and falling down before him declared to him in the presence of all the people the reason why she had touched him, and how she was healed immediately. <b>48</b>He said to her, “Daughter, cheer up. Your faith has made you well. Go in peace.” <b>49</b>While he still spoke, one from the ruler of the synagogue’s house came, saying to him, “Your daughter is dead. Don’t trouble the Teacher.” <b>50</b>But Jesus hearing it, answered him, “Don’t be afraid. Only believe, and she will be healed.” <b>51</b>When he came to the house, he didn’t allow anyone to enter in, except Peter, John, James, the father of the child, and her mother. <b>52</b>All were weeping and mourning her, but he said, “Don’t weep. She isn’t dead, but sleeping.” <b>53</b>They were ridiculing him, knowing that she was dead. <b>54</b>But he put them all outside, and taking her by the hand, he called, saying, “Child, arise!” <b>55</b>Her spirit returned, and she rose up immediately. He commanded that something be given to her to eat. <b>56</b>Her parents were amazed, but he commanded them to tell no one what had been done.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="417-L433">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>40</b>And it came to pass, that, when Jesus was returned, the people gladly received him: for they were all waiting for him. <b>41</b>And, behold, there came a man named Jairus, and he was a ruler of the synagogue: and he fell down at Jesus’ feet, and besought him that he would come into his house: <b>42</b>For he had one only daughter, about twelve years of age, and she lay a dying. But as he went the people thronged him. <b>43</b>And a woman having an issue of blood twelve years, which had spent all her living upon physicians, neither could be healed of any, <b>44</b>Came behind him, and touched the border of his garment: and immediately her issue of blood stanched. <b>45</b>And Jesus said, Who touched me? When all denied, Peter and they that were with him said, Master, the multitude throng thee and press thee, and sayest thou, Who touched me? <b>46</b>And Jesus said, Somebody hath touched me: for I perceive that virtue is gone out of me. <b>47</b>And when the woman saw that she was not hid, she came trembling, and falling down before him, she declared unto him before all the people for what cause she had touched him, and how she was healed immediately. <b>48</b>And he said unto her, Daughter, be of good comfort: thy faith hath made thee whole; go in peace. <b>49</b>While he yet spake, there cometh one from the ruler of the synagogue’s house, saying to him, Thy daughter is dead; trouble not the Master. <b>50</b>But when Jesus heard it, he answered him, saying, Fear not: believe only, and she shall be made whole. <b>51</b>And when he came into the house, he suffered no man to go in, save Peter, and James, and John, and the father and the mother of the maiden. <b>52</b>And all wept, and bewailed her: but he said, Weep not; she is not dead, but sleepeth. <b>53</b>And they laughed him to scorn, knowing that she was dead. <b>54</b>And he put them all out, and took her by the hand, and called, saying, Maid, arise. <b>55</b>And her spirit came again, and she arose straightway: and he commanded to give her meat. <b>56</b>And her parents were astonished: but he charged them that they should tell no man what was done.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="417-L433">Source text</a> · <a class="cite" data-src="grc" data-line="417-L433">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>Henry: “We have here two miracles interwoven, as they were in Matthew and Mark” (<a class="cite" data-src="henry" data-line="1187" data-k="two miracles interwoven">Henry</a>). Only Luke says the girl was an <i>only</i> daughter, makes Peter the spokesman, gives Jesus' words “I perceived that power has gone out of me,” adds “and she will be healed,” and says “her spirit returned” (<a class="cite" data-src="plummer" data-line="20541" data-k="this fact may have influenced">Plummer</a>; <a class="cite" data-src="bruce" data-line="9836" data-k="mouth of Jesus what in Mk">Bruce</a>; <a class="cite" data-src="rwp" data-line="5549" data-k="promise in addition">Robertson</a>; <a class="cite" data-src="plummer" data-line="20764" data-k="Only the beloved">Plummer</a>). Mark alone keeps the Aramaic, <i>Talitha koum</i> (<a class="cite" data-src="farrar" data-line="10742" data-k="Talitha cumi">Farrar</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 40–42</div><h3>A father's request</h3><p>A waiting crowd; a synagogue ruler at Jesus' feet; an only daughter, twelve, dying. Jesus goes, crushed by the crowd.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 43–48</div><h3>The interruption</h3><p>An unclean woman touches his tassel and is healed. He stops until she tells it all: “Daughter, your faith has made you well.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 49–50</div><h3>Too late?</h3><p>“Your daughter is dead. Don't trouble the Teacher.” “Don't be afraid. Only believe, and she will be healed.”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 51–56</div><h3>The closed room</h3><p>Mourners laugh at “sleeping.” With five witnesses he takes her hand: “Child, arise!” Her spirit returns. Food; tell no one.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Three Gospels, one braided story, told with names that invite checking</h2>
+ <div class="two">
+  <div><h3>Woven together by all three</h3>
+   <p>Matthew, Mark and Luke all tell the woman's healing inside the story of Jairus. Calvin: the agreement is like “three fingers stretched out at the same time to point out a single object” (<a class="cite" data-src="calvin1" data-line="17252" data-k="three fingers stretched out">Calvin</a>). Matthew shortens it: his Jairus says “My daughter has just died,” because he “condenses the two” arrivals, the father's and the messenger's, “into one” (<a class="cite" data-src="plummer" data-line="20551" data-k="Mt. condenses the">Plummer</a>; <a class="cite" data-src="godet1" data-line="18702" data-k="combines in a single">Godet</a>). Mark and Luke tell it right after the return from the Gerasene shore (<a class="cite" data-src="godet1" data-line="18666" data-k="Jairus' Daughter: viii. 40-56">Godet</a>). Farrar thinks the small differences of order “quite easily explicable” (<a class="cite" data-src="farrar" data-line="10541" data-k="quite easily explicable">Farrar</a>).</p>
+   <h3>A crowd on the beach</h3>
+   <p>The crowd had been left behind the evening before and “remain hanging about the beach”; “Perhaps they witnessed at a distance the sudden calming of the tempest” (<a class="cite" data-src="jfb" data-line="992" data-k="whetted">JFB</a>). Robertson: “Driven from Decapolis, he is welcomed in Capernaum” (<a class="cite" data-src="rwp" data-line="5476" data-k="Driven from Decapolis">Robertson</a>). Edersheim pictures the shore “on the morning after the storm,” in spring (<a class="cite" data-src="elt" data-line="33015" data-k="On the shore at Capernaum many were gathered">Edersheim</a>; <a class="cite" data-src="elt" data-line="33289" data-k="spring-morning">Edersheim</a>).</p></div>
+  <div><h3>History, not symbol</h3>
+   <p>Critics called the name Jairus (“he will give light”) and the two “twelves” symbols. Plummer finds it “strange” that the name should be used against the story (<a class="cite" data-src="plummer" data-line="20527" data-k="The same name as Jair">Plummer</a>); Edersheim calls the twelves “so trivial as not to deserve serious notice,” and asks why Mark and Luke would name “so well-known a person as a Synagogue-ruler of Capernaum” if they were inventing (<a class="cite" data-src="elt" data-line="33050" data-k="so trivial as not to deserve">Edersheim</a>; <a class="cite" data-src="elt" data-line="33054" data-k="name Jairus">Edersheim</a>). Godet, against those suspicious of an only daughter after Nain's only son: “As if an only son and an only daughter could not both be found in Israel!” (<a class="cite" data-src="godet1" data-line="18698" data-k="As if an only son and an">Godet</a>). The story comes “with such details of names, circumstances, time and place, as almost to court inquiry” (<a class="cite" data-src="elt" data-line="33642" data-k="details of names, circumstances">Edersheim</a>). Plummer, Godet and Farrar date Luke later than this project does; they are used for exegesis only.</p>
+   <h3>A legend set aside</h3>
+   <p>Later tradition named the woman Veronica and showed statues of her at Paneas (<a class="cite" data-src="plummer" data-line="20488" data-k="Bernice (Veronica)">Plummer</a>; <a class="cite" data-src="catena" data-line="3341" data-k="Paneas">Eusebius in the Catena</a>). Farrar: “All this is very improbable. Early Christian writers were too credulous about these statues” (<a class="cite" data-src="farrar" data-line="10678" data-k="too credulous">Farrar</a>). Luke leaves her unnamed.</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A town's leading man and its untouchable woman</h2>
+ <div class="two">
+  <div><h3>The ruler of the synagogue</h3>
+   <p>Synagogues “had no clergy, but were managed by laymen, at the head of whom was the ‘ruler,’ whose title of <i>Rosh hakkeneseth</i> was as familiar to the Jews as that of Rabbi” (<a class="cite" data-src="farrar" data-line="10548" data-k="The synagogues had no clergy">Farrar</a>). He was “first among his equals,” but “the virtual rule of the Synagogue devolved upon him”: he chose who read the Law and the Prophets, who prayed and who preached (<a class="cite" data-src="elt" data-line="24037" data-k="first among his equals">Edersheim</a>). The rulers sat in “the chief seats,” and the synagogue was “sometimes used as a court of judicature, in which the rulers presided” (<a class="cite" data-src="easton" data-line="16918" data-k="court of judicature">Easton</a>). Jesus must have taught there “by invitation of this Ruler” (<a class="cite" data-src="elt" data-line="33119" data-k="invitation of this Ruler">Edersheim</a>), in the synagogue the centurion built (<a class="cite" data-src="elt" data-line="25055" data-k="good centurion was the builder">Edersheim</a>; Scene 24).</p>
+   <h3>Twelve years old</h3>
+   <p>“A woman came of age at twelve years and one day” (<a class="cite" data-src="elt" data-line="33679" data-k="came of age at twelve">Edersheim</a>); “A critical time in a girl's life” (<a class="cite" data-src="plummer" data-line="20544" data-k="A critical time in a girl">Plummer</a>). And the woman had been ill for twelve years, all of the girl's life (<a class="cite" data-src="plummer" data-line="20546" data-k="All three mention that the woman">Plummer</a>).</p>
+   <h3>Mourners and flutes</h3>
+   <p>The house was “already filled with relatives, hired mourners, wailing women, and musicians” (<a class="cite" data-src="elt" data-line="33458" data-k="relatives, hired mourners">Edersheim</a>), with “flutes for the dead” (<a class="cite" data-src="elt" data-line="33928" data-k="flutes for the dead">Edersheim</a>). “Even the poorest were obliged to provide for a funeral two flute-players and one wailing woman” (<a class="cite" data-src="farrar" data-line="10694" data-k="two flute-">Farrar</a>; <a class="cite" data-src="easton" data-line="12415" data-k="class of mourners who could be">Easton</a>). Musicians came only once death was certain (<a class="cite" data-src="calvin1" data-line="17458" data-k="flute, he tells us">Calvin</a>).</p></div>
+  <div><h3>Unclean, and everything she touched</h3>
+   <p>The Law: a woman with a flow of blood “many days” outside her period “is unclean,” and so is her bed, her seat, and whoever touches them (<a class="cite" data-src="lev" data-line="764" data-k="Leviticus 15:25-27">Leviticus 15:25–27</a>); “whosoever toucheth her shall be unclean until the even” (15:19, in <a class="cite" data-src="lev" data-line="790" data-k="whosoever toucheth her">Henry on Leviticus</a>). Henry names this woman there: it “made the woman... unclean... and every thing she touched unclean” (<a class="cite" data-src="lev" data-line="790" data-k="suddenly cured by touching the hem">Henry on Leviticus</a>). Farrar: “for twelve years every one had kept aloof from her and striven not to touch her” (<a class="cite" data-src="farrar" data-line="10601" data-k="kept aloof">Farrar</a>). Godet: it was even grounds for divorce (<a class="cite" data-src="godet1" data-line="18718" data-k="sufficient justi">Godet</a>). Hence she came from behind: “she did not wish to own this publicly” (<a class="cite" data-src="plummer" data-line="20595" data-k="came from behind that">Plummer</a>).</p>
+   <h3>Doctors and their cures</h3>
+   <p>The Talmud gives “not less than eleven different remedies,” most of them “the outcome of superstition” (<a class="cite" data-src="elt" data-line="33141" data-k="eleven">Edersheim</a>): sit “where two ways meet, with a cup of wine,” or “dig seven ditches” (<a class="cite" data-src="farrar" data-line="10574" data-k="two ways meet">Farrar</a>). With the remedies she was told, “Arise (<i>Qum</i>) from thy flux,” the word Jesus would say to the dead girl; “But here also we mark only contrast to the magical cures of the Rabbis” (<a class="cite" data-src="elt" data-line="33148" data-k="Arise (Qum) from thy flux">Edersheim</a>).</p>
+   <h3>The tassel on his cloak</h3>
+   <p>The Law: “fringes on the borders of their garments... a cord of blue... that you may see it, and remember all Yahweh's commandments” (<a class="cite" data-src="num" data-line="654" data-k="Numbers 15:38-39">Numbers 15:38–39</a>). Jesus wore the square outer cloak, the <i>Tallith</i>, “with the customary fringes of four long white threads with one of hyacinth knotted together on each of the four corners” (<a class="cite" data-src="elt" data-line="33306" data-k="one of hyacinth knotted">Edersheim</a>). “Of the four corners two hung in front, and two behind. It was easy to touch the latter without the wearer feeling the touch” (<a class="cite" data-src="plummer" data-line="20610" data-k="two hung">Plummer</a>; <a class="cite" data-src="farrar" data-line="10611" data-k="hung over the shoulder">Farrar</a>). The sources differ on the threads: Plummer says three white, Edersheim four, and Godet alone calls them scarlet (<a class="cite" data-src="godet1" data-line="18726" data-k="scarlet woollen">Godet</a>); the Law says blue. <span class="flag">My observation</span> The woman the Law kept at a distance reached for the reminder of the Law.</p></div>
+ </div>
+</div></section>
+
+<section id="physician" class="band"><div class="wrap">
+ <h2>Luke the physician goes easier on the doctors, and uses a doctor's word for the bleeding stopping</h2>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">Mark 5:26, as the sources quote it</div>
+   <p class="s">“had suffered many things of many physicians... and was nothing bettered but rather grew worse”</p>
+   <p class="src"><a class="cite" data-src="rwp" data-line="5502" data-k="Mark 5:26">Robertson</a> · <a class="cite" data-src="rwp" data-line="5507" data-k="He omitted also">Robertson</a></p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Luke 8:43</div>
+   <p class="s">“who had spent all her living on physicians and could not be healed by any”</p>
+   <p class="src"><a class="cite" data-src="web" data-line="420">8:43</a> · the first clause is missing in some of the oldest manuscripts: <a class="cite" data-src="bruce" data-line="9769" data-k="may be a gloss from Mk">Bruce</a></p></div>
+ </div>
+ <div class="two" style="margin-top:16px">
+  <div><h3>Did a doctor soften it?</h3>
+   <p>Most of the sources think so. Plummer: “It is natural that ‘the physician’ does not add, as Mk. does, that she had suffered much at the hands of the physicians, and was worse rather than better for their treatment. The remedies which they tried in such cases were sometimes very severe, and sometimes loathsome and absurd” (<a class="cite" data-src="plummer" data-line="20589" data-k="It is natural that">Plummer</a>). Farrar: “perhaps with a fellow-feeling for physicians” (<a class="cite" data-src="farrar" data-line="10570" data-k="fellow-">Farrar</a>). Bruce: “a milder way of putting it than Mk.'s” (<a class="cite" data-src="bruce" data-line="9821" data-k="a milder way of putting">Bruce</a>). Robertson: Luke “takes care of the physicians by the simple statement that it was a chronic case” (<a class="cite" data-src="rwp" data-line="5504" data-k="takes care of the physicians">Robertson</a>). Godet disagrees about the reason: “We find nothing here but Mark's characteristic amplification” (<a class="cite" data-src="godet1" data-line="18713" data-k="Hitzig and Holtzmann">Godet</a>). Hobart, the specialist on Luke's medical words, does not comment on the omission at all (<a class="cite" data-src="hobart" data-line="2842" data-k="The woman with an issue of blood">Hobart</a>). The milder wording is certain; the doctor's motive is likely.</p></div>
+  <div><h3>The medical words</h3>
+   <p><i>Estē</i>, “stopped”: “This is the only passage in the N.T. in which ἱστάναι is used in this sense. It is the usual word in the medical writers to denote the stoppage of bodily discharges, and especially such as mentioned here” (<a class="cite" data-src="hobart" data-line="2866" data-k="This is the only passage in the N.T">Hobart</a>; <a class="cite" data-src="plummer" data-line="20614" data-k="stood still, ceased to flow">Plummer</a>). <i>Rhusis haimatos</i>, “flow of blood”: “quite medical” (<a class="cite" data-src="hobart" data-line="2883" data-k="is quite medical">Hobart</a>). <i>Prosanaliskein</i>, “spent in addition”: Luke “is in the habit of continuing the use of words with which he was familiar in medical language” (<a class="cite" data-src="hobart" data-line="2900" data-k="St. Luke at times, after">Hobart</a>). <i>Apothlibein</i>, “jostle”: Luke alone uses it, a compound “much used in medical language” (<a class="cite" data-src="hobart" data-line="5898" data-k="St. Luke alone uses">Hobart</a>).</p>
+   <p>“Her spirit returned” is <i>not</i> a medical phrase, says Hobart: reading it as “respiration returned” is “possible” but “improbable,” since a physician would have written <i>anapnoē</i>, “the medical term for respiration” (<a class="cite" data-src="hobart" data-line="2941" data-k="The raising of Jairus’s daughter">Hobart</a>; <a class="cite" data-src="hobart" data-line="2948" data-k="was the medical term for respiration">Hobart</a>). Plummer: Luke “uses the phrase of the spirit returning to a dead body”; “Only the beloved physician makes this statement” (<a class="cite" data-src="plummer" data-line="20762" data-k="There can be no doubt that">Plummer</a>). The doctor's touch shows in the order that follows: “like a physician who has just felt the pulse of his patient,” he prescribes “diet for the day” (<a class="cite" data-src="godet1" data-line="18929" data-k="physician who has just felt">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>Tassel, flow, jostle, power, saved, sleep, spirit: the words that carry the scene</h2>
+ <div class="cards" id="wordcards"></div>
+</div></section>
+
+<section id="pairs" class="band"><div class="wrap">
+ <h2>Two daughters, two twelves, two touches the Law said would defile</h2>
+ <p>Laid side by side, the two stories mirror each other. <span class="flag">My observation</span> The arrangement is mine; each fact is from the text and the sources cited.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>The woman (8:43–48)</th><th>The girl (8:41–42, 49–56)</th></tr></thead>
+  <tbody id="pairrows"></tbody>
+ </table></div>
+ <p class="src" id="pairsrc"></p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Back across the lake to Capernaum, Jesus' own town</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the Sea of Galilee region with the Gerasene shore, Capernaum, Khan Minyeh, Bethsaida, Paneas and Nain, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The line shows the crossing from the east shore to Capernaum. <span class="flag">Not from the archive</span> The coordinates, which are approximate; Capernaum is shown at Tell Hum, the Gerasene shore only roughly.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <p>Luke does not name the town, but Robertson and Edersheim say Capernaum, where Jairus' synagogue was (<a class="cite" data-src="rwp" data-line="5476" data-k="welcomed in Capernaum">Robertson</a>; <a class="cite" data-src="easton" data-line="9170" data-k="ruler of the synagogue at Capernaum">Easton</a>). Inside the house the sources distinguish the courtyard, where the mourners gathered, from the girl's room (<a class="cite" data-src="elt" data-line="33483" data-k="courtyard of Jairus' house">Edersheim</a>; <a class="cite" data-src="godet1" data-line="18880" data-k="chamber of the sick girl">Godet</a>; <a class="cite" data-src="godet1" data-line="18896" data-k="professional mourners">Godet</a>).</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Threads through Luke</h3>
+ <div class="cards" id="thread"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The Law's uncleanness runs backward, and Elijah's closed room opens again</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Leviticus 15:25, 27 · the Law of Moses, c. 1446 BC</span><q>“She is unclean... Whoever touches these things shall be unclean”</q></div>
+  <div class="mid"><div class="arrow">→</div>By the Law her touch should pass uncleanness to him; instead his power passes to her</div>
+  <div class="end"><span class="r">Luke 8:44</span><q>“...touched the fringe of his cloak. Immediately the flow of her blood stopped.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="lev" data-line="764" data-k="Leviticus 15:25-27">Leviticus 15:25–27</a> · <a class="cite" data-src="tsk" data-line="809" data-k="Le 15:25-33">TSK</a> · <a class="cite" data-src="lev" data-line="790" data-k="suddenly cured by touching the hem">Henry on Leviticus</a> · <a class="cite" data-src="farrar" data-line="10632" data-k="communi-">Farrar</a></p>
+ <div class="ledger">
+  <div class="end"><span class="r">1 Kings 17:21–22 · 9th century BC</span><q>“Yahweh my God, please let this child's soul come into him again.” ...the soul of the child came into him again, and he revived.</q></div>
+  <div class="mid"><div class="arrow">→</div>A dead child, a closed room, life returning. Elijah prayed and stretched himself on the boy; Jesus spoke two words</div>
+  <div class="end"><span class="r">Luke 8:54–55</span><q>“Child, arise!” Her spirit returned, and she rose up immediately.</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="kgs1" data-line="536" data-k="let this child’s soul come into him again">1 Kings 17:21–22</a> · <a class="cite" data-src="tsk" data-line="833" data-k="1Ki 17:21-23">TSK at 8:55</a> · <a class="cite" data-src="kgs1" data-line="853" data-k="Lu 8:54">TSK on 1 Kings</a> · <a class="cite" data-src="kgs2" data-line="341" data-k="shut the door on them both">2 Kings 4:33</a> · <a class="cite" data-src="farrar" data-line="10737" data-k="calm and faith">Farrar</a>. <span class="flag">Not from the archive</span> The date of Elijah.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> The index lists Malachi 4:2, “healing in its wings,” as a messianic allusion at 8:44, while noting it is “a popular link, not certain.” In the archive only Henry, on Malachi, reports that “some” read “healing in his skirts” and “apply it to the story of the woman” (<a class="cite" data-src="mal" data-line="423" data-k="healing in his skirts">Henry on Malachi</a>), and TSK lists it at 8:44 (<a class="cite" data-src="tsk" data-line="811" data-k="Mal 4:2">TSK</a>). No commentator on Luke makes the link, and JFB reads the wings as the sun's rays (<a class="cite" data-src="mal" data-line="451" data-k="The beams of the Sun are His">JFB on Malachi</a>). Recommend treating it as a later Christian reading, not something Luke points to. <b>Not yet in the index:</b> Numbers 19 (touching the dead) at 8:54; Elisha's shut door (2 Kings 4:33) at 8:51; Deuteronomy 22:12 (tassels) at 8:44. <b>Predictions:</b> “she will be healed” (8:50) and “she isn't dead, but sleeping” (8:52), both fulfilled in 8:55 (<a class="cite" data-src="web" data-line="426">8:50</a>; <a class="cite" data-src="web" data-line="432">8:55</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus crosses back to Capernaum, and a waiting crowd welcomes him.</li>
+  <li>Jairus, head of the town's synagogue, falls at his feet: his only daughter, twelve years old, is dying. Jesus goes with him through a crushing crowd.</li>
+  <li>A woman who has bled for twelve years, and spent everything on doctors, comes up behind him. The Law made her unclean, and anyone she touched. She touches the tassel on his cloak, and the bleeding stops at once.</li>
+  <li>“Who touched me? Power has gone out of me.” Many touched him; she touched him in faith.</li>
+  <li>Trembling, she tells everyone. He calls her “Daughter”: “Your faith has made you well. Go in peace.” Healed in secret, she is restored in public.</li>
+  <li>The delay costs Jairus his daughter. “She is dead.” Jesus: “Don't be afraid. Only believe.”</li>
+  <li>At the house the mourners and flutes have come. “She isn't dead, but sleeping.” They laugh, because they know she is dead. He means her death is a sleep he will wake her from.</li>
+  <li>With Peter, John, James and her parents he takes her hand, though touching the dead made a person unclean, and says, “Child, arise!” Her spirit returns, as the souls of Elijah's and Elisha's boys returned, but at a word.</li>
+  <li>“Give her something to eat,” and “tell no one.” She is really alive, and ordinary life goes on.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 8:40–56, especially whether Luke's milder line about physicians reflects his profession, and the manuscript question in 8:43; first-century tassels (threads, colour, how widely worn) and whether <i>kraspedon</i> means the tassel or the hem; how strictly Leviticus 15 was applied in Galilee and how isolated the woman was; the synagogue ruler's office (Edersheim relies on later Jewish sources); mourning customs (the “two flutes” rule is from the Mishnah); the Malachi 4:2 link; and whether “Who touched me?” implies Jesus did not know. Evidence Unseen may have a page on this passage; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> that the Hebrew <i>kanaph</i> is the word in both Malachi 4:2 (“wings”) and Numbers 15:38 (“borders,” the corners); the Hebrew <i>nephesh</i> (“soul”) in 1 Kings 17:21–22; the content of Deuteronomy 22:12; that modern excavation favors Tell Hum for Capernaum; the map coordinates; the date of Elijah; and the observations that the tassel was a reminder of the Law, that the woman's public restoration had a social side, that Gehazi's “not awakened” (2 Kings 4:31) is sleep language for death, and that “give her something to eat” looks ahead to 24:41–43.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Their and Robertson's remarks that certainty about the girl's death is unattainable are left out; the critics' theories (symbol, coma, imitation of Elisha) appear only as the sources answer them; the allegories of Ambrose and Theophylact are not adopted.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="32-jairus-daughter-woman-with-bleeding.md">Scene 32 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 32. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+// a standing figure: head at (x, h), feet at h + 24; small = child
+const fig = (x, h, cls, s) => { const k = s || 1; return `<g class="p ${cls}"><circle cx="${x}" cy="${h}" r="${4.4 * k}"/><path d="M${x} ${h + 5 * k} V${h + 17 * k} M${x} ${h + 9 * k} L${x - 5 * k} ${h + 14 * k} M${x} ${h + 9 * k} L${x + 5 * k} ${h + 14 * k} M${x} ${h + 17 * k} L${x - 4 * k} ${h + 24 * k} M${x} ${h + 17 * k} L${x + 4 * k} ${h + 24 * k}"/></g>`; };
+const dots = (pts, cls) => pts.map(p => `<circle class="dot ${cls || ""}" cx="${p[0]}" cy="${p[1]}" r="3.4"/>`).join("");
+const opt = (on, inner) => `<g class="opt" data-on="${on}">${inner}</g>`;
+const say = (on, cls, x, y, t) => `<text class="say ${cls} opt" data-on="${on}" x="${x}" y="${y}" text-anchor="middle">${t}</text>`;
+const lab = (on, x, y, t) => `<text class="lab opt" data-on="${on}" x="${x}" y="${y}" text-anchor="middle">${t}</text>`;
+const pick = (i, label, x, y, w, h, inner) => `<g class="pick" data-i="${i}" tabindex="0" role="button" aria-label="${label}"><rect class="hl" x="${x}" y="${y}" width="${w}" height="${h}" rx="5"/>${inner}</g>`;
+const LINES = [
+ ["c", "“they were all waiting for him”", "Driven from the Decapolis, welcomed home"],
+ ["r", "an only daughter, about twelve, dying", "a ruler of the synagogue at his feet"],
+ ["d", "“the multitudes pressed against him”", "sunepnigon: they were choking him"],
+ ["w", "she touched the tassel of his cloak", "twelve years unclean (Leviticus 15)"],
+ ["j", "“Who touched me?”", "“I perceived that power has gone out of me”"],
+ ["j", "“Your faith has made you well.”", "“Daughter, cheer up... Go in peace.”"],
+ ["x", "“Your daughter is dead.”", "“Don't trouble the Teacher.”"],
+ ["j", "“Don't be afraid. Only believe”", "“...and she will be healed”"],
+ ["j", "“She isn't dead, but sleeping.”", "they ridiculed him, knowing she was dead"],
+ ["j", "“Child, arise!”", "her spirit returned (compare 1 Kings 17:22)"],
+ ["j", "“give her something to eat”", "“tell no one what had been done”"],
+];
+pic.innerHTML =
+ // status lines
+ `<text class="sm" x="40" y="14">The girl:</text><text class="st" id="gst" x="88" y="14"></text>` +
+ `<text class="sm" x="40" y="29">The woman:</text><text class="st healed" id="wst" x="98" y="29"></text>` +
+ `<rect class="delay" id="dly" x="40" y="35" width="0" height="5" rx="2"/><text class="sm opt" id="dlyt" data-on="4,5,6,7,8,9,10" x="40" y="51">the delay</text>` +
+ // the lake and the shore
+ pick(0, "Step 1: the lake shore where the crowd waited", 0, 56, 36, 96,
+  [70, 86, 102, 118, 134].map(y => `<path class="wave" d="M3 ${y} q5 -4 10 0 t10 0 t10 0"/>`).join("") + `<text class="sm" x="4" y="148">lake</text>`) +
+ `<path class="road" d="M34 126 H240"/>` +
+ // the house
+ pick(8, "Step 9: Jairus' house, the courtyard of mourners and the girl's room", 236, 18, 122, 126,
+  `<text class="big" x="297" y="30" text-anchor="middle">Jairus' house</text>` +
+  `<path class="wall" d="M240 112 V36 H356 V140 H240 V132"/>` +
+  `<rect class="room" x="290" y="38" width="64" height="80"/>` +
+  `<rect class="bed" x="314" y="100" width="38" height="6"/>` +
+  `<text class="sm" x="322" y="115" text-anchor="middle">her room</text>` +
+  `<text class="sm" x="264" y="136" text-anchor="middle">courtyard</text>`) +
+ // the mother (at home throughout) and the girl
+ fig(322, 52, "m") +
+ `<g id="gLie" class="mv"><g class="p g"><circle cx="320" cy="96" r="3.6"/><path d="M324 97 H350"/></g></g>` +
+ `<g id="gUp" class="mv">${fig(336, 76, "g", 0.85)}</g>` +
+ // mourners and flutes in the courtyard
+ `<g id="gMo" class="mv">` + dots([[248, 54], [262, 60], [276, 52], [250, 74], [268, 80], [282, 70], [256, 96], [278, 98], [248, 118], [266, 112], [282, 120]], "d") +
+ `<text class="note" x="258" y="46">♪</text><text class="note" x="280" y="88">♪</text></g>` +
+ // speech
+ LINES.map((l, i) => say(String(i), l[0] === "c" || l[0] === "d" ? "g" : l[0], 180, 158, l[1]) + lab(String(i), 180, 172, l[2])).join("") +
+ // the crowd (moves along the road)
+ `<g id="gC" class="mv">` + dots([[-16, 108], [-26, 116], [-34, 104], [-42, 114], [-50, 108], [-24, 98], [-40, 94], [22, 96], [30, 110], [-58, 118], [-8, 92]]) + `</g>` +
+ // movers: disciples, woman, messenger, Jairus, Jesus
+ `<g id="gD" class="mv">` + dots([[-10, 108], [-17, 102], [-24, 110]], "d") + `</g>` +
+ `<g id="gW" class="mv">${fig(0, 100, "w")}</g>` +
+ `<g id="gM" class="mv">${fig(0, 100, "x")}</g>` +
+ `<g id="gR" class="mv">${fig(0, 100, "r")}</g>` +
+ `<g id="gJ" class="mv">${fig(0, 100, "j")}</g>` +
+ // the story inside a story
+ `<line class="sep" x1="4" y1="180" x2="356" y2="180"/>` +
+ `<text class="big" x="180" y="196" text-anchor="middle">A story inside a story</text>` +
+ pick(1, "Step 2: Jairus asks, verses 41 to 42", 6, 202, 114, 26, `<rect class="seg" id="sA" x="8" y="205" width="110" height="20" rx="4"/><text class="bd" x="63" y="219" text-anchor="middle">Jairus asks · 41–42</text>`) +
+ `<rect class="seg hold" id="sH" x="120" y="209" width="120" height="12" rx="4"/><text class="sm" x="180" y="218" text-anchor="middle">Jairus waits</text>` +
+ pick(9, "Step 10: the girl raised, verses 49 to 56", 240, 202, 114, 26, `<rect class="seg" id="sC" x="242" y="205" width="110" height="20" rx="4"/><text class="bd" x="297" y="219" text-anchor="middle">the girl raised · 49–56</text>`) +
+ pick(3, "Step 4: the woman healed, verses 43 to 48", 118, 228, 124, 26, `<rect class="seg wt" id="sB" x="120" y="231" width="120" height="20" rx="4"/><text class="bd" x="180" y="245" text-anchor="middle">the woman healed · 43–48</text>`) +
+ `<text class="big" id="bdt" x="180" y="272" text-anchor="middle"></text>` +
+ [[6, "The woman"], [184, "The girl"]].map((b, k) =>
+  `<rect class="box" id="bx${k}" x="${b[0]}" y="278" width="170" height="58" rx="5"/>` +
+  `<text class="big" x="${b[0] + 85}" y="294" text-anchor="middle">${b[1]}</text>` +
+  `<text class="bd" id="bd${k}" x="${b[0] + 85}" y="310" text-anchor="middle"></text>`).join("");
+
+const BOARD = {
+ who:["Who came to Jesus", [["she came herself,", "secretly, from behind"], ["her father came,", "publicly, at his feet"]]],
+ twelve:["Twelve years", [["ill for", "twelve years"], ["alive for", "twelve years"]]],
+ unclean:["What the Law said", [["unclean, and all", "she touched (Lev 15)"], ["dead: to touch her", "was unclean (Num 19)"]]],
+ touch:["The touch", [["she touched", "his tassel"], ["he took", "her hand"]]],
+ word:["What Jesus said", [["“Daughter... your faith", "has made you well”"], ["“Only believe, and", "she will be healed”"]]],
+ now:["“Immediately”", [["the flow stopped", "at once"], ["she rose up", "at once"]]],
+ after:["Afterwards", [["she told it before", "all the people"], ["“tell no one”;", "“something to eat”"]]],
+};
+const ROW = ["who", "twelve", "who", "unclean", "touch", "word", "unclean", "word", "unclean", "touch", "after"];
+const FOCUS = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 2];
+const SEG = ["sA", "sA", "sA", "sB", "sB", "sB", "sC", "sC", "sC", "sC", "sC"];
+const GST = [["dying", "dying"], ["dying", "dying"], ["dying", "dying"], ["dying", "dying"], ["dying", "dying"], ["dying", "dying"], ["dead", "dead"], ["dead", "dead"], ["dead", "dead"], ["alive", "alive"], ["alive", "alive, and eating"]];
+const WST = ["", "", "", "flow stopped", "healed, but hiding", "“Daughter” · told all", "healed · in peace", "healed · in peace", "healed · in peace", "healed · in peace", "healed · in peace"];
+const DLY = [0, 0, 0, 0, 40, 90, 140, 140, 140, 140, 140];
+function board(i) {
+ const r = BOARD[ROW[i]];
+ Scene.$("bdt").textContent = r[0];
+ r[1].forEach((lines, k) => {
+  const t = Scene.$("bd" + k), x = t.getAttribute("x");
+  t.innerHTML = lines.map((l, n) => `<tspan x="${x}" dy="${n ? 14 : 0}">${l}</tspan>`).join("");
+  Scene.$("bx" + k).classList.toggle("on", FOCUS[i] === k || FOCUS[i] === 2);
+ });
+ ["sA", "sB", "sC"].forEach(id => Scene.$(id).classList.toggle("on", SEG[i] === id));
+ const g = Scene.$("gst");
+ g.textContent = GST[i][1]; g.setAttribute("class", "st " + GST[i][0]);
+ Scene.$("wst").textContent = WST[i];
+ Scene.$("dly").setAttribute("width", DLY[i]);
+}
+
+const POS = {
+ gJ:[[62, 0], [72, 0], [112, 0], [136, 0], [136, 0], [136, 0], [136, 0], [158, 0], [262, -8], [300, -48], [300, -48]],
+ gR:[[96, 0], [92, 4], [130, 0], [154, 0], [154, 0], [154, 0], [156, 0], [176, 0], [280, -8], [344, -48], [344, -48]],
+ gD:[[56, 0], [64, 0], [104, 0], [128, 0], [128, 0], [128, 0], [128, 0], [150, 0], [254, -8], [318, -14], [318, -14]],
+ gC:[[54, 0], [62, 0], [104, 0], [124, 0], [124, 0], [124, 0], [124, 0], [142, 0], [196, 6], [196, 6], [196, 6]],
+ gW:[[100, 0], [100, 0], [100, 0], [112, 0], [116, 0], [120, 6], [110, 6], [110, 6], [110, 6], [110, 6], [110, 6]],
+ gM:[[236, 0], [236, 0], [236, 0], [236, 0], [236, 0], [236, 0], [196, 0], [190, 0], [190, 0], [190, 0], [190, 0]],
+ gLie:[[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]],
+ gUp:[[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]],
+ gMo:[[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]],
+};
+const HIDE = {gR:[0], gW:[0, 1, 2, 7, 8, 9, 10], gM:[0, 1, 2, 3, 4, 5, 8, 9, 10], gLie:[9, 10], gUp:[0, 1, 2, 3, 4, 5, 6, 7, 8], gMo:[0, 1, 2, 3, 4, 5]};
+const FADE = {gMo:[9, 10]};
+
+const moments = [
+ {t:"Verse 40", h:"The crowd on the shore was waiting",
+  p:"Jesus comes back across the lake from the Gerasene shore. “The multitude welcomed him” (<i>apedexato</i>, “to receive with pleasure”), “for they were all waiting for him” (<i>prosdokaō</i>, “eager expectancy”). They had stayed on the beach since he left the evening before.",
+  s: c("Robertson","rwp",5471,"Peculiar to Luke") + " · " + c("Robertson","rwp",5476,"Driven from Decapolis") + " · " + c("JFB","jfb",992,"whetted") + " · " + c("Edersheim","elt",33015,"On the shore at Capernaum many were gathered")},
+ {t:"Verses 41–42a", h:"A ruler at his feet: an only daughter, about twelve, dying",
+  p:"Jairus is the head of the synagogue, the man who chose who read and preached on the Sabbath. He falls at Jesus' feet. His daughter is his only child (Luke alone says so), “about twelve,” the age a Jewish girl came of age, and “dying” (imperfect: she was dying as he spoke).",
+  s: c("Farrar","farrar",10548,"The synagogues had no clergy") + " · " + c("Edersheim","elt",24037,"first among his equals") + " · " + c("Plummer","plummer",20541,"this fact may have influenced") + " · " + c("Edersheim","elt",33679,"came of age at twelve") + " · " + c("Robertson","rwp",5491,"she was dying")},
+ {t:"Verse 42b", h:"A crush in the street",
+  p:"“The multitudes pressed against him”: <i>sunepnigon</i>, the verb used of the thorns that choke the seed (8:14). “It was a jam.” Clarke: they “almost suffocated him.” Every minute matters to Jairus.",
+  s: c("Robertson","rwp",5494,"thorns choking") + " · " + c("Clarke","clarke",2258,"almost suffocated him") + " · " + c("Bruce","bruce",9799,"were suffocating Him")},
+ {t:"Verses 43–44", h:"A touch from behind",
+  p:"A woman with a flow of blood for twelve years: by the Law unclean, and so was anyone she touched. Doctors had taken all she had. She comes from behind “that He might not see her,” and touches the <i>kraspedon</i>, one of the four tassels the Law told Israel to wear, which hung down behind. “Immediately the flow of her blood stopped”: <i>estē</i>, the doctors' word for a discharge stopping.",
+  s: c("Leviticus 15:25–27","lev",764,"Leviticus 15:25-27") + " · " + c("Plummer","plummer",20595,"came from behind that") + " · " + c("Numbers 15:38–39","num",654,"Numbers 15:38-39") + " · " + c("Plummer","plummer",20610,"two hung") + " · " + c("Hobart","hobart",2866,"This is the only passage in the N.T")},
+ {t:"Verses 45–46", h:"“Who touched me?” The delay begins",
+  p:"Jesus stops. Peter protests: the crowds “press and jostle you” (<i>apothlibō</i>, used of pressing grapes). “Someone did touch me, for I perceived that power has gone out of me.” Many pressed against him; one touched him on purpose. Most sources say he knew and asked so that she would come forward.",
+  s: c("Robertson","rwp",5519,"pressing out grapes") + " · " + c("Plummer","plummer",20648,"Peter’s characteristic interference") + " · " + c("Farrar","farrar",10624,"Flesh presses") + " · " + c("Plummer","plummer",20636,"cases in which Christ asked") + " · " + c("Godet","godet1",18785,"ignorance implied in the question")},
+ {t:"Verses 47–48", h:"“Daughter... your faith has made you well”",
+  p:"Trembling, she tells “in the presence of all the people” why she touched him: “She faced the widest publicity for her secret cure.” He calls her “Daughter” and says her faith, “not of her hand,” has saved her: “Go in peace.” A woman everyone had kept away from is declared well before the town.",
+  s: c("Robertson","rwp",5536,"Vivid touch") + " · " + c("Farrar","farrar",10661,"only recorded occasion") + " · " + c("Plummer","plummer",20673,"grasp of her faith") + " · " + c("Calvin","calvin1",17348,"greater weight is due to her confession") + " · " + c("Farrar","farrar",10601,"kept aloof")},
+ {t:"Verse 49", h:"“Your daughter is dead”",
+  p:"“While he still spoke,” a man comes from the house: “Your daughter is dead. Don't trouble the Teacher.” Plummer: “The delay caused by the incident with the woman must have been agonizing to him.” Chrysostom thought Jesus “goes slower, and speaks longer with the woman” on purpose; Luke only shows the cost.",
+  s: c("Plummer","plummer",20677,"now too late") + " · " + c("Plummer","plummer",20678,"must have been") + " · " + c("Chrysostom in the Catena","catena",3375,"goes slower") + " · " + c("Farrar","farrar",10682,"ivorry not the Rabbi")},
+ {t:"Verse 50", h:"“Don't be afraid. Only believe”",
+  p:"“Cease to fear; only make an act of faith.” Luke alone adds the promise, “and she will be healed,” literally “saved,” the word just spoken to the woman. Calvin: “we cannot go beyond bounds in believing.”",
+  s: c("Plummer","plummer",20684,"Cease to") + " · " + c("Robertson","rwp",5549,"promise in addition") + " · " + c("Calvin","calvin1",17439,"cannot go beyond bounds in believing")},
+ {t:"Verses 51–53", h:"“Not dead, but sleeping,” and they laughed",
+  p:"The house is full of relatives, hired mourners and “flutes for the dead.” Jesus lets only Peter, John, James and the parents into the room. “She isn't dead, but sleeping.” They ridicule him, “knowing that she was dead”: Luke says knowing, not supposing. He means that, for him, “death is death no longer, but assumes the character of a temporary slumber.”",
+  s: c("Edersheim","elt",33458,"relatives, hired mourners") + " · " + c("Plummer","plummer",20701,"chosen three") + " · " + c("Plummer","plummer",20735,"nowing that she") + " · " + c("Godet","godet1",18905,"death is death no")},
+ {t:"Verses 54–55a", h:"“Child, arise!” Her spirit returned",
+  p:"He takes her hand, though touching the dead made one unclean for seven days, and calls: “Child, arise!” (Mark: <i>Talitha koum</i>). “Her spirit returned,” as the soul of Elijah's boy “came into him again,” but Elijah prayed and stretched himself on the child; Jesus spoke. “She rose up immediately.”",
+  s: c("Numbers 19:11–16","num",810,"Numbers 19:11-16") + " · " + c("Plummer","plummer",20745,"although to touch a dead body") + " · " + c("Calvin","calvin1",17406,"Talitha-cumi") + " · " + c("1 Kings 17:21–22","kgs1",536,"let this child’s soul come into him again") + " · " + c("Plummer","plummer",20762,"There can be no doubt that")},
+ {t:"Verses 55b–56", h:"Something to eat, and tell no one",
+  p:"Like “a physician who has just felt the pulse of his patient,” he orders food: “as she had been really dead she was now really alive and well.” Her parents are amazed. “Tell no one”: not to hide it (the mourners outside would know), but to keep the blessing from evaporating “in vainglorious gossip.”",
+  s: c("Godet","godet1",18929,"physician who has just felt") + " · " + c("Bruce","bruce",9934,"food is not peculiar to Lk.") + " · " + c("Plummer","plummer",20782,"Many were") + " · " + c("Plummer","plummer",20789,"vainglorious gossip")},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const opts = [...pic.querySelectorAll(".opt")];
+const movers = Object.keys(POS).map(id => Scene.$(id));
+movers.forEach(g => { g.style.transition = "none"; });
+const steps = Scene.stepper("steps", moments, i => {
+ opts.forEach(el => el.classList.toggle("vis", el.dataset.on.split(",").map(Number).includes(i)));
+ movers.forEach(g => {
+  const p = POS[g.id][i];
+  g.style.transform = `translate(${p[0]}px,${p[1]}px)`;
+  g.classList.toggle("gone", (HIDE[g.id] || []).includes(i));
+  g.classList.toggle("faded", (FADE[g.id] || []).includes(i));
+ });
+ board(i);
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+requestAnimationFrame(() => requestAnimationFrame(() => movers.forEach(g => { g.style.transition = ""; })));
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Word study ----------
+Scene.cards("wordcards", [
+ ["<i>kraspedon</i>, “fringe” (v. 44)", "“The tassel” rather than “the fringe” or “hem”: one of the four on the corners of the outer cloak, the Hebrew <i>tsitsith</i>, at each “wing” or corner. " + c("Plummer","plummer",20606,"The tassel” rather") + " · " + c("Farrar","farrar",10604,"kraspedon") + " · " + c("Robertson","rwp",5511,"tassel of the overgarment")],
+ ["<i>rhusis haimatos</i> and <i>estē</i> (vv. 43–44)", "“Flow of blood,” “quite medical”; and “stood still, ceased to flow,” the medical writers' usual word for a discharge stopping, used in this sense only here in the New Testament. " + c("Hobart","hobart",2883,"is quite medical") + " · " + c("Hobart","hobart",2867,"usual word in the medical") + " · " + c("Plummer","plummer",20614,"stood still, ceased to flow")],
+ ["<i>prosanaliskō</i>, “spent” (v. 43)", "“Having expended in addition”: “to loss of health was added loss of means.” Only here in the New Testament; a word the medical writers used. " + c("Bruce","bruce",9814,"having expended in addition") + " · " + c("Robertson","rwp",5499,"only here in the N.T") + " · " + c("Hobart","hobart",2909,"met further on")],
+ ["<i>apothlibō</i>, “jostle” (v. 45)", "“Here only in the N.T., a verb used of pressing out grapes.” Peter's “Hold Thee in, keep Thee a prisoner.” " + c("Robertson","rwp",5519,"pressing out grapes") + " · " + c("Plummer","plummer",20652,"Hold Thee in, keep Thee a prisoner") + " · " + c("Hobart","hobart",5898,"St. Luke alone uses")],
+ ["<i>dunamis</i>, “power” (v. 46)", "KJV “virtue”: “Divine or miraculous power.” Not automatic: “then all who touched him must have been equally partakers of it.” " + c("Clarke","clarke",2270,"Divine or miraculous power") + " · " + c("Robertson","rwp",5532,"sensation of")],
+ ["<i>sōzō</i>, “made you well” (vv. 48, 50)", "Literally “saved.” “The term saved implies more than the healing of the body.” The same words as 7:50. " + c("Farrar","farrar",10665,"superstitious and surreptitious") + " · " + c("Godet","godet1",18824,"more than the healing") + " · " + c("Greek 8:48","grc",425) + " · " + c("Greek 7:50","grc",374)],
+ ["<i>katheudō</i>, “sleeping” (v. 52)", "Not literal sleep: “To take this literally is to contradict the letter and spirit of the whole narrative.” Death made temporary. " + c("Farrar","farrar",10699,"To take this literally") + " · " + c("Godet","godet1",18906,"temporary slumber") + " · " + c("Calvin","calvin1",17472,"distinction between sleep and death")],
+ ["<i>epestrepsen to pneuma</i>, “her spirit returned” (v. 55)", "“The spirit returning to a dead body, which is the accurate use of the phrase. Only the beloved physician makes this statement.” Not a medical phrase, says Hobart. " + c("Plummer","plummer",20762,"There can be no doubt that") + " · " + c("Hobart","hobart",2945,"seems improbable")],
+ ["<i>Hē pais, egeire</i> / <i>Talitha koum</i> (v. 54)", "Luke: “Maiden, arise” (<i>hē pais</i>, where Mark has <i>korasion</i>); <i>egeire</i>, “Arise, get up,” not “awake.” Mark keeps the Aramaic. Edersheim notes the healers' word for the bleeding woman was the same <i>Qum</i>. " + c("Robertson","rwp",5562,"Maiden") + " · " + c("Plummer","plummer",20757,"Arise, get up") + " · " + c("Edersheim","elt",33944,"seven times in that one page")],
+]);
+
+// ---------- Two daughters ----------
+Scene.rows("pairrows", [
+ ["<b>Twelve years</b>", "Ill for twelve years", "About twelve years old"],
+ ["<b>Her state</b>", "Unclean, and whoever touched her (Leviticus 15)", "Dead: whoever touched her was unclean seven days (Numbers 19)"],
+ ["<b>Who came</b>", "She came herself, secretly, from behind", "Her father came publicly and fell at his feet"],
+ ["<b>The touch</b>", "She touched his tassel", "He took her hand"],
+ ["<b>His word</b>", "“Daughter... your faith has made you well. Go in peace.”", "“Only believe, and she will be healed.” “Child, arise!”"],
+ ["<b>“Immediately”</b>", "The flow stopped at once", "She rose up at once"],
+ ["<b>Afterwards</b>", "Told before all the people", "“Tell no one”; “give her something to eat”"],
+]);
+Scene.$("pairsrc").innerHTML = "Sources: " + [c("Plummer","plummer",20546,"All three mention that the woman"), c("Leviticus 15:25–27","lev",764,"Leviticus 15:25-27"), c("Numbers 19:11–16","num",810,"Numbers 19:11-16"), c("Plummer","plummer",20745,"although to touch a dead body"), c("Hobart","hobart",7216,"of Jairus’s daughter"), c("Edersheim","elt",33033,"weakness of the one arose from excess")].join(" · ");
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Gerasene shore", lon:35.65, lat:32.826, r:"Where Jesus had just been (Scene 31), on the east side of the lake: “Driven from Decapolis.” Its exact site is uncertain. " + c("Robertson","rwp",5476,"Driven from Decapolis"), o:[10,14,"start"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus lands on the western shore; “he is welcomed in Capernaum.” Jairus ruled its synagogue. Easton puts it at Tell Hum. " + c("Bruce","bruce",9690,"On the western side") + " · " + c("Easton","easton",9170,"ruler of the synagogue at Capernaum") + " · " + c("Easton","easton",3058,"Tell Hum, about two miles"), o:[-10,-8,"end"]},
+ {n:"Khan Minyeh", lon:35.537, lat:32.864, r:"The other proposed site of Capernaum, which G. A. Smith preferred. " + c("Smith","smith",20003,"Capernaum has been assigned") + " · " + c("Easton","easton",3065,"Khan Minyeh"), o:[-10,14,"end"]},
+ {n:"Bethsaida", lon:35.63, lat:32.91, r:"Farrar: Jesus “would naturally sail to Bethsaida or Capernaum.” " + c("Farrar","farrar",10504,"Bethsaida or"), o:[10,-6,"start"]},
+ {n:"Paneas", lon:35.694, lat:33.248, r:"Caesarea Philippi, at the source of the Jordan, where Eusebius was shown statues said to be of this woman and Christ. A legend. " + c("Godet","godet1",18836,"Paneas") + " · " + c("Farrar","farrar",10678,"too credulous"), o:[-10,4,"end"]},
+ {n:"Nain", lon:35.348, lat:32.63, r:"Where Jesus raised the widow's only son on his bier (Scene 25), the first of Luke's two raisings. " + c("Plummer","plummer",1530,"Jairus’ daughter (viii. 54)"), o:[10,4,"start"]},
+], {route:["Gerasene shore","Capernaum"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Two kinds of faith, both helped.", "Jairus' faith was small; he wanted Jesus to come and touch her, unlike the centurion. The woman's was strong but mixed with the idea that the cloth itself would heal. Edersheim: “the weakness of the one arose from excess... while the weakness of the other was due to defect.” Calvin: his faith, “however small it might be, was not wholly rejected”; God “accepts their faith, though imperfect and weak.” " + c("Edersheim","elt",33033,"weakness of the one arose from excess") + " · " + c("Calvin","calvin1",17288,"however small it might be") + " · " + c("Calvin","calvin1",17319,"accepts their faith, though imperfect") + " · " + c("Plummer","plummer",20597,"Her faith is tinged")],
+ ["The delay was part of the help.", "“This trial is necessary for the development of his faith, as well as for that of the woman, and Jesus curtails no item in His work.” Edersheim: “no outcome of God's Providence is of chance.” Ambrose: he healed the woman first “in order to bring faith to the ruler of the synagogue.” " + c("Plummer","plummer",20679,"agonizing") + " · " + c("Edersheim","elt",33465,"of Divine ordering") + " · " + c("Ambrose in the Catena","catena",3307,"He first cured the issue of blood")],
+ ["Flesh presses; faith touches.", "The crowd jostled him without meaning to; she touched him “with the conscious, voluntary, dependent touch of faith.” Two views of his question: most sources say he knew and asked so she would come forward; Godet that the ignorance was real. The text, “she was not hidden,” favors the first. " + c("JFB","jfb",1000,"electric conductor") + " · " + c("Calvin","calvin1",17342,"Beyond all question, he knowingly and willingly") + " · " + c("Edersheim","elt",33440,"not to see who had done it") + " · " + c("Godet","godet1",18785,"ignorance implied in the question")],
+ ["Healed in secret, restored in public.", "He “compelled her to come forth from her timid enjoyment of a stolen blessing that He might confer on her a deeper and fuller blessing.” She learned “that it was not from the garment, but from the Saviour, that the Power proceeded.” “Saved” means “more than the healing of the body.” <span class='flag'>My observation</span> A woman avoided for twelve years is called “Daughter” before the whole town. " + c("Farrar","farrar",10667,"stolen blessing") + " · " + c("Edersheim","elt",33446,"not from the garment") + " · " + c("Godet","godet1",18824,"more than the healing")],
+ ["Uncleanness runs backward.", "By the Law, her touch and the dead girl's body should have made him unclean. Instead his power passed to her, and his life to the girl. “In like manner He touched the leper” (Scene 18); at Nain he touched the bier (Scene 25). " + c("Leviticus 15:25–27","lev",764,"Leviticus 15:25-27") + " · " + c("Numbers 19:11–16","num",810,"Numbers 19:11-16") + " · " + c("Plummer","plummer",20745,"although to touch a dead body")],
+ ["Death is real, and for him it is sleep.", "The mourners “knew” she was dead; Luke says so to exclude any doubt. Jesus means that “in the order of things over which He presides, death is death no longer, but assumes the character of a temporary slumber.” Calvin: “You will presently see her raised up whom you suppose to be dead.” Chrysostom: Christ has “overcome death, and turned it into sleep.” " + c("Bruce","bruce",9925,"careful to add this remark") + " · " + c("Godet","godet1",18905,"death is death no") + " · " + c("Calvin","calvin1",17472,"distinction between sleep and death") + " · " + c("Chrysostom in the Catena","catena",3385,"turned it into sleep")],
+ ["A hand and a word.", "“Without doubt or hesitation He took her by the hand and spoke only these two words.” Calvin: “the great efficacy of the voice of Christ, which reaches even to the dead.” Elijah and Elisha prayed and stretched themselves on the child; Jesus “always used the fewest possible words.” " + c("Edersheim","elt",33530,"Talyetha Qum") + " · " + c("Calvin","calvin1",17486,"great efficacy of the voice of Christ") + " · " + c("Farrar","farrar",10743,"fewest possible words")],
+ ["Real life, ordinary life.", "“Give her something to eat”: “as she had been really dead she was now really alive and well.” “The old ties and the old responsibilities are to begin again.” Clarke: “raised to life by a miracle, she was not to be preserved by a miracle.” <span class='flag'>My observation</span> The risen Jesus will ask for food too (24:41–43). " + c("Bruce","bruce",9934,"food is not peculiar to Lk.") + " · " + c("Plummer","plummer",20776,"old ties") + " · " + c("Clarke","clarke",2282,"not to be preserved by a miracle") + " · " + c("24:41","web",1212)],
+ ["“Tell no one”: not secrecy, but quiet.", "“Many were outside expecting the funeral.” The charge was “for the parents' sake... To thank God for it at home would be far more profitable than talking about it abroad.” Calvin: “only for a time,” “that they might in quietness and composure revolve the work of God.” " + c("Plummer","plummer",20782,"Many were") + " · " + c("Plummer","plummer",20789,"thank God for it at") + " · " + c("Calvin","calvin1",17506,"quietness and composure") + " · " + c("Edersheim","elt",33102,"intended to aid, not to supersede")],
+]);
+Scene.cards("thread", [
+ ["Only children (7:12; 8:42; 9:38)", "Luke alone notes the widow's only son, Jairus' only daughter, and the possessed boy, an only child (Scenes 25, 32, 37). " + c("Farrar","farrar",1219,"Jairus his only daughter") + " · " + c("9:38","web",474)],
+ ["“Your faith has saved you; go in peace” (7:50; 8:48)", "The same words to the woman who anointed his feet (Scene 27); later to the Samaritan leper and the blind man (17:19; 18:42). " + c("7:50","web",374) + " · " + c("17:19","web",829) + " · " + c("18:42","web",892)],
+ ["Elijah and Elisha", "A dead child in a closed room, a prophet, the soul returning: 1 Kings 17 and 2 Kings 4. Add Scene 32 to the thread (Scenes 14, 24, 25, 34, 38, 39, 59). " + c("TSK","tsk",825,"2Ki 4:4-6,34-36")],
+ ["The three witnesses (8:51; 9:28)", "Peter, John and James, in that order, here and at the Transfiguration (Scene 36); “the innermost circle.” " + c("9:28","web",464) + " · " + c("Edersheim","elt",33477,"innermost circle")],
+ ["Daughters healed", "“Daughter” here; a “daughter of Abraham” bent for eighteen years (13:16, Scene 50). " + c("13:16","web",681)],
+ ["Something to eat (8:55; 24:41–43)", "The raised girl eats; so does the risen Jesus (Scene 93). " + c("24:43","web",1214)],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["What did a ruler of the synagogue do?", "He led the lay elders who ran the town's synagogue: he chose who read Scripture, who prayed and who preached, and kept order. An important man in Capernaum.", c("Farrar","farrar",10548,"The synagogues had no clergy") + " · " + c("Edersheim","elt",24037,"first among his equals") + " · " + c("Easton","easton",16918,"court of judicature")],
+ ["Why does twelve matter for the girl?", "At twelve a Jewish girl legally came of age. She was on the edge of womanhood.", c("Edersheim","elt",33679,"came of age at twelve") + " · " + c("Plummer","plummer",20544,"A critical time in a girl")],
+ ["What was wrong with the woman?", "A flow of blood that would not stop, for twelve years. Doctors had taken all her money and could not cure her.", c("Plummer","plummer",20560,"condition of hemorrhage") + " · " + c("Bruce","bruce",9814,"having expended in addition")],
+ ["Why did she come up from behind?", "Her illness made her unclean under the Law, and anyone she touched. She did not want to say so in public and hoped no one would notice.", c("Leviticus 15:25–27","lev",764,"Leviticus 15:25-27") + " · " + c("Plummer","plummer",20595,"came from behind that") + " · " + c("Godet","godet1",18720,"by stealth")],
+ ["What did she touch?", "A tassel at a corner of his cloak, which the Law told every Israelite to wear as a reminder of God's commandments. One hung behind.", c("Numbers 15:38–39","num",654,"Numbers 15:38-39") + " · " + c("Plummer","plummer",20608,"Tallith had tassels") + " · " + c("Godet","godet1",18743,"came behind")],
+ ["Did Jesus wear tassels?", "Yes. He kept the Law; the Gospels mention the fringe of his garment.", c("Henry on Numbers","num",679,"Our Saviour, being made under the law, wore these fringes") + " · " + c("Edersheim","elt",33306,"one of hyacinth knotted")],
+ ["Didn't Jesus know who touched him?", "Most sources say he did, and asked so she would come forward and be healed openly. Godet thinks he really did not know.", c("Plummer","plummer",20636,"cases in which Christ asked") + " · " + c("Calvin","calvin1",17342,"Beyond all question, he knowingly and willingly") + " · " + c("Godet","godet1",18785,"ignorance implied in the question")],
+ ["Was it the cloak that healed her?", "No. “Your faith has made you well”: her trust in him, not the cloth.", c("Plummer","plummer",20673,"grasp of her faith") + " · " + c("Edersheim","elt",33446,"not from the garment")],
+ ["Why did she tremble?", "She had touched a teacher while unclean, and feared she had done wrong or would lose the cure.", c("Farrar","farrar",10632,"communi-") + " · " + c("Plummer","plummer",20668,"afraid that the boon")],
+ ["Did Luke, a doctor, go easy on doctors?", "His account is milder than Mark's, which says the doctors made her worse. Most commentators think that was a doctor's sympathy; Godet thinks Mark just says more.", c("Plummer","plummer",20589,"It is natural that") + " · " + c("Farrar","farrar",10570,"fellow-") + " · " + c("Godet","godet1",18713,"Hitzig and Holtzmann")],
+ ["Why were there mourners already?", "Even the poorest family hired flute players and a wailing woman, and they came once death was certain. A ruler's house filled fast.", c("Edersheim","elt",33458,"relatives, hired mourners") + " · " + c("Farrar","farrar",10694,"two flute-") + " · " + c("Calvin","calvin1",17458,"flute, he tells us")],
+ ["Was she really dead, or asleep?", "Dead. Luke says the mourners “knew” it. Jesus called it sleep because he was about to wake her.", c("Plummer","plummer",20735,"nowing that she") + " · " + c("Godet","godet1",18900,"incompatible with the expression") + " · " + c("Bruce","bruce",9925,"careful to add this remark")],
+ ["Why only Peter, John and James?", "Enough witnesses, in a quiet room rather than before a noisy crowd. The same three see the Transfiguration.", c("Plummer","plummer",20701,"chosen three") + " · " + c("Calvin","calvin1",17446,"noisy crowd") + " · " + c("Godet","godet1",18891,"testify")],
+ ["Didn't touching a dead body make him unclean?", "By the Law, for seven days. As with the woman, the uncleanness did not pass to him; life passed to her.", c("Numbers 19:11–16","num",810,"Numbers 19:11-16") + " · " + c("Plummer","plummer",20745,"although to touch a dead body")],
+ ["What exactly did Jesus say?", "Luke: “Child, arise!” Mark keeps the Aramaic: <i>Talitha koum</i>, “Girl, I say to thee, Arise.”", c("Plummer","plummer",20758,"Zalitha cumi") + " · " + c("Calvin","calvin1",17406,"Talitha-cumi")],
+ ["Why feed her?", "She was really alive, and life was to go on as normal.", c("Bruce","bruce",9934,"food is not peculiar to Lk.") + " · " + c("Godet","godet1",18928,"perfect calmness")],
+ ["Why “tell no one” when the whole town would find out?", "Not to keep it secret, but to keep the parents from turning it into gossip and the crowd from a frenzy.", c("Plummer","plummer",20789,"vainglorious gossip") + " · " + c("Calvin","calvin1",17498,"manner of it")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["8:43–44", "Leviticus 15:25–27<br><span class='src'>" + c("Leviticus 15:25–27","lev",764,"Leviticus 15:25-27") + "</span>", "A long flow of blood makes a woman unclean, and whoever touches what she touches. Henry names this woman at the passage; TSK links both ways. " + c("Henry on Leviticus","lev",790,"suddenly cured by touching the hem") + " · " + c("TSK","tsk",809,"Le 15:25-33"), "Law"],
+ ["8:44", "Numbers 15:38–39<br><span class='src'>" + c("Numbers 15:38–39","num",654,"Numbers 15:38-39") + "</span>", "Tassels on the corners, with a cord of blue, “that you may see it, and remember.” Jesus “wore these fringes.” " + c("Henry on Numbers","num",679,"Our Saviour, being made under the law, wore these fringes") + " · " + c("TSK on Numbers","num",701,"Lu 8:44"), "Law"],
+ ["8:44", "Deuteronomy 22:12", "Tassels on the four corners; TSK and Edersheim cite it. Not in the archive's Deuteronomy file. " + c("TSK","tsk",811,"De 22:12") + " · " + c("Edersheim","elt",33264,"Tsitsith, or fringes"), "Law (not in the index)"],
+ ["8:51–55", "1 Kings 17:17–24<br><span class='src'>" + c("1 Kings 17:8–18:1","kgs1",511,"1 Kings 17:8-18:1") + "</span>", "Elijah takes the dead boy to an upper room: “the soul of the child came into him again.” TSK gives it at 8:55. " + c("1 Kings 17:21–22","kgs1",536,"let this child’s soul come into him again") + " · " + c("TSK","tsk",833,"1Ki 17:21-23"), "Pattern"],
+ ["8:51–55", "2 Kings 4:8–37<br><span class='src'>" + c("2 Kings 4:8–37","kgs2",307,"2 Kings 4:8-37") + "</span>", "Elisha “shut the door on them both, and prayed”; the dead child opens his eyes. TSK gives it at 8:51; Farrar cites the shut door. " + c("2 Kings 4:33","kgs2",341,"shut the door on them both") + " · " + c("TSK","tsk",825,"2Ki 4:4-6,34-36") + " · " + c("Farrar","farrar",10737,"calm and faith"), "Pattern (index: 8:52–55; suggest 8:51–55)"],
+ ["8:54", "Numbers 19:11–16<br><span class='src'>" + c("Numbers 19:11–16","num",810,"Numbers 19:11-16") + "</span>", "Touching a dead body makes one unclean seven days; Jesus takes her hand. " + c("Plummer","plummer",20745,"although to touch a dead body"), "Law (not in the index for 8:54)"],
+ ["8:44", "Malachi 4:2<br><span class='src'>" + c("Malachi 4:1–2","mal",385,"Malachi 4:1-2") + "</span>", "“Healing in its wings.” Some read “skirts” and apply it to this woman (Henry); TSK lists it. No commentator on Luke makes the link. See Questioned. " + c("Henry on Malachi","mal",423,"healing in his skirts") + " · " + c("TSK","tsk",811,"Mal 4:2"), "Index: messianic allusion. Recommend: later reading"],
+ ["8:43", "2 Chronicles 16:12", "Asa “sought not to the LORD, but to the physicians.” Cross-reference in TSK and Barnes. " + c("TSK","tsk",809,"2Ch 16:12") + " · " + c("Easton","easton",13938,"sought not to the Lord"), "Cross-reference"],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The interrupted errand", "Walk with Jairus through a crowd that keeps slowing him. Then Jesus stops, and a timer the player cannot control runs while the woman's story plays out, until the messenger arrives."],
+ ["Two twelves", "A pair of cards to turn over: “twelve years ill” and “twelve years old.” Let the player notice, without forcing a meaning."],
+ ["Flesh presses, faith touches", "In the crowd many hands bump Jesus; one reaches on purpose."],
+ ["The tassel", "A collectible: a tassel with one blue thread and Numbers 15:38–39, “that you may see it, and remember.” Note the sources' differences about the threads."],
+ ["Clean and unclean", "A tracker of who the Law would call unclean: the woman, whoever she touches, the dead girl, whoever touches her. Then show what passes from Jesus instead."],
+ ["The house of mourning", "A courtyard of hired mourners and flutes; the laughter at “sleeping”; the door closing on Jesus and five witnesses."],
+ ["Luke the physician", "Collectibles for <i>estē</i> (the doctors' word for a flow stopping), the milder line about doctors, and “give her something to eat.”"],
+ ["Threads", "Cards for Elijah and Elisha (the closed room), only children (7:12, 8:42, 9:38), “your faith has saved you” (7:50, 8:48, 17:19, 18:42), the three witnesses (8:51, 9:28), and “something to eat” (8:55, 24:41–43)."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of each verse; the lines Luke leaves out of Mark; kraspedon; apothlibō; “Her spirit returned”",
+ plummer:"Exegesis only: the physicians; the tassels; Hobart's words; Peter; the delay; “knowing that she was dead”; “her spirit returned”; “tell no one”",
+ godet1:"Exegesis only: Mark's amplification; the tassel hanging behind; the other view of “Who touched me?”; temporary slumber; the physician's diet",
+ farrar:"Exegesis only: the synagogue ruler; “fellow-feeling for physicians”; Talmudic cures; the tassel at the “wing”; flutes; Talitha cumi",
+ bruce:"The milder wording; the technical term; real death, real life",
+ calvin1:"Jairus' small faith; the woman's mixed faith; the public confession; sleep and death; the voice of Christ; “tell no one”",
+ catena:"Titus of Bostra, Chrysostom, Cyril, Ambrose, Eusebius",
+ henry:"Two miracles interwoven",
+ jfb:"The waiting crowd; the touch of faith",
+ clarke:"Dunamis; the crush; food",
+ tsk:"Cross-references to Leviticus 15, Deuteronomy 22, Malachi 4, 1 Kings 17, 2 Kings 4",
+ elt:"Two kinds of faith; the synagogue ruler; coming of age; remedies and Qum; the Tallith and Tsitsith; mourners and flutes; Talyetha Qum",
+ easton:"Jairus, Synagogue, Mourn, Physician, Capernaum",
+ smith:"The site of Capernaum",
+ hobart:"histanai, rhusis haimatos, prosanaliskein, apothlibein, parachrēma; “her spirit returned” not medical",
+ lev:"Leviticus 15 (the woman's uncleanness)", num:"Numbers 15 (tassels) and 19 (touching the dead)", kgs1:"1 Kings 17 (Elijah)", kgs2:"2 Kings 4 (Elisha)", mal:"Malachi 4:2",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

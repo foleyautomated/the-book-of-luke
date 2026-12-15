@@ -90,9 +90,12 @@ const Scene = (() => {
       const s = SRC[el.dataset.src];
       if (!s) { el.style.outline = "2px solid red"; el.title = "Unknown source key: " + el.dataset.src; continue; }
       const line = el.dataset.line || "";
-      el.href = fileHref(s[0], line);
-      el.target = "_blank"; el.rel = "noopener";
-      el.title = `${s[1]}: ${s[0]}${line ? ", line " + line.replace("-L", "–") : ""}`;
+      // setAttribute works for HTML and SVG <a> alike (SVG's href property is read-only).
+      el.setAttribute("href", fileHref(s[0], line));
+      el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener");
+      const tip = `${s[1]}: ${s[0]}${line ? ", line " + line.replace("-L", "–") : ""}`;
+      if (el instanceof SVGElement) { const t = document.createElementNS("http://www.w3.org/2000/svg", "title"); t.textContent = tip; el.prepend(t); }
+      else el.title = tip;
     }
   }
 
