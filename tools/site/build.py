@@ -300,6 +300,10 @@ def breakdown_page(n, st):
     page = page.replace("`../../${s.f}`", "`../source/${s.f}.html`").replace('"../../" + s.f', '"../source/" + s.f + ".html"')
     for f in re.findall(r'f:"((?:archive|data)/[^"]+)"', page):
         SOURCES[f] = True
+    # Pages built on assets/scene.js cite by registry key.
+    keys = set(re.findall(r"data-src=[\"'](\w+)[\"']", page)) | set(re.findall(r"""\b(?:c|cite|Scene\.cite)\(\s*(?:"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`)\s*,\s*["'](\w+)["']""", page))
+    for k in keys & set(REGISTRY):
+        SOURCES[REGISTRY[k]] = True
     extra = f'<a class="sub" href="{st["stem"]}-notes.html">Research notes →</a>' if st["notes"] else ""
     page = page.replace("</head>", f"<style>{TOPBAR_CSS}</style></head>", 1)
     page = page.replace("<body>", "<body>" + topbar(out, a["n"], extra), 1)
@@ -334,7 +338,8 @@ def build_source(repo_path):
 
 
 def main():
-    global ARCS, STUDIES, SCENE
+    global ARCS, STUDIES, SCENE, REGISTRY
+    REGISTRY = dict(re.findall(r'^\s*(\w+):\["([^"]+)",', (ROOT / "docs/scenes/assets/scene.js").read_text(encoding="utf-8"), re.M))
     intro, ARCS, patterns = parse_scenes()
     STUDIES = find_studies()
     SCENE = {s["n"]: (s, a) for a in ARCS for s in a["scenes"]}
@@ -342,6 +347,9 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     write("site.css", base_css() + TOPBAR_CSS + SITE_CSS)
+    for f in ("scene.css", "scene.js"):
+        (OUT / "scenes/assets").mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / "docs/scenes/assets" / f, OUT / "scenes/assets" / f)
     write(".nojekyll", "")
     build_home(intro, patterns)
     for a in ARCS:
