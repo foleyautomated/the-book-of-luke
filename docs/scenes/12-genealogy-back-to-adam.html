@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 12 breakdown: Genealogy back to Adam</title>
+<meta name="description" content="Luke 3:23–38: Jesus, about thirty and supposed to be Joseph's son, is traced back through David and Abraham to Adam, the son of God. Walk the line of 77 names era by era, meet the notable ancestors, and weigh why Luke's list differs from Matthew's.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the line of 77 names as rows of dots, grouped in eras. */
+#pic .grp{opacity:.4}
+#pic .grp.on{opacity:1}
+#pic .lab{font-size:12px;font-weight:700}
+#pic .grp.on .lab{fill:var(--red)}
+#pic .d circle{fill:light-dark(#b49c6b,#6d5c3d);stroke:transparent;stroke-width:2.5}
+#pic .d.mt circle{stroke:light-dark(#3b2e17,#efe2c2)}
+#pic .d.nb circle{fill:light-dark(#4b1d4f,#d3b1d8)}
+#pic .d.sel circle{fill:var(--red)}#pic .d.sel text{fill:#fff}
+#pic .d.god circle{fill:var(--c4)}
+#pic .d text{font-size:10.5px;font-weight:700;fill:light-dark(#fff,#221c14);pointer-events:none}
+#pic .key{font-size:11px;opacity:.8}
+#who{margin:12px 0 0;min-height:40px}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:14px}
+.lines>div{background:var(--panel);border-radius:6px;padding:16px 18px;border-top:6px solid var(--k,var(--rule))}
+.lines ol{margin:.5em 0 0;padding-left:1.4em;font-size:15px;columns:2;column-gap:18px}
+.lines li.same{font-weight:700;color:var(--red)}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 2 · Scene 12 of 94</p>
+   <h1>The man from Nazareth belongs to David, to Abraham, to Adam, and so to everyone</h1>
+   <p class="lede">Jesus is about thirty, and people take him for Joseph's son. Before he goes out to be tested, Luke stops and traces his line backward, name by name, past David and Abraham to the first man, "the son of God."</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 3:23–38</dd>
+    <dt>Setting</dt><dd>No place: a family record set between the baptism and the temptation</dd>
+    <dt>People</dt><dd>Jesus; Joseph "as was supposed"; 75 names from Joseph back to Adam</dd>
+    <dt>When</dt><dd>Jesus is about thirty, about AD 29 (or 26–27)</dd>
+    <dt>OT callbacks</dt><dd>Genesis 5 and 11; Ruth 4:18–22; 1 Chronicles 2; the age of thirty (Joseph, David, the Levites)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The line of names from Jesus back to Adam, grouped in eras">
+    <svg id="pic" viewBox="0 0 420 412" role="img" aria-label="Seventy-seven dots in rows, one for each name in Luke's list, from Jesus at the top to God at the bottom, grouped in seven stretches. Larger dots are people you can open."></svg>
+    <div class="chips" id="who" role="group" aria-label="People to meet in this stretch"></div>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The list in moves</a><a href="#history">Thirty, and the records</a><a href="#lists">Two lists</a><a href="#knots">Three knots</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>One sentence about his age, then a list that climbs to God</h2>
+ <p>Matthew's list comes down from Abraham with "begot." Luke's goes up from Jesus with a bare "of ... of ... of" (<a class="cite" data-src="rwp" data-line="2338" data-k="begot">Robertson</a>; <a class="cite" data-src="calvin1" data-line="4031" data-k="retrograde order">Calvin</a>). Chrysostom knew how such a passage is read: "men think there is nothing valuable to be derived therefrom." His answer: "from the mere name we may extract an abundant treasure" (<a class="cite" data-src="catena" data-line="1567" data-k="abundant treasure">Catena</a>). The King James "began to be about thirty years of age" is a mistranslation; the sense is "was about thirty when he began" (<a class="cite" data-src="rwp" data-line="2311" data-k="impossible">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>23</b>Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli, <b>24</b>the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph, <b>25</b>the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai, <b>26</b>the son of Maath, the son of Mattathias, the son of Semein, the son of Joseph, the son of Judah, <b>27</b>the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri, <b>28</b>the son of Melchi, the son of Addi, the son of Cosam, the son of Elmodam, the son of Er, <b>29</b>the son of Jose, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi, <b>30</b>the son of Simeon, the son of Judah, the son of Joseph, the son of Jonan, the son of Eliakim, <b>31</b>the son of Melea, the son of Menan, the son of Mattatha, the son of Nathan, the son of David, <b>32</b>the son of Jesse, the son of Obed, the son of Boaz, the son of Salmon, the son of Nahshon, <b>33</b>the son of Amminadab, the son of Aram, the son of Hezron, the son of Perez, the son of Judah, <b>34</b>the son of Jacob, the son of Isaac, the son of Abraham, the son of Terah, the son of Nahor, <b>35</b>the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah, <b>36</b>the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech, <b>37</b>the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan, <b>38</b>the son of Enos, the son of Seth, the son of Adam, the son of God.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="165-L180">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>23</b>And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli, <b>24</b>Which was the son of Matthat, which was the son of Levi, which was the son of Melchi, which was the son of Janna, which was the son of Joseph, <b>25</b>Which was the son of Mattathias, which was the son of Amos, which was the son of Naum, which was the son of Esli, which was the son of Nagge, <b>26</b>Which was the son of Maath, which was the son of Mattathias, which was the son of Semei, which was the son of Joseph, which was the son of Juda, <b>27</b>Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel, which was the son of Salathiel, which was the son of Neri, <b>28</b>Which was the son of Melchi, which was the son of Addi, which was the son of Cosam, which was the son of Elmodam, which was the son of Er, <b>29</b>Which was the son of Jose, which was the son of Eliezer, which was the son of Jorim, which was the son of Matthat, which was the son of Levi, <b>30</b>Which was the son of Simeon, which was the son of Juda, which was the son of Joseph, which was the son of Jonan, which was the son of Eliakim, <b>31</b>Which was the son of Melea, which was the son of Menan, which was the son of Mattatha, which was the son of Nathan, which was the son of David, <b>32</b>Which was the son of Jesse, which was the son of Obed, which was the son of Booz, which was the son of Salmon, which was the son of Naasson, <b>33</b>Which was the son of Aminadab, which was the son of Aram, which was the son of Esrom, which was the son of Phares, which was the son of Juda, <b>34</b>Which was the son of Jacob, which was the son of Isaac, which was the son of Abraham, which was the son of Thara, which was the son of Nachor, <b>35</b>Which was the son of Saruch, which was the son of Ragau, which was the son of Phalec, which was the son of Heber, which was the son of Sala, <b>36</b>Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech, <b>37</b>Which was the son of Mathusala, which was the son of Enoch, which was the son of Jared, which was the son of Maleleel, which was the son of Cainan, <b>38</b>Which was the son of Enos, which was the son of Seth, which was the son of Adam, which was the son of God.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="165-L180">Source text</a> · <a class="cite" data-src="grc" data-line="165-L180">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The list in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 23</div><h3>The man</h3><p>Jesus, about thirty, beginning his work. Son of Joseph, "as was supposed."</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 23–31</div><h3>The hidden line</h3><p>Heli back to Nathan: forty names, nearly all unknown, with Zerubbabel and Shealtiel in the middle. No kings.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 31–34</div><h3>The promise line</h3><p>David back to Abraham: fourteen names every Jew knew. Matthew has the same ones.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 34–38</div><h3>The human line</h3><p>Terah back to Adam: twenty names from Genesis 11 and 5. Only Luke goes here.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 38</div><h3>The source</h3><p>"The son of God." The list ends where the voice at the baptism began.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>About thirty years old, with a family record behind him</h2>
+ <div class="two">
+  <div><h3>"About thirty"</h3>
+   <p>Luke dated John's preaching to the fifteenth year of Tiberius (3:1). Now he gives Jesus' age as he begins: about AD 29, or AD 26–27 on the other way of counting Tiberius's years (<a class="cite" data-src="elt" data-line="72784" data-k="thirty years old">Edersheim</a>). "About" is meant. Luke "does not commit himself definitely to precisely thirty years" (<a class="cite" data-src="rwp" data-line="2319" data-k="precisely thirty years">Robertson</a>); Plummer allows "from twenty-eight to thirty-two" (<a class="cite" data-src="plummer" data-line="12644" data-k="twenty-eight to thirty-two">Plummer</a>); Edersheim thinks he "would have just passed His thirtieth year" (<a class="cite" data-src="elt" data-line="15720" data-k="just passed His thirtieth year">Edersheim</a>).</p></div>
+  <div><h3>Could a carpenter's family trace its line?</h3>
+   <p>Yes. Josephus gives his own pedigree "as I find it recorded in the public tables" (<a class="cite" data-src="godet1" data-line="9956" data-k="I relate my genealogy">Godet</a>; <a class="cite" data-src="plummer" data-line="12602" data-k="Josephus was able">Plummer</a>). The rabbi Hillel, a poor man, proved his descent from David from a table kept at Jerusalem (<a class="cite" data-src="godet1" data-line="9965" data-k="Rabbi Hillel">Godet</a>). Grandsons of Jude, the Lord's brother, were questioned by the emperor Domitian as David's descendants (<a class="cite" data-src="godet1" data-line="9970" data-k="grandsons of Jude">Godet</a>). "Great care and labour were bestowed on preserving full and accurate records" (<a class="cite" data-src="elt" data-line="2083" data-k="great care and labour">Edersheim</a>).</p>
+   <p>Julius Africanus, about AD 220, said Herod burned the public genealogies. Plummer thinks families hid their own copies, and notes that Africanus claimed his information came "from members of the family" of Jesus (<a class="cite" data-src="plummer" data-line="12598" data-k="is of no moment">Plummer</a>; <a class="cite" data-src="plummer" data-line="12613" data-k="members of the family">Plummer</a>).</p></div>
+ </div>
+ <div class="odds" id="thirty"></div>
+ <p id="thirtynote"></p>
+</div></section>
+
+<section id="lists" class="band"><div class="wrap">
+ <h2>Luke's list and Matthew's part at David. Neither is invented, and the sources explain the difference in two main ways.</h2>
+ <div class="two">
+  <div><h3>The difficulty, stated plainly</h3>
+   <ol>
+    <li>From Abraham to David the two lists agree with each other and with the Old Testament (<a class="cite" data-src="godet1" data-line="10082" data-k="agree with each other">Godet</a>).</li>
+    <li>After David, Matthew follows Solomon and the kings; Luke follows Nathan, another son of David (<a class="cite" data-src="calvin1" data-line="4081" data-k="Nathan">Calvin</a>).</li>
+    <li>They touch once, at Shealtiel and Zerubbabel, then part again (<a class="cite" data-src="bruce" data-line="4134" data-k="Shealtiel and Zerubbabel">Bruce</a>).</li>
+    <li>Matthew says "Jacob begat Joseph." Luke says Joseph "the son of Heli." "Joseph, of course, did not have two fathers" (<a class="cite" data-src="rwp" data-line="2343" data-k="did not have two fathers">Robertson</a>).</li>
+    <li>Luke has many more generations (<a class="cite" data-src="farrar" data-line="22562" data-k="21 names between David">Farrar</a>).</li>
+   </ol>
+   <p>The question is old: Africanus wrote about it around AD 220 (<a class="cite" data-src="plummer" data-line="12676" data-k="very early times">Plummer</a>).</p></div>
+  <div><h3>The number of names is the small problem</h3>
+   <p>Matthew arranges his list in three fourteens and leaves names out to do it. Jewish lists often did; Ezra leaves seven steps out of his own pedigree (<a class="cite" data-src="farrar" data-line="22712" data-k="omits no less than">Farrar</a>; <a class="cite" data-src="calvin1" data-line="4037" data-k="three fourteens">Calvin</a>; <a class="cite" data-src="godet1" data-line="10072" data-k="omits four">Godet</a>). Two branches of one family also grow at different speeds (<a class="cite" data-src="catena" data-line="1641" data-k="very long life">Ambrose</a>). Godet takes Luke's fuller count as a sign of "the accuracy of his document" (<a class="cite" data-src="godet1" data-line="10073" data-k="accuracy of his document">Godet</a>).</p>
+   <p>The real problem is the different names. Here they are side by side.</p></div>
+ </div>
+ <h3>David to Joseph in the two Gospels</h3>
+ <div class="lines">
+  <div style="--k:var(--c1)"><b>Matthew 1:6–16: through Solomon, the kings</b><ol id="mt"></ol></div>
+  <div style="--k:var(--c3)"><b>Luke 3:23–31: through Nathan, private people</b><ol id="lk"></ol></div>
+ </div>
+ <p class="src">Names in red appear in both. Matthew's names (in their usual English spelling) as set out in <a class="cite" data-src="farrar" data-line="22571" data-k="David begat Solomon">Farrar's Excursus</a>; Luke's from the World English Bible above.</p>
+
+ <h3>Three explanations</h3>
+ <div class="cards views" id="views"></div>
+ <p style="margin-top:1em"><b>Which the conservative sources favor.</b> View A. Robertson holds it without hesitation: it was natural for Matthew, "writing for Jews," to give the legal line through Joseph, and for Luke, "writing for the whole world," to give the actual line through Mary (<a class="cite" data-src="rwp" data-line="2358" data-k="writing for Jews">Robertson</a>; <a class="cite" data-src="rwp" data-line="2362" data-k="writing for the whole world">Robertson</a>). Godet argues it at length; Henry, Clarke, JFB and Easton follow it. <a href="https://evidenceunseen.com/new-testament/matthew/difficulties/do-matthew-and-lukes-genealogies-contradict-each-other-cf-lk-323-38" target="_blank" rel="noopener">Evidence Unseen</a> <span class="flag">Not from the archive</span> sets the lists side by side the same way: Matthew legal, through Joseph and Solomon; Luke biological, through Mary and Nathan. View B is older and has weighty support (Calvin, Farrar, Plummer, Edersheim); it is the main alternative.</p>
+ <p><b>What every view agrees on.</b> Neither list is made up. Had anyone wished "to invent a genealogy no one would have neglected a genealogy deduced through a line of Kings" (<a class="cite" data-src="farrar" data-line="22880" data-k="invent a genealogy">Farrar</a>). Inventors would have used the sons of Zerubbabel that 1 Chronicles names; these writers "have followed their documents" (<a class="cite" data-src="godet1" data-line="10065" data-k="fabricated their lists">Godet</a>). Farrar's verdict: "no error can be demonstrated" (<a class="cite" data-src="farrar" data-line="22871" data-k="no error can be demonstrated">Farrar</a>). Not even "the bitterest of the early enemies of Christianity" denied that Jesus descended from David (<a class="cite" data-src="jfb" data-line="576" data-k="bitterest of the early enemies">JFB</a>). And Calvin warns the curious to prefer "sobriety and modesty" (<a class="cite" data-src="calvin1" data-line="4178" data-k="sobriety and modesty">Calvin</a>).</p>
+</div></section>
+
+<section id="knots" class="band"><div class="wrap">
+ <h2>Three smaller knots: Shealtiel's father, the second Cainan, and gaps</h2>
+ <div class="cards" id="knotcards"></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>How a Jewish family record worked</h2>
+ <div class="cards" id="customs"></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>A pause with no place of its own</h2>
+ <p>This scene names no place, so there is no map. It stands between the Jordan (the baptism) and the wilderness (the temptation); Godet and Bruce both call it an insertion between two events that belong together (<a class="cite" data-src="godet1" data-line="10180" data-k="intercalated">Godet</a>; <a class="cite" data-src="bruce" data-line="4225" data-k="as a parenthesis">Bruce</a>). The names carry their places with them: Bethlehem, home of Boaz, Jesse and David (Scene 6); Babylon, from which Zerubbabel led the first return (<a class="cite" data-src="easton" data-line="18713" data-k="first band of Jews">Easton</a>); Ur and Haran, which Abraham left (<a class="cite" data-src="easton" data-line="285" data-k="quitted the city of Ur">Easton</a>).</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>The list is framed by one title</h3>
+ <div class="then">
+  <div><div class="lbl">Scene 11 · Luke 3:22 · the voice</div><div class="s">"You are my beloved Son."</div></div>
+  <div><div class="lbl">Scene 12 · Luke 3:38 · the last name</div><div class="s">"...the son of Adam, the son of God."</div></div>
+  <div><div class="lbl">Scene 13 · Luke 4:3 · the devil</div><div class="s">"If you are the Son of God..."</div></div>
+ </div>
+ <p class="src">Godet: "The last word of the genealogy is connected with its starting-point" (<a class="cite" data-src="godet1" data-line="10105" data-k="last word of the genealogy">Godet</a>). The link forward to the devil's words is mine. <span class="flag">My observation</span></p>
+ <h3>Only in Luke</h3>
+ <p>Matthew 1:1–17 is the only other genealogy of Jesus; Mark and John have none. Only Luke has the age of thirty, "as was supposed," the line through Nathan, and everything from Abraham back to Adam (<a class="cite" data-src="plummer" data-line="12684" data-k="From Adam to Abraham">Plummer</a>). Luke the physician leaves no mark here: the passage is a list, and I found no medical word noted on it.</p>
+ <h3>Threads to other scenes</h3>
+ <div class="cards" id="threads"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The list is the Old Testament's own family records, read backward</h2>
+ <p>No prophecy is quoted here. Luke's names from David back to Adam come straight from Ruth, Chronicles and Genesis, and the age of thirty recalls three Old Testament beginnings.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">Predictions: none are made in this scene.</p>
+ <h3>Who's who in the line</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Name</th><th>Who</th><th>What he adds to the story</th></tr></thead>
+  <tbody id="people"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus began his public work at about thirty: the age at which Joseph, David and the Levites began theirs.</li>
+  <li>People took him for Joseph's son. Luke says so, and signals that it was not the whole truth.</li>
+  <li>Luke traces Jesus past David and Abraham to Adam. He belongs to the whole human family and came for all of it.</li>
+  <li>The list ends "the son of God," just after God has said "You are my Son" and just before the devil says "If you are the Son of God." The second Adam is about to face what the first Adam failed.</li>
+  <li>Luke's list differs from Matthew's after David because it follows another son of David, Nathan. Most of our conservative sources hold that Luke gives the family line of Mary and Matthew the legal line of Joseph. The oldest alternative is that both are Joseph's, by blood and by law. Neither list is made up.</li>
+  <li>Most of the names after David are otherwise unknown. God kept his promise through a family nobody was watching.</li>
+  <li>Hard details remain (the second Cainan, Shealtiel's father). The sources give honest explanations, and no error can be shown.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <p>Outside the archive (fetched and read): Evidence Unseen, <a href="https://evidenceunseen.com/new-testament/matthew/difficulties/do-matthew-and-lukes-genealogies-contradict-each-other-cf-lk-323-38" target="_blank" rel="noopener">"Do Matthew and Luke's genealogies contradict each other?"</a></p>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 3:23–38, especially which solution to the two genealogies they prefer and how they treat the Talmud's "Mary daughter of Heli"; the second Cainan and the manuscripts; Shealtiel, Jeconiah and Jeremiah 22:30; whether Rhesa is a title; any pattern of sevens in the 77 names; how far Genesis 5 and 11 may be used for dates.</li>
+  <li><b>From my own knowledge, not the archive:</b> the count of 77 entries in the World English Bible (my counting; Augustine gives the same figure); the grouping of the names into stretches; the link from "the son of God" to the devil's "If you are the Son of God"; the comparison of 77 with "seventy times seven"; the names of the four women in Matthew's list; the wording of Jeremiah 22:30 and Zechariah 12:12, which are not in the archive's Old Testament files.</li>
+  <li><b>Not verified:</b> that the Greek Old Testament also has Cainan at Genesis 10:24 and 1 Chronicles 1:18 (Plummer says so; the archive has only Genesis 11); Godet's Talmud reference for Mary as daughter of Heli; two further Evidence Unseen pages (on Shealtiel's father and on the curse on Jeconiah) that I did not read.</li>
+  <li><b>Left out on purpose:</b> Plummer's and Bruce's remarks that the lists might be unharmonized attempts, and Godet's theory of how Luke joined two documents. The ground rules exclude them.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="12-genealogy-back-to-adam.md">Scene 12 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 12. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: the line of names ----------
+const G = [
+ {l:"Jesus, about thirty", n:["Jesus","Joseph"]},
+ {l:"After the exile: 18 names found only here", n:"Heli Matthat Levi Melchi Jannai Joseph Mattathias Amos Nahum Esli Naggai Maath Mattathias Semein Joseph Judah Joanan Rhesa".split(" ")},
+ {l:"The exile, back to Nathan: David's house without a crown", n:"Zerubbabel Shealtiel Neri Melchi Addi Cosam Elmodam Er Jose Eliezer Jorim Matthat Levi Simeon Judah Joseph Jonan Eliakim Melea Menan Mattatha Nathan".split(" ")},
+ {l:"David back to Abraham: the same in Matthew", n:"David Jesse Obed Boaz Salmon Nahshon Amminadab Aram Hezron Perez Judah Jacob Isaac Abraham".split(" ")},
+ {l:"Before Abraham, back to the flood", n:"Terah Nahor Serug Reu Peleg Eber Shelah Cainan Arphaxad Shem".split(" ")},
+ {l:"Before the flood, back to the first man", n:"Noah Lamech Methuselah Enoch Jared Mahalaleel Cainan Enos Seth Adam".split(" ")},
+ {l:"“The son of God”", n:["God"]}
+];
+// Names Matthew's list also has: Joseph, Zerubbabel, Shealtiel, and David to Abraham.
+const inMt = (g, i) => (g === 0 && i === 1) || (g === 2 && i < 2) || g === 3;
+// People you can open: key "group-index" -> [heading, text, sources]
+const WHO = {
+ "0-1":["Joseph, the father people supposed", "“The foster-father of our Lord,” a carpenter of Nazareth and of David's house. Luke adds “as was supposed” because he has already told of the virgin birth. In Greek every name in the list has the article except Joseph's, which Godet and Robertson take as a sign that he stands outside the list proper.", c("Easton","easton",10052,"foster-father") + " · " + c("Godet","godet1",9702,"want of the article") + " · " + c("Robertson","rwp",2339,"except before Joseph")],
+ "1-0":["Heli: Mary's father, or Joseph's?", "The first name of the list proper. On the view most of our conservative sources favor he is Mary's father and so the grandfather of Jesus; Joseph is his son-in-law. On the older view he is Joseph's father by blood or by law, and Matthew's “Jacob” is the other. See “Two lists” below.", c("Godet","godet1",9814,"grandfather of Jesus") + " · " + c("Clarke","clarke",1218,"son-in-law of Heli") + " · " + c("Easton","easton",8084,"father of Joseph")],
+ "1-17":["Rhesa: a man, or a title?", "Easton lists him as a son of Zerubbabel. Plummer and Farrar think Rhesa is not a name but the Aramaic title “prince,” so that the record once read “Zerubbabel the Prince.”", c("Easton","easton",15138,"Affection") + " · " + c("Plummer","plummer",12730,"probably not") + " · " + c("Farrar","farrar",22885,"Chaldee title")],
+ "2-0":["Zerubbabel, the prince who came home", "“Seed of Babylon.” He led the first band of exiles back from Babylon and began the second Temple: a prince of David's line who never wore a crown. He and Shealtiel are the only names between David and Joseph that Matthew also has.", c("Easton","easton",18708,"seed of Babylon") + " · " + c("Easton","easton",18720,"royal line of David") + " · " + c("Robertson","rwp",2346,"Zorobabel and Salathiel")],
+ "2-1":["Shealtiel, where the two lines touch", "Matthew calls him son of King Jeconiah; Luke, son of Neri. The usual explanation: Solomon's line ran out in Jeconiah, and Shealtiel, of Nathan's line, became his heir. So the royal title passed to the branch Luke follows.", c("Plummer","plummer",12723,"heir for the childless") + " · " + c("Easton","easton",15456,"apparent discrepancy") + " · " + c("Farrar","farrar",22915,"failed in Jeconiah")],
+ "2-21":["Nathan, the son who never reigned", "A son of David and Bathsheba, brother of Solomon. He is not Nathan the prophet. Matthew follows Solomon and the kings; Luke leaves the palace here and “leaves out all the kings of Judah.” Zechariah later names “the house of Nathan” beside the house of David.", c("Easton","easton",12649,"son of David, by Bathsheba") + " · " + c("Henry","henry",573,"leaves out all the kings") + " · " + c("Godet","godet1",10075,"still flourishing") + " · " + c("Augustine","catena",1593,"prophet of this same name")],
+ "3-0":["David, king at thirty", "The youngest of Jesse's eight sons, a shepherd of Bethlehem. He was thirty when he began to reign, the age Luke has just given for Jesus. God promised him a throne that would last. Gabriel has already said Jesus will have it (1:32).", c("Easton","easton",4403,"eighth and youngest son") + " · " + c("2 Samuel 5:4","sam2",15,"2 Samuel 5:4") + " · " + c("2 Samuel 7:12–16","sam2",129,"2 Samuel 7:12-16")],
+ "3-3":["Boaz, who married Ruth", "A man of Bethlehem who married Ruth the Moabite as her kinsman under the levirate custom. Luke names no women, but a foreign woman stands behind this name. Their son Obed was David's grandfather.", c("Easton","easton",2508,"husband of Ruth") + " · " + c("Ruth 4:18–22","ruth",159,"Ruth 4:18-22")],
+ "3-10":["Judah, father of the royal tribe", "The fourth son of Jacob; his name means “praise.” The kings came from his tribe. His son Perez was born of Tamar. Ambrose noticed that the patriarchs' names (Judah, Joseph, Simeon, Levi) come round again later in Luke's list.", c("Easton","easton",10114,"fourth son of Jacob") + " · " + c("1 Chronicles 2","chr1",10,"1 Chronicles 2:1-15") + " · " + c("Ambrose","catena",1571,"four kinds of virtue")],
+ "3-13":["Abraham, where Matthew begins", "“Father of a multitude.” Called out of Ur, he received the promise that all the families of the earth would be blessed through him. Matthew starts his list here. Luke walks on past him.", c("Easton","easton",281,"Father of a multitude") + " · " + c("Genesis 12:3","gen",2213,"Genesis 12:3") + " · " + c("Calvin","calvin1",4043,"family of")],
+ "4-7":["The second Cainan", "He stands in the Greek Old Testament at Genesis 11:12 and in Luke, but not in the Hebrew text. Luke's list here follows the Greek Bible his readers used. Godet calls it “a very ancient variation.” The sources do not settle how it arose. See “Three knots” below.", c("Easton","easton",2856,"nowhere named") + " · " + c("Greek Genesis","gen",2060,"begot Cainan") + " · " + c("Godet","godet1",10100,"very ancient variation")],
+ "4-9":["Shem, son of Noah", "One of the three sons saved in the ark. The nation of Israel sprang from him. Clarke calls his descendants in Genesis 11 “the holy family.”", c("Easton","easton",16170,"Israelitish nation sprang") + " · " + c("Clarke on Genesis","gen",2124,"holy family")],
+ "5-0":["Noah, the second father of the race", "“Rest.” He built the ark and came through the flood: “the connecting link between the old and the new world.” Every nation descends from him. Calvin: not without reason is Christ called “the son of Noah, and the son of Adam.”", c("Easton","easton",13035,"connecting link") + " · " + c("Calvin","calvin1",4074,"son of Noah") + " · " + c("Ambrose","catena",1615,"type of an ark")],
+ "5-3":["Enoch, who walked with God", "The “seventh from Adam.” He “walked with God” and was taken without dying. Ambrose saw in him a hint of the one who would return to heaven.", c("Easton","easton",5875,"walked with") + " · " + c("Easton","easton",5878,"seventh from Adam") + " · " + c("Ambrose","catena",1621,"taken up into heaven")],
+ "5-9":["Adam, the first man", "His name is the word for “man.” God formed him, placed him in Eden, and he fell when tempted; with the fall came the first promise of a Deliverer. He is father of the whole race. Paul calls him “the figure of him who was to come”: Jesus is the second Adam, and in the next scene he is tempted in turn.", c("Easton","easton",564,"generic name for man") + " · " + c("Easton","easton",596,"great promise of a Deliverer") + " · " + c("Easton","easton",618,"figure of him who was to") + " · " + c("Farrar","farrar",22468,"first Adam to the Second")]
+};
+// Draw: one row of up to ten dots per line; each group gets a label.
+{
+ let y = 4, h = "";
+ G.forEach((g, gi) => {
+  y += 16;
+  h += `<g class="grp" data-g="${gi}"><text class="lab" x="10" y="${y}">${g.l}</text>`;
+  y += 14;
+  g.n.forEach((name, i) => {
+   const col = i % 10; if (i && !col) y += 24;
+   const key = gi + "-" + i, nb = WHO[key], x = 30 + col * 40;
+   const cls = "d" + (nb ? " nb pick" : "") + (inMt(gi, i) ? " mt" : "") + (name === "God" ? " god" : "");
+   h += `<g class="${cls}" data-k="${key}"${nb ? ` tabindex="0" role="button" aria-label="${name}: open"` : ""}><title>${name}</title><circle cx="${x}" cy="${y}" r="${nb || gi === 0 || gi === 6 ? 10 : 6}"/>${nb ? `<text x="${x}" y="${y + 4}" text-anchor="middle">${name[0]}</text>` : ""}</g>`;
+  });
+  h += "</g>"; y += 12;
+ });
+ h += `<text class="key" x="10" y="${y + 10}">Large dots open a person. A dark ring: also in Matthew 1.</text>`;
+ $("pic").innerHTML = h;
+}
+const steps = Scene.stepper("steps", [
+ {t:"Jesus", h:"About thirty, and “as was supposed” the son of Joseph", p:"Luke opens with an emphatic “he himself”: after two chapters about his parents and about John, Jesus steps forward. He is about thirty, the age at which Joseph stood before Pharaoh, David began to reign and the Levites began their service. People take him for Joseph's son. Luke has already told us more.", s:c("Godet","godet1",9586,"Luke indicates this") + " · " + c("Henry","henry",571,"stood before Pharaoh") + " · " + c("Robertson","rwp",2347,"Luke evidently means")},
+ {t:"After the exile", h:"Eighteen names no other book records", p:"From Heli back to Rhesa nobody in the list is known from anywhere else. They are private people of David's house, living through the centuries after the return from Babylon. Family names keep coming round: Joseph, Judah, Levi, Mattathias. Farrar takes that as the mark of a real family record.", s:c("Farrar","farrar",22877,"private and real genealogy") + " · " + c("Godet","godet1",9956,"I relate my genealogy") + " · " + c("Edersheim","elt",2083,"great care and labour")},
+ {t:"Exile to Nathan", h:"David's line, but not the kings", p:"Zerubbabel and Shealtiel, from the time of the exile, are the two names Matthew also has. Behind them Luke's line runs back twenty more names to Nathan, a son of David who never reigned. Matthew goes through Solomon and the kings instead. This is where the two lists differ, and where the main question of the scene lies.", s:c("Plummer","plummer",12685,"Lk. and Mt. agree") + " · " + c("Calvin","calvin1",4081,"Nathan") + " · " + c("Godet","godet1",10070,"From the captivity to David")},
+ {t:"David to Abraham", h:"Fourteen names every Jew knew", p:"David, Jesse, Obed, Boaz, back through Judah, Jacob and Isaac to Abraham. Here Luke and Matthew agree with each other and with Ruth 4 and 1 Chronicles 2. These are the names of the promises: a throne for David's son, a blessing for all nations through Abraham's offspring. Matthew's list starts at Abraham. Luke keeps walking.", s:c("Godet","godet1",10082,"agree with each other") + " · " + c("Bruce","bruce",4159,"Ruth iv. 18-22") + " · " + c("Ruth 4:18–22","ruth",159,"Ruth 4:18-22")},
+ {t:"Before Abraham", h:"Past the chosen family, into the nations", p:"Terah, Nahor and on back to Shem, from Genesis 11. Abraham's ancestors were not Israelites; there was no Israel yet. Eber is counted the founder of the Hebrews, and in his son Peleg's days “was the earth divided.” Only Luke takes the list here. One name, the second Cainan, comes from the Greek Old Testament.", s:c("Genesis 11:10–26","gen",2030,"Genesis 11:10-26") + " · " + c("Easton","easton",5494,"founder of the Hebrew race") + " · " + c("Easton","easton",13448,"was the earth divided")},
+ {t:"Before the flood", h:"Back to the father of every human being", p:"Noah, Methuselah, Enoch, Seth, Adam: the ten names of Genesis 5 in reverse. At Noah and again at Adam the line belongs to all people alike. Plummer: Luke “shows that the Messiah is akin to the Gentile as well as to the Jew, and that all mankind can claim Him as a brother.”", s:c("Genesis 5","gen",475,"Genesis 5:1-32") + " · " + c("Plummer","plummer",12769,"writing to all alike") + " · " + c("Chrysostom","catena",1603,"speaking to all men in common")},
+ {t:"The son of God", h:"The list ends where the voice from heaven began", p:"Adam had no human father; God made him. So the last step is “the son of God.” The baptism has just ended with “You are my beloved Son,” and the next scene opens with a tempter. Adam was tested in a garden and fell. The second Adam is about to be tested in a wilderness. Luke does not mean that Jesus is God's Son only as Adam was.", s:c("Godet","godet1",10105,"last word of the genealogy") + " · " + c("Edersheim","elt",17112,"in the wilderness, not in Eden") + " · " + c("Robertson","rwp",2366,"is not clear why")}
+], (i) => {
+ document.querySelectorAll("#pic .grp").forEach((g, j) => g.classList.toggle("on", j === i));
+ document.querySelectorAll("#pic .d.sel").forEach(d => d.classList.remove("sel"));
+ $("who").innerHTML = Object.keys(WHO).filter(k => +k.split("-")[0] === i).map(k => { const [g, n] = k.split("-"); return `<button type="button" data-k="${k}" aria-pressed="false">${G[g].n[n]}</button>`; }).join("") || `<span class="src">${i === 6 ? "" : "No one to open in this stretch."}</span>`;
+}, {unit:"Stretch", next:"Further back", prev:"Forward"});
+
+function openPerson(key) {
+ const g = +key.split("-")[0], n = +key.split("-")[1], w = WHO[key];
+ if (steps.index !== g) steps.show(g);
+ steps.custom(`${G[g].n[n]} · ${G[g].l}`, w[0], `${w[1]}</p><p class="src">${w[2]}`);
+ document.querySelectorAll("#pic .d").forEach(d => d.classList.toggle("sel", d.dataset.k === key));
+ document.querySelectorAll("#who button").forEach(b => { const on = b.dataset.k === key; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+}
+for (const d of document.querySelectorAll("#pic .pick")) {
+ d.addEventListener("click", () => openPerson(d.dataset.k));
+ d.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPerson(d.dataset.k); } });
+}
+$("who").addEventListener("click", e => { const b = e.target.closest("button"); if (b) openPerson(b.dataset.k); });
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["23", "“Jesus himself”", "<i>autos Iēsous</i>", "An emphatic “he himself.” Jesus now steps forward as the main figure. " + c("Robertson","rwp",2306,"Emphatic intensive") + "; " + c("Godet","godet1",9586,"Luke indicates this")],
+ ["23", "“when he began”", "<i>archomenos</i>", "“Beginning”: that is, beginning his work. “To teach” is supplied by translators. Luke uses the same word of this moment in Acts 1:22. " + c("Robertson","rwp",2309,"When he began to teach") + "; " + c("Plummer","plummer",12633,"Tyndale is right") + "; " + c("Farrar","farrar",5399,"when he began his ministry")],
+ ["23", "“about thirty years old”", "<i>hōsei etōn triakonta</i>", "“About” is a real qualification, not a way of saying exactly thirty. " + c("Robertson","rwp",2317,"hosei eton triakonta") + "; " + c("Bruce","bruce",4026,"approximate")],
+ ["23", "“as was supposed”", "<i>hōs enomizeto</i>", "“As people thought.” Clarke finds the same phrase in Herodotus for a reputed son. Cyril: Christ had no father according to the flesh, “yet some fancied he had.” " + c("Robertson","rwp",2349,"hos enomizeto") + "; " + c("Clarke","clarke",1218,"Herodotus") + "; " + c("Catena","catena",1549,"no father according to the flesh")],
+ ["23", "“of Joseph, the son of Heli”", "<i>Iōsēph tou Hēli</i>", "Every name has the article <i>tou</i> (“the one of”) except Joseph. Godet and Robertson think that sets Joseph outside the list; Plummer reads plainly “Joseph the son of Heli.” " + c("Godet","godet1",9702,"want of the article") + "; " + c("Plummer","plummer",12658,"right punctua")],
+ ["24–38", "“the son of”", "<i>tou</i>", "“Son” is not repeated in Greek. Each <i>tou</i> means “who was of”: son of, or heir of. “Son” can mean descendant, as “begot” does in Matthew. " + c("Plummer","plummer",12789,"who") + "; " + c("Robertson","rwp",2356,"Just as Matthew uses")],
+ ["38", "“the son of God”", "<i>tou theou</i>", "Said of Adam, who had no human father. The grammar ties it to Adam, not across the whole list to Jesus. " + c("Plummer","plummer",12783,"forced and unnatural") + "; " + c("Bruce","bruce",4181,"immediate")]
+]);
+
+// ---------- Thirty ----------
+$("thirty").innerHTML = [
+ ["var(--c1)", "Joseph", "“Joseph was thirty years old when he stood before Pharaoh.” " + c("Genesis 41:46","gen",3662,"Genesis 41:46")],
+ ["var(--c2)", "David", "“David was thirty years old when he began to reign.” " + c("2 Samuel 5:4","sam2",15,"2 Samuel 5:4")],
+ ["var(--c3)", "The Levites", "Service at the tent of meeting ran “from thirty years old and upward.” " + c("Numbers 4:3","num",18,"Numbers 4:3")],
+ ["var(--c4)", "Teachers", "Farrar: the age “at which scribes were allowed to teach.” Godet: when a Greek entered public life. " + c("Farrar","farrar",5405,"scribes were allowed to teach") + "; " + c("Godet","godet1",9657,"greatest physical and psychical strength")]
+].map(d => `<div style="--k:${d[0]}"><div class="big">${d[1]}</div><p>${d[2]}</p></div>`).join("");
+$("thirtynote").innerHTML = "<b>How much does the number mean?</b> Henry, JFB, Clarke and Farrar list the parallels (" + c("Henry","henry",571,"stood before Pharaoh") + "; " + c("JFB","jfb",574,"priests entered on their office") + "; " + c("Clarke","clarke",1216,"age required by the law") + "). Barnes notes that Jesus “was not subjected to the Levitical law in regard to the priesthood” (" + c("Barnes","barnes",1273,"not subjected to the Levitical law") + "). Robertson: “God's prophets enter upon their task when the word of God comes to them” (" + c("Robertson","rwp",2320,"Levites entered upon full service") + "); Bruce calls the parallels “facts, but of no significance” (" + c("Bruce","bruce",4033,"David began to reign are facts") + "). Gregory Nazianzen drew a lesson for the young: do not hurry to teach; “a single swallow” does not make a spring (" + c("Catena","catena",1539,"single swallow") + "). A fair summary: thirty was a recognized age for taking up public work, and readers would hear the echo; Luke does not say Jesus waited because of a rule.";
+
+// ---------- The two lists ----------
+const same = new Set(["David","Shealtiel","Zerubbabel","Joseph (husband of Mary)"]);
+const li = n => `<li${same.has(n) ? ' class="same"' : ""}>${n}</li>`;
+$("mt").innerHTML = ["David","Solomon","Rehoboam","Abijah","Asa","Jehoshaphat","Jehoram","Uzziah","Jotham","Ahaz","Hezekiah","Manasseh","Amon","Josiah","Jeconiah","Shealtiel","Zerubbabel","Abiud","Eliakim","Azor","Zadok","Achim","Eliud","Eleazar","Matthan","Jacob","Joseph (husband of Mary)"].map(li).join("");
+$("lk").innerHTML = ["David", ...G[2].n.slice(2).reverse(), "Shealtiel", "Zerubbabel", ...G[1].n.slice().reverse(), "Joseph (husband of Mary)"].map(li).join("");
+
+$("views").innerHTML = [
+ ["var(--c3)", "yes", "A · Favored by most of our conservative sources", "Luke gives Mary's line; Matthew gives Joseph's", "Heli was Mary's father. Jesus was “the son, as was supposed, of Joseph,” but in fact the grandson of Heli. Joseph's name fills the step because women were not entered as links, and a son-in-law could be called a son. Held by Robertson, Godet, Henry, Clarke, JFB and Easton. For it: the missing article before “Joseph”; the Talmud's “Mary daughter of Heli” (Godet; Farrar doubts it); and Godet's question why Luke would copy seventy of Joseph's ancestors right after denying that Joseph was the father. Against it: Plummer and Farrar say “son” cannot mean son and grandson at once, and that nobody proposed this before about 1490; Calvin finds no example of “son” for son-in-law. Robertson replies that the double sense “is not an unheard of thing.”", c("Robertson","rwp",2345,"matter is simple enough") + " · " + c("Godet","godet1",9817,"genealogy of Jesus through") + " · " + c("Henry","henry",573,"but of the virgin Mary") + " · " + c("JFB","jfb",576,"fewest difficulties") + " · " + c("Easton","easton",11565,"Her genealogy is given in Luke 3") + " · " + c("Godet","godet1",9843,"daughter of Heli") + " · " + c("Godet","godet1",9900,"moral impossibility") + " · " + c("Plummer","plummer",12662,"It is not credible") + " · " + c("Plummer","plummer",12681,"Annius of Viterbo") + " · " + c("Calvin","calvin1",4004,"order of nature") + " · " + c("Robertson","rwp",2354,"not an unheard of")],
+ ["var(--c1)", "yes", "B · The oldest explanation", "Both lists are Joseph's: one by blood, one by law", "Africanus, about AD 220, reported from the family of Jesus a levirate marriage (Deuteronomy 25:5–6). Jacob and Heli were half-brothers with one mother, Estha. One died childless; the other married the widow and fathered Joseph, who thus had a natural father and a legal one. Ambrose and Theophylact tell it; Augustine prefers simple adoption. Calvin, Farrar, Plummer and Bruce hold that both lists are Joseph's, and Edersheim thinks it “the more likely.” Calvin and Farrar make Matthew's the legal, royal line and Luke's the natural one. For it: age, a family source, and the plain sense of “Joseph, the son of Heli.” Joseph and Mary were thought to be near relatives, so his line would be hers too. Against it: it needs two suppositions at once, a “superstructure of coincidences” (Godet), and Farrar admits Africanus “does not vouch for the exact details.”", c("Farrar","farrar",22748,"Estha") + " · " + c("Godet","godet1",9858,"Julius Africanus") + " · " + c("Ambrose","catena",1561,"Melchi took unto him") + " · " + c("Augustine","catena",1565,"origin by adoption") + " · " + c("Calvin","calvin1",4085,"legal genealogy") + " · " + c("Farrar","farrar",22876,"natural pedigree") + " · " + c("Plummer","plummer",12670,"genealogy of Joseph") + " · " + c("Bruce","bruce",4088,"like that of Mt.") + " · " + c("Edersheim","elt",9165,"seems the more likely") + " · " + c("Edersheim","elt",9564,"general view of antiquity") + " · " + c("Godet","godet1",9869,"superstructure of coincidences") + " · " + c("Farrar","farrar",22800,"vouch for the exact details")],
+ ["var(--c4)", "no", "C · Rejected", "One line under two sets of names", "The same men, listed under different names. Gregory Nazianzen calls this absurd, because the lists divide at two different sons of David, Nathan and Solomon. Calvin also finds it unsatisfying.", c("Gregory Nazianzen","catena",1553,"this is absurd") + " · " + c("Calvin","calvin1",4151,"excuse commonly offered")]
+].map(v => `<div class="card" style="--k:${v[0]}"><span class="tag ${v[1]}">${v[2]}</span><h3>${v[3]}</h3><p>${v[4]}</p><p class="src">${v[5]}</p></div>`).join("");
+
+// ---------- Three knots ----------
+Scene.cards("knotcards", [
+ ["Shealtiel: son of Jeconiah or of Neri?", "Matthew says Jeconiah; Luke says Neri. Plummer thinks it “highly improbable” that these are two different pairs of men. The usual answer: Solomon's line ran out in Jeconiah (Jeremiah 22:30, “Write this man childless”), and Shealtiel, son of Neri of Nathan's line, became his heir. Clarke prefers to say Shealtiel married Neri's daughter. JFB and Wieseler take them as different men; Godet calls that “not impossible” but sees “a serious objection.” Zerubbabel in turn was probably Shealtiel's nephew and heir (1 Chronicles 3:19). " + c("Plummer","plummer",12696,"highly improbable") + "; " + c("Plummer","plummer",12723,"heir for the childless") + "; " + c("Easton","easton",15456,"apparent discrepancy") + "; " + c("Clarke","clarke",1218,"son-in-law of Neri") + "; " + c("JFB","jfb",580,"probably different persons") + "; " + c("Godet","godet1",10027,"serious objection") + "; " + c("Easton","easton",18711,"grandson or the nephew")],
+ ["The second Cainan (verse 36)", "The Hebrew of Genesis 11:12 goes from Arphaxad straight to Shelah. The Greek Old Testament reads, “Arphaxad lived a hundred and thirty-five years, and begot Cainan.” Luke's list from Abraham to Adam matches the Greek throughout. Henry: Luke used the Bible of Greek-speaking Jews and took it as he found it. Plummer: the name is in no Hebrew manuscript, and one early manuscript of Luke omits it, yet the idea that it spread from Luke into the Greek Old Testament “cannot be maintained.” Godet: “a very ancient variation.” Farrar thinks it possibly a copyist's slip; Clarke reports a guess that it was a second name of Shelah. The archive does not settle it. " + c("Greek Genesis","gen",2060,"begot Cainan") + "; " + c("Henry","henry",575,"Seventy Interpreters") + "; " + c("Plummer","plummer",12745,"is not found in any Hebrew MS") + "; " + c("Plummer","plummer",12749,"cannot be maintained") + "; " + c("Godet","godet1",10100,"very ancient variation") + "; " + c("Farrar","farrar",22902,"Codex Bezae") + "; " + c("Clarke","clarke",1224,"Salacainan") + "; " + c("Theophylact","catena",1611,"borrowed this generation")],
+ ["Gaps, and dating the first man", "Robertson: “In neither list does Matthew or Luke give a complete genealogy.” Jewish lists left generations out freely so long as the descent was sure. The ages in Genesis also differ between the Hebrew and the Greek: Adam is 130 at Seth's birth in one and 230 in the other, and Clarke admits the chronology “is greatly embarrassed.” The project's dating framework gives no date earlier than the Exodus. So the list is a true line of descent, not a calendar: the game should not add it up to date creation. " + c("Robertson","rwp",2355,"In neither list") + "; " + c("Farrar","farrar",22710,"succession remained undoubted") + "; " + c("Greek Genesis 5","gen",520,"two hundred and thirty years") + "; " + c("Clarke on Genesis","gen",2126,"greatly embarrassed")],
+ ["How many names?", "Counting Jesus and God, the World English Bible has 77 entries. <span class='flag'>My observation</span> Augustine also counted “seventy-seven persons” and read the number as eleven times seven, a sign of all sins forgiven. That is a devotional reading. Luke gives no count, unlike Matthew with his three fourteens, and manuscripts differ by a name or two. " + c("Augustine","catena",1643,"seventy-seven persons") + "; " + c("Godet","godet1",10006,"21 generations")]
+]);
+
+// ---------- Culture ----------
+Scene.cards("customs", [
+ ["Fathers, not mothers", "“The Hebrews never permitted women to enter into their genealogical tables”; where a line ended in a daughter, her husband was entered as the son. Godet quotes the rabbinic rule that the mother's family is not called family. Luke's list has none of the women who appear in Matthew's. " + c("Clarke","clarke",1218,"never permitted women") + "; " + c("Godet","godet1",9823,"Genus matris") + "; " + c("Bruce","bruce",4199,"references to women")],
+ ["“Son” is elastic", "It can mean son, grandson, heir, adopted son or son-in-law. Zerubbabel is “son” of Shealtiel and of Pedaiah “according to a frequent usage of the word.” Godet lists Old Testament cases of a grandson called a son. " + c("Easton","easton",18710,"frequent usage of the word") + "; " + c("Godet","godet1",9824,"grandson called the son")],
+ ["Levirate marriage", "If a man died childless, his brother married the widow, and the first son carried the dead man's name. Such a son had two fathers on paper. Boaz, in this very list, married Ruth under the custom. " + c("Deuteronomy 25:5–6","deut",1072,"Deuteronomy 25:5-6") + "; " + c("Easton","easton",2508,"husband of Ruth")],
+ ["Lists that run up and lists that run down", "Godet: an official register runs downward, since people are entered as they are born. A list that runs upward is a private paper drawn up for one person. Luke's form suits a family document made for Jesus. " + c("Godet","godet1",9619,"ascending form of genealogy")],
+ ["Records anyone could check", "Henry: the evangelists copied “the heralds' books,” which anyone could then compare, and nobody contradicted them. Those records were lost when Jerusalem fell. A rabbi of about AD 210 said Jesus was treated as an exception because of royal descent. " + c("Henry","henry",573,"heralds' books") + "; " + c("Farrar","farrar",22821,"exceptionally treated")],
+ ["Why the hope kept the list alive", "JFB quotes Olshausen: a family living in obscurity could keep such a line for so long only because of “the hope that Messiah would be born of the race of Abraham and David.” " + c("JFB","jfb",576,"Olshausen")]
+]);
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["A Savior for the whole human race.", "Matthew, writing for Jews, shows the son of Abraham and David. Luke, “writing to all alike, shows that the Messiah is akin to the Gentile as well as to the Jew” (" + c("Plummer","plummer",12769,"writing to all alike") + "). Calvin: since the first man's fall “all needed a Redeemer” (" + c("Calvin","calvin1",4062,"all needed a Redeemer") + "). Godet: Luke here “lays the foundation of that universality of redemption” that marks his book (" + c("Godet","godet1",9566,"universality of redemption") + "). Robertson calls it Luke's “Pauline universality” (" + c("Robertson","rwp",2364,"Pauline universality") + "), and JFB points to Paul at Athens: “we are his offspring” (" + c("JFB","jfb",584,"Ac 17:28") + ")."],
+ ["The seed of the woman.", "Henry and JFB tie the climb to Adam to the first promise, that the woman's offspring would crush the serpent: Luke shows Jesus to be that promised seed (" + c("Henry","henry",573,"seed of the woman") + "; " + c("JFB","jfb",576,"parent stock") + "; " + c("Genesis 3:15","gen",320,"Genesis 3:15") + ")."],
+ ["The list stands where the story proper begins.", "Plummer: not until Jesus “has been anointed by the Spirit” does the history of the Anointed One begin, and then his genealogy matters. Moses' pedigree is placed the same way, when he first stands before Pharaoh (" + c("Plummer","plummer",12582,"anointed by the Spirit") + "; " + c("Plummer","plummer",12586,"pedigree of Moses") + "). Godet calls the list “the mortuary register of the earlier humanity”: the old era is summed up as the new one opens (" + c("Godet","godet1",9602,"mortuary register") + ")."],
+ ["From “my Son” to “son of God.”", "Ambrose: Luke gives the descent only after the baptism, “that both by nature and by grace he might declare Him to be the Son of God” (" + c("Catena","catena",1633,"by nature and by grace") + "). Origen: Luke begins with Christ and “carries it up to God Himself” (" + c("Catena","catena",1537,"carries it up to God Himself") + "). Augustine: Matthew shows God coming down to us; Luke shows the way back up (" + c("Catena","catena",1639,"descending scale") + ")."],
+ ["The second Adam goes out to be tested.", "Farrar: Luke “spans the generations of mankind from the first Adam to the Second Adam” (" + c("Farrar","farrar",22468,"first Adam to the Second") + "). Edersheim on the next scene: Jesus “is presented to us as the Second Adam,” tempted “in the wilderness, not in Eden” (" + c("Edersheim","elt",17108,"Second Adam") + "). Godet: “on the battle-field on which Adam had succumbed Jesus remained a victor” (" + c("Godet","godet1",10136,"Adam had succumbed") + "). Henry on Genesis 5 calls its names “the ancestors of the second Adam” (" + c("Henry on Genesis","gen",560,"second Adam") + ")."],
+ ["Adam is “son of God” in a different sense.", "By creation, having no human parent (" + c("Henry","henry",577,"offspring of God by creation") + "; " + c("Bruce","bruce",4181,"immediate") + "), and Augustine adds, by grace (" + c("Catena","catena",1635,"by grace") + "). Plummer thinks the phrase reminded Gentile readers “of the Divine origin of the human race” (" + c("Plummer","plummer",12777,"Divine origin of the human race") + "); Robertson, that it answers “the heathen myths about the origin of man” (" + c("Robertson","rwp",2374,"heathen myths") + "). Godet: God can call a man “my beloved son” only because humanity itself comes from him (" + c("Godet","godet1",10108,"Thou art my beloved") + "). Theophylact: if you doubt that the second Adam was born without a human father, look at the first (" + c("Catena","catena",1637,"second Adam") + ")."],
+ ["Truly human, and truly David's heir.", "Henry: he is “both the Son of Adam and the Son of God that he might be a proper Mediator” (" + c("Henry","henry",577,"proper Mediator") + "). On either main view of the two lists he is David's son: Edersheim says “there can be no question” that both Joseph and Mary were of David's line (" + c("Edersheim","elt",9167,"there can be no question") + "; " + c("Godet","godet1",9990,"appear and to be the son of David") + ")."]
+]);
+
+Scene.cards("threads", [
+ ["Back to Scene 3", "Joseph “of the house of David” (1:27), and the promise of “the throne of his father David” (1:32). The list is the paperwork behind both."],
+ ["Back to Scene 6", "Bethlehem (2:4) is the town of Boaz, Obed, Jesse and David, four names in a row here."],
+ ["Back to Scene 9", "“Your father and I” against “my Father's house” (2:48–49): the same double sonship that “as was supposed” marks."],
+ ["On to Scene 15", "“Isn't this Joseph's son?” (4:22). Nazareth says aloud what people supposed. " + c("Farrar","farrar",5407,"carpenter's son")],
+ ["On to Luke 20", "The Sadducees' riddle about levirate marriage (20:27–40), and Jesus' question how the Christ can be both David's son and David's Lord (20:41–44)."],
+ ["On to Acts 17", "Paul at Athens: God made every nation from one man, and “we are his offspring.” Godet hears the same thought in the list's last words. " + c("Godet","godet1",10105,"offspring of God")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why is Luke's list different from Matthew's?", "They follow two different sons of David: Matthew the royal line through Solomon, Luke the line through Nathan. Most of our conservative sources hold that Luke gives the line of Mary's father, Heli, and Matthew gives Joseph's. The older view is that both are Joseph's, one by blood and one by law.", c("Robertson","rwp",2345,"matter is simple enough") + "; " + c("Godet","godet1",9817,"genealogy of Jesus through") + "; " + c("Farrar","farrar",22876,"natural pedigree")],
+ ["Did Joseph have two fathers?", "No. Either Heli was his father-in-law, or one of the two men was his father in law only, through adoption or a levirate marriage.", c("Robertson","rwp",2343,"did not have two fathers") + "; " + c("Clarke","clarke",1218,"son-in-law of Heli") + "; " + c("Farrar","farrar",22748,"Estha")],
+ ["If Joseph was not his father, why is Joseph named at all?", "The record needed a man's name at that step, and in the eyes of the law and of the neighbors Jesus was Joseph's son and heir. Luke marks it with “as was supposed.”", c("Godet","godet1",9841,"presumed father") + "; " + c("Plummer","plummer",12673,"heir of Joseph")],
+ ["Why does the list go back to Adam?", "Because Jesus came for every human being, not only for Israel. Chrysostom: Luke, “as speaking to all men in common,” carried it as far as Adam.", c("Catena","catena",1603,"speaking to all men in common") + "; " + c("Calvin","calvin1",4064,"son of Adam")],
+ ["Why is Adam called “the son of God”?", "He had no human father: God made him. It is not the same sonship as that of Jesus.", c("Bruce","bruce",4181,"immediate") + "; " + c("Robertson","rwp",2366,"is not clear why") + "; " + c("Clarke","clarke",1218,"only by creation")],
+ ["Why put a family tree in the middle of the story?", "Jesus' public work starts here, so here Luke says who he is. The Old Testament does the same with Moses in Exodus 6.", c("Plummer","plummer",12586,"pedigree of Moses") + "; " + c("Godet","godet1",9595,"genealogy of Moses")],
+ ["Was Jesus exactly thirty?", "“About thirty.” Perhaps a little under or over.", c("Robertson","rwp",2319,"precisely thirty years") + "; " + c("Plummer","plummer",12644,"twenty-eight to thirty-two")],
+ ["Who are all the people between David and Joseph?", "Apart from Nathan, Shealtiel and Zerubbabel they are known only from this list: private members of David's house who never reigned.", c("Henry","henry",573,"leaves out all the kings") + "; " + c("Godet","godet1",10021,"obscurer branch")],
+ ["Who is the extra Cainan in verse 36?", "He is in the Greek Old Testament at Genesis 11:12 but not in the Hebrew. Luke's list follows the Greek. The sources do not agree on how the difference arose.", c("Plummer","plummer",12745,"is not found in any Hebrew MS") + "; " + c("Godet","godet1",10100,"very ancient variation") + "; " + c("Easton","easton",2856,"nowhere named")],
+ ["Can we add up the generations to date creation?", "The sources advise against leaning on it. Biblical genealogies can skip generations, and the Hebrew and Greek texts of Genesis give different figures.", c("Robertson","rwp",2355,"In neither list") + "; " + c("Clarke on Genesis","gen",2126,"greatly embarrassed")],
+ ["Did the evangelists copy each other?", "Farrar thinks the difference between the two lists, given without a word of explanation, makes it very probable that neither had seen the other's work.", c("Farrar","farrar",22906,"strong probability")]
+]);
+
+// ---------- Old Testament ----------
+Scene.rows("callbacks", [
+ ["3:36–38", "Genesis 5:1–32<br><span class='src'>" + c("Genesis","gen",475,"Genesis 5:1-32") + "</span>", "“The book of the generations of Adam”: ten names from Adam to Noah, which Luke gives in reverse.", "Record used"],
+ ["3:34–36", "Genesis 11:10–26<br><span class='src'>" + c("Genesis","gen",2030,"Genesis 11:10-26") + "</span>", "Shem to Abram. Luke agrees with the Greek text, which has Cainan after Arphaxad.", "Record used"],
+ ["3:31–33", "Ruth 4:18–22<br><span class='src'>" + c("Ruth","ruth",159,"Ruth 4:18-22") + "</span>", "Perez to David. Luke and Matthew both follow it. " + c("Bruce","bruce",4159,"Ruth iv. 18-22") + "; " + c("Barnes","barnes",1319,"Ruth 4:18,22"), "Record used"],
+ ["3:31–34", "1 Chronicles 2:1–15<br><span class='src'>" + c("1 Chronicles","chr1",10,"1 Chronicles 2:1-15") + "</span>", "The same line from Judah to David, with Perez born to Judah by Tamar.", "Record used"],
+ ["3:38", "Genesis 1:26–27; 2:7<br><span class='src'>" + c("Genesis 1","gen",48,"Genesis 1:26-27") + " · " + c("Genesis 2","gen",116,"Genesis 2:7-9") + "</span>", "Man made in God's image and formed by God from the dust: why Adam is “the son of God.” " + c("Barnes","barnes",1345,"Gen 1:26"), "Figure"],
+ ["3:23", "Numbers 4:3<br><span class='src'>" + c("Numbers","num",18,"Numbers 4:3") + "</span>", "Levites serve from thirty. Named by most commentators; Robertson and Bruce give it no weight.", "Law"],
+ ["3:23", "Genesis 41:46<br><span class='src'>" + c("Genesis","gen",3662,"Genesis 41:46") + "</span>", "Joseph was thirty when he stood before Pharaoh.", "Pattern"],
+ ["3:23", "2 Samuel 5:4<br><span class='src'>" + c("2 Samuel","sam2",15,"2 Samuel 5:4") + "</span>", "David was thirty when he began to reign. The son of David begins at David's age.", "Pattern"],
+ ["3:38", "Genesis 3:15<br><span class='src'>" + c("Genesis","gen",320,"Genesis 3:15") + "</span>", "The woman's offspring will crush the serpent. Henry and JFB give it as the reason Luke climbs to Adam.", "Not in the index"],
+ ["3:31", "2 Samuel 5:14; Zechariah 12:12", "Nathan, David's son, and “the house of Nathan” named beside the house of David. Neither verse is in the archive's Old Testament files. " + c("Barnes","barnes",1313,"Zech 12:12") + "; " + c("Farrar","farrar",22854,"Zech. xii. 12"), "Not in the index"],
+ ["3:27", "Jeremiah 22:30; 1 Chronicles 3:17–19", "Jeconiah “childless”; Shealtiel, Pedaiah and Zerubbabel. The texts behind the Shealtiel question. Not in the archive's Old Testament files. " + c("Plummer","plummer",12721,"had no children") + "; " + c("Easton","easton",15458,"Jer. 22:30"), "Not in the index"],
+ ["3:23", "Deuteronomy 25:5–6<br><span class='src'>" + c("Deuteronomy","deut",1072,"Deuteronomy 25:5-6") + "</span>", "The levirate law behind Africanus's explanation. Indexed at Luke 20:28. " + c("Farrar","farrar",22752,"Deut. xxv. 5, 6"), "Not in the index here"],
+ ["3:36", "Genesis 10:24; 1 Chronicles 1:18", "The index says Cainan appears only in Genesis 11:12 in the Greek. Plummer says the Greek has him in these two places as well. " + c("Plummer","plummer",12742,"In LXX this Cainan appears"), "Questioned"]
+]);
+Scene.rows("people", [
+ ["Adam", "The first man " + c("Easton","easton",572,"absolutely the first man"), "Made by God, tempted, fell. Father of the whole race: " + c("Easton","easton",608,"progenitors of the whole human race")],
+ ["Seth", "“Appointed” in place of Abel " + c("Easton","easton",16074,"Appointed"), "The line of promise runs through him. In his son's day “men began to call upon the name of the Lord.” " + c("Easton","easton",5890,"began to call upon")],
+ ["Enoch", "Seventh from Adam", "Walked with God and was taken without dying. " + c("Easton","easton",5875,"walked with")],
+ ["Methuselah", "Enoch's son", "“The oldest man of whom we have any record.” " + c("Easton","easton",11883,"oldest man")],
+ ["Noah", "“Rest”", "The link between the old world and the new. " + c("Easton","easton",13035,"connecting link")],
+ ["Shem", "Noah's son", "Israel came from him. " + c("Easton","easton",16170,"Israelitish nation sprang")],
+ ["Abraham", "“Father of a multitude”", "Heir of the promises; Matthew's starting point. " + c("Easton","easton",281,"Father of a multitude")],
+ ["Judah", "Fourth son of Jacob", "The tribe of the kings. " + c("Easton","easton",10114,"fourth son of Jacob")],
+ ["Nahshon", "Prince of Judah at the Exodus", "Aaron's brother-in-law: the line passes through the wilderness generation. " + c("Easton","easton",12567,"prince of the children")],
+ ["Boaz", "A man of Bethlehem", "Married Ruth the Moabite. " + c("Easton","easton",2508,"husband of Ruth")],
+ ["Jesse", "Son of Obed", "Father of David; “root of Jesse” became a name for the Messiah. " + c("Easton","easton",9501,"son of Obed")],
+ ["David", "Jesse's youngest son", "King at thirty; promised a lasting throne. " + c("Easton","easton",4403,"eighth and youngest son")],
+ ["Nathan", "Son of David and Bathsheba", "Never king. Easton calls this “the genealogy of Mary.” " + c("Easton","easton",12650,"genealogy of Mary")],
+ ["Shealtiel", "Son of Neri, heir of Jeconiah", "Lived in the exile. " + c("Easton","easton",15456,"apparent discrepancy")],
+ ["Zerubbabel", "“Seed of Babylon”", "Led the first return and began the second Temple. " + c("Easton","easton",18713,"first band of Jews")],
+ ["Heli", "Father of Mary, or of Joseph", "The first name of the list proper. " + c("Easton","easton",8084,"father of Joseph")]
+]);
+
+// ---------- Game ----------
+Scene.cards("ideas", [
+ ["Walking the line", "The player walks backward along a road of names from Jesus to Adam. Most are only names; a dozen light up and tell a short story."],
+ ["The fork at David", "At David the road forks: the palace road (Solomon, Matthew's list) and a back road (Nathan, Luke's list). They touch once, at Zerubbabel after the exile, and meet again at Joseph."],
+ ["Whose father is Heli?", "A puzzle with the two main solutions as two ways of drawing one family: Heli as Mary's father, or Heli and Jacob as half-brothers. Both drawings fit the text; the player sees why honest readers differ."],
+ ["The record office", "A scribe's shelf of family scrolls. The player finds the scroll for the house of David and learns how such records were kept, and that they were lost when Jerusalem fell."],
+ ["Everyone's ancestor", "When the walk reaches Noah and Adam, the path widens to show that every nation in the game descends from the same names. A natural place to teach Luke's concern for outsiders."],
+ ["Bookends", "Show together the last words of Scene 11 (“You are my Son”), the last words of this scene (“the son of God”) and the devil's first words in Scene 13 (“If you are the Son of God”)."],
+ ["Thirty", "A three-panel aside: Joseph before Pharaoh, David crowned, a Levite entering service; then Jesus at the Jordan."],
+ ["The unknowns", "Let the player tap the unknown names and get only the name. The point is the quiet faithfulness of a family nobody recorded."]
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words; the case for Mary's line; “son of God”",
+ plummer:"Placement; records; the case for Joseph's line; Shealtiel, Rhesa, Cainan; universal scope",
+ godet1:"Placement; ascending form; the full argument for Mary's line; records; Cainan",
+ farrar:"Excursus on the two genealogies: Africanus, levirate marriage, Shealtiel, Rhesa, Cainan; thirty",
+ bruce:"Points of contact between the lists; the Greek Old Testament; Adam's sonship",
+ calvin1:"Both lines Joseph's; legal and natural descent; why Adam",
+ elt:"The views weighed; records; the second Adam",
+ easton:"The people in the list; Salathiel; Cainan",
+ henry:"Thirty; Mary's line; records; Cainan",
+ jfb:"Thirty; Mary's line; Olshausen on the hope behind the records",
+ clarke:"“As was supposed”; sons-in-law; Cainan",
+ barnes:"Thirty; cross-references",
+ catena:"Origen, Ambrose, Augustine, Chrysostom, Gregory Nazianzen, Theophylact",
+ gen:"Genesis 5 and 11 (Hebrew and Greek), 1:26–27, 2:7, 3:15, 12:3, 41:46",
+ ruth:"Perez to David",
+ chr1:"Judah to David",
+ sam2:"David at thirty; the promise to David",
+ num:"Levites at thirty",
+ deut:"Levirate marriage"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

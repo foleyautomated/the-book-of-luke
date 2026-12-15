@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 11 breakdown: The baptism of Jesus</title>
+<meta name="description" content="Luke 3:21–22: Jesus is baptized, prays, and heaven opens. Step through the scene and open the Father's sentence phrase by phrase to see the Old Testament lines behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the river, the opened sky, the dove, and the voice in three phrases. */
+#pic .cl{fill:currentColor;opacity:.22;transition:transform .6s}
+#pic.open .cl.l{transform:translateX(-26px)}
+#pic.open .cl.r{transform:translateX(26px)}
+#pic .ray{fill:var(--c4);opacity:0;transition:opacity .6s}
+#pic.open .ray{opacity:.16}
+#pic .dove{opacity:0;transform:translateY(-78px);transition:transform .8s,opacity .5s}
+#pic.down .dove{opacity:1;transform:none}
+#pic .dove path,#pic .dove ellipse{fill:light-dark(#fffaf0,#efe2c2);stroke:currentColor;stroke-width:1.2}
+#pic .man{stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+#pic .head{fill:currentColor}
+#pic .dim{opacity:.4}
+#pic .wave{stroke:var(--c2);stroke-width:2;fill:none;opacity:.8}
+#pic .lab{font-size:11px;opacity:.75}
+#pic .ph{font-weight:700;font-size:13px}
+#pic .sub{font-size:11px;opacity:.8}
+#pic .row{opacity:.35;transition:opacity .3s}
+#pic.voice .row{opacity:.7}
+#pic .row.on,#pic.all .row{opacity:1}
+#pic .bar{fill:var(--k)}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.12;stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic .cl,#pic .dove,#pic .ray,#pic .row{transition:none}}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:14px}
+.three>div{border-radius:6px;padding:16px 18px;background:var(--panel);border-top:6px solid var(--k)}
+.three .lbl{font-size:13.5px;color:var(--mute)}
+.three .s{font-family:"EB Garamond",serif;font-size:21px;margin:6px 0}
+.three .who{font:700 12px Inter,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:.05em}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 2 · Scene 11 of 94</p>
+   <h1>Heaven opens over a praying man, and the Father says who he is</h1>
+   <p class="lede">Jesus is baptized with the people John has been baptizing. While he prays, the sky opens, the Holy Spirit comes down on him in a form like a dove, and a voice says, “You are my beloved Son. In you I am well pleased.” The sentence is built from the Old Testament, and it tells what kind of Messiah he will be.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 3:21–22</dd>
+    <dt>Setting</dt><dd>The Jordan River; the exact spot is not known</dd>
+    <dt>People</dt><dd>Jesus; the Holy Spirit; the Father's voice. John and “all the people” are in the background</dd>
+    <dt>When</dt><dd>The start of Jesus' public work, about AD 29 (or AD 26–27), when he was “about thirty”</dd>
+    <dt>Fulfills</dt><dd>Psalm 2:7 (the royal Son); Isaiah 42:1 and 11:2 (the Servant and heir with God's Spirit on him); Luke 1:35 (“will be called the Son of God”)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The baptism scene in seven steps, with the Father's sentence opened phrase by phrase">
+    <svg id="pic" viewBox="0 0 360 292" role="group" aria-label="A schematic of the scene. On the right, a figure stands praying in a river under a sky that opens, and a dove comes down. On the left, the voice's sentence is split into three phrases, each with its Old Testament source. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#four">Four accounts</a><a href="#voice">The voice</a><a href="#prayer">Jesus praying</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The whole scene is one sentence. The baptism itself is a side clause (“Jesus also having been baptized”); the main verbs belong to what followed. Robertson: “In Luke's sentence the baptism of Jesus is merely introductory to the descent of the Holy Spirit and the voice of the Father” (<a class="cite" data-src="rwp" data-line="2252" data-k="merely introductory">Robertson</a>). “Sky” (WEB) and “heaven” (KJV) are the same Greek word.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>21</b>Now when all the people were baptized, Jesus also had been baptized and was praying. The sky was opened, <b>22</b>and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="163-L164">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>21</b>Now when all the people were baptized, it came to pass, that Jesus also being baptized, and praying, the heaven was opened, <b>22</b>And the Holy Ghost descended in a bodily shape like a dove upon him, and a voice came from heaven, which said, Thou art my beloved Son; in thee I am well pleased.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="163-L164">Source text</a> · <a class="cite" data-src="grc" data-line="163-L164">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>John the Baptist is not named in these verses. Luke finished John's story first, down to his arrest, “though it was nearly a year after,” and then turned to Jesus (<a class="cite" data-src="henry" data-line="555" data-k="nearly a year">Henry</a>; <a class="cite" data-src="web" data-line="161-L162">Luke 3:19–20</a>). “About thirty years old” belongs to the next verse and the next scene (<a class="cite" data-src="web" data-line="165">3:23</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 21a</div><h3>Baptized with the people</h3><p>“When all the people were baptized, Jesus also.” He takes his place among them.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 21b</div><h3>Praying</h3><p>He “was praying.” Only Luke says so. While he prays, the sky is opened.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 22a</div><h3>The Spirit comes down</h3><p>The Holy Spirit descends on him “in a bodily form like a dove.” Only Luke says “bodily.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 22b</div><h3>The Father speaks</h3><p>“You are my beloved Son. In you I am well pleased.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Thirty hidden years end at a river, in a way no one was expecting</h2>
+ <div class="two">
+  <div><h3>The last act of his private life</h3>
+   <p>Edersheim calls the baptism “the last act of His private life” (<a class="cite" data-src="elt" data-line="16306" data-k="last act of His private life">Edersheim</a>). Until now Jesus “remained at home as a private person, till he should be called to public life by the Father” (<a class="cite" data-src="calvin1" data-line="8833" data-k="private person">Calvin</a>). Robertson calls this “the formal entrance of Jesus upon his Messianic ministry” (<a class="cite" data-src="rwp" data-line="2298" data-k="formal entrance">Robertson</a>), and Easton says he “had to be formally inaugurated into the public discharge of his offices” (<a class="cite" data-src="easton" data-line="2006" data-k="formally inaugurated">Easton</a>).</p>
+   <p><b>When.</b> Luke ties it to John's preaching in the fifteenth year of Tiberius and to Jesus being “about thirty.” The project's dating puts it about AD 29, or AD 26–27 on the earlier count. Edersheim takes the earlier count and places the baptism in “the early winter” (<a class="cite" data-src="elt" data-line="15305" data-k="26 a.d.">Edersheim</a>; <a class="cite" data-src="elt" data-line="16183" data-k="early winter">Edersheim</a>). Luke gives no season.</p></div>
+  <div><h3>A baptism for sinners, and no script for this</h3>
+   <p>John's baptism was not Christian baptism: it “bound its subjects to repentance” (<a class="cite" data-src="easton" data-line="1995" data-k="Baptism, John's">Easton</a>). Luke has called it “the baptism of repentance for remission of sins” (<a class="cite" data-src="web" data-line="145">3:3</a>). That is the puzzle of the scene, taken up under <a href="#theology">Theology</a>.</p>
+   <p>Nothing in Jewish expectation prepared for it. “Nowhere in Rabbinic writings do we find any hint of a Baptism of the Messiah, nor of a descent upon Him of the Spirit in the form of a dove” (<a class="cite" data-src="elt" data-line="16433" data-k="Nowhere in Rabbinic writings">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="four" class="band"><div class="wrap">
+ <h2>Four Gospels tell it; only Luke says he was praying</h2>
+ <p>Matthew gives the conversation with John. Mark gives the sky “rent asunder.” John's Gospel gives the Baptist's own memory of it. Luke is the shortest, and adds two things: the prayer, and “in a bodily form.” <span class="flag">Not from the archive</span> The wording of Matthew, Mark and John below is from those Gospels directly; the archive has them only as the commentators quote them.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 3:13–17</th><th>Mark 1:9–11</th><th>Luke 3:21–22</th><th>John 1:29–34</th></tr></thead>
+  <tbody id="fourrows"></tbody>
+ </table></div>
+ <p class="src" id="foursrc"></p>
+ <p>The accounts fit together. Godet: “According to the fourth Gospel, John saw; according to the first and second, Jesus saw,” and Luke states it as plain fact: “it came to pass” (<a class="cite" data-src="godet1" data-line="9090" data-k="According to the fourth">Godet</a>). On “You are” and “This is,” Augustine says they “convey the same meaning” (<a class="cite" data-src="catena" data-line="1531" data-k="convey the same meaning">Augustine in the Catena</a>). Henry: “It comes all to one”; the voice was both a notice to John and an answer to Jesus' prayer (<a class="cite" data-src="henry" data-line="567" data-k="It comes all to one">Henry</a>).</p>
+</div></section>
+
+<section id="voice" class="band"><div class="wrap">
+ <h2>One sentence from heaven, three lines of the Old Testament behind it</h2>
+ <p>The voice does not use the title “Christ” at all, which Godet finds “remarkable” (<a class="cite" data-src="godet1" data-line="9196" data-k="absence of the title Christ">Godet</a>). It speaks of sonship, love and delight, in words the Old Testament had already used.</p>
+ <div class="three">
+  <div style="--k:var(--c1)"><div class="who">The King</div><div class="lbl">“You are my Son” · Psalm 2:7</div>
+   <div class="s">“Yahweh said to me, ‘You are my son.’”</div>
+   <p>God's word to his anointed king on Zion, with the nations promised to him (<a class="cite" data-src="ps" data-line="227" data-k="Psalm 2:7">Psalm 2:7</a>). Plummer: “The reference seems to be to Ps. ii. 7” (<a class="cite" data-src="plummer" data-line="12476" data-k="Ps. ii. 7">Plummer</a>). Edersheim: he came out of the water as the “Heaven-proclaimed King” (<a class="cite" data-src="elt" data-line="16410" data-k="Heaven-proclaimed King">Edersheim</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="who">The only son · possible echo</div><div class="lbl">“beloved” · Genesis 22:2</div>
+   <div class="s">“Take thy son, the beloved one, whom thou hast loved—Isaac.”</div>
+   <p>So the Greek Old Testament, with the word the voice uses (<a class="cite" data-src="gen" data-line="3242" data-k="the beloved one">Genesis 22:2, Greek</a>). No commentary in the archive makes this link at Luke 3:22. Athanasius explains the sonship here by comparison with Isaac (<a class="cite" data-src="catena" data-line="1523" data-k="Isaac is the son of Abraham">Catena</a>). Treat it as possible.</p></div>
+  <div style="--k:var(--c4)"><div class="who">The Servant</div><div class="lbl">“in you I am well pleased” · Isaiah 42:1</div>
+   <div class="s">“My servant... my chosen, in whom my soul delights: I have put my Spirit on him.”</div>
+   <p>Both halves happen at once: the Spirit is put on him, and the delight is spoken (<a class="cite" data-src="isa" data-line="3021" data-k="Isaiah 42:1">Isaiah 42:1</a>; <a class="cite" data-src="henry" data-line="567" data-k="God's elect">Henry</a>). “‘Servant’ was the position assumed by the Son of God throughout His humiliation” (<a class="cite" data-src="isa" data-line="3064" data-k="position assumed">JFB on Isaiah</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>What the combination says</h3>
+   <p>The king of Psalm 2 rules the nations with an iron rod. The Servant of Isaiah 42 “will not cry” in the street, and “a bruised reed shall he not break” (Calvin quotes these lines here: <a class="cite" data-src="calvin1" data-line="8861" data-k="bruised reed">Calvin</a>). Isaac is the loved son laid on the altar. <span class="flag">My observation</span> Put together: the promised king will do his work as a servant, and he is the Father's one beloved Son. The three passages and their meanings are from the sources; joining them in one line is mine and should be checked against Bock.</p>
+   <p>Calvin makes the same point from the dove: this Messiah “meets us, not in the formidable power of the Spirit, but clothed with gentle and lovely grace” (<a class="cite" data-src="calvin1" data-line="8869" data-k="formidable power">Calvin</a>).</p></div>
+  <div><h3>A dissent worth knowing</h3>
+   <p>Edersheim does not accept that the words are “a mixture of Is. xlii. 1 and Ps. ii. 7,” though he adds that “this history is the fulfilment of the prediction in Isaiah.” He points to an Aramaic paraphrase of Psalm 2:7 that already reads “Beloved as a son to his father art Thou to Me” (<a class="cite" data-src="elt" data-line="16649" data-k="Targum on Ps. ii. 7">Edersheim</a>; <a class="cite" data-src="elt" data-line="16653" data-k="cannot agree">Edersheim</a>). On his view Psalm 2 explains the wording and Isaiah 42 is fulfilled by the event. Either way both passages are in play.</p>
+   <p>The grammar: the article is repeated, “Thou art My Son, My beloved one” (<a class="cite" data-src="plummer" data-line="12483" data-k="repetition of the article">Plummer</a>), and “I am well pleased” is a “timeless aorist,” a settled delight (<a class="cite" data-src="plummer" data-line="12489" data-k="timeless aorist">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="prayer" class="band"><div class="wrap">
+ <h2>The first of ten times Luke shows Jesus praying at a turning point</h2>
+ <p>Bruce: Luke “makes Jesus pray at all crises of His career” (<a class="cite" data-src="bruce" data-line="3942" data-k="all crises">Bruce</a>). Plummer counts seven occasions that only Luke records (<a class="cite" data-src="plummer" data-line="2611" data-k="seven occasions">Plummer</a>); Farrar lists eight after this one (<a class="cite" data-src="farrar" data-line="5326" data-k="eight other occasions">Farrar</a>). Combined, they are:</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>The moment</th></tr></thead>
+  <tbody id="prayers"></tbody>
+ </table></div>
+ <p>His ministry in Luke opens in prayer and closes in prayer. Godet and Plummer connect this scene with his later teaching, “Ask, and it shall be given you”: “at the Jordan He Himself first asked and received” (<a class="cite" data-src="godet1" data-line="9062" data-k="first asked and received">Godet</a>; <a class="cite" data-src="plummer" data-line="2624" data-k="fulness of His own experience">Plummer</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Luke does not explain the dove, and the sources hear several things in it</h2>
+ <div class="two">
+  <div><h3>What a dove has been taken to mean</h3>
+   <ul>
+    <li><b>Creation.</b> The Spirit over the waters in Genesis 1:2. Godet sees “the life-giving energy” of the Spirit and a new creation beginning (<a class="cite" data-src="godet1" data-line="9125" data-k="incubation">Godet</a>; <a class="cite" data-src="godet1" data-line="9130" data-k="Gen. i. 2">Godet</a>). Easton lists the dove as “a symbol of the Holy Spirit” (<a class="cite" data-src="easton" data-line="5141" data-k="symbol of the Holy Spirit">Easton</a>).</li>
+    <li><b>The flood.</b> The dove was “the harbinger of peace to Noah” (<a class="cite" data-src="easton" data-line="5139" data-k="harbinger">Easton</a>). Ambrose recalls the olive branch brought to the ark (<a class="cite" data-src="catena" data-line="1513" data-k="olive branch">Ambrose in the Catena</a>). Edersheim: it was as if the baptism “had been a new flood” (<a class="cite" data-src="elt" data-line="16405" data-k="new flood">Edersheim</a>).</li>
+    <li><b>Gentleness.</b> Calvin: “On account of this mildness of Christ... the Holy Spirit descended upon him in the appearance of a dove” (<a class="cite" data-src="calvin1" data-line="8865" data-k="mildness of Christ">Calvin</a>). Chrysostom: a dove now, fire at Pentecost (<a class="cite" data-src="catena" data-line="1515" data-k="meekness of the Lord">Chrysostom in the Catena</a>). Barnes: “an emblem of purity and harmlessness” (<a class="cite" data-src="barnes" data-line="1269" data-k="emblem of purity">Barnes</a>).</li>
+    <li><b>Fullness.</b> Divided tongues suited the Spirit given “by measure” to many; one whole living form suited the Spirit given in fullness to one (<a class="cite" data-src="plummer" data-line="12439" data-k="by measure">Plummer</a>; <a class="cite" data-src="godet1" data-line="9136" data-k="fulness of the Spirit">Godet</a>).</li>
+   </ul></div>
+  <div><h3>Two cautions from the sources</h3>
+   <p><b>The dove was not a Jewish symbol for the Spirit.</b> Farrar cites a Talmudic comment that the Spirit moved on the waters “like a dove” (<a class="cite" data-src="farrar" data-line="5342" data-k="Talmudic comment">Farrar</a>). Edersheim checks the passage and says it is misquoted: it compares how closely a dove “broodeth over her young without touching them” (<a class="cite" data-src="elt" data-line="16486" data-k="broodeth over her young">Edersheim</a>). Plummer agrees: “In Jewish symbolism the dove is Israel” (<a class="cite" data-src="plummer" data-line="12441" data-k="It is not true">Plummer</a>). If so, Edersheim adds, the sign would mark Jesus as “the ideal typical Israelite, the Representative of His People” (<a class="cite" data-src="elt" data-line="16498" data-k="ideal typical">Edersheim</a>).</p>
+   <p><b>The voice was not the rabbis' “daughter-voice.”</b> Later Jewish writings speak of a <i>Bath-Qol</i> (“daughter of a voice”), an echo from heaven. It was held to have come only after “the voice of prophecy and the Holy Ghost had ceased in Israel,” and to be an echo, not God's own voice. Here the Spirit and the voice come together (<a class="cite" data-src="elt" data-line="16449" data-k="Bath-Qol had come after">Edersheim</a>; <a class="cite" data-src="elt" data-line="16455" data-k="echo of">Edersheim</a>; <a class="cite" data-src="plummer" data-line="12504" data-k="Daughter-voice">Plummer</a>).</p>
+   <p><b>Luke the physician.</b> Hobart has no note on these verses, and they contain no medical vocabulary.</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Somewhere on the Jordan: the river is certain, the spot is not</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Jerusalem, Jericho and two proposed baptism sites on the Jordan, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The line joins the two proposed sites and roughly follows the Jordan, which runs north to south between them. <span class="flag">Not from the archive</span> The coordinates, which are approximate; both sites are uncertain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>“Quite uncertain”</h3>
+   <p>G. A. Smith is plain: “The place of our Saviour's baptism is quite uncertain” (<a class="cite" data-src="smith" data-line="21782" data-k="quite uncertain">Smith</a>). John 1:28 says John was baptizing at “Bethabara” (KJV) or, in the older reading, “Bethany beyond the Jordan” (<a class="cite" data-src="easton" data-line="2222" data-k="Revised Version">Easton</a>; <a class="cite" data-src="smith" data-line="21788" data-k="more authentic reading">Smith</a>). A name meaning “ferry, or crossing, or ford... probably occurred more than once down the river” (<a class="cite" data-src="smith" data-line="21787" data-k="meaning ferry">Smith</a>). <span class="flag">My observation</span> John 1:28 names where John was when he gave his testimony some weeks later; no Gospel names the spot of the baptism itself beyond “the Jordan.”</p></div>
+  <div><h3>A river that already had a history</h3>
+   <p>The name means “the descender” (<a class="cite" data-src="easton" data-line="9829" data-k="the descender">Easton</a>). Israel crossed it; Elijah and Elisha divided it (<a class="cite" data-src="easton" data-line="9908" data-k="Elisha">Easton</a>). Smith: those two prophets had “consecrated” the river “to the two acts most symbolic of religion — the washing by water and the gift of the Spirit.” Where Elijah left his spirit to Elisha, John met his successor. “But it was no Elisha who came to take his sign from this second Elijah” (<a class="cite" data-src="smith" data-line="21762" data-k="consecrated to the two acts">Smith</a>; <a class="cite" data-src="smith" data-line="21768" data-k="no Elisha">Smith</a>). “And so what was never a great Jewish river has become a very great Christian one” (<a class="cite" data-src="smith" data-line="21779" data-k="never a great Jewish river">Smith</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Why was the sinless one baptized? Five answers from the sources</h3>
+ <p>Luke does not raise the question. Matthew does, and gives Jesus' own answer: “thus it becomes us to fulfill all righteousness” (Matt 3:15). “From earliest ages it has been a question” (<a class="cite" data-src="elt" data-line="16204" data-k="From earliest ages">Edersheim</a>). Everyone agrees on what it was not: “He did not confess sin, as others did, for he had none to confess” (<a class="cite" data-src="henry" data-line="561" data-k="did not confess sin">Henry</a>).</p>
+ <div class="cards" id="why"></div>
+ <p>These answers overlap more than they compete. The one the text itself gives is Matthew's: it was right, and he did what was right. Luke adds the setting: “when all the people were baptized, Jesus also.”</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>What Gabriel promised and the prophets wrote is now said aloud from heaven</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 1:35 · Gabriel to Mary, about thirty years earlier</span><q>“The holy one who is born from you will be called the Son of God.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Called so here for the first time in Luke, and by God himself</div>
+  <div class="end"><span class="r">Luke 3:22 · the voice from heaven</span><q>“You are my beloved Son. In you I am well pleased.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="39">Luke 1:35</a> · <a class="cite" data-src="web" data-line="164">Luke 3:22</a> · <a class="cite" data-src="rwp" data-line="1025" data-k="recognized designation">Robertson</a> · <a class="cite" data-src="catena" data-line="1519" data-k="second birth">Chrysostom in the Catena</a>. The same words come again at the Transfiguration (<a class="cite" data-src="web" data-line="471">9:35</a>), and the title is the charge at his trial (<a class="cite" data-src="web" data-line="1108">22:70</a>). No new prediction is made in this scene.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> Genesis 22:2 is in the index, but no commentary in the archive makes the link at this verse; keep it marked “possible.” Psalm 2:7 and Isaiah 42:1 are listed as quotations; Luke gives no “as it is written,” so “allusion, fulfilled” describes them better.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus was baptized along with the people John was baptizing. He had no sin to confess; he did it because it was right, and to stand with those he came to save.</li>
+  <li>Luke alone says he was praying when heaven opened. It is the first of many times Luke shows Jesus praying at a turning point.</li>
+  <li>The Holy Spirit came down on him visibly, “in a bodily form like a dove.” This was his anointing for public work, not the beginning of his being God's Son.</li>
+  <li>The Father's voice says who he is: “You are my beloved Son” (the king of Psalm 2) and “in you I am well pleased” (the Servant of Isaiah 42). The promised king will do his work as a servant.</li>
+  <li>Father, Son and Spirit are all present in one scene.</li>
+  <li>What Gabriel told Mary, “he will be called the Son of God,” is now said from heaven.</li>
+  <li>Nobody knows exactly where on the Jordan it happened.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 3:21–22, especially whether the voice alludes to Psalm 2:7, Isaiah 42:1 and Genesis 22:2 together (and how confident to be about Genesis 22); what “king and servant” says about Jesus' mission; the dove's background; the present identification of “Bethany beyond the Jordan”; and the variant reading “today I have begotten you.” Evidence Unseen may have pages on the baptism and on the Trinity in the Gospels; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of Matthew 3, Mark 1 and John 1 in the comparison table; that no Gospel names the spot of the baptism itself; the one-line synthesis “a king who is a servant who is the beloved son”; the map coordinates; and that the genealogy and the temptation take up the title “Son of God” (from Luke's own text).</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Their remarks on legends and apocryphal additions to this story are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="11-baptism-of-jesus.md">Scene 11 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 11. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const wave = y => `<path class="wave" d="M0 ${y} q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>`;
+const row = (i, y, k, ph, sub) => `<g class="pick row" data-i="${i}" tabindex="0" role="button" aria-label="${ph}: ${sub}" style="--k:var(${k})"><rect class="hl" x="3" y="${y}" width="190" height="40" rx="5"/><rect class="bar" x="8" y="${y + 6}" width="4" height="28" rx="2"/><text class="ph" x="18" y="${y + 17}">${ph}</text><text class="sub" x="18" y="${y + 32}">${sub}</text></g>`;
+pic.innerHTML =
+ `<polygon class="ray" points="246,30 294,30 318,226 222,226"/>` +
+ `<rect class="cl l" x="196" y="8" width="76" height="22" rx="11"/><rect class="cl r" x="268" y="8" width="76" height="22" rx="11"/>` +
+ `<g class="pick" data-i="1" tabindex="0" role="button" aria-label="The sky is opened"><rect class="hl" x="198" y="3" width="158" height="32" rx="5"/></g>` +
+ `<text class="lab" x="8" y="22">Luke 3:21–22 · at the Jordan</text>` +
+ `<text class="lab" x="8" y="52">The voice, in three phrases:</text>` +
+ row(3, 60, "--c1", "“You are my Son,", "Psalm 2:7 · the King") +
+ row(4, 104, "--c3", "my beloved.", "Genesis 22:2? · the only son") +
+ row(5, 148, "--c4", "In you I am well pleased.”", "Isaiah 42:1 · the Servant") +
+ `<g class="pick" data-i="2" tabindex="0" role="button" aria-label="The Holy Spirit descends in a bodily form like a dove"><rect class="hl" x="232" y="118" width="76" height="34" rx="5"/><g class="dove"><path d="M270 134 q-16 -15 -28 -6 q11 2 18 12z"/><path d="M270 134 q16 -15 28 -6 q-11 2 -18 12z"/><ellipse cx="270" cy="138" rx="10" ry="5.5"/><path d="M279 137 l7 -2 l-5 5z"/></g></g>` +
+ `<g class="pick" data-i="0" tabindex="0" role="button" aria-label="Jesus, baptized and praying"><rect class="hl" x="244" y="158" width="52" height="72" rx="5"/><circle class="head" cx="270" cy="172" r="7"/><path class="man" d="M270 180 V226 M270 192 L257 177 M270 192 L283 177"/></g>` +
+ `<g class="dim"><circle class="head" cx="222" cy="186" r="5.5"/><path class="man" d="M222 192 V226 M222 200 L232 208"/><circle class="head" cx="330" cy="200" r="4"/><circle class="head" cx="342" cy="204" r="4"/><circle class="head" cx="318" cy="205" r="4"/></g>` +
+ `<text class="lab" x="204" y="246" text-anchor="middle">John</text><text class="lab" x="330" y="246" text-anchor="middle">the people</text>` +
+ wave(230) + wave(258) + wave(272) +
+ `<text class="lab" x="8" y="286">The Jordan · exact place unknown</text>` +
+ `<g class="pick" data-i="6" tabindex="0" role="button" aria-label="Father, Son and Spirit together"><rect class="hl" x="3" y="196" width="190" height="28" rx="5"/><text class="sub" x="18" y="214">Father · Son · Spirit, together</text></g>`;
+
+const moments = [
+ {t:"Verse 21", h:"Baptized with the people, and praying",
+  p:"“When all the people were baptized, Jesus also had been baptized and was praying.” He had no sin to confess. Henry: “he prayed, as others did, for he would thus keep up communion with his Father.” Only Luke mentions the prayer; it is the first of ten such notes in his Gospel.",
+  s: c("Robertson","rwp",2255,"And praying") + " · " + c("Henry","henry",561,"did not confess sin") + " · " + c("Plummer","plummer",12417,"Lk. alone mentions this") + " · " + c("Luke 3:21","web",163)},
+ {t:"Verse 21", h:"The sky is opened",
+  p:"While he is praying, heaven opens. Matthew uses the same verb; Mark has the stronger “rent asunder.” Calvin: it was “a symbol of the Divine presence.” Several sources read it as the answer to his prayer; Robertson says, while he prayed, “though not necessarily in answer.”",
+  s: c("Robertson","rwp",2257,"not necessarily in answer") + " · " + c("Robertson","rwp",2268,"rent asunder") + " · " + c("Calvin","calvin1",8814,"symbol of the Divine presence") + " · " + c("Godet","godet1",9054,"answer to the prayer")},
+ {t:"Verse 22", h:"The Spirit comes down, “in a bodily form like a dove”",
+  p:"Only Luke adds “in a bodily form”: something real and visible. It did not change who Jesus was. Plummer: it marked “the official beginning of the ministry, like the anointing of a king.” Jesus will soon say of himself, “The Spirit of the Lord is on me, because he has anointed me.”",
+  s: c("Robertson","rwp",2276,"Alone in Luke") + " · " + c("Farrar","farrar",5335,"distinctness and reality") + " · " + c("Plummer","plummer",12447,"two purposes") + " · " + c("Calvin","calvin1",8829,"anointed me") + " · " + c("Luke 4:18","web",201)},
+ {t:"The voice · 1", h:"“You are my Son”: the king of Psalm 2",
+  p:"In Psalm 2 God says to his anointed king, “You are my son,” and gives him the nations. Edersheim: this is “the ratification of the great Davidic promise.” It is also what Gabriel said the child would be called.",
+  s: c("Psalm 2:7","ps",227,"Psalm 2:7") + " · " + c("Plummer","plummer",12476,"Ps. ii. 7") + " · " + c("Edersheim","elt",16415,"Davidic promise") + " · " + c("Luke 1:35","web",39)},
+ {t:"The voice · 2", h:"“Beloved”: perhaps Abraham's only son",
+  p:"God told Abraham to take “your son, your only son, whom you love.” The Greek Old Testament says “the beloved one,” the voice's word. No commentary in the archive makes this link here, so it is marked possible. Godet takes “beloved” as “beloved as a father's only son.”",
+  s: c("Genesis 22:2","gen",3229,"Genesis 22:2") + " · " + c("Greek Old Testament","gen",3242,"the beloved one") + " · " + c("Godet","godet1",9156,"tenderly beloved") + " · " + c("Athanasius in the Catena","catena",1523,"Isaac is the son of Abraham")},
+ {t:"The voice · 3", h:"“In you I am well pleased”: the Servant of Isaiah 42",
+  p:"“Behold, my servant... my chosen, in whom my soul delights: I have put my Spirit on him.” The Spirit has just been put on him, and now the delight is spoken. This Servant will not break a bruised reed.",
+  s: c("Isaiah 42:1","isa",3021,"Isaiah 42:1") + " · " + c("Henry","henry",567,"God's elect") + " · " + c("Henry on Isaiah","isa",3047,"declared himself well pleased") + " · " + c("Calvin","calvin1",8861,"bruised reed")},
+ {t:"The whole scene", h:"Father, Son and Spirit, and a king who serves",
+  p:"The Son prays, the Spirit descends, the Father speaks. Robertson: “The Trinity here manifest themselves at the baptism of Jesus.” And the sentence tells what kind of Messiah to expect: the royal Son who is also the Servant God delights in.",
+  s: c("Robertson","rwp",2296,"The Trinity here") + " · " + c("Farrar","farrar",5389,"doctrine of the Blessed") + " · " + c("Henry","henry",565,"Dr. Lightfoot suggests") + " · " + c("Ambrose in the Catena","catena",1521,"whom we cannot see we may hear")},
+];
+const picks = [...pic.querySelectorAll(".pick")];
+const steps = Scene.stepper("steps", moments, i => {
+ pic.classList.toggle("open", i >= 1);
+ pic.classList.toggle("down", i >= 2);
+ pic.classList.toggle("voice", i >= 3);
+ pic.classList.toggle("all", i === 6);
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Four accounts ----------
+Scene.rows("fourrows", [
+ ["<b>The baptism</b>", "Told, with John's objection and Jesus' reply, “to fulfill all righteousness”", "Told briefly: “baptized by John in the Jordan”", "A side clause; John not named", "Not narrated; the Baptist looks back on it"],
+ ["<b>Jesus praying</b>", "—", "—", "<b>Yes</b>", "—"],
+ ["<b>The sky</b>", "Opened", "“Rent asunder”", "Opened", "—"],
+ ["<b>The Spirit</b>", "“The Spirit of God,” like a dove", "“The Spirit,” like a dove", "“The Holy Spirit, <b>in a bodily form</b> like a dove”", "Like a dove, “and it remained on him”"],
+ ["<b>Who is said to see</b>", "Jesus", "Jesus", "No one named: “it came to pass”", "John the Baptist"],
+ ["<b>The voice</b>", "“This is my beloved Son”", "“You are my beloved Son”", "“You are my beloved Son”", "No voice reported; John says, “this is the Son of God”"],
+]);
+Scene.$("foursrc").innerHTML = "Sources: " + [c("Farrar","farrar",5296,"St Matthew"), c("Plummer","plummer",12419,"say that Jesus saw the Spirit descending"), c("Robertson","rwp",2268,"rent asunder"), c("Robertson","rwp",2271,"Descended"), c("Godet","godet1",9066,"objective reality"), c("Robertson","rwp",2304,"John 1:34"), c("Bruce","bruce",3951,"addressed to Jesus")].join(" · ");
+
+// ---------- Prayer ----------
+Scene.rows("prayers", [
+ [c("3:21","web",163), "At his baptism; heaven opens"],
+ [c("5:16","web",246), "Withdrawing to the desert as the crowds grow, before the first clash with the religious leaders"],
+ [c("6:12","web",284), "All night on the mountain, before choosing the Twelve"],
+ [c("9:18","web",454), "Alone, before Peter's confession and the first prediction of the cross"],
+ [c("9:28–29","web","464-L465"), "On the mountain; as he prays he is transfigured, and the voice speaks again"],
+ [c("11:1","web",547), "“In a certain place”; the disciples ask to be taught, and he gives the Lord's Prayer"],
+ [c("22:32","web",1070), "“I prayed for you,” for Peter"],
+ [c("22:41","web",1079), "On the Mount of Olives before his arrest (also in Matthew and Mark)"],
+ [c("23:34","web",1146), "On the cross: “Father, forgive them”"],
+ [c("23:46","web",1158), "His last words: “Father, into your hands I commit my spirit”"],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Jesus' home. He “came from Galilee to Jordan” " + "(" + c("Easton","easton",9740,"came from Galilee to Jordan") + ").", o:[-10,-8,"end"]},
+ {n:"Ford 'Abarah?", lon:35.57, lat:32.54, r:"A ford just north of Beisan, where Conder placed Bethabara. Edersheim follows him: “little more than twenty miles from Nazareth.” Smith: “no argument, only a suggestion.” <b>Uncertain.</b> " + c("Edersheim","elt",16175,"Beth-Abara") + " · " + c("Edersheim","elt",16179,"twenty miles from Nazareth") + " · " + c("Smith","smith",21785,"placed by Conder"), o:[10,-8,"start"]},
+ {n:"Traditional site?", lon:35.55, lat:31.84, r:"The ford Makhadet Hajle on the lower Jordan near Jericho, the site tradition points to. Edersheim thinks the tradition is “evidently” false. <b>Uncertain.</b> " + c("Smith","smith",21783,"Makhadet Hajle") + " · " + c("Smith","smith",12128,"Makhadet el Hajlah") + " · " + c("Edersheim","elt",15726,"evidently falsely"), o:[10,16,"start"]},
+ {n:"Jericho", lon:35.44, lat:31.87, r:"The nearest town to the traditional site.", o:[-10,-8,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"For orientation. Crowds came out from here to John (Scene 10).", o:[-10,16,"end"]},
+], {route:["Ford 'Abarah?", "Traditional site?"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He stands with the people.", "“When all the people were baptized, Jesus also.” Godet: “In being baptized, Jesus surrenders Himself to the movement which at this time was drawing all the people towards God.” Henry: he came “among the common people, and in the rear of them; thus he humbled himself.” " + c("Godet","godet1",9027,"surrenders Himself") + " · " + c("Henry","henry",559,"baptized last")],
+ ["He prayed, and heaven opened.", "Bengel's phrase, quoted by Plummer, is “the answer to prayer.” Henry: “sin had shut up heaven, but Christ's prayer opened it again.” " + c("Plummer","plummer",12466,"Responsio ad preces") + " · " + c("Henry","henry",563,"parted the air") + " · " + c("Godet","godet1",9054,"answer to the prayer")],
+ ["The Spirit came on one who already had the Spirit.", "He was conceived by the Holy Spirit. Augustine calls a descent now “most strange,” and Chrysostom answers that he received the Spirit “not for Himself, but rather for us.” Calvin: he is now “clothed with a new power of the Spirit” for public office. It “made no change in the nature of Christ.” Luke follows it through: “full of the Holy Spirit” (" + c("4:1","web",184) + "), “in the power of the Spirit” (" + c("4:14","web",197) + "). " + c("Augustine in the Catena","catena",1509,"most strange") + " · " + c("Chrysostom in the Catena","catena",1507,"Founder of our race") + " · " + c("Calvin","calvin1",8837,"clothed with a new power") + " · " + c("Plummer","plummer",12443,"Gnostics") + " · " + c("Robertson","rwp",2284,"fresh influx")],
+ ["The voice names the kind of Messiah he is.", "The royal Son of Psalm 2 and the Servant of Isaiah 42 in one sentence. See <a href='#voice'>The voice</a>. " + c("Edersheim","elt",16415,"Davidic promise") + " · " + c("JFB on Isaiah","isa",3066,"My beloved")],
+ ["Father, Son and Spirit are all present.", "Farrar: “one of the passages which so distinctly imply the doctrine of the Blessed Trinity.” Lightfoot, reported by Henry: the Spirit came in a bodily shape “that he might be revealed to be a personal substance, and not merely an operation of the Godhead.” " + c("Farrar","farrar",5389,"doctrine of the Blessed") + " · " + c("Henry","henry",565,"Dr. Lightfoot suggests") + " · " + c("Robertson","rwp",2296,"The Trinity here")],
+ ["He is the Son by nature, and the way to our adoption.", "Athanasius: he is the Son “really and by nature,” not as those “who obtain the name through grace.” Robertson: “The deity of Christ here appears in plain form.” Calvin: he was declared Son “in our flesh” so that we may “rely on this pledge of our adoption, and boldly call God himself our Father.” " + c("Athanasius in the Catena","catena",1523,"by nature") + " · " + c("Robertson","rwp",2300,"The deity") + " · " + c("Calvin","calvin1",8911,"pledge of our adoption") + " · " + c("Calvin","calvin1",8930,"love of God rests")],
+ ["The promise of 1:35 is kept.", "Gabriel said he “will be called the Son of God.” Chrysostom: “formerly a star in the heavens, now the Father at the waves of Jordan declared Him.” The voice returns at the Transfiguration, again while he prays. " + c("Chrysostom in the Catena","catena",1519,"second birth") + " · " + c("Plummer","plummer",12456,"Transfiguration") + " · " + c("Luke 9:35","web",471)],
+]);
+Scene.cards("why", [
+ ["Obedience", "Calvin: “that he might render full obedience to the Father.” Edersheim: “an act of simple submissive obedience on the part of the Perfect One”; John's baptism was from God, so he went. " + c("Calvin","calvin1",8782,"general reason") + " · " + c("Edersheim","elt",16236,"simple submissive obedience") + " · " + c("Farrar","farrar",5311,"being baptized")],
+ ["Standing with sinners", "Godet: to stay away would have “broken the bond of solidarity” with Israel and mankind. Easton: “it became him to take on him the likeness of a sinner.” Calvin: “it was for the sake of others that baptism was asked.” " + c("Godet","godet1",9027,"surrenders Himself") + " · " + c("Easton","easton",2021,"likeness of a sinner") + " · " + c("Calvin","calvin1",8794,"for the sake of others")],
+ ["Consecration to his work", "Plummer weighs four theories and prefers this one. John's baptism “consecrated the people for the reception of salvation. It consecrated the Christ for the bestowing of it.” " + c("Plummer","plummer",12516,"four leading hypotheses") + " · " + c("Plummer","plummer",12531,"It consecrated the Christ") + " · " + c("Farrar","farrar",5320,"consecration of Himself")],
+ ["For the sake of our baptism", "Calvin: “that he might consecrate baptism in his own body, that we might have it in common with him.” Ambrose: “not that He might be cleansed by the waters but to cleanse them.” Gregory Nazianzen: “to bury the old Adam in water.” " + c("Calvin","calvin1",8784,"consecrate baptism") + " · " + c("Ambrose in the Catena","catena",1493,"not that He might be cleansed") + " · " + c("Gregory in the Catena","catena",1495,"bury the old Adam") + " · " + c("Plummer","plummer",12541,"elevated an external rite")],
+ ["As an example", "Ambrose: “Let none then avoid the laver of grace, since Christ avoided not the laver of repentance.” " + c("Ambrose in the Catena","catena",1497,"laver of grace")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["If Jesus had no sin, why was he baptized?", "Not to confess sin. The sources answer: to obey the Father in everything that was right; to take his place with the people he came to save; to be set apart for his work; and to make baptism something he shares with us. Matthew records his own reason: “to fulfill all righteousness.” It “was not necessary on his own account. It was a voluntary act.”", c("Easton","easton",2017,"not necessary") + " · " + c("Calvin","calvin1",8782,"general reason") + " · " + c("Edersheim","elt",16236,"simple submissive obedience") + " · " + c("Plummer","plummer",12516,"four leading hypotheses")],
+ ["Did Jesus become the Son of God at his baptism?", "No. He was called Son of God before his birth (1:35), and at twelve he spoke of “my Father's house” (2:49). The voice declares what he is; it does not make him so. The descent of the Spirit “made no change in the nature of Christ.” It equipped and marked him for public work.", c("Plummer","plummer",12443,"Gnostics") + " · " + c("Robertson","rwp",2284,"fresh influx") + " · " + c("JFB on Psalm 2","ps",278,"Mediatorial King") + " · " + c("Luke 2:49","web",136)],
+ ["Was it a real dove?", "Luke says the Spirit came “in a bodily form like a dove”: something visible, shaped like a dove. Farrar thinks “like” shows no actual bird is meant. Calvin leaves it open and calls the question “more curious than useful.” Plummer: we cannot say the Spirit may not show himself in such a form.", c("Farrar","farrar",5341,"no actual dove") + " · " + c("Calvin","calvin1",8901,"more curious than useful") + " · " + c("Calvin","calvin1",8905,"leave the matter unsettled") + " · " + c("Plummer","plummer",12434,"Nothing is gained")],
+ ["Was there a crowd? Who saw and heard?", "Luke doesn't say. Barnes thinks it “was doubtless seen by the people.” Plummer, Farrar, Godet and Edersheim think Jesus came when the people had gone and was alone, or nearly alone, with John, since John later tells the crowd “you do not know him” (John 1:26). JFB: he came last so as not to be “merely one of the crowd.” Robertson warns that Luke's grammar settles nothing about timing. The other Gospels name Jesus and John as the ones who saw.", c("Barnes","barnes",1269,"doubtless seen by the people") + " · " + c("Plummer","plummer",12373,"great multitudes present") + " · " + c("Farrar","farrar",5295,"in a measure private") + " · " + c("Godet","godet1",9021,"alone, or almost alone") + " · " + c("Edersheim","elt",16319,"Alone the two met") + " · " + c("JFB","jfb",568,"one of the crowd") + " · " + c("Robertson","rwp",2240,"Luke does not say")],
+ ["Did the voice say “You are” or “This is”?", "Luke and Mark have “You are”; Matthew has “This is.” Augustine: the sense is the same. Henry and Godet: it was both a word to Jesus and a notice to John, and each Gospel gives it from one side.", c("Augustine in the Catena","catena",1531,"convey the same meaning") + " · " + c("Henry","henry",567,"It comes all to one") + " · " + c("Godet","godet1",9164,"first form") + " · " + c("Plummer","plummer",12467,"message to the Christ")],
+ ["Some Bibles have a footnote: “Today I have begotten you.” What is that?", "A few manuscripts (Codex Bezae and some Old Latin copies) give the voice the whole of Psalm 2:7. Godet judges it a marginal note that crept into the text: it is in very few copies, and its loss from all the rest would be hard to explain. The WEB and KJV do not have it. It does show that early readers heard Psalm 2 in the voice.", c("Godet","godet1",9206,"only supported by D") + " · " + c("Plummer","plummer",12476,"Ps. ii. 7")],
+ ["John said “I didn't know him” (John 1:31). Didn't he know his own relative?", "Plummer: “There is no contradiction.” As a prophet John saw that Jesus was sinless and so objected to baptizing him, but “until the Spirit descended upon Him, he did not know that He was the Messiah.” The descent was the sign John had been told to look for.", c("Plummer","plummer",12550,"no contradiction") + " · " + c("Plummer","plummer",12554,"until the Spirit descended") + " · " + c("Henry","henry",565,"satisfaction of John the Baptist")],
+ ["What was Jesus praying?", "Luke doesn't say. Henry supposes he prayed for what followed, as Psalm 2:8 says, “Ask of me.” Edersheim imagines the opening lines of the Lord's Prayer. These are guesses, and they say so.", c("Henry","henry",561,"Ask of me") + " · " + c("Edersheim","elt",16370,"baptismal waters") + " · " + c("Barnes","barnes",1263,"in the midst of a great multitude")],
+ ["Where did it happen?", "Somewhere on the Jordan. The traditional site is a ford near Jericho; Conder and Edersheim favored a ford far to the north, near Beisan. Smith: “quite uncertain.” See <a href='#geography'>Geography</a>.", c("Smith","smith",21782,"quite uncertain") + " · " + c("Edersheim","elt",16589,"Lieut. Conder")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["3:22", "Psalm 2:7<br><span class='src'>" + c("Psalm 2:7","ps",227,"Psalm 2:7") + " · David, c. 1000 BC</span>", "“Yahweh said to me, ‘You are my son.’” God's word to his anointed king is spoken from heaven over Jesus. JFB: the psalm describes his inauguration as king and “by no means impugns the Eternal Sonship of His divine nature.” " + c("Plummer","plummer",12476,"Ps. ii. 7") + " · " + c("JFB","ps",278,"Mediatorial King") + " · " + c("Henry","ps",268,"therefore dear to him") + " · " + c("TSK","tsk",317,"Ps 2:7"), "Fulfilled (allusion)"],
+ ["3:22", "Isaiah 42:1<br><span class='src'>" + c("Isaiah 42:1","isa",3021,"Isaiah 42:1") + " · c. 700 BC</span>", "“My chosen, in whom my soul delights: I have put my Spirit on him.” The Spirit is put on him and the delight is declared, in one moment. The Aramaic paraphrase reads “Behold my servant, Messiah.” " + c("Henry","henry",567,"God's elect") + " · " + c("Henry on Isaiah","isa",3047,"declared himself well pleased") + " · " + c("Clarke on Isaiah","isa",3084,"Behold my servant, Messiah"), "Fulfilled (allusion)"],
+ ["3:22", "Isaiah 11:2<br><span class='src'>" + c("Isaiah 11:2","isa",1087,"Isaiah 11:2") + " · c. 700 BC</span>", "“Yahweh's Spirit will rest on him,” said of David's heir. Henry: the Spirit “shall not only come, but rest and abide upon him.” No Luke commentary cites it here; Henry and JFB tie it to Isaiah 42:1. " + c("Henry on Isaiah","isa",1114,"rest and abide") + " · " + c("JFB on Isaiah","isa",1134,"permanently") + " · " + c("Henry on Isaiah","isa",3049,"without measure"), "Fulfilled"],
+ ["3:22", "Genesis 22:2<br><span class='src'>" + c("Genesis 22:2","gen",3229,"Genesis 22:2") + "</span>", "“Your son, your only son, whom you love”; in Greek, “the beloved one.” A possible echo in “my beloved Son.” Clarke on Genesis sees there a picture of the God “who spared not his own Son.” Luke uses “my beloved son” once more, of the son the tenants kill (" + c("20:13","web",960) + "). " + c("Clarke on Genesis","gen",3279,"spared not his own Son"), "Possible allusion"],
+]);
+Scene.rows("extra", [
+ ["3:22", "Isaiah 61:1<br><span class='src'>" + c("Isaiah 61:1–3","isa",4796,"Isaiah 61:1-3") + "</span>", "Calvin and Henry explain the descent of the Spirit by “he has anointed me.” Jesus reads it of himself at 4:18. " + c("Calvin","calvin1",8829,"anointed me") + " · " + c("Henry","henry",565,"prophetical office")],
+ ["3:22", "2 Samuel 7:14<br><span class='src'>" + c("2 Samuel 7:12–16","sam2",129,"2 Samuel 7:12-16") + "</span>", "“I will be his father, and he will be my son.” Henry: “It was foretold concerning the Messiah.” The promise Gabriel quoted in Scene 3. " + c("Henry","henry",567,"2 Sam. vii. 14")],
+ ["3:22", "Isaiah 42:2–3", "The Servant who will not break a bruised reed: Calvin's reason for the dove. " + c("Calvin","calvin1",8861,"bruised reed")],
+ ["3:22", "Genesis 1:2", "The Spirit over the waters. " + c("Godet","godet1",9130,"Gen. i. 2") + " · " + c("Easton","easton",5141,"symbol of the Holy Spirit") + ". Disputed as a Jewish symbol by " + c("Edersheim","elt",16465,"no support for this idea") + "."],
+ ["3:22", "Genesis 8:8–12", "Noah's dove after the flood. " + c("Ambrose in the Catena","catena",1513,"olive branch") + " · " + c("Edersheim","elt",16405,"new flood")],
+ ["3:21–22", "2 Kings 2:9–15", "At the Jordan Elijah's spirit passes to Elisha; here “it was no Elisha who came.” " + c("Smith","smith",21766,"bequeathed his spirit")],
+ ["3:21", "Joshua 3", "Henry: he who “parted the waters, to make a way through them to Canaan, now... parted the air.” A preacher's comparison, not Luke's. " + c("Henry","henry",563,"parted the air")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["One among many", "Let the player arrive in the line at the river before knowing which of the people is Jesus. Luke's grammar does this: “when all the people were baptized, Jesus also.”"],
+ ["The quiet beat", "After the water, a moment of prayer in which nothing happens yet. Then the sky."],
+ ["Three lines, three scrolls", "Open the voice's sentence phrase by phrase, each phrase pulling up its Old Testament source: the royal psalm, the Servant song, and (marked “possible”) Abraham's beloved son."],
+ ["A ledger entry closes", "The prediction from Scene 3 (1:35) is checked off, and “Son of God” becomes a thread to follow: the genealogy, the temptation, the Transfiguration, the trial."],
+ ["The prayer thread", "Mark each time Jesus prays (ten places in Luke). The player may come to expect that something important follows."],
+ ["Dove lore, honestly", "An optional panel on what the dove has been taken to mean (creation, Noah, gentleness, Israel), with the note that Luke doesn't explain it."],
+ ["A river, not a pin", "Show the Jordan with two possible sites and say plainly that the place is uncertain. Elijah and Elisha at the same river could be an explorable layer."],
+ ["Three who are one", "Stage the scene so the player sees the Son, sees the Spirit descend, and hears the Father, without commentary."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of both verses; what is “alone in Luke”; the Trinity",
+ plummer:"Exegesis only: the participle, prayer, the dove, the voice, why Jesus was baptized, the list of prayers",
+ godet1:"Exegesis only: solidarity with the people, the answer to prayer, the two forms of the voice",
+ farrar:"Exegesis only: reasons for the baptism, the other prayers, the dove, the Trinity",
+ bruce:"Luke's aim; prayer “at all crises”",
+ calvin1:"Why he was baptized; the opened heavens; Isaiah 61 and 42; the dove; adoption",
+ catena:"The Fathers: Ambrose, Gregory Nazianzen, Chrysostom, Augustine, Athanasius",
+ henry:"Order of events, prayer, Lightfoot on the Trinity, 2 Samuel 7:14 and Isaiah 42:1",
+ jfb:"“When all the people were baptized”",
+ barnes:"Prayer; the visible form; the dove",
+ tsk:"Cross-references",
+ elt:"Why Jesus was baptized, Psalm 2, the Bath-Qol, the dove in Jewish writings, Bethabara",
+ easton:"Baptism of Christ, John's baptism, Dove, Jordan, Bethany",
+ smith:"The Jordan, Elijah and Elisha, the uncertain site",
+ ps:"Psalm 2:7", isa:"Isaiah 42:1, 11:2, 61:1", gen:"Genesis 22:2", sam2:"2 Samuel 7:12–16",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

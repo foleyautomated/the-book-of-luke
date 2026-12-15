@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 7 breakdown: Angels and shepherds</title>
+<meta name="description" content="Luke 2:8–20: an angel announces the birth of a Savior, Christ the Lord, to shepherds on night watch near Bethlehem. Step through the night, open each of the three titles, and switch the angels' hymn between its two manuscript readings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the night field outside Bethlehem, the sky above it, and the hymn in two readings. */
+#pic .sky{fill:light-dark(#dde3ee,#131a2b)}
+#pic .ground{fill:light-dark(#e6dcc0,#2a2418);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .road{fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:5 5;opacity:.5}
+#pic .town rect{fill:light-dark(#fffaf0,#3a3022);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:1.2}
+#pic .tower{fill:light-dark(#d9c9a3,#4a3d2a);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:1.5}
+#pic .tower.on{stroke:var(--red);stroke-width:2.5}
+#pic .manger{fill:var(--red);stroke:light-dark(#fff,#221c14);stroke-width:2}
+#pic .shep circle{fill:var(--c2);stroke:light-dark(#3b2e17,#fff);stroke-width:1.5}
+#pic .shep line{stroke:currentColor;stroke-width:1.5}
+#pic .sheep ellipse{fill:light-dark(#fff,#cfc4a8);stroke:light-dark(#8a7a5a,#6d5c3d);stroke-width:1}
+#pic .star{fill:currentColor;opacity:.45}
+#pic .glow{fill:light-dark(#ffd76a,#f2c14e);opacity:.45}
+#pic .angel{fill:light-dark(#fff,#fff3c4);stroke:light-dark(#b8860b,#f2c14e);stroke-width:2.5}
+#pic .host circle{fill:light-dark(#b8860b,#f2c14e)}
+#pic .ttl rect{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .ttl.on rect{fill:light-dark(#c2361c,#8f2a17);stroke:light-dark(#c2361c,#ff7f62)}
+#pic .ttl.on text{fill:#fff}
+#pic .big{font-size:15px;font-weight:700}
+#pic .sm{font-size:11px}
+#pic .mut{opacity:.75}
+#pic .hy{font:600 15px "EB Garamond",serif}
+#pic .hy .k{font-weight:700;fill:light-dark(#8f2a17,#ff9c82)}
+#pic .ptr{stroke:var(--red);stroke-width:1.5;fill:none}
+#pic .ripple{fill:none;stroke:var(--red);stroke-width:1.5;opacity:.6}
+#pic .off{display:none}
+@media(prefers-reduced-motion:no-preference){#pic .shep{transition:transform .8s ease}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+.hymn2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:14px}
+.hymn2>div{background:var(--panel);border-radius:6px;padding:16px 18px;border-top:6px solid var(--k)}
+.hymn2 .lbl{font-size:13.5px;color:var(--mute)}
+.hymn2 .gk{font-style:italic;color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 7 of 94</p>
+   <h1>Heaven announces the King to shepherds on the night shift</h1>
+   <p class="lede">The birth was told in one quiet sentence. Now the sky opens over the fields where David once kept sheep. An angel gives the baby three titles, names a feeding trough as the sign, and an army of angels sings of peace. The shepherds go, find him, and become the first to tell anyone.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 2:8–20</dd>
+    <dt>Setting</dt><dd>The fields near Bethlehem at night; then the lodging place where the child lies in a manger</dd>
+    <dt>People</dt><dd>Shepherds, an angel of the Lord, the heavenly army, Mary, Joseph, the newborn Jesus</dd>
+    <dt>When</dt><dd>The night of the birth, about 6–4 BC. The month is not known</dd>
+    <dt>Fulfills</dt><dd>Isaiah 9:6–7, “to us a child is born... Prince of Peace”</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The fields outside Bethlehem at night, step by step">
+    <div class="chips" id="readings" role="group" aria-label="Choose the reading of the angels' hymn">
+     <button type="button" data-r="old" class="on">Hymn: oldest manuscripts</button>
+     <button type="button" data-r="kjv">Hymn: King James</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 380" role="img" aria-label="A schematic night scene. Bethlehem stands on a ridge at the left with a manger marked. A road runs right toward Jerusalem past a watchtower. Shepherds and sheep are in the field below. The sky above changes with each step: an angel, three titles, a host of angels with the words of their hymn."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#titles">Three titles</a><a href="#hymn">The hymn</a><a href="#season">The season</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The silence of the birth is broken from the sky</h2>
+ <p>Scene 6 gave the birth one plain sentence. Here, Edersheim says, “there is nothing now to conceal, but much to reveal” (<a class="cite" data-src="elt" data-line="11316" data-k="sacred gloom">Edersheim</a>). Henry sets the two side by side: the manger is matched by “a choir of angels” (<a class="cite" data-src="henry" data-line="345" data-k="choir of angels">Henry</a>). Both translations below read “good will toward men” in verse 14; the oldest manuscripts read “peace among men of good will” (see <a href="#hymn">the hymn</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>8</b>There were shepherds in the same country staying in the field, and keeping watch by night over their flock. <b>9</b>Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified. <b>10</b>The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. <b>11</b>For there is born to you today, in David’s city, a Savior, who is Christ the Lord. <b>12</b>This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.” <b>13</b>Suddenly, there was with the angel a multitude of the heavenly army praising God and saying, <b>14</b>“Glory to God in the highest, on earth peace, good will toward men.” <b>15</b>When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.” <b>16</b>They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough. <b>17</b>When they saw it, they publicized widely the saying which was spoken to them about this child. <b>18</b>All who heard it wondered at the things which were spoken to them by the shepherds. <b>19</b>But Mary kept all these sayings, pondering them in her heart. <b>20</b>The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="95-L107">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>8</b>And there were in the same country shepherds abiding in the field, keeping watch over their flock by night. <b>9</b>And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid. <b>10</b>And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. <b>11</b>For unto you is born this day in the city of David a Saviour, which is Christ the Lord. <b>12</b>And this shall be a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger. <b>13</b>And suddenly there was with the angel a multitude of the heavenly host praising God, and saying, <b>14</b>Glory to God in the highest, and on earth peace, good will toward men. <b>15</b>And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us. <b>16</b>And they came with haste, and found Mary, and Joseph, and the babe lying in a manger. <b>17</b>And when they had seen it, they made known abroad the saying which was told them concerning this child. <b>18</b>And all they that heard it wondered at those things which were told them by the shepherds. <b>19</b>But Mary kept all these things, and pondered them in her heart. <b>20</b>And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="95-L107">Source text</a> · <a class="cite" data-src="grc" data-line="95-L107">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 8–9</div><h3>The watch</h3><p>Shepherds camp in the field, taking turns through the night. An angel stands beside them and the glory of the Lord shines around them.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 10–12</div><h3>The news</h3><p>“Don't be afraid.” Good news of great joy: a Savior, Christ the Lord, born today in David's city. The sign is a baby in a feeding trough.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 13–14</div><h3>The hymn</h3><p>A multitude of heaven's army joins the angel: glory to God in the highest, peace on earth.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 15–16</div><h3>The search</h3><p>“Let's go, now.” They hurry to Bethlehem, search, and find Mary, Joseph and the baby in the manger.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 17–20</div><h3>Three responses</h3><p>The shepherds tell it. The hearers wonder. Mary keeps it and thinks it over. The shepherds go back praising: all was “just as it was told them.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The angel uses words that the emperor's world also used</h2>
+ <div class="two">
+  <div><h3>What the archive shows</h3>
+   <p>Luke opened the chapter with Caesar Augustus. Ten verses later comes the word “Savior.” Robertson: “The people under Rome's rule came to call the emperor ‘Saviour’ and Christians took the word and used it of Christ” (<a class="cite" data-src="rwp" data-line="1450" data-k="came to call">Robertson</a>).</p>
+   <p>In the shepherds' own country, their king Herod had built “a temple for Caesar” on a rise facing the harbor of Caesarea, with a colossal statue of him modelled on Jupiter (<a class="cite" data-src="war" data-line="2678" data-k="temple for Caesar">Josephus, <i>War</i> 1.21.7</a>).</p>
+   <p>The peace of Augustus's reign was famous; Henry mentions the closing of the temple of Janus (<a class="cite" data-src="henry" data-line="316" data-k="temple of Janus">Henry</a>). Farrar warns that this “had little or no meaning” for the angels' song: “It was not in this sense that the birth of Christ brought Peace” (<a class="cite" data-src="farrar" data-line="3902" data-k="ideal aspect">Farrar</a>).</p></div>
+  <div><h3>What it does not show</h3>
+   <p>In ordinary Greek, <i>euangelion</i> meant good news delivered, or the reward for bringing it (<a class="cite" data-src="farrar" data-line="172" data-k="Homer">Farrar</a>; <a class="cite" data-src="farrar" data-line="176" data-k="good news actually delivered">Farrar</a>). Modern commentaries report inscriptions from the province of Asia that call Augustus's birthday the beginning of “good news” for the world and call him “savior.” <span class="flag">Not from the archive</span> That should be checked against the IVP sources before the game uses it.</p>
+   <p>Luke does not name Augustus in this scene, and the angel's words come first from Isaiah (see <a href="#prophecy">prophecy</a>). But a reader in the Roman world would hear both: the titles an emperor claimed are given by heaven to a baby in a feeding trough. <span class="flag">My observation</span></p></div>
+ </div>
+</div></section>
+
+<section id="titles" class="band"><div class="wrap">
+ <h2>Three titles in one sentence, and the phrase is found nowhere else</h2>
+ <p>“A Savior, who is Christ the Lord.” The exact pair “Christ the Lord” occurs only here in the New Testament (<a class="cite" data-src="rwp" data-line="1454" data-k="occurs nowhere else">Robertson</a>; <a class="cite" data-src="plummer" data-line="9858" data-k="nowhere else in N.T.">Plummer</a>). Edersheim sums up the message as “the long-promised Saviour, Messiah, Lord” (<a class="cite" data-src="elt" data-line="11352" data-k="Saviour, Messiah, Lord">Edersheim</a>).</p>
+ <div class="names" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))">
+  <div class="nm" style="--k:var(--c1)"><div class="h">Savior</div><div class="heb">sōtēr</div><div class="m">One who rescues</div><p>The first time the New Testament uses the word of Christ, and the only time in Luke's Gospel (<a class="cite" data-src="plummer" data-line="9853" data-k="used of Christ">Plummer</a>). Mary has already sung of “God my Savior” (<a class="cite" data-src="web" data-line="51">1:47</a>). JFB: “not One who shall be a Saviour, but ‘born a Saviour’” (<a class="cite" data-src="jfb" data-line="355" data-k="born a Saviour">JFB</a>).</p></div>
+  <div class="nm" style="--k:var(--c2)"><div class="h">Christ</div><div class="heb">Christos = Hebrew Mashiach, Messiah</div><div class="m">The Anointed</div><p>The promised king. Prophets, priests and kings were anointed with oil (<a class="cite" data-src="farrar" data-line="3863" data-k="Greek equivalent of Messiah">Farrar</a>; <a class="cite" data-src="easton" data-line="3313" data-k="Anointed">Easton</a>; <a class="cite" data-src="clarke" data-line="724" data-k="the anointed">Clarke</a>). Godet: the title points to the prophecies and “the long expectation He comes to satisfy” (<a class="cite" data-src="godet1" data-line="6405" data-k="title Saviour">Godet</a>).</p></div>
+  <div class="nm" style="--k:var(--c3)"><div class="h">Lord</div><div class="heb">Kyrios</div><div class="m">The title of God in the Greek Old Testament</div><p>Alford: “I see no way of understanding this ‘Lord’ but as corresponding to the Hebrew Jehovah” (<a class="cite" data-src="jfb" data-line="357" data-k="Alford">JFB</a>; so <a class="cite" data-src="henry" data-line="353" data-k="answers to Jehovah">Henry</a> and <a class="cite" data-src="farrar" data-line="3871" data-k="ineffable name">Farrar</a>). Godet: “the representative of the divine sovereignty” (<a class="cite" data-src="godet1" data-line="6409" data-k="title Lord">Godet</a>).</p></div>
+ </div>
+ <p>“In David's city” marks this Savior as the King of Israel promised by the prophets (<a class="cite" data-src="plummer" data-line="9888" data-k="King of Israel">Plummer</a>); it “hints that this child will be a second David” (<a class="cite" data-src="godet1" data-line="6412" data-k="second David">Godet</a>). And “to you”: Calvin calls the pronoun “very emphatic,” because the news means little “unless each person believed that for himself he was born” (<a class="cite" data-src="calvin1" data-line="5308" data-k="very emphatic">Calvin</a>).</p>
+</div></section>
+
+<section id="hymn" class="band"><div class="wrap">
+ <h2>One Greek letter separates “good will toward men” from “men of good will”</h2>
+ <div class="hymn2">
+  <div style="--k:var(--c1)"><div class="lbl">Oldest manuscripts and all the Latin · two lines</div>
+   <p class="poem"><span class="ln">Glory to God in the highest,</span><span class="ln">and on earth peace among men of his good will.</span></p>
+   <p class="gk">en anthrōpois eudokia<b>s</b></p>
+   <p>“Supported by the oldest and best uncials” (the early capital-letter manuscripts): Sinaiticus, Alexandrinus, Vaticanus, Bezae, the Washington codex (<a class="cite" data-src="rwp" data-line="1478" data-k="oldest and best uncials">Robertson</a>). “The best textual critics are unanimous” (<a class="cite" data-src="plummer" data-line="10011" data-k="well-known problem">Plummer</a>; <a class="cite" data-src="plummer" data-line="10016" data-k="all the best MSS">Plummer</a>). “Most recent editors favour the latter” (<a class="cite" data-src="bruce" data-line="2166" data-k="editors favour the latter">Bruce</a>). The Latin Bible always read “to men of good will” (<a class="cite" data-src="farrar" data-line="3943" data-k="men of good will">Farrar</a>), and so did Wycliffe (<a class="cite" data-src="rwp" data-line="1492" data-k="men of goodwill">Robertson</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Later manuscripts, the King James, the World English Bible · three lines</div>
+   <p class="poem"><span class="ln">Glory to God in the highest,</span><span class="ln">and on earth peace,</span><span class="ln">good will toward men.</span></p>
+   <p class="gk">en anthrōpois eudokia</p>
+   <p>Godet keeps it: “men of goodwill” in the sense “those on whom goodwill rests” is a phrase “without any example” (<a class="cite" data-src="godet1" data-line="6454" data-k="almost barbarous">Godet</a>; <a class="cite" data-src="godet1" data-line="6457" data-k="14 Mjj">Godet</a>). So does Edersheim (<a class="cite" data-src="elt" data-line="11586" data-k="unhesitatingly retained">Edersheim</a>). Calvin rejected the Latin form (<a class="cite" data-src="calvin1" data-line="5408" data-k="ought certainly to be rejected">Calvin</a>), writing before the oldest manuscripts were known. Henry already noted the other reading: “so some copies read it” (<a class="cite" data-src="henry" data-line="355" data-k="so some copies read it">Henry</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>What “men of good will” means</h3>
+   <p>Not “people with good intentions.” The word <i>eudokia</i> is used of God's favor toward people (<a class="cite" data-src="godet1" data-line="6449" data-k="initiative">Godet</a>). So: “men whom the Divine favour has blessed” (<a class="cite" data-src="plummer" data-line="9982" data-k="Divine favour">Plummer</a>); “those men who are the objects of the Divine” good pleasure (<a class="cite" data-src="bruce" data-line="2220" data-k="gen. of quality">Bruce</a>). It is the word the Father uses at Jesus' baptism, “in you I am well pleased” (<a class="cite" data-src="jfb" data-line="377" data-k="well-pleased">JFB</a>). Theophylact, reading the Latin form, took it of those who receive Christ (<a class="cite" data-src="catena" data-line="893" data-k="Of good will">Catena</a>).</p></div>
+  <div><h3>Which the evidence favors</h3>
+   <p>The older reading. The archive's Greek scholars who weigh the manuscripts choose it, though Plummer grants that the internal arguments are “very evenly balanced” and the outside evidence decides (<a class="cite" data-src="plummer" data-line="10014" data-k="external evidence">Plummer</a>). On either reading the good will is God's and peace is his gift: “peace is a free gift, and flows from the pure mercy of God” (<a class="cite" data-src="calvin1" data-line="5418" data-k="free gift">Calvin</a>). “Toward” is wrong either way; the Greek says “among” (<a class="cite" data-src="farrar" data-line="3956" data-k="In any case">Farrar</a>).</p>
+   <p>The peace is not the end of wars. The earth is at peace “when men have been reconciled to God” (<a class="cite" data-src="calvin1" data-line="5383" data-k="the earth is at peace">Calvin</a>). Jesus later said, “I came not to send peace” (<a class="cite" data-src="catena" data-line="895" data-k="I came not to send peace">Origen in the Catena</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="season" class="band"><div class="wrap">
+ <h2>Shepherds in the fields do not tell us the month</h2>
+ <p>Luke gives no date. The one clue is flocks out at night, and the archive's writers draw opposite conclusions from it.</p>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c1)"><h3>Not winter</h3><p>Flocks went out about Passover and came in at the first rains of autumn, so the birth fell in the warm months. <a class="cite" data-src="clarke" data-line="700" data-k="presumptive argument">Clarke</a>; <a class="cite" data-src="barnes" data-line="751" data-k="before the 25th of December">Barnes</a>; <a class="cite" data-src="jfb" data-line="329" data-k="too late">JFB</a>; <a class="cite" data-src="henry" data-line="349" data-k="summer time">Henry</a>; <a class="cite" data-src="bruce" data-line="2083" data-k="mild time of the year">Bruce</a>. “It was plainly mild weather” (<a class="cite" data-src="rwp" data-line="1415" data-k="plainly mild weather">Robertson</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><h3>Winter is possible; 25 December may be right</h3><p>Edersheim: that rule was for flocks in the far wilderness, and a weightier rabbinic opinion says even those stayed out all year (<a class="cite" data-src="elt" data-line="11532" data-k="expressly to the flocks">Edersheim</a>; <a class="cite" data-src="elt" data-line="11538" data-k="more authoritatively">Edersheim</a>). Temple flocks near Bethlehem were in the fields in February, the wettest month (<a class="cite" data-src="elt" data-line="11334" data-k="all the year round">Edersheim</a>). “There is no adequate reason for questioning the historical accuracy of this date” (<a class="cite" data-src="elt" data-line="11544" data-k="no adequate reason">Edersheim</a>; <a class="cite" data-src="elt" data-line="72762" data-k="ecclesiastical date">appendix</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>The text does not settle it</h3><p>The verse “is by no means conclusive against December” (<a class="cite" data-src="plummer" data-line="9765" data-k="by no means conclusive">Plummer</a>; <a class="cite" data-src="farrar" data-line="3810" data-k="does not prove">Farrar</a>; <a class="cite" data-src="godet1" data-line="6384" data-k="Wieseler">Godet</a>). But the data are thin: “we are left in our original uncertainty” (<a class="cite" data-src="plummer" data-line="9775" data-k="original uncertainty">Plummer</a>).</p></div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c2)"><div class="big">c. AD 200</div><p>Clement of Alexandria knew of people who put the day in April or May (<a class="cite" data-src="plummer" data-line="9780" data-k="Clement of Alexandria">Plummer</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">4th century</div><p>“December 25th cannot be traced higher than the fourth century, and it seems to have been adopted first in the West” (<a class="cite" data-src="plummer" data-line="9783" data-k="fourth century">Plummer</a>). Clarke credits Pope Julius I (<a class="cite" data-src="clarke" data-line="702" data-k="Pope Julius">Clarke</a>); Ramsay says the tradition “is not early” (<a class="cite" data-src="ramsayb" data-line="3939" data-k="tradition is not early">Ramsay</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">Unknown</div><p>“The exact time of his birth is unknown” (<a class="cite" data-src="barnes" data-line="751" data-k="exact time of his birth is unknown">Barnes</a>). “We must be content to remain in ignorance” (<a class="cite" data-src="plummer" data-line="9784" data-k="content to remain">Plummer</a>). The game should not commit to a month.</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Honored in Scripture, looked down on in practice: who the shepherds were</h2>
+ <div class="two">
+  <div><h3>The shepherd in Israel's story</h3>
+   <p>Abraham, Moses and David kept flocks. The king was called a shepherd, and so was God (<a class="cite" data-src="smith" data-line="13923" data-k="Jehovah was the Shepherd">Smith</a>; <a class="cite" data-src="henry" data-line="349" data-k="Moses and David">Henry</a>). G. A. Smith describes the Judean shepherd he met: “sleepless, far-sighted, weather-beaten, armed, leaning on his staff,” every sheep “on his heart” (<a class="cite" data-src="smith" data-line="13953" data-k="sleepless, far-sighted">Smith</a>).</p>
+   <h3>The shepherd in the rabbis' judgment</h3>
+   <p>“Among the Jews, the occupation of keepers of sheep was held in a sort of contempt”; they could not be witnesses in court (<a class="cite" data-src="godet1" data-line="6365" data-k="sort of contempt">Godet</a>). Ordinary shepherds “were under the ban of Rabbinism” because their work kept them from the synagogue and from strict keeping of the law (<a class="cite" data-src="elt" data-line="11330" data-k="ban of Rabbinism">Edersheim</a>). One saying lists shepherd among trades not to teach a son, “for their occupations are those of thieves” (<a class="cite" data-src="esocial" data-line="4964" data-k="nor a shepherd">Edersheim, <i>Social Life</i></a>). Plummer: “perhaps a specially despised part” of Israel (<a class="cite" data-src="plummer" data-line="9852" data-k="specially despised">Plummer</a>).</p>
+   <p>Edersheim thinks those sayings could not “apply to such shepherds as these” (<a class="cite" data-src="elt" data-line="11520" data-k="Talmudic passages">Edersheim</a>). Barnes and JFB take them for devout men (<a class="cite" data-src="barnes" data-line="813" data-k="pious men">Barnes</a>; <a class="cite" data-src="jfb" data-line="329" data-k="Olshausen">JFB</a>). Luke says nothing of their character. Either way they were poor men without rank: the first case of “the gospel is preached to the poor” (<a class="cite" data-src="godet1" data-line="6357" data-k="preached to the poor">Godet</a>).</p></div>
+  <div><h3>Temple flocks at the tower of the flock</h3>
+   <p>Edersheim's argument runs in four steps. Jewish tradition expected the Messiah to be “revealed from Migdal Eder, ‘the tower of the flock’” (<a class="cite" data-src="elt" data-line="11323" data-k="Migdal Eder">Edersheim</a>; <a class="cite" data-src="elt" data-line="11510" data-k="Targum Pseudo-Jon">his source</a>). The tower “lay close to the town, on the road to Jerusalem” (<a class="cite" data-src="elt" data-line="11326" data-k="road to Jerusalem">Edersheim</a>). The Mishnah rules that animals found between Jerusalem and Migdal Eder are to be treated as sacrifices (<a class="cite" data-src="esocial" data-line="2163" data-k="Migdal Eder">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="elt" data-line="11512" data-k="Shek. vii. 4">reference</a>). So the flocks there “were destined for Temple-sacrifices” (<a class="cite" data-src="elt" data-line="11327" data-k="Mishnah">Edersheim</a>).</p>
+   <p>Plummer quotes the argument with approval (<a class="cite" data-src="plummer" data-line="9743" data-k="Mishnah">Plummer</a>); Farrar states it as fact (<a class="cite" data-src="farrar" data-line="3808" data-k="daily sacrifice">Farrar</a>). Robertson is more careful: “There is no way to tell” (<a class="cite" data-src="rwp" data-line="1419" data-k="temple sacrifices">Robertson</a>). If it is right, the first to hear were keeping lambs meant for the altar: “There was the type, and here the reality” (<a class="cite" data-src="esocial" data-line="2172" data-k="listened to angels' praises">Edersheim, <i>Social Life</i></a>). It is an inference from the Mishnah, not something Luke says.</p>
+   <h3>The glory comes to a field</h3>
+   <p>Jewish teachers held that the visible glory of God's presence, the Shechinah, was missing from the second Temple (<a class="cite" data-src="plummer" data-line="9822" data-k="wanting in the second temple">Plummer</a>; <a class="cite" data-src="farrar" data-line="3822" data-k="Shechinah">Farrar</a>). Here it shines around shepherds. <span class="flag">My observation</span></p></div>
+ </div>
+ <h3>Why a feeding trough is a sign</h3>
+ <div class="cards">
+  <div class="card"><h3>A proof</h3><p>“Sign for what? By which to prove that what is announced is true, rather than by which to find the Child” (<a class="cite" data-src="plummer" data-line="9891" data-k="Sign for what">Plummer</a>).</p></div>
+  <div class="card"><h3>A way to find him</h3><p>Few babies were born in Bethlehem that night, and no other “would have a manger for its cradle” (<a class="cite" data-src="godet1" data-line="6417" data-k="manger for its cradle">Godet</a>; <a class="cite" data-src="barnes" data-line="771" data-k="evidence by which">Barnes</a>; <a class="cite" data-src="bruce" data-line="2187" data-k="means of identification">Bruce</a>).</p></div>
+  <div class="card"><h3>A warning in advance</h3><p>The angel “meets the prejudice which might naturally hinder the faith of the shepherds” (<a class="cite" data-src="calvin1" data-line="5315" data-k="prejudice">Calvin</a>). They might have looked for a child “dressed up in robes” (<a class="cite" data-src="henry" data-line="353" data-k="dressed up in robes">Henry</a>).</p></div>
+  <div class="card"><h3>The contrast is the point</h3><p>The sign consists “solely in the overpowering contrast” (<a class="cite" data-src="jfb" data-line="365" data-k="overpowering contrast">JFB</a>). Not “Tyrian purple” but swaddling clothes (<a class="cite" data-src="catena" data-line="869" data-k="Tyrian purple">Theophylact</a>). Both the bands and the manger belong to it (<a class="cite" data-src="plummer" data-line="9904" data-k="part of the sign">Plummer</a>).</p></div>
+ </div>
+ <h3>Mary's memory, Luke's source</h3>
+ <p>Verse 19 reports what went on in Mary's mind. “From whom could Lk. learn this?” (<a class="cite" data-src="plummer" data-line="10084" data-k="From whom could">Plummer</a>). “But did not Mary keep also a Baby Book? And may not Luke have seen it?” (<a class="cite" data-src="rwp" data-line="1522" data-k="Baby Book">Robertson</a>). Godet: “The oftener we read the nineteenth verse, the more assured we feel that Mary was the first and real author of this whole narrative” (<a class="cite" data-src="godet1" data-line="6576" data-k="nineteenth verse">Godet</a>). Ramsay thought these chapters give “the story of Mary herself” (<a class="cite" data-src="ramsayb" data-line="3904" data-k="Mary herself">Ramsay</a>). Calvin: the treasure “was laid up in her heart, for the purpose of being published to others at the proper time” (<a class="cite" data-src="calvin1" data-line="5652" data-k="this treasure">Calvin</a>). Luke repeats the remark at <a class="cite" data-src="web" data-line="138">2:51</a>. <a href="01-prologue.html">Scene 1</a> listed Mary among the eyewitnesses Luke could have consulted. And the story's restraint counts for it: its brevity, “especially when contrasted with the apocryphal gospels, is strong guarantee for its truth” (<a class="cite" data-src="plummer" data-line="10120" data-k="brevity of it">Plummer</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>The fields where David kept sheep, five miles from the Temple</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jerusalem, Bethlehem and the fields, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The site of Migdal Eder is not known; it is placed where Edersheim describes it. Coordinates are from my own knowledge, not the archive.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p>Farrar also reports a tradition that the shepherds came from Beth-zur, a village in the hills further south (<a class="cite" data-src="farrar" data-line="3801" data-k="Beth-zur">Farrar</a>). Nothing confirms it.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Three responses to the same news</h3>
+ <div class="pair" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+  <div style="--k:var(--c4)"><div class="lbl">Verse 18 · all who heard</div><div class="s">They wondered.</div><p>A moment's astonishment. Henry: they “let the thing drop as a nine days' wonder” (<a class="cite" data-src="henry" data-line="359" data-k="nine days' wonder">Henry</a>). Calvin: “no one moves a step to come to Christ” (<a class="cite" data-src="calvin1" data-line="5644" data-k="no one moves a step">Calvin</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="lbl">Verses 17, 20 · the shepherds</div><div class="s">They told it, and praised.</div><p>“The first evangelists” (<a class="cite" data-src="jfb" data-line="393" data-k="first evangelists">JFB</a>); “a sort of secondary angels” (<a class="cite" data-src="calvin1" data-line="5632" data-k="secondary angels">Calvin</a>). Their “praising” is the angels' own word from verse 13 (<a class="cite" data-src="jfb" data-line="397" data-k="canticle">JFB</a>).</p></div>
+  <div style="--k:var(--c1)"><div class="lbl">Verse 19 · Mary</div><div class="s">She kept it and weighed it.</div><p>A lasting habit, set against the crowd's passing wonder (<a class="cite" data-src="bruce" data-line="2340" data-k="transient emotion">Bruce</a>). She gathered what she had heard and “perceived in all one harmony” (<a class="cite" data-src="catena" data-line="925" data-k="one harmony">Catena</a>). Godet ranks hers the deepest of the three (<a class="cite" data-src="godet1" data-line="6541" data-k="profound impression">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Isaiah's “to us a child is born” becomes “to you is born today”</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 9:6–7 · c. 700 BC</span><q>“For a child is born to us. A son is given to us... Mighty God... Prince of Peace. Of the increase of his government and of peace there shall be no end, on David's throne.”</q></div>
+  <div class="mid"><div class="arrow">→</div>A birth, “to us” and “to you,” David, peace. The angel does not quote Isaiah; he announces it as done.</div>
+  <div class="end"><span class="r">Luke 2:11, 14</span><q>“There is born to you today, in David's city, a Savior, who is Christ the Lord... on earth peace.”</q></div>
+ </div>
+ <p>Henry on Isaiah: “the angel seems to refer to these words in the notice he gives to the shepherds” (<a class="cite" data-src="isa" data-line="894" data-k="angel seems to refer">Henry on Isaiah</a>). JFB on Isaiah compares “unto us” with Luke's “unto you” (<a class="cite" data-src="isa" data-line="948" data-k="unto you">JFB on Isaiah</a>). On Luke, JFB, Henry, Calvin, Barnes and the Treasury make the link (<a class="cite" data-src="jfb" data-line="353" data-k="Compare Is 9:6">JFB</a>; <a class="cite" data-src="henry" data-line="353" data-k="Isa. ix. 6">Henry</a>; <a class="cite" data-src="calvin1" data-line="5311" data-k="Unto us a child is born">Calvin</a>; <a class="cite" data-src="barnes" data-line="793" data-k="Prince of peace">Barnes</a>; <a class="cite" data-src="tsk" data-line="189" data-k="Isa 9:6">TSK</a>). Gabriel used the other half of the prophecy, David's throne without end, at 1:32–33.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>A prediction made and kept inside the scene</h3>
+ <div class="then">
+  <div><div class="lbl">Verse 12 · the angel</div><div class="s">“You will find a baby wrapped in strips of cloth, lying in a feeding trough.”</div></div>
+  <div><div class="lbl">Verses 16, 20 · the same night</div><div class="s">They “found both Mary and Joseph, and the baby was lying in the feeding trough”... “just as it was told them.”</div></div>
+ </div>
+ <p class="src">The angel's “great joy which will be to all the people” (verse 10) also looks ahead; Luke returns to it at 24:52. Counting it as a prediction is my suggestion. <span class="flag">My observation</span></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The first people told of Jesus' birth were shepherds on night watch near Bethlehem: working men of no rank, in the fields where David once kept sheep.</li>
+  <li>The angel gives the baby three titles: Savior, Christ (the promised anointed king) and Lord. In the Roman world “savior” was a word used of the emperor.</li>
+  <li>“Good news,” the word behind “gospel,” is announced as joy for the whole people, in words that echo Isaiah 9:6.</li>
+  <li>The sign was a baby in a feeding trough. Heaven's own description of the Savior points to a manger, not a throne.</li>
+  <li>The angels' hymn: glory to God in heaven, peace on earth. The oldest manuscripts read “peace among men of his good will.” Either way the peace is God's gift.</li>
+  <li>The shepherds went at once, found everything as they were told, and were the first to tell others.</li>
+  <li>The hearers wondered, the shepherds praised, and Mary kept it all and thought it over. Her memory is the most likely source of Luke's account.</li>
+  <li>Luke gives no date. Shepherds in the fields do not settle the season, and 25 December is a tradition first found in the fourth century.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 2:8–20, especially (1) the inscriptions that call Augustus “savior” and his birthday “good news,” which the archive lacks; (2) the social standing of shepherds in the first century, since the rabbinic evidence is later; (3) Edersheim's Migdal Eder and Temple-flock argument; (4) the text of 2:14; (5) the season of the birth and the origin of 25 December.</li>
+  <li><b>From my own knowledge, not the archive:</b> the content of the Asia inscriptions; the sharp statement of the contrast between Caesar's titles and the angel's; the traditional Shepherds' Fields east of Bethlehem and all map coordinates; the glory absent from the Temple appearing in a field; the suggestion that some shepherds stayed with the flock; the link from this scene's ending to 24:52–53; counting “great joy to all the people” as a prediction.</li>
+  <li><b>Not verified:</b> that the Greek Old Testament of Isaiah 52:7 uses the angel's verb (the archive has it only in English); Farrar's tradition about Beth-zur; the manuscript letters for 2:14, given as Robertson and Plummer list them.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="07-angels-and-shepherds.md">Scene 7 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 7. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece ----------
+const stars = [[20,22],[66,58],[118,18],[150,96],[186,44],[232,14],[262,84],[306,30],[342,70],[384,20],[402,108],[40,120],[92,150],[204,140],[330,150]];
+const host = [];
+for (let r = 0; r < 4; r++) for (let k = 0; k < 13 - r; k++) host.push([34 + r * 14 + k * (352 - r * 28) / (12 - r), 118 + r * 14 + Math.abs(k - (12 - r) / 2) * 3]);
+const ttl = (i, x, name, sub) => `<g class="ttl pick" data-t="${i}" tabindex="0" role="button" aria-label="${name}: open this title"><rect x="${x}" y="30" width="124" height="48" rx="6"/><text class="big" x="${x + 62}" y="52" text-anchor="middle">${name}</text><text class="sm" x="${x + 62}" y="68" text-anchor="middle">${sub}</text></g>`;
+$("pic").innerHTML = `
+ <rect class="sky" x="0" y="0" width="420" height="240"/>
+ ${stars.map(s => `<circle class="star" cx="${s[0]}" cy="${s[1]}" r="1.6"/>`).join("")}
+ <path class="ground" d="M0 216 Q70 190 130 208 Q220 236 420 232 L420 380 L0 380Z"/>
+ <path class="road" d="M118 213 Q220 248 418 246"/>
+ <text class="sm mut" x="414" y="224" text-anchor="end">road to Jerusalem, 5 miles →</text>
+ <g class="town"><rect x="34" y="188" width="18" height="16"/><rect x="50" y="180" width="16" height="22"/><rect x="64" y="186" width="20" height="16"/><rect x="82" y="182" width="14" height="22"/><rect x="94" y="190" width="18" height="16"/></g>
+ <text class="big" x="30" y="172">Bethlehem</text>
+ <circle class="manger" id="manger" cx="104" cy="214" r="5.5"/>
+ <text class="sm off" id="l-manger" x="20" y="232">the sign: a baby in a manger</text>
+ <rect class="tower" id="tower" x="206" y="204" width="13" height="30"/><rect class="tower" x="203" y="199" width="19" height="6"/>
+ <text class="sm mut" x="213" y="194" text-anchor="middle">tower of the flock</text>
+ <g class="sheep">${[[236,318],[262,338],[300,346],[338,334],[366,316],[384,342],[250,356],[322,362],[356,358]].map(p => `<ellipse cx="${p[0]}" cy="${p[1]}" rx="8" ry="5"/>`).join("")}</g>
+ <ellipse class="glow off" id="glow" cx="300" cy="300" rx="92" ry="44"/>
+ <g class="shep" id="shep"><circle cx="282" cy="298" r="6.5"/><line x1="291" y1="286" x2="291" y2="308"/><circle cx="304" cy="304" r="6.5"/><circle cx="322" cy="296" r="6.5"/><line x1="331" y1="284" x2="331" y2="306"/></g>
+ <text class="sm mut" id="l-field" x="300" y="326" text-anchor="middle">shepherds on watch</text>
+ <g class="off" id="angel"><circle class="angel" cx="246" cy="270" r="9"/><text class="sm" x="246" y="254" text-anchor="middle">an angel</text></g>
+ <g class="off" id="g-titles">${ttl(0, 10, "Savior", "sōtēr")}${ttl(1, 148, "Christ", "Christos")}${ttl(2, 286, "Lord", "Kyrios")}
+  <text class="sm" x="210" y="100" text-anchor="middle">“born to you today, in David's city”</text>
+  <path class="ptr" d="M150 108 Q118 150 106 204"/>
+  <text class="sm mut" x="210" y="22" text-anchor="middle">select a title</text></g>
+ <g class="off host" id="host">${host.map(h => `<circle cx="${h[0].toFixed(1)}" cy="${h[1].toFixed(1)}" r="3.2"/>`).join("")}</g>
+ <g class="off" id="g-hymn"></g>
+ <g class="off" id="ripples"><circle class="ripple" cx="78" cy="206" r="34"/><circle class="ripple" cx="78" cy="206" r="58"/><circle class="ripple" cx="78" cy="206" r="84"/>
+  <text class="sm" x="12" y="140">all who heard wondered</text><text class="sm" x="12" y="156">Mary kept all these sayings</text></g>`;
+
+const HYMN = {
+ old: `<text class="hy" x="210" y="38" text-anchor="middle"><tspan class="k">Glory</tspan> · in the highest · to God</text><text class="hy" x="210" y="64" text-anchor="middle"><tspan class="k">Peace</tspan> · on earth · among men of his good will</text><text class="sm mut" x="210" y="88" text-anchor="middle">oldest manuscripts: two matched lines</text>`,
+ kjv: `<text class="hy" x="210" y="30" text-anchor="middle"><tspan class="k">Glory</tspan> to God in the highest,</text><text class="hy" x="210" y="52" text-anchor="middle">and on earth <tspan class="k">peace</tspan>,</text><text class="hy" x="210" y="74" text-anchor="middle"><tspan class="k">good will</tspan> toward men.</text><text class="sm mut" x="210" y="94" text-anchor="middle">later manuscripts and the King James: three lines</text>`
+};
+let reading = "old";
+const show = (id, on) => $(id).classList.toggle("off", !on);
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 8", h:"Night watch in David's pastures", p:"Shepherds are camped in the field outside Bethlehem, taking turns to watch the flock. Robertson: “In these very pastures David had fought the lion and the bear.” Edersheim places a watchtower, Migdal Eder, close to the town on the Jerusalem road, and argues that the flocks kept there were meant for the Temple's sacrifices. Robertson: “There is no way to tell.”", s:c("Robertson","rwp",1416,"lion and the bear") + " · " + c("Edersheim","elt",11326,"road to Jerusalem") + " · " + c("Edersheim","elt",11328,"Temple-sacrifices") + " · " + c("Robertson","rwp",1419,"temple sacrifices")},
+ {t:"Verse 9", h:"An angel beside them, and the glory around them", p:"The angel “stepped by their side.” The light is “the glory of the Lord,” the brightness that marked God's presence in the Old Testament. “They feared a great fear.” Henry notes they were “broad awake,” so they could not be mistaken about what they saw.", s:c("Robertson","rwp",1422,"Stood by them") + " · " + c("Plummer","plummer",9807,"heavenly brightness") + " · " + c("Robertson","rwp",1432,"feared a great fear") + " · " + c("Henry","henry",349,"broad awake")},
+ {t:"Verses 10–12", h:"Good news: a Savior, Christ the Lord, and a manger for a sign", p:"“Don't be afraid”: the third time an angel says it in Luke. “I bring you good news” is the verb behind the word “gospel.” Three titles follow; select each one in the picture. The sign points to Bethlehem: a newborn in swaddling bands, lying in a feeding trough. No other baby in town would be found there.", s:c("Plummer","plummer",9829,"i. 13, 30") + " · " + c("Robertson","rwp",1435,"good tidings of great joy") + " · " + c("Godet","godet1",6417,"manger for its cradle")},
+ {t:"Verses 13–14", h:"An army that announces peace", p:"“Host” is a soldiers' word. Bengel: “Here the army announces peace.” Use the two buttons above the picture to switch between the reading of the oldest manuscripts, two matched lines, and the King James reading, three lines. Edersheim compares the moment to the Temple, where the music broke out as the sacrifice was laid on the altar.", s:c("Robertson","rwp",1466,"Here the army") + " · " + c("Plummer","plummer",9921,"two members") + " · " + c("Godet","godet1",6487,"God takes pleasure in men") + " · " + c("Edersheim","elt",11357,"Temple-music")},
+ {t:"Verses 15–16", h:"“Come! let us go”: the search and the finding", p:"The sky is dark again. The shepherds were not ordered to go; they go at once. Luke's word “found” implies a search. Farrar and Edersheim picture the lamp at the entrance of the lodging place guiding them. There they find Mary, Joseph and the baby in the manger, as they were told.", s:c("Bruce","bruce",2235,"emotional particle") + " · " + c("Calvin","calvin1",5580,"expressly commanded") + " · " + c("Robertson","rwp",1505,"in Luke in the N.T.") + " · " + c("Farrar","farrar",3965,"lamp hung")},
+ {t:"Verses 17–20", h:"The news spreads; Mary keeps it; the shepherds go back singing", p:"The shepherds tell what was said about the child: the first people to pass the news on. Those who hear wonder. Mary “kept on keeping together all these things,” comparing them. The shepherds return to the flock, “glorifying and praising God,” with the angels' own word for praise. Edersheim thinks they later told it in the Temple courts.", s:c("Farrar","farrar",3969,"first Christian preachers") + " · " + c("Robertson","rwp",1514,"meat and") + " · " + c("JFB","jfb",397,"canticle") + " · " + c("Edersheim","elt",11398,"probably also in the Temple")}
+], (i) => {
+ show("glow", i === 1 || i === 2 || i === 3);
+ show("angel", i >= 1 && i <= 3);
+ show("g-titles", i === 2);
+ show("l-manger", i === 2 || i === 4);
+ show("host", i === 3);
+ show("g-hymn", i === 3);
+ show("ripples", i === 5);
+ show("l-field", i !== 4);
+ $("g-hymn").innerHTML = HYMN[reading];
+ $("tower").classList.toggle("on", i === 0);
+ $("manger").setAttribute("r", i === 2 || i === 4 ? 8 : 5.5);
+ $("shep").style.transform = i === 4 ? "translate(-176px,-76px)" : "";
+ $("l-field").textContent = i === 5 ? "back with the flock, praising" : "shepherds on watch";
+ document.querySelectorAll("#pic .ttl").forEach(t => t.classList.remove("on"));
+}, {unit:"Moment", next:"Next moment"});
+
+const TITLES = [
+ ["Verse 11 · first title", "Savior: one who rescues", "The first time the New Testament uses the word of Christ, and the only time in Luke's Gospel. Mary has already sung of “God my Savior.” People under Rome's rule called the emperor “Saviour”; here heaven gives the word to a newborn. <span class='src'>" + c("Plummer","plummer",9853,"used of Christ") + " · " + c("Robertson","rwp",1450,"came to call") + " · " + c("JFB","jfb",355,"born a Saviour") + "</span>"],
+ ["Verse 11 · second title", "Christ: the Anointed, the promised king", "“Christ” is Greek for the Hebrew “Messiah.” Kings, priests and prophets were anointed with oil. “In David's city” says which anointed one is meant: the heir of David promised by the prophets. <span class='src'>" + c("Farrar","farrar",3863,"Greek equivalent of Messiah") + " · " + c("Easton","easton",3313,"Anointed") + " · " + c("Plummer","plummer",9888,"King of Israel") + "</span>"],
+ ["Verse 11 · third title", "Lord: the title of God", "In the Greek Old Testament “Lord” stands for God's own name. Luke has used it of God all through chapter 1. Alford saw “no way of understanding this ‘Lord’ but as corresponding to the Hebrew Jehovah.” “Christ the Lord” occurs nowhere else in the New Testament. <span class='src'>" + c("JFB","jfb",357,"Alford") + " · " + c("Farrar","farrar",3871,"ineffable name") + " · " + c("Robertson","rwp",1454,"occurs nowhere else") + "</span>"]
+];
+for (const g of document.querySelectorAll("#pic .ttl")) {
+ const go = () => {
+  document.querySelectorAll("#pic .ttl").forEach(t => t.classList.toggle("on", t === g));
+  steps.custom(...TITLES[+g.dataset.t]);
+ };
+ g.addEventListener("click", go);
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+}
+for (const b of document.querySelectorAll("#readings button")) {
+ b.addEventListener("click", () => {
+  reading = b.dataset.r;
+  document.querySelectorAll("#readings button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+  steps.show(3);
+ });
+ b.setAttribute("aria-pressed", b.classList.contains("on"));
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["8", "“staying in the field”", "<i>agraulountes</i>", "Making the field their home: camping out. Only here in the New Testament. " + c("Robertson","rwp",1411,"Abiding in the field") + "; " + c("Bruce","bruce",2082,"passing the night in the open air")],
+ ["8", "“keeping watch by night”", "<i>phylassontes phylakas</i>", "Literally “watching watches”: they took turns through the night. " + c("Robertson","rwp",1418,"watched by turns") + "; " + c("Easton","easton",17975,"sunset and sunrise")],
+ ["9", "“stood by them”", "<i>epestē</i>", "“Stepped by their side.” A favorite word of Luke's, often used of angels. " + c("Robertson","rwp",1422,"Stood by them") + "; " + c("Bruce","bruce",2087,"angelic appearances")],
+ ["10", "“I bring you good news”", "<i>euangelizomai</i>", "The verb behind “gospel” and “evangelize.” Wycliffe: “I evangelize to you a great joy.” Common in Luke and Paul, almost absent from the other Gospels. First used in Luke at 1:19. " + c("Robertson","rwp",1435,"good tidings of great joy") + "; " + c("Plummer","plummer",9833,"Lk. and Paul")],
+ ["10", "“to all the people”", "<i>panti tō laō</i>", "“The people”: Israel first, and through Israel the world. " + c("Plummer","plummer",9844,"for all the people") + "; " + c("JFB","jfb",349,"to the whole people") + "; " + c("Calvin","calvin1",5282,"whole human race")],
+ ["12", "“a baby”", "<i>brephos</i>", "“A babe,” not “the babe”: it is the first they have heard of him. " + c("Plummer","plummer",9895,"Ye shall find a babe")],
+ ["13", "“the heavenly army”", "<i>stratias ouraniou</i>", "A military word. What they saw was part of heaven's whole host. " + c("Robertson","rwp",1465,"military term") + "; " + c("Plummer","plummer",9912,"partitive")],
+ ["15", "“this thing”", "<i>to rhēma touto</i>", "Literally “this word”: in Hebrew fashion, something said that has become something done. " + c("Robertson","rwp",1497,"This thing")],
+ ["16", "“found”", "<i>aneuran</i>", "Found after searching. Only Luke uses the verb. " + c("Robertson","rwp",1505,"in Luke in the N.T.") + "; " + c("Plummer","plummer",10061,"search in order to find")],
+ ["17", "“publicized widely”", "<i>egnōrisan</i>", "Made known, to the people of Bethlehem and not only to Mary and Joseph. " + c("Plummer","plummer",10065,"They made known")],
+ ["19", "“kept”", "<i>synetērei</i>", "“She kept on keeping together all these things.” " + c("Robertson","rwp",1513,"Kept (suneterei)")],
+ ["19", "“pondering”", "<i>symballousa</i>", "“Placing together for comparison.” A verb found only in Luke's writings. " + c("Robertson","rwp",1524,"Placing together for comparison") + "; " + c("Farrar","farrar",3992,"casting together")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.234, lat:31.777, r:"The Temple, about 5 miles north of Bethlehem. If these were Temple flocks, the shepherds would soon be in its courts; Edersheim thinks they told their story there. " + c("Easton","easton",2264,"5 miles") + "; " + c("Edersheim, <i>Social Life</i>","esocial",2200,"effectual heralds"), o:[10,4,"start"]},
+ {n:"Migdal Eder (site uncertain)", lon:35.207, lat:31.722, r:"“The tower of the flock,” a shepherds' watchtower named in Genesis 35:21, “close by Bethlehem, on the road to Jerusalem.” Its exact site is not known. " + c("Edersheim, <i>Social Life</i>","esocial",2159,"road to Jerusalem") + "; " + c("Easton","easton",17547,"Edar (Gen. 35:21)"), o:[10,-2,"start"]},
+ {n:"Bethlehem", lon:35.203, lat:31.705, r:"“David's city,” on the ridge, with terraced slopes below. The shepherds “go across” to it and search for the manger. " + c("Edersheim","elt",11385,"terraced height") + "; " + c("Plummer","plummer",10040,"intervening"), o:[-10,4,"end"]},
+ {n:"Fields shown today", lon:35.226, lat:31.703, r:"“The same country”: the pastures round Bethlehem, where David fought the lion and the bear. The fields traditionally shown lie east of the town <span class='flag'>Not from the archive</span>. " + c("Barnes","barnes",747,"Round about Bethlehem") + "; " + c("Plummer","plummer",9741,"David spent") + "; " + c("Farrar","farrar",3803,"David had been"), o:[10,16,"start"]}
+], {route:["Jerusalem", "Migdal Eder (site uncertain)", "Bethlehem"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God announces his Son to the lowly first.", "He had “many honorable and distinguished witnesses” and chose “shepherds, persons of humble rank.” " + c("Calvin","calvin1",5199,"humble rank") + " The angel “sought not for Scribes and Pharisees.” " + c("Chrysostom","catena",855,"sought not for Scribes") + " It is part of Christ's “emptying of himself.” " + c("Calvin","calvin1",5203,"emptying of")],
+ ["The baby is already Savior, Messiah and Lord.", "“Not One who shall be a Saviour, but ‘born a Saviour.’” " + c("JFB","jfb",355,"born a Saviour") + " “Savior” names what he does; “Lord,” the dignity of who he is. " + c("Catena","catena",863,"dignity of the person")],
+ ["The news is “to you.”", "“To you men, not to us angels.” " + c("Henry","henry",353,"Isa. ix. 6") + " First to Israel, then to “the whole human race.” " + c("Calvin","calvin1",5282,"whole human race") + "; " + c("Clarke","clarke",716,"to the Jews first")],
+ ["Glory above, peace below.", "God “first brings Angels down to men, and then brings men up to heaven.” " + c("Chrysostom","catena",899,"brings Angels down") + " Christ “has reconciled us by Himself to God.” " + c("Cyril","catena",891,"reconciled us") + " Angels were once sent to punish; now they sing. " + c("Chrysostom","catena",885,"sent to punish") + " “Peace is here put for all good.” " + c("Henry","henry",355,"Peace is here put for all good")],
+ ["A whole army bears witness.", "Two or three witnesses settle a matter among men; here is a host. " + c("Calvin","calvin1",5342,"heavenly host") + " And it is “an army celebrating peace.” " + c("JFB","jfb",373,"an army celebrating peace")],
+ ["Faith goes and looks.", "They do not say “let us see whether,” but “let us see this thing that has happened.” " + c("JFB","jfb",381,"no misgivings") + " What they found was, in Calvin's words, “a revolting sight,” a king in a stable; it did not shake them. " + c("Calvin","calvin1",5609,"revolting sight") + " “No one indolently seeks after Christ.” " + c("Ambrose","catena",911,"no one indolently")],
+ ["Mary keeps and weighs.", "“Meditation is the best help to memory.” " + c("Henry","henry",361,"Meditation is the best help to memory") + " Ambrose, a Catholic voice in the Catena, dwells on her modest silence. " + c("Catena","catena",921,"from the shepherds Mary increases her faith") + " Calvin, a Protestant one, on her as an example for every believer. " + c("Calvin","calvin1",5653,"published to others") + " Both rest on the verse."],
+ ["Shepherds for the Shepherd.", "The Fathers saw a fitness: news of “the Chief Shepherd” comes to shepherds, at the birth of the one who would say “I am the good Shepherd.” " + c("Catena","catena",867,"Chief Shepherd") + "; " + c("Theophylact","catena",875,"good Shepherd") + " Farrar hints at another: the birth of “the Lamb of God” told first to shepherds. " + c("Farrar","farrar",3806,"Lamb of God") + " These are reflections, not Luke's statement."],
+ ["Only Luke tells it.", "Matthew has the other visitors: the news came “to the wise men, who were Gentiles, by a star,” and “to the shepherds, who were Jews, by an angel.” " + c("Henry","henry",347,"wise men, who were Gentiles") + " The angels' words come back at the entry to Jerusalem: “Peace in heaven, and glory in the highest” (19:38). " + c("TSK","tsk",195,"19:38")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why shepherds?", "Luke does not say. They were near, awake, and of no standing: the first case of “good news to the poor.” Edersheim adds that these probably kept the Temple's sacrificial flocks, at the place where Jewish tradition expected the Messiah to be revealed.", c("Calvin","calvin1",5199,"humble rank") + "; " + c("Godet","godet1",6357,"preached to the poor") + "; " + c("Edersheim","elt",11323,"Migdal Eder")],
+ ["Were shepherds really outcasts?", "Scripture honors the shepherd. Later rabbinic sayings class the trade with thieves and bar shepherds from giving evidence. Edersheim thinks those sayings did not apply to keepers of Temple flocks. Either way they were poor men without rank.", c("Godet","godet1",6366,"admitted as witnesses") + "; " + c("Edersheim","elt",11329,"not ordinary shepherds") + "; " + c("Edersheim, <i>Social Life</i>","esocial",4965,"thieves") + "; " + c("Smith","smith",13936,"without a shepherd")],
+ ["Does this prove Jesus was not born in December?", "No, and it does not prove that he was. Many older commentators argued that flocks were indoors in winter. Edersheim answers that the Temple flocks near Bethlehem were out all year. Plummer: the data leave us “in our original uncertainty.”", c("Clarke","clarke",700,"presumptive argument") + "; " + c("Edersheim","elt",11334,"all the year round") + "; " + c("Plummer","plummer",9775,"original uncertainty")],
+ ["Where does 25 December come from?", "It cannot be traced before the fourth century and was adopted first in the western church. Edersheim defends it and calls the objection from the shepherds “utterly untenable”; most of the archive's writers leave the date open.", c("Plummer","plummer",9783,"fourth century") + "; " + c("Edersheim","elt",72767,"utterly untenable") + "; " + c("Barnes","barnes",751,"exact time of his birth is unknown")],
+ ["Was the angel Gabriel?", "Luke does not name him, and the Greek says “an angel.” Henry: that it was Gabriel “is not certain.”", c("Henry","henry",351,"Gabriel") + "; " + c("Godet","godet1",6395,"an angel")],
+ ["What is “the glory of the Lord”?", "A visible brightness that marks God's presence, as at Sinai and in the tabernacle. A rabbinic saying held that wherever the angel Michael appears, “there also is the glory of the Shekhinah.”", c("Plummer","plummer",9807,"heavenly brightness") + "; " + c("Barnes","barnes",759,"splendid appearance") + "; " + c("Edersheim","elt",11559,"Michael appears")],
+ ["Did the angels sing?", "Luke says they were “praising God and saying.” The words fall into poetic lines and the commentators call it a hymn.", c("JFB","jfb",377,"Hebrew parallelism") + "; " + c("Bruce","bruce",2193,"refrain")],
+ ["Is it “good will toward men” or “peace to men of good will”?", "The oldest manuscripts read “peace among men of [his] good will,” meaning people on whom God's favor rests. The King James follows later manuscripts. Either way the good will is God's.", c("Robertson","rwp",1478,"oldest and best uncials") + "; " + c("Plummer","plummer",9982,"Divine favour") + "; " + c("Calvin","calvin1",5417,"source of peace")],
+ ["If Jesus brought peace, why is there still war?", "The angels meant peace with God and the peace that grows from it. Farrar: they sang of an ultimate peace, but also of “the peace which passeth understanding.” Jesus himself said he had not come to bring an easy peace (12:51).", c("Calvin","calvin1",5383,"the earth is at peace") + "; " + c("Farrar","farrar",3931,"ultimate Peace") + "; " + c("Farrar","farrar",3936,"As regards earthly peace")],
+ ["How did the shepherds find the right baby?", "They were told the town and the sign, and they searched. Edersheim argues they could not have “roused every household in Bethlehem,” so the place was a public lodging with a lamp at its entrance. Henry supposes the angel said more than Luke records.", c("Edersheim","elt",11595,"Geikie's theory") + "; " + c("Edersheim","elt",11386,"hostelry") + "; " + c("Henry","henry",357,"stable of such an inn")],
+ ["Did they leave the sheep?", "Luke does not say. JFB assumes they left them “in a transport,” as the Samaritan woman left her water jar. They watched in turns, so some may have stayed <span class='flag'>My observation</span>.", c("JFB","jfb",385,"left her water-pot") + "; " + c("Barnes","barnes",753,"by turns")],
+ ["How does Luke know what Mary was thinking?", "The natural answer is that it came from Mary, directly or through people close to her.", c("Plummer","plummer",10084,"From whom could") + "; " + c("Robertson","rwp",1523,"not Luke have seen it") + "; " + c("Godet","godet1",6577,"first and real author")]
+]);
+
+// ---------- Callbacks ----------
+const ot = (name, key, line, k) => "<br><span class='src'>" + c(name, key, line, k) + "</span>";
+Scene.rows("callbacks", [
+ ["2:11", "Isaiah 9:6" + ot("Isaiah","isa",914,"Isaiah 9:6-7"), "“A child is born to us.” The angel: “born to you today.”", "Fulfillment"],
+ ["2:14", "Isaiah 9:6–7" + ot("Isaiah","isa",914,"Isaiah 9:6-7"), "“Prince of Peace... of peace there shall be no end.” JFB: he is already “our peace.” " + c("JFB on Isaiah","isa",964,"our peace"), "Fulfillment"],
+ ["2:11", "Micah 5:2; 2 Samuel 7:12–16" + ot("Micah","mic",155,"Micah 5:2") + ot("2 Samuel","sam2",129,"2 Samuel 7:12-16"), "“In David's city”: the ruler from Bethlehem and the heir of David's throne, now said aloud by the angel. JFB: “where prophecy bade us look for Him.” " + c("JFB","jfb",353,"historic moorings"), "Fulfillment (from Scenes 3 and 6)"],
+ ["2:10", "Isaiah 52:7" + ot("Isaiah","isa",3721,"Isaiah 52:7"), "“Him who brings good news, who publishes peace... who proclaims salvation”: the three notes of the angel's message in one verse. " + c("JFB on Isaiah","isa",3757,"Lu 2:10, 11") + "; " + c("Farrar","farrar",3831,"Is. Iii. 7"), "Echo"],
+ ["2:10", "Isaiah 61:1" + ot("Isaiah","isa",4796,"Isaiah 61:1-3"), "“To preach good news to the humble.” The same verb; Jesus reads this verse at Nazareth (4:18). " + c("Robertson","rwp",1444,"The other Gospels"), "Echo. Not yet in the index for this verse"],
+ ["2:8", "1 Samuel 16:11" + ot("1 Samuel","sam1",647,"1 Samuel 16:11"), "“There remains yet the youngest. Behold, he is keeping the sheep.” David, thought “the most unfit,” is fetched from the flock at Bethlehem. Now shepherds of the same fields are fetched to see his heir. " + c("JFB on 1 Samuel","sam1",671,"most unfit"), "Pattern"],
+ ["2:8", "1 Samuel 17:34–35; Psalm 78:70–71", "David kills the lion and the bear for a lamb; God takes him “from following the ewes” to shepherd Israel. " + c("Robertson","rwp",1416,"lion and the bear") + "; " + c("TSK","tsk",183,"Ps 78:70,71"), "Pattern. Not yet in the index; not in the archive's Old Testament files"],
+ ["2:8", "Micah 4:8; Genesis 35:21" + ot("Micah","mic",96,"Micah 4:8"), "“You, tower of the flock... to you it will come.” Jewish tradition expected the Messiah to be revealed from Migdal Eder. But in Micah's own sentence the tower is Jerusalem, and Luke mentions no tower. " + c("Edersheim","elt",11323,"Migdal Eder") + "; " + c("TSK on Micah","mic",153,"Targumist") + "; " + c("Henry on Micah","mic",119,"some conjecture") + "; " + c("JFB on Micah","mic",133,"Jerome takes") + "; " + c("Clarke on Micah","mic",147,"Newcome"), "Questioned: Jewish background, not an allusion Luke signals"],
+ ["2:13–14", "Isaiah 6:3" + ot("Isaiah 6","isa",557,"Isaiah 6:5"), "The seraphim's hymn in Isaiah's vision. Edersheim: then it announced “the Kingdom coming; now that of the King come.” " + c("Edersheim","elt",11374,"Isaiah's rapt vision"), "Echo. Not yet in the index"],
+ ["2:9", "Exodus 16:10; 24:17; 40:34", "The glory of the Lord at Sinai and in the tabernacle. " + c("Plummer","plummer",9807,"heavenly brightness") + "; " + c("Farrar","farrar",3822,"Shechinah"), "Pattern. Not yet in the index"],
+ ["2:8–9", "Exodus 3:1–2", "Moses was keeping sheep when the angel of the Lord appeared with news of rescue. " + c("Henry","henry",349,"Moses and David"), "Pattern. Not yet in the index"],
+ ["2:8–20", "Ezekiel 34:11–16; Isaiah 40:11" + ot("Ezekiel","ezek",1018,"Ezekiel 34:11-16") + ot("Isaiah","isa",2795,"Isaiah 40:11"), "God himself as shepherd of his flock. The Fathers' reading of the scene; Luke draws on these passages at chapter 15.", "Theme"],
+ ["2:19", "Genesis 37:11", "Jacob “kept the saying in mind,” as Mary does. " + c("Farrar","farrar",3993,"Gen. xxxvii. 11"), "Pattern. Not yet in the index"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Night watch", "Begin in the dark with ordinary work: counting the flock, taking a turn on watch, Bethlehem's lamps on the ridge. The player has seen the quiet birth and knows more than the shepherds do."],
+ ["The tower of the flock", "A watchtower on the Jerusalem road as the setting. Examining a lamb could open the ledger entry on Migdal Eder and the Temple flocks, marked as likely, not certain."],
+ ["Three titles", "As the angel speaks, Savior, Christ and Lord can each be examined: what each meant to a Jew, and what “savior” meant in the emperor's world."],
+ ["Find the sign", "The player is given only what the shepherds were given: a town, a newborn, swaddling bands, a manger. A short search through crowded Bethlehem by lamplight, ending at the lodging place of Scene 6."],
+ ["Two readings", "Outside the story, a manuscript puzzle: one letter at the end of a Greek word turns “good will toward men” into “men of good will.” The player sees why translations differ."],
+ ["Three responses", "The townspeople wonder and move on; the shepherds go back singing; Mary says nothing. The player chooses what to do with what they have seen."],
+ ["Mary's memory", "A journal that fills across the birth stories: Gabriel's words, Elizabeth's greeting, the shepherds' report, later Simeon's warning. At 2:51 the phrase returns."],
+ ["The song comes back", "Mark the hymn so the player recognizes it at 19:38, when a crowd outside Jerusalem shouts “peace in heaven, and glory in the highest.”"],
+ ["Back to the flock", "The scene ends with men returning to work, praising. If they are Temple shepherds, their next trip to Jerusalem is the bridge to Scene 8."]
+]);
+
+// ---------- Sources ----------
+Scene.sources("srcs", {
+ web:"The passage; 1:47 and 2:51", kjv:"The passage", grc:"The passage in Greek",
+ rwp:"Greek words; “Savior” and the emperor; the text of 2:14; Mary's “Baby Book”",
+ plummer:"Exegesis; the season and 25 December; “Christ the Lord”; the manuscripts of 2:14",
+ godet1:"Shepherds' standing; the hymn in its traditional reading; Mary as source",
+ farrar:"The Shechinah; peace; the hymn; “first Christian preachers”",
+ bruce:"Greek particles; the two shapes of the hymn",
+ calvin1:"Why shepherds; the sign; peace; Mary",
+ henry:"The choir of angels; Isaiah 9:6; the three responses",
+ jfb:"The titles; the sign as contrast; first evangelists",
+ clarke:"The season; the titles",
+ barnes:"The season; the shepherds' character",
+ catena:"Ambrose, Chrysostom, Cyril, Origen, Theophylact, Gregory",
+ tsk:"Cross-references",
+ elt:"Migdal Eder, Temple flocks, the season, the hymn and Temple music",
+ esocial:"The Mishnah on Migdal Eder; shepherds among despised trades",
+ war:"Herod's temple to Caesar at Caesarea",
+ ramsayb:"Mary's point of view; the season",
+ easton:"Christ, Watches, Towers, Bethlehem",
+ smith:"The shepherd of Judea",
+ isa:"Isaiah 9:6–7; 52:7; 61:1; 6; 40:11", mic:"Micah 4:8 and 5:2", sam1:"David the shepherd", sam2:"The promise to David", ezek:"God as shepherd"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
