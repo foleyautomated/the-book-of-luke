@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 8 breakdown</title>
+<meta name="description" content="Jesus is named, his mother is purified and he is presented in the Temple, where Simeon and Anna recognize him. Walk the family through the Court of the Women step by step, from the poor's offering to the Nunc Dimittis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a schematic plan of the Court of the Women, with the family, Simeon and Anna moving through it */
+#pic .inner{fill:light-dark(#e6dcc4,#17120c);stroke:currentColor;stroke-width:1.2}
+#pic .court{fill:light-dark(#fffaf0,#2c251b);stroke:currentColor;stroke-width:1.6}
+#pic .col{fill:none;stroke:currentColor;stroke-width:.8;stroke-dasharray:2 4;opacity:.6}
+#pic .ch{fill:none;stroke:currentColor;stroke-width:.8;opacity:.6}
+#pic .stp{stroke:currentColor;stroke-width:.8;opacity:.7}
+#pic .gate{fill:var(--c4)}
+#pic .tr{fill:light-dark(#fffaf0,#2c251b);stroke:currentColor;stroke-width:1}
+#pic .tr.on{fill:var(--red);stroke:var(--red)}
+#pic .hl{fill:none;stroke:var(--red);stroke-width:2}
+#pic .ray{stroke:var(--c4);stroke-width:2;stroke-linecap:round}
+#pic .sw{stroke:var(--red);stroke-width:2.4;stroke-linecap:round}
+#pic .fam{fill:var(--red)}
+#pic .sim{fill:var(--c1)}
+#pic .ann{fill:var(--c3)}
+#pic .path{fill:none;stroke:var(--red);stroke-width:1.4;stroke-dasharray:4 4}
+#pic text{font-size:10.5px}
+#pic .cap{font-size:12px;font-weight:700}
+#pic .dim{opacity:.72}
+.hint{font-size:13px;opacity:.8;margin:10px 0 0;max-width:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:8px 0 0}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--k)}
+@media(min-width:761px){#moves .steps{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+@media(min-width:901px){#pair .names{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 8 of 94</p>
+   <h1>A poor couple keeps the law, and two people who have waited all their lives see the world's salvation in a six-week-old</h1>
+   <p class="lede">Jesus is circumcised and named. At forty days his parents bring him to the Temple with the cheapest offering the law allows. No priest notices. Simeon and Anna do. Simeon sings that this child is a light for the nations, and then warns Mary what it will cost.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 2:21–40</dd>
+    <dt>Setting</dt><dd>Bethlehem (day 8); the Temple in Jerusalem, most likely the Court of the Women (day 40); then Nazareth</dd>
+    <dt>People</dt><dd>The infant Jesus, Mary, Joseph, Simeon, Anna, and those “looking for redemption”</dd>
+    <dt>When</dt><dd>About 6–4 BC, under Herod the Great</dd>
+    <dt>Fulfills</dt><dd>Gabriel's word in 1:31; Isaiah 42:6, 49:6 and 52:10 (a light for the nations); Isaiah 8:14–15 (the stone many fall over). Keeps Leviticus 12 and Exodus 13.</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Plan of the Court of the Women, with the family's path">
+    <svg id="pic" viewBox="0 0 360 300" role="img" aria-label="A schematic floor plan of the Court of the Women in the Temple, west at the top. Dots for the family, Simeon and Anna move as you step through the visit: the north gate, the third trumpet chest, the Nicanor Gate steps, and the middle of the court where Simeon takes the child."></svg>
+    <div class="key"><span style="--k:var(--red)">Mary, Joseph and the child</span><span style="--k:var(--c1)">Simeon</span><span style="--k:var(--c3)">Anna</span></div>
+    <p class="hint">Use the buttons or dots to walk through the visit. The plan is schematic. The court's shape, gates, steps and thirteen chests follow Edersheim; where each chest stood, and where in the court Simeon met the family, is not known. <span class="flag">Positions are my placement</span></p>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#rites">Three rites</a><a href="#history">History</a><a href="#song">The song</a><a href="#pair">Simeon and Anna</a><a href="#culture">Culture</a><a href="#age">Anna's age</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>“Law” occurs five times in this chapter (<a class="cite" data-src="rwp" data-line="1549" data-k="occurs in this chapter five times">Robertson</a>), and all five are in these verses. Three differences to notice. In verse 22 the World English Bible has “their purification” and the King James “her”: “The old manuscripts have ‘their’” (<a class="cite" data-src="rwp" data-line="1536" data-k="old manuscripts have">Robertson</a>; <a class="cite" data-src="plummer" data-line="10245" data-k="Complutensian">Plummer</a>). In verse 33 the oldest manuscripts have “his father and his mother” (<a class="cite" data-src="farrar" data-line="4168" data-k="undoubted reading">Farrar</a>). In verse 37 the King James gives Anna's age as about eighty-four; the World English Bible makes it eighty-four years of widowhood (see <a href="#age">Anna's age</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>21</b>When eight days were fulfilled for the circumcision of the child, his name was called Jesus, which was given by the angel before he was conceived in the womb. <b>22</b>When the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem to present him to the Lord <b>23</b>(as it is written in the law of the Lord, “Every male who opens the womb shall be called holy to the Lord”), <b>24</b>and to offer a sacrifice according to that which is said in the law of the Lord, “A pair of turtledoves, or two young pigeons.” <b>25</b>Behold, there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, looking for the consolation of Israel, and the Holy Spirit was on him. <b>26</b>It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord’s Christ. <b>27</b>He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, <b>28</b>then he received him into his arms and blessed God, and said, <b>29</b>“Now you are releasing your servant, Master, according to your word, in peace; <b>30</b>for my eyes have seen your salvation, <b>31</b>which you have prepared before the face of all peoples; <b>32</b>a light for revelation to the nations, and the glory of your people Israel.” <b>33</b>Joseph and his mother were marveling at the things which were spoken concerning him. <b>34</b>Simeon blessed them, and said to Mary, his mother, “Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against. <b>35</b>Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.” <b>36</b>There was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Asher (she was of a great age, having lived with a husband seven years from her virginity, <b>37</b>and she had been a widow for about eighty-four years), who didn’t depart from the temple, worshiping with fastings and petitions night and day. <b>38</b>Coming up at that very hour, she gave thanks to the Lord, and spoke of him to all those who were looking for redemption in Jerusalem. <b>39</b>When they had accomplished all things that were according to the law of the Lord, they returned into Galilee, to their own city, Nazareth. <b>40</b>The child was growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="108-L127">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>21</b>And when eight days were accomplished for the circumcising of the child, his name was called JESUS, which was so named of the angel before he was conceived in the womb. <b>22</b>And when the days of her purification according to the law of Moses were accomplished, they brought him to Jerusalem, to present him to the Lord; <b>23</b>(As it is written in the law of the Lord, Every male that openeth the womb shall be called holy to the Lord;) <b>24</b>And to offer a sacrifice according to that which is said in the law of the Lord, A pair of turtledoves, or two young pigeons. <b>25</b>And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him. <b>26</b>And it was revealed unto him by the Holy Ghost, that he should not see death, before he had seen the Lord’s Christ. <b>27</b>And he came by the Spirit into the temple: and when the parents brought in the child Jesus, to do for him after the custom of the law, <b>28</b>Then took he him up in his arms, and blessed God, and said, <b>29</b>Lord, now lettest thou thy servant depart in peace, according to thy word: <b>30</b>For mine eyes have seen thy salvation, <b>31</b>Which thou hast prepared before the face of all people; <b>32</b>A light to lighten the Gentiles, and the glory of thy people Israel. <b>33</b>And Joseph and his mother marvelled at those things which were spoken of him. <b>34</b>And Simeon blessed them, and said unto Mary his mother, Behold, this child is set for the fall and rising again of many in Israel; and for a sign which shall be spoken against; <b>35</b>(Yea, a sword shall pierce through thy own soul also,) that the thoughts of many hearts may be revealed. <b>36</b>And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity; <b>37</b>And she was a widow of about fourscore and four years, which departed not from the temple, but served God with fastings and prayers night and day. <b>38</b>And she coming in that instant gave thanks likewise unto the Lord, and spake of him to all them that looked for redemption in Jerusalem. <b>39</b>And when they had performed all things according to the law of the Lord, they returned into Galilee, to their own city Nazareth. <b>40</b>And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="108-L127">Source text</a> · <a class="cite" data-src="grc" data-line="108-L127">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 21</div><h3>Named</h3><p>On the eighth day the child is circumcised and given the name Gabriel announced: Jesus. The naming was part of the ceremony (<a class="cite" data-src="rwp" data-line="1531" data-k="naming was a part">Robertson</a>).</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 22–24</div><h3>Presented</h3><p>At forty days the family goes up to the Temple: the mother's offering of two birds, and the firstborn son presented to the Lord.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 25–35</div><h3>Recognized by Simeon</h3><p>Led by the Spirit, Simeon takes the child in his arms, sings the Nunc Dimittis, blesses the parents, and warns Mary.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 36–38</div><h3>Announced by Anna</h3><p>A very old prophetess comes up “at that very hour,” gives thanks, and keeps telling those who are waiting.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 39–40</div><h3>Home, and growing</h3><p>With the whole law kept, Luke moves to Nazareth. One verse covers the years until he is twelve.</p></div>
+ </div>
+ <p class="src">Plummer calls the Temple visit “a triplet”: the ceremony, Simeon, Anna (<a class="cite" data-src="plummer" data-line="10221" data-k="we have a triplet">Plummer</a>).</p>
+</div></section>
+
+<section id="rites" class="band"><div class="wrap">
+ <h2>Luke tells three separate rites as one family visit</h2>
+ <p>“The purification concerned the mother, the presentation the son” (<a class="cite" data-src="rwp" data-line="1552" data-k="purification concerned the mother">Robertson</a>). Circumcision came first; then “Two other legal ordinances still remained to be observed” (<a class="cite" data-src="elt" data-line="11746" data-k="Two other legal ordinances">Edersheim</a>). When a mother lived near enough to come herself, the last two “would be combined” (<a class="cite" data-src="elt" data-line="11776" data-k="convenient distance">Edersheim</a>).</p>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">Day 8</div><p><b>Circumcision and naming.</b> For the child. The sign of God's covenant with Abraham (<a class="cite" data-src="gen" data-line="2458" data-k="Genesis 17:12">Gen 17:12</a>; <a class="cite" data-src="lev" data-line="186" data-k="Leviticus 12:2-6">Lev 12:3</a>). It meant “voluntary subjection to the conditions of the Law” (<a class="cite" data-src="elt" data-line="11739" data-k="first of these was Circumcision">Edersheim</a>). He “received the Angel-given name Jeshua” (<a class="cite" data-src="elt" data-line="11745" data-k="Angel-given name Jeshua">Edersheim</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">Day 31+</div><p><b>Redemption of the firstborn.</b> For a firstborn son. God claimed Israel's firstborn at the Passover (<a class="cite" data-src="exod" data-line="369" data-k="Exodus 12:1-14:31">Exod 13:2, 12</a>); each was bought back for five shekels (Num 18:15–16). The child was formally presented to a priest and two short blessings were said (<a class="cite" data-src="elt" data-line="11785" data-k="formal presentation of the child">Edersheim</a>). The earliest day was the thirty-first (<a class="cite" data-src="elt" data-line="11751" data-k="thirty-one days">Edersheim</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">Day 40</div><p><b>Purification of the mother.</b> For Mary. Seven days and thirty-three more, “forty days in all” (<a class="cite" data-src="clarke" data-line="798" data-k="forty days in all">Clarke</a>; <a class="cite" data-src="lev" data-line="186" data-k="Leviticus 12:2-6">Lev 12:2–6</a>). Then a burnt offering and a sin offering: a lamb and a bird, or for the poor two birds (<a class="cite" data-src="lev" data-line="303" data-k="Leviticus 12:8">Lev 12:8</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>The firstborn belonged to God</h3>
+   <p>When the angel struck Egypt's firstborn he spared Israel's, and God claimed them (<a class="cite" data-src="calvin1" data-line="6282" data-k="slew all the first-born of Egypt">Calvin</a>). At first the eldest son was the family's priest; then the tribe of Levi took that place (<a class="cite" data-src="easton" data-line="6602" data-k="office of the priesthood">Easton</a>; <a class="cite" data-src="barnes" data-line="853" data-k="office of priests">Barnes</a>), and every other firstborn son was redeemed “as an acknowledgment that the rights of Jehovah had not lapsed” (<a class="cite" data-src="plummer" data-line="10339" data-k="primitive priesthood">Plummer</a>).</p>
+   <p>The price, in the sources' own money: “about ten or twelve shillings” (<a class="cite" data-src="elt" data-line="11762" data-k="ten or twelve shillings">Edersheim</a>), “about 15 shillings” (<a class="cite" data-src="farrar" data-line="4060" data-k="about 15 shillings">Farrar</a>), “about two dollars and a half” (<a class="cite" data-src="rwp" data-line="1544" data-k="cost was about two">Robertson</a>). The child had to be his mother's firstborn, neither parent of Levi's tribe, and free of the blemishes that barred a priest (<a class="cite" data-src="elt" data-line="11751" data-k="thirty-one days">Edersheim</a>).</p>
+   <p>The parents did more than the minimum. “The redemption could be made from any priest, and attendance in the Temple was not requisite” (<a class="cite" data-src="elt" data-line="11763" data-k="attendance in the Temple was not requisite">Edersheim</a>); “The law did not require that the child be brought to Jerusalem” (<a class="cite" data-src="rwp" data-line="1551" data-k="law did not require">Robertson</a>). For Luke “the presentation is the main fact here” (<a class="cite" data-src="plummer" data-line="10336" data-k="presentation is the main">Plummer</a>).</p></div>
+  <div><h3>The birds were for Mary, not for the baby</h3>
+   <p>“This is Mary's offering for her own purification: it has nothing to do with the ransom of the firstborn” (<a class="cite" data-src="plummer" data-line="10370" data-k="ransom of the firstborn">Plummer</a>; so <a class="cite" data-src="calvin1" data-line="6299" data-k="ceremony of purification">Calvin</a>). The uncleanness was ritual, not moral: “there could be no moral defilement in the case” (<a class="cite" data-src="clarke" data-line="800" data-k="no moral defilement">Clarke</a>). The offering was “primarily of a sin-offering for the Levitical defilement symbolically attaching to the beginning of life, and a burnt-offering, that marked the restoration of communion with God” (<a class="cite" data-src="elt" data-line="11795" data-k="primarily of a sin-offering">Edersheim</a>).</p>
+   <h3>Was the five shekels paid?</h3>
+   <p>Luke does not mention it. Henry guesses that “in case of poverty the priest was allowed to take less, or perhaps nothing” (<a class="cite" data-src="henry" data-line="378" data-k="priest was allowed to take less">Henry</a>). Edersheim and Clarke assume it was paid (<a class="cite" data-src="clarke" data-line="844" data-k="five shekels">Clarke</a>). Verse 39, “all things that were according to the law,” favors payment.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The people who recognized him held no office</h2>
+ <div class="two">
+  <div><h3>When</h3>
+   <p>Eight days after the birth, then forty: “On the fortieth day after the birth… the rite of purification was necessary to be performed” (<a class="cite" data-src="calvin1" data-line="6231" data-k="On the fortieth day">Calvin</a>). The year follows the birth: about 6–4 BC, in the last years of Herod the Great. Jerusalem was then “the city of Herod, and the stronghold of Pharisaism,” so Anna's news traveled “in whispers and with bated breath” (<a class="cite" data-src="elt" data-line="11986" data-k="whispers and with bated breath">Edersheim</a>).</p>
+   <h3>A quiet circle in Jerusalem</h3>
+   <p>Simeon and Anna are “representatives of real piety in this time of spiritual dearth and deadness” (<a class="cite" data-src="rwp" data-line="1574" data-k="representatives of real piety">Robertson</a>), part of “a nucleus of old saints in Jerusalem” (<a class="cite" data-src="rwp" data-line="1741" data-k="nucleus of old">Robertson</a>). They show “that Judaism was still a living religion to those who made the most of their opportunities” (<a class="cite" data-src="plummer" data-line="10224" data-k="still a living religion">Plummer</a>). Rabbinic writings never mention the group, yet “they were the salt which preserved the mass” (<a class="cite" data-src="elt" data-line="11980" data-k="they were the salt">Edersheim</a>). Godet: “The Pharisees expected an outward triumph from the Messiah; the Sadducees expected nothing; between them were the true faithful” (<a class="cite" data-src="godet1" data-line="6987" data-k="divided into three parties">Godet</a>).</p>
+   <p>Few or many? Few, say <a class="cite" data-src="calvin1" data-line="6785" data-k="small number of the godly">Calvin</a> and <a class="cite" data-src="henry" data-line="427" data-k="yet but a few">Henry</a>; “perhaps many,” says <a class="cite" data-src="elt" data-line="11979" data-k="perhaps many such">Edersheim</a>.</p>
+   <h3>The Spirit returns</h3>
+   <p>“Thus was the Spirit, after a dreary absence of nearly four hundred years, returning to the Church” (<a class="cite" data-src="jfb" data-line="417" data-k="nearly four hundred years">JFB</a>). Luke names the Holy Spirit three times in verses 25–27. <span class="flag">My count</span></p></div>
+  <div><h3>Who was Simeon?</h3>
+   <p>Luke says “a man in Jerusalem.” Nothing more.</p>
+   <p><b>The son of the great teacher Hillel, father of Gamaliel?</b> Clarke and Henry report the idea (<a class="cite" data-src="clarke" data-line="818" data-k="son to the famous Hillel">Clarke</a>; <a class="cite" data-src="henry" data-line="391" data-k="son of Hillel">Henry</a>). Against it: “nothing is certainly known of him but what is here related” (<a class="cite" data-src="barnes" data-line="873" data-k="nothing is certainly known">Barnes</a>); the link is “precarious, the name being exceedingly common” (<a class="cite" data-src="plummer" data-line="10402" data-k="precarious">Plummer</a>); it “cannot be” him (<a class="cite" data-src="farrar" data-line="4077" data-k="cannot be Rabban">Farrar</a>); “unsupported” (<a class="cite" data-src="elt" data-line="12119" data-k="unsupported">Edersheim</a>).</p>
+   <p><b>Old?</b> Luke never says so. Verse 29 “does not necessarily imply that Symeon is very old” (<a class="cite" data-src="plummer" data-line="10407" data-k="does not necessarily imply">Plummer</a>); the idea of extreme age “is not derived from Scripture” (<a class="cite" data-src="farrar" data-line="4119" data-k="notion of his extreme age">Farrar</a>). Still likely: “He was, probably, by this time, advanced in years” (<a class="cite" data-src="jfb" data-line="423" data-k="advanced in years">JFB</a>); “an aged saint” (<a class="cite" data-src="easton" data-line="16298" data-k="aged saint">Easton</a>).</p>
+   <p><b>A priest?</b> “Divers of the ancients say that he was himself a priest” (<a class="cite" data-src="henry" data-line="397" data-k="divers of the ancients">Henry</a>). Luke calls him only “a man.”</p>
+   <p><b>Which the evidence favors:</b> an otherwise unknown layman, probably elderly.</p>
+   <h3>How Luke knew</h3>
+   <p>Plummer thinks the source is “some member of the Holy Family, and probably Mary herself” (<a class="cite" data-src="plummer" data-line="10751" data-k="probably Mary herself">Plummer</a>); Edersheim allows the later part came “from Anna” (<a class="cite" data-src="elt" data-line="12180" data-k="the later from Anna">Edersheim</a>). It reads like memory: Simeon says “nothing about the wonders which attended His birth” (<a class="cite" data-src="plummer" data-line="10583" data-k="nothing about the wonders">Plummer</a>), and Anna is given no song (<a class="cite" data-src="plummer" data-line="10872" data-k="Fiction would probably have given Anna">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="song" class="band"><div class="wrap">
+ <h2>Simeon's song is four lines long, and half of it is Isaiah</h2>
+ <p>The church calls it the <i>Nunc Dimittis</i>, its first words in Latin (<a class="cite" data-src="rwp" data-line="1617" data-k="Nunc Dimittis">Robertson</a>). “In its suppressed rapture and vivid intensity this canticle equals the most beautiful of the Psalms” (<a class="cite" data-src="plummer" data-line="10516" data-k="suppressed rapture">Plummer</a>). It has two halves: what the Messiah's coming means to Simeon, then what he will be to the world (<a class="cite" data-src="plummer" data-line="10587" data-k="second strophe">Plummer</a>). Words from Isaiah are highlighted.</p>
+ <div class="two">
+  <div>
+   <p class="poem">
+    <span class="ln"><span class="vn">29</span>“Now you are releasing your servant, Master,</span>
+    <span class="ln in">according to your word, in peace;</span>
+    <span class="ln"><span class="vn">30</span>for <mark class="ot">my eyes have seen your salvation</mark>,</span>
+    <span class="ln"><span class="vn">31</span>which you have prepared <mark class="ot">before the face of all peoples</mark>;</span>
+    <span class="ln"><span class="vn">32</span><mark class="ot">a light</mark> for revelation <mark class="ot">to the nations</mark>,</span>
+    <span class="ln in">and <mark class="ot">the glory</mark> of your people <mark class="ot">Israel</mark>.”</span>
+   </p>
+   <p class="src"><a class="cite" data-src="web" data-line="116-L119">Luke 2:29–32</a></p>
+   <h3>A servant let go at the end of his watch</h3>
+   <p>The verb is present tense, “Thou art letting,” and “was common for the manumission of slaves” (<a class="cite" data-src="rwp" data-line="1620" data-k="manumission of slaves">Robertson</a>). Servant, Master, release: “the figure is that of the manumission of a slave, or of his release from a long task” (<a class="cite" data-src="plummer" data-line="10547" data-k="manumission of a slave">Plummer</a>). “Master” is <i>Despotēs</i>, a word “rarely used in the New Testament” (<a class="cite" data-src="jfb" data-line="431" data-k="rarely used in the New Testament">JFB</a>). Godet pictures “a sentinel whom his master has placed in an elevated position, and charged to look for the appearance of a star” (<a class="cite" data-src="godet1" data-line="6728" data-k="image of a sentinel">Godet</a>). The peace is “the peace of completeness, of work finished and hopes fulfilled” (<a class="cite" data-src="plummer" data-line="10566" data-k="peace of completeness">Plummer</a>).</p>
+   <p>He never says “death.” It “has not only lost its sting, but its name also” (<a class="cite" data-src="clarke" data-line="858" data-k="lost its sting, but its name">Clarke</a>).</p></div>
+  <div>
+   <div class="ledger">
+    <div class="end"><span class="r">Isaiah 52:10 · c. 700 BC</span><q>“Yahweh has made his holy arm bare in the eyes of all the nations. All the ends of the earth have seen the salvation of our God.”</q></div>
+    <div class="mid"><div class="arrow">→</div><a class="cite" data-src="isa" data-line="3787" data-k="Isaiah 52:9-10">Isaiah</a> · <a class="cite" data-src="plummer" data-line="10604" data-k="especially lii. 10">Plummer</a></div>
+    <div class="end"><span class="r">Luke 2:30–31</span><q>“My eyes have seen your salvation, which you have prepared before the face of all peoples.”</q></div>
+   </div>
+   <div class="ledger">
+    <div class="end"><span class="r">Isaiah 49:6 · c. 700 BC</span><q>“It is too light a thing that you should be my servant to raise up the tribes of Jacob… I will also give you as a light to the nations.”</q></div>
+    <div class="mid"><div class="arrow">→</div><a class="cite" data-src="isa" data-line="3301" data-k="Isaiah 49:6">Isaiah</a> · <a class="cite" data-src="henry" data-line="405" data-k="Isa. xlix. 6">Henry</a> · <a class="cite" data-src="rwp" data-line="1634" data-k="Isa. 49:6">Robertson</a></div>
+    <div class="end"><span class="r">Luke 2:32</span><q>“A light for revelation to the nations, and the glory of your people Israel.”</q></div>
+   </div>
+   <p class="src">Also <a class="cite" data-src="isa" data-line="3098" data-k="Isaiah 42:6-7">Isaiah 42:6</a>, “a light for the nations” (<a class="cite" data-src="barnes" data-line="945" data-k="Isa 42:6, 49:6">Barnes</a>; <a class="cite" data-src="farrar" data-line="4165" data-k="light of the Gentiles">Farrar</a>), and <a class="cite" data-src="isa" data-line="3246" data-k="Isaiah 46:13">Isaiah 46:13</a>, “salvation to Zion, my glory to Israel.” Plummer calls verse 32 a combination of Psalm 98:2 with Isaiah 49:6 (<a class="cite" data-src="plummer" data-line="10613" data-k="combination of Ps. xcviii. 2">Plummer</a>).</p>
+  </div>
+ </div>
+ <h3>The first time Luke's story names the Gentiles</h3>
+ <p>The angel told the shepherds of joy for “all the people,” Israel. Simeon says “all peoples,” plural: “Not merely Jews” (<a class="cite" data-src="rwp" data-line="1624" data-k="Not merely Jews">Robertson</a>), and then names the nations outright. <span class="flag">“First” is my observation</span> Robertson: “the world-wide mission of the Messiah comes out clearly in these early chapters” (<a class="cite" data-src="rwp" data-line="1638" data-k="world-wide mission">Robertson</a>). The song “takes a more comprehensive view of the kingdom of Christ than that of Zacharias” (<a class="cite" data-src="jfb" data-line="445" data-k="more comprehensive view">JFB</a>). Farrar: “A memorable prophecy, considering that even the Apostles found it hard to grasp the full admission of the Gentiles” (<a class="cite" data-src="farrar" data-line="4149" data-k="memorable prophecy">Farrar</a>). Yet it is nothing new. It “in no way goes beyond the horizon of the prophets, of Isaiah in particular” (<a class="cite" data-src="godet1" data-line="6776" data-k="universalism contained in these words">Godet</a>; so <a class="cite" data-src="bruce" data-line="2660" data-k="Universalism here">Bruce</a>).</p>
+ <p class="src">The song has been used in evening worship “since the fifth century… and has often been the hymn of dying saints” (<a class="cite" data-src="plummer" data-line="10518" data-k="fifth century">Plummer</a>; <a class="cite" data-src="farrar" data-line="4139" data-k="since the fifth">Farrar</a>); in the West at Compline, the last service of the day (<a class="cite" data-src="plummer" data-line="10530" data-k="Compline">Plummer</a>).</p>
+</div></section>
+
+<section id="pair" class="band"><div class="wrap">
+ <h2>A man and a woman say the same thing in two ways</h2>
+ <p>Henry: Anna is there “that one of each sex might bear witness to him in whom both men and women are invited to believe” (<a class="cite" data-src="henry" data-line="419" data-k="one of each sex">Henry</a>). Ambrose counts four witnesses so far: “Simeon had prophesied, a woman united in marriage had prophesied, a virgin had prophesied, it was meet also that a widow should prophesy, that there might lack no sex or condition of life” (<a class="cite" data-src="catena" data-line="1141" data-k="that there might lack no sex">Ambrose in the Catena</a>). Luke pairs men and women all through his Gospel; Plummer sets these two beside Zechariah and Elizabeth (<a class="cite" data-src="plummer" data-line="10223" data-k="like Zacharias and Elisabeth">Plummer</a>).</p>
+ <div class="pair">
+  <div style="--k:var(--c1)"><div class="lbl">Simeon · verses 25–35</div><div class="s">“Looking for the consolation of Israel.”</div>
+   <p>He <b>comes in</b>, led by the Spirit. He is “righteous and devout”: “just towards men and devout towards God” (<a class="cite" data-src="henry" data-line="393" data-k="just towards men and devout towards God">Henry</a>). “Devout” (<i>eulabēs</i>) is a word only Luke uses in the New Testament (<a class="cite" data-src="rwp" data-line="1564" data-k="Used only by Luke">Robertson</a>). He speaks <b>to God and to the parents</b>. Seeing the Messiah, he is ready to die. His words are recorded.</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Anna · verses 36–38</div><div class="s">“Looking for redemption in Jerusalem.”</div>
+   <p>She <b>is always there</b>: “She kept on not leaving” (<a class="cite" data-src="rwp" data-line="1714" data-k="kept on not leaving">Robertson</a>). She speaks <b>to everyone who is waiting</b>, and keeps on: “she was habitually speaking” (<a class="cite" data-src="plummer" data-line="10858" data-k="habitually speaking">Plummer</a>). Clarke calls her “one of the first publishers of the Gospel of Christ” (<a class="cite" data-src="clarke" data-line="930" data-k="one of the first publishers">Clarke</a>). Her words are not recorded; they are “a kind of footnote to his” (<a class="cite" data-src="rwp" data-line="1725" data-k="footnote to his">Robertson</a>).</p></div>
+ </div>
+ <p>Plummer on the difference: “The sight of the Messiah makes him at once long for death; it seems to give her renewed vigour of life” (<a class="cite" data-src="plummer" data-line="10759" data-k="comes to the temple under">Plummer</a>). Edersheim: to Anna the hope appeared “not so much, as to Simeon, in the light of ‘consolation,’ as rather in that of ‘redemption’” (<a class="cite" data-src="elt" data-line="11971" data-k="not so much, as to Simeon">Edersheim</a>), partly because of “the seemingly hopeless exile of her own tribe” (<a class="cite" data-src="elt" data-line="11973" data-k="exile of her own tribe">Edersheim</a>). Isaiah puts both words in one verse: “Yahweh has comforted his people. He has redeemed Jerusalem” (<a class="cite" data-src="isa" data-line="3787" data-k="Isaiah 52:9-10">Isa 52:9</a>).</p>
+ <div class="names">
+  <div class="nm" style="--k:var(--c1)"><div class="h">Jesus</div><div class="heb">Hebrew <i>Jeshua</i></div><div class="m">“Jesus signifies a Saviour”</div><p class="src"><a class="cite" data-src="henry" data-line="374" data-k="Jesus signifies a Saviour">Henry</a></p></div>
+  <div class="nm" style="--k:var(--c3)"><div class="h">Anna</div><div class="heb">Hebrew <i>Channah</i> (Hannah)</div><div class="m">“He was gracious”</div><p class="src"><a class="cite" data-src="farrar" data-line="4236" data-k="he was gracious">Farrar</a>; <a class="cite" data-src="elt" data-line="11950" data-k="Anna (Channah)">Edersheim</a></p></div>
+  <div class="nm" style="--k:var(--c4)"><div class="h">Phanuel</div><div class="heb">The same as Peniel</div><div class="m">“Face of God”</div><p class="src"><a class="cite" data-src="easton" data-line="13858" data-k="Face of God">Easton</a>; <a class="cite" data-src="plummer" data-line="10795" data-k="Peniel or Penuel">Plummer</a></p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Two birds were what the law allowed a family that could not afford a lamb</h2>
+ <div class="cards" id="cult"></div>
+</div></section>
+
+<section id="age" class="band"><div class="wrap">
+ <h2>Anna was either about 84 or about 105: the Greek can be read both ways</h2>
+ <p>Luke says she was “of a great age,” married seven years, and then either “a widow of about eighty-four years” or “a widow up to eighty-four years.” The oldest manuscripts read <i>heōs</i>, “up to”; later ones, including the Majority Text in the archive, read <i>hōs</i>, “about” (<a class="cite" data-src="farrar" data-line="4250" data-k="was now 84 years old">Farrar</a>; <a class="cite" data-src="grc" data-line="124">Greek text</a>).</p>
+ <div class="cards views" id="views"></div>
+ <p><b>Which the evidence favors:</b> with the older reading the wording leans toward eighty-four years of widowhood, but the text does not settle it. Luke's point stands either way: a very long life, nearly all of it spent in prayer. The game should say “at least eighty-four.”</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From Bethlehem up to the Temple, and (by way of Matthew 2) home to Nazareth</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Jerusalem and Bethlehem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. Egypt is off the map to the southwest. The coordinates are my own. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>How verse 39 fits with Matthew's Magi and the flight to Egypt</h3>
+ <p>Luke tells nothing of the Magi or Egypt; Matthew tells nothing of the shepherds, Simeon or Anna. “The two Gospels supplement each other”; “neither Gospel gives all the details of this period” (<a class="cite" data-src="rwp" data-line="1756" data-k="neither Gospel gives all">Robertson</a>). The sources arrange the events in three ways.</p>
+ <div class="cards views" id="orders"></div>
+ <p><b>What all three agree on:</b> Luke is not denying Matthew. He is “overleaping the period which he did not intend to mention” (<a class="cite" data-src="calvin1" data-line="6794" data-k="overleaping">Calvin</a>). Barnes gives a parallel from Luke's second book: Acts 9:26 reads as if Paul went to Jerusalem straight after his conversion, and Galatians 1:17–18 shows three years between (<a class="cite" data-src="barnes" data-line="995" data-k="life of Paul">Barnes</a>). Godet: verse 39 “has a religious rather than a chronological reference” (<a class="cite" data-src="godet1" data-line="7013" data-k="religious rather than a chronological">Godet</a>). JFB will not fix the order, but calls the accounts “two independent, though if we knew all, easily reconcilable narratives” (<a class="cite" data-src="jfb" data-line="475" data-k="easily reconcilable">JFB</a>). Farrar: “They supplement each other, because they each narrate the truth” (<a class="cite" data-src="farrar" data-line="4300" data-k="they each narrate the truth">Farrar</a>).</p>
+ <p><b>Which the evidence favors:</b> the first order. It is the majority view, it explains the house in Bethlehem and the poor's offering, and it keeps the child out of Jerusalem once Herod is alarmed. The game should place this scene before the Magi.</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <p class="src"><b>Catholic and Protestant notes.</b> On why Mary was purified at all, Clarke says “neither Mary nor her son needed any of these purifications, for she was immaculate” (<a class="cite" data-src="clarke" data-line="812" data-k="she was immaculate">Clarke</a>), and Theophylact that she was “exempt from any obligation of the law” (<a class="cite" data-src="catena" data-line="979" data-k="mother of God">Catena</a>); Calvin and Henry apply “their purification” to Christ too, who bore it for us (<a class="cite" data-src="calvin1" data-line="6235" data-k="Luke makes it apply both">Calvin</a>; <a class="cite" data-src="henry" data-line="376" data-k="made sin for us">Henry</a>); Edersheim argues the sin offering “points in the other direction” from any superhuman view of Mary (<a class="cite" data-src="elt" data-line="12038" data-k="Romish inferences">Edersheim</a>). On Anna, the Catena reads her as a figure of the Church in her widowhood (<a class="cite" data-src="catena" data-line="1157" data-k="Anna signifies the Church">Catena</a>); Calvin warns that her pattern of life is praised in a widow and is not a rule for all (<a class="cite" data-src="calvin1" data-line="6752" data-k="same rule is not enjoined on all">Calvin</a>). Henry argues from eighth-day circumcision to infant baptism (<a class="cite" data-src="henry" data-line="372" data-k="dedicating of the seed">Henry</a>). Luke himself says only that the law was kept.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Simeon makes three predictions, and the rest of Luke keeps them</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 2:32 · Simeon</span><q>“A light for revelation to the nations.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The risen Jesus sends the message “to all the nations” (<a class="cite" data-src="web" data-line="1218">24:47</a>). In Acts, Paul quotes Isaiah 49:6 as he turns to the Gentiles (<a class="cite" data-src="barnes" data-line="945" data-k="Acts 13:47,48">Barnes</a>).</div>
+  <div class="end"><span class="r">Luke 24:47; Acts 10:44–48; 13:46–48</span><q>“Repentance and remission of sins should be preached in his name to all the nations.”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 2:34 · Simeon</span><q>“Appointed for the falling and the rising of many in Israel, and for a sign which is spoken against.”</q></div>
+  <div class="mid"><div class="arrow">→</div>First at Nazareth (<a class="cite" data-src="web" data-line="211-L212">4:28–29</a>); “an opposition which reached a climax in the crucifixion” (<a class="cite" data-src="plummer" data-line="10706" data-k="climax in the crucifixion">Plummer</a>; <a class="cite" data-src="web" data-line="1130-L1135">23:18–23</a>). Still true in Acts 28:22 (<a class="cite" data-src="barnes" data-line="961" data-k="Acts 28:22">Barnes</a>).</div>
+  <div class="end"><span class="r">Luke 4:28–29; 23:18–23</span><q>“They… led him to the brow of the hill… that they might throw him off the cliff.” “Crucify! Crucify him!”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Luke 2:35 · Simeon to Mary</span><q>“Yes, a sword will pierce through your own soul.”</q></div>
+  <div class="mid"><div class="arrow">→</div>“One day Mary will stand by the Cross of Christ” (<a class="cite" data-src="rwp" data-line="1694" data-k="one day Mary will stand">Robertson</a>; <a class="cite" data-src="clarke" data-line="898" data-k="Joh 19:25">Clarke</a>). Luke names only the women from Galilee (<a class="cite" data-src="web" data-line="1161">23:49</a>); John names Mary.</div>
+  <div class="end"><span class="r">John 19:25; Luke 23:49</span><q>“…the women who followed with him from Galilee stood at a distance, watching these things.”</q></div>
+ </div>
+ <p><b>Two earlier promises are kept in this scene.</b> Gabriel said “[you] shall name him ‘Jesus’” (<a class="cite" data-src="web" data-line="35">1:31</a>), and he is so named (<a class="cite" data-src="web" data-line="108">2:21</a>; <a class="cite" data-src="barnes" data-line="845" data-k="so named of the angel">Barnes</a>). The Spirit told Simeon he would see the Christ before he died (<a class="cite" data-src="web" data-line="113">2:26</a>), and “my eyes have seen” (<a class="cite" data-src="web" data-line="114-L117">2:27–30</a>). “More is performed than was promised: he has him in his arms” (<a class="cite" data-src="henry" data-line="397" data-k="more is performed than was promised">Henry</a>).</p>
+ <h3>Every callback in the scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Questioned, and not yet in the index</h3>
+ <ul id="extra"></ul>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li><b>Jesus was born under the law of Moses,</b> and his parents kept it exactly: circumcised and named on day 8, his mother purified and he presented as a firstborn about day 40.</li>
+  <li><b>These are three different rites.</b> The birds were for Mary; a firstborn son was bought back with five shekels.</li>
+  <li><b>The family was poor.</b> Two birds were what the law allowed to people who could not afford a lamb.</li>
+  <li><b>No priest recognized him.</b> The Holy Spirit showed him to a layman who had been waiting and to a very old widow from a “lost” northern tribe.</li>
+  <li><b>Simeon's song is the first place in Luke that names the Gentiles:</b> this child is “a light for revelation to the nations,” in Isaiah's words.</li>
+  <li><b>Simeon also gives the first warning.</b> The child will divide Israel, be spoken against, and break his mother's heart.</li>
+  <li><b>Simeon and Anna are a pair,</b> a man and a woman: comfort for Israel, redemption for Jerusalem.</li>
+  <li><b>Luke then moves straight to Nazareth.</b> Matthew's Magi and the flight to Egypt fit in between.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 2:21–40, especially whose “their purification” is; whether Edersheim's account of the trumpet chests and the Nicanor Gate service (from the Mishnah) describes practice this early; the value of five shekels and of the birds in wages of the day; Anna's age and the <i>heōs</i>/<i>hōs</i> reading; “of Jerusalem” or “in Jerusalem” in verse 38; the order of events with Matthew 2; whether “falling and rising” is two groups or one; and Luke's man-and-woman pairs as a deliberate pattern.</li>
+  <li><b>From my own knowledge, not the archive:</b> where each chest and each person stands on the plan; the map coordinates; that all five uses of “law” fall in these verses and that the Spirit is named three times in verses 25–27; the contrast between “all the people” (2:10) and “all peoples” (2:31), and the claim that this is the first naming of the Gentiles in Luke's story; the pairing of Anna with the widow of 21:1–4; the comparison of Simeon with Eli; Acts 10 and Pentecost as fulfillments; the references to 5:22, 6:8 and 8:19–21; and the summary of what Matthew 2 contains. Acts, John, Matthew and Numbers 18 are cited by reference only; they are not in the archive.</li>
+  <li><b>Used for exegesis only:</b> Plummer, Godet and Farrar date Luke late. Nothing here follows them on dating, authorship or sources, and Plummer's remarks that Luke did not know Matthew's material are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="08-presentation-simeon-and-anna.md">Scene 8 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 8. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: the Court of the Women ----------
+// West (the sanctuary) is at the top, so north is on the right. The court is the square x 70..290, y 96..262.
+const T = [[84,128],[84,150],[84,206],[84,228],[112,250],[136,250],[224,250],[248,250],[276,228],[276,206],[276,150],[276,128],[240,108]]; // 13 chests against the wall (placement schematic)
+const T3 = 10;   // index of the chest marked as Trumpet III, near the north gate
+const P = { out:[300,289], ngate:[300,178], t3:[262,150], steps:[196,100], mid:[180,176], egate:[180,262] };
+
+const moments = [
+ {t:"Verse 21 · day 8", h:"In Bethlehem the child is circumcised and named Jesus", cap:"Day 8 · Bethlehem (off the plan)", fam:P.out,
+  p:"The rite that put a Jewish boy under the covenant, done at home. With it came the name Gabriel had given before the child was conceived. “Jesus signifies a Saviour.” He “received circumcision in token of his subjection to the law.”",
+  s:c("Robertson","rwp",1531,"naming was a part") + " · " + c("Henry","henry",374,"Jesus signifies a Saviour") + " · " + c("Clarke","clarke",790,"token of his subjection") + " · " + c("Genesis 17:12","gen",2458,"Genesis 17:12")},
+ {t:"Verse 22 · day 40", h:"They bring him up to Jerusalem and into the Court of the Women", cap:"Day 40 · the Court of the Women", fam:P.ngate, hi:"ngate",
+  p:"“The first visit of the Christ to His own city.” The Court of the Women was “the common place for worship,” over 200 feet square, named not because it was for women only but because women could go no farther. Edersheim has Mary enter “probably by the Gate of the Women, on the north side.”",
+  s:c("Plummer","plummer",10293,"first visit of the Christ") + " · " + c("Edersheim, <i>Temple</i>","etemple",893,"obtained its name") + " · " + c("Edersheim","elt",11848,"Court of the Women, probably by") + " · " + c("Barnes","barnes",899,"court of the women")},
+ {t:"Verse 24", h:"Mary drops the price of two birds into the third trumpet", cap:"Trumpet III · the poor's offering", fam:P.t3, hi:"t3",
+  p:"Thirteen chests with trumpet-shaped mouths stood against the wall. Into the third, women bringing doves dropped the price; later the chest was opened and that many birds were offered, “without either shaming the poor, needlessly disclosing the character of impurity, or causing unnecessary bustle.” A lamb cost about three shillings, a pair of doves about eightpence. “Mary brought the poor woman's offering.”",
+  s:c("Edersheim, <i>Temple</i>","etemple",912,"Into this trumpet Mary") + " · " + c("Edersheim","elt",11841,"without either shaming the poor") + " · " + c("Edersheim","elt",11818,"three shillings") + " · " + c("Bruce","bruce",2411,"brought the poor woman") + " · " + c("Leviticus 12:8","lev",303,"Leviticus 12:8")},
+ {t:"Verses 22–24", h:"At the top of the fifteen steps she stands as near the altar as a woman could", cap:"The Nicanor Gate", fam:P.steps, hi:"nic",
+  p:"When the signal sounded that the incense was about to be lit, those to be purified were ranged “within the wickets on either side the great Nicanor Gate, at the top of the fifteen steps.” “From where they stood they could see it all.” It is the service Zechariah led in Scene 2, seen from the other side. On the same visit the firstborn son was presented to a priest and redeemed for five shekels; Luke does not say where. Older books say the mother was sprinkled with blood; Edersheim shows that is a mistake.",
+  s:c("Edersheim","elt",11857,"wickets on either side") + " · " + c("Edersheim","elt",11867,"From where they stood they could see it") + " · " + c("Edersheim, <i>Temple</i>","etemple",965,"women coming for") + " · " + c("Edersheim","elt",11800,"sprinkled with blood") + " · " + c("Exodus 13","exod",369,"Exodus 12:1-14:31")},
+ {t:"Verses 25–27", h:"Simeon comes in, led by the Spirit", cap:"Simeon comes “in the Spirit”", fam:P.mid, sim:[180,244], path:[P.egate,[180,244]],
+  p:"A man “righteous and devout, looking for the consolation of Israel,” a common name for the Messiah. He had been told he would not die before seeing the Lord's Anointed. “The parents bring Him in accordance with the Divine Law, and Symeon welcomes Him in accordance with the Divine impulse.” No priest takes any notice.",
+  s:c("Easton","easton",3853,"common use among the Jews") + " · " + c("Plummer","plummer",10507,"Symeon welcomes Him") + " · " + c("Henry","henry",395,"registered as it were in the church-book") + " · " + c("Isaiah 40:1","isa",2521,"Isaiah 40:1")},
+ {t:"Verses 28–30", h:"He takes the child in his arms: “Now you are releasing your servant”", cap:"The Nunc Dimittis", fam:[188,176], sim:[170,176],
+  p:"The word for “arms” means “the curve or inner angle of the arm.” He speaks as a slave being set free, or a watchman relieved at dawn. It took faith to see it: “The Spirit of God enlightened his eyes by faith, to perceive, under a mean and poor dress, the glory of the Son of God.” Jacob once said, “Now let me die, since I have seen your face.”",
+  s:c("Robertson","rwp",1613,"here only in the N.T.") + " · " + c("Plummer","plummer",10547,"manumission of a slave") + " · " + c("Calvin","calvin1",6380,"enlightened his eyes by faith") + " · " + c("Genesis 46:30","gen",3776,"Genesis 46:30") + " · " + c("Henry","henry",401,"Gen. xlvi. 30")},
+ {t:"Verses 31–32", h:"“A light for revelation to the nations, and the glory of your people Israel”", cap:"Light beyond the walls", fam:[188,176], sim:[170,176], rays:true,
+  p:"Isaiah's words (42:6; 49:6; 52:10). Edersheim: it was as if Simeon “stood on the mountain-height of prophetic vision, and watched the golden beams of sunrise far away over the isles of the Gentiles, and then gathering their full glow over his own beloved land and people.” Light for the nations, who had none; glory for Israel, whose Messiah he is.",
+  s:c("Edersheim","elt",11921,"mountain-height of prophetic vision") + " · " + c("Isaiah 49:6","isa",3301,"Isaiah 49:6") + " · " + c("Isaiah 42:6","isa",3098,"Isaiah 42:6-7") + " · " + c("Godet","godet1",6793,"applied to the") + " · " + c("Calvin","calvin1",6438,"enlighten the Gentiles")},
+ {t:"Verses 33–35", h:"Then, to Mary: a stone to fall over, a sign spoken against, a sword", cap:"The first shadow", fam:[188,176], sim:[170,176], sword:true,
+  p:"“For the first time in the narrative we have an intimation of future suffering”: “a sharp thorn in their roses.” The child is “appointed” to be the stone of Isaiah 8:14, over which some fall and by which others rise. The sword is a large one, the word used for Goliath's. “One day Mary will stand by the Cross of Christ.”",
+  s:c("Plummer","plummer",10667,"for the first time in the narrative") + " · " + c("Robertson","rwp",1693,"sharp thorn in their") + " · " + c("Robertson","rwp",1684,"A large sword") + " · " + c("Isaiah 8:14–15","isa",781,"Isaiah 8:14-15") + " · " + c("Edersheim","elt",11938,"stone of decision")},
+ {t:"Verses 36–38", h:"Anna comes up at that very hour and takes up the thanks", cap:"Anna, of the tribe of Asher", fam:[188,176], sim:[170,176], anna:[204,196], path:[[262,214],[204,196]],
+  p:"A prophetess, daughter of Phanuel, of the northern tribe of Asher; seven years a wife and then a widow into great old age; in the Temple at every service. She comes up and stands by, “so that her words form a kind of footnote to his,” and afterward keeps telling “all those who were looking for redemption.”",
+  s:c("Robertson","rwp",1725,"footnote to his") + " · " + c("Easton","easton",1629,"Anna the prophetess was of this tribe") + " · " + c("Plummer","plummer",10847,"That very hour") + " · " + c("Edersheim","elt",11952,"tribal genealogy") + " · " + c("Isaiah 52:9","isa",3787,"Isaiah 52:9-10")},
+ {t:"Verses 39–40", h:"With the whole law kept, they leave; Luke's next word is Nazareth", cap:"Out by the eastern gate", fam:P.egate, anna:[240,214], hi:"egate",
+  p:"Luke passes straight to Galilee. Matthew fills the gap: most likely the family went back to Bethlehem, the Magi came, and they fled to Egypt before settling in Nazareth. There the child grew, “a hearty vigorous little boy,” filled with wisdom. Luke will bring him back to this Temple at twelve (Scene 9), and to this very court to watch another poor widow give two coins (21:1–4).",
+  s:c("Henry","henry",431,"from Jerusalem they returned to Bethlehem") + " · " + c("Robertson","rwp",1764,"hearty vigorous little") + " · " + c("Edersheim, <i>Temple</i>","etemple",924,"the treasury") + " · " + c("Luke 21:1–4","web","998-L1001")},
+];
+
+function draw(i, m) {
+ let h = "";
+ // sanctuary side (west)
+ h += `<rect class="inner" x="70" y="22" width="220" height="52"/>`;
+ h += `<rect class="ch" x="166" y="34" width="28" height="22"/><text class="dim" x="180" y="30" text-anchor="middle">altar</text>`;
+ h += `<text class="dim" x="78" y="68">Court of Israel and of the Priests</text>`;
+ h += `<text class="dim" x="180" y="14" text-anchor="middle">west: the sanctuary</text>`;
+ // fifteen steps (drawn as five lines) and the Nicanor Gate
+ for (let k = 0; k < 5; k++) h += `<line class="stp" x1="${150 + k * 2}" y1="${78 + k * 4}" x2="${210 - k * 2}" y2="${78 + k * 4}"/>`;
+ h += `<rect class="gate" x="164" y="71" width="32" height="5"/>`;
+ h += `<text class="dim" x="216" y="88">Nicanor Gate, 15 steps</text>`;
+ // the Court of the Women
+ h += `<rect class="court" x="70" y="96" width="220" height="166"/>`;
+ h += `<rect class="col" x="96" y="112" width="168" height="130"/>`;
+ for (const [x, y] of [[70,96],[268,96],[70,240],[268,240]]) h += `<rect class="ch" x="${x}" y="${y}" width="22" height="22"/>`;
+ h += `<rect class="gate" x="164" y="260" width="32" height="5"/><text class="dim" x="180" y="277" text-anchor="middle">east: the Beautiful Gate</text>`;
+ h += `<rect class="gate" x="288" y="168" width="5" height="22"/><text class="dim" x="296" y="164" text-anchor="start">north</text><text class="dim" x="296" y="202" text-anchor="start">gate</text>`;
+ h += `<rect class="gate" x="67" y="168" width="5" height="22"/><text class="dim" x="64" y="164" text-anchor="end">south</text><text class="dim" x="64" y="202" text-anchor="end">gate</text>`;
+ h += `<text class="dim" x="180" y="130" text-anchor="middle">Court of the Women</text>`;
+ T.forEach(([x, y], k) => { h += `<circle class="tr${k === T3 && m.hi === "t3" ? " on" : ""}" cx="${x}" cy="${y}" r="${k === T3 ? 5 : 3.5}"/>`; });
+ h += `<text class="dim" x="${T[T3][0]}" y="${T[T3][1] - 9}" text-anchor="middle">III</text>`;
+ // highlights
+ if (m.hi === "ngate") h += `<circle class="hl" cx="290" cy="179" r="15"/>`;
+ if (m.hi === "t3") h += `<circle class="hl" cx="${T[T3][0]}" cy="${T[T3][1]}" r="11"/>`;
+ if (m.hi === "nic") h += `<rect class="hl" x="146" y="68" width="68" height="32" rx="4"/>`;
+ if (m.hi === "egate") h += `<circle class="hl" cx="180" cy="262" r="15"/>`;
+ if (m.rays) for (let k = 0; k < 12; k++) {
+  const a = Math.PI * 2 * k / 12 + 0.26, r1 = 22, r2 = 150;
+  h += `<line class="ray" opacity=".55" x1="${(179 + r1 * Math.cos(a)).toFixed(1)}" y1="${(176 + r1 * Math.sin(a)).toFixed(1)}" x2="${(179 + r2 * Math.cos(a)).toFixed(1)}" y2="${(176 + r2 * Math.sin(a)).toFixed(1)}"/>`;
+ }
+ if (m.path) h += `<path class="path" d="M${m.path[0][0]},${m.path[0][1]} L${m.path[1][0]},${m.path[1][1]}"/>`;
+ if (m.sword) h += `<line class="sw" x1="206" y1="150" x2="190" y2="174"/><line class="sw" x1="198" y1="154" x2="208" y2="161"/>`;
+ if (m.sim) h += `<circle class="sim" cx="${m.sim[0]}" cy="${m.sim[1]}" r="7"/>`;
+ if (m.anna) h += `<circle class="ann" cx="${m.anna[0]}" cy="${m.anna[1]}" r="7"/>`;
+ h += `<circle class="fam" cx="${m.fam[0]}" cy="${m.fam[1]}" r="7"/>`;
+ h += `<text class="cap" x="6" y="294">${m.cap}</text>`;
+ $("pic").innerHTML = h;
+}
+Scene.stepper("steps", moments, draw, {unit:"Step", prev:"Previous", next:"Next step"});
+
+// ---------- Culture ----------
+Scene.cards("cult", [
+ ["The poor's offering", "“If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons” (" + c("Lev 12:8","lev",303,"Leviticus 12:8") + "). The rabbis called such a sliding scale an offering “ascending and descending” with the offerer's means (" + c("Edersheim","elt",11804,"ascending and") + "); swapping the lamb for a bird “was expressly designated the poor's offering” (" + c("Edersheim","elt",11816,"expressly designated") + "). Robertson prices the birds at “about sixteen cents, while a lamb would cost nearly two dollars” (" + c("Robertson","rwp",1557,"sixteen cents") + ")."],
+ ["How poor?", "Calvin: “in such deep poverty, as not to have it in their power to offer a lamb” (" + c("Calvin","calvin1",6304,"such deep poverty") + "). Others soften it: “in poor circumstances… though not in abject poverty,” since a still lower offering of flour existed (" + c("JFB","jfb",405,"though not in abject poverty") + "); “not in affluence” (" + c("Clarke","clarke",810,"not in affluence") + "); not “among the abjectly poor” (" + c("Plummer","plummer",10382,"abjectly poor") + "). Theophylact: “this was the victim of the poor… the Lord, though he was rich, deigned to become poor” (" + c("Catena","catena",1001,"victim of the poor") + ")."],
+ ["So had the Magi come yet?", "Many argue that with the wise men's gold Mary would have brought a lamb, so the Magi came later. Plummer reports the argument and answers that the gifts “would not have raised Mary's condition from poverty to riches” (" + c("Plummer","plummer",10377,"offering of the poor") + "). Calvin, who puts the Magi first, agrees: “It is more probable that it was some small present” (" + c("Calvin","calvin1",6310,"Magi had very recently supplied") + "). The birds fit the usual order (Temple first, Magi after) but do not prove it."],
+ ["Why doves <i>or</i> pigeons", "Turtledoves are migrants, found only from spring to autumn; pigeons stay all year and always have young (" + c("Plummer, quoting Tristram","plummer",10389,"turtle-dove is a migrant") + "; " + c("Farrar","farrar",4071,"migratory") + "). Farrar sees in the allowance “that thoughtful tenderness which characterises many of its provisions” (" + c("Farrar","farrar",4068,"thoughtful tenderness") + "). They were the only birds allowed in sacrifice (" + c("Easton","easton",17681,"offered in sacrifice by Mary") + ")."],
+ ["A correction to older books", "JFB and Clarke, following Lightfoot, say the mother was “sprinkled by the priest with the blood of her sacrifice” at Nicanor's Gate (" + c("JFB","jfb",405,"Nicanor's Gate") + "; " + c("Clarke","clarke",802,"Nicanor's gate") + "). Edersheim: the passage Lightfoot used “refers only to the cleansing of the leper” (" + c("Edersheim","elt",12052,"cleansing of the leper") + "). “The service simply consisted of the statutory sacrifice” (" + c("Edersheim","elt",11800,"sprinkled with blood") + "). Nor was a mother shut in her house for forty days (" + c("Edersheim","elt",12017,"could not leave the house") + ")."],
+ ["“The consolation of Israel”", "“A name for the Messiah in common use among the Jews” (" + c("Easton","easton",3853,"common use among the Jews") + "), so familiar that people swore by it (" + c("Clarke","clarke",824,"the Jews swore by it") + "; " + c("Barnes","barnes",879,"common to swear") + "; " + c("Farrar","farrar",4112,"common Jewish formula") + "). The Messiah was called <i>Menachem</i>, “Comforter”; in the Talmud the phrase is several times “put into the mouth of a Simeon,” though not this one (" + c("Edersheim","elt",12112,"title of Menachem") + "). Behind it: “Comfort, comfort my people” (" + c("Isa 40:1","isa",2521,"Isaiah 40:1") + ")."],
+ ["A prophetess from a “lost” tribe", "Asher was one of the ten northern tribes (" + c("JFB","jfb",459,"one of the ten tribes") + "), settled “in the northern part of the land of Canaan” (" + c("Barnes","barnes",975,"northern part of the land") + "). The tribes were exiled, but many people stayed or joined Judah, and families of Asher came to Hezekiah's Passover (" + c("Clarke","clarke",906,"Hezekiah proclaimed the passover") + "). “Though the Ten Tribes were lost, individual Jews who belonged to them had preserved their genealogies” (" + c("Farrar","farrar",4244,"preserved their genealogies") + "; " + c("Plummer","plummer",10790,"private genealogies") + "). Edersheim adds that Asher alone “is celebrated in tradition for the beauty of its women” (" + c("Edersheim","elt",11952,"tribal genealogy") + ")."],
+ ["Did Anna live in the Temple?", "“This is a hyperbolical expression”: she “was almost constantly in the temple” (" + c("Calvin","calvin1",6747,"hyperbolical expression") + "); “constant attendance, rather than… actual residence” (" + c("Plummer","plummer",10821,"constant attendance") + "). Edersheim: “No one, least of all a woman, permanently resided in the Temple” (" + c("Edersheim","elt",12164,"Anna actually lived in the Temple") + "). Henry thinks a room in the outbuildings “most probable” (" + c("Henry","henry",421,"apartment of her own") + "); Farrar and Godet allow it (" + c("Farrar","farrar",4255,"Temple chambers") + "; " + c("Godet","godet1",6960,"poor pallet") + ")."],
+ ["Fasting, prayer, and widowhood", "The law set one fast a year; the Pharisees fasted “on Monday and Thursday” (" + c("Farrar","farrar",4261,"one yearly fast") + "), and Anna likely kept more (" + c("Plummer","plummer",10826,"Mondays and Thursdays") + "). The hours of prayer were nine and three (" + c("Clarke","clarke",914,"nine in the morning") + "). Calvin: “Fasting is a subordinate aid” to prayer (" + c("Calvin","calvin1",6770,"subordinate aid") + "). Widowed “in the very prime of life” (" + c("Calvin","calvin1",6732,"prime of life") + "), she never remarried, which “was held to be very honourable to her” (" + c("Plummer","plummer",10814,"held to be very honourable") + "). Paul's true widow in 1 Timothy 5:5 matches her (" + c("JFB","jfb",465,"1Ti 5:5") + ")."],
+ ["Luke's care with words", "For “purification” Luke writes <i>katharismos</i>, not <i>katharsis</i>, “which is a medical term” that Gentile readers might misunderstand (" + c("Plummer","plummer",10254,"medical term") + "). “Prophetess” appears in the New Testament only here and Revelation 2:20 (" + c("Robertson","rwp",1707,"only here and Rev. 2:20") + "); “gave thanks” (<i>anthōmologeito</i>) only here (" + c("Robertson","rwp",1728,"here alone in the N.T.") + "). “Revealed” in verse 26 is a word for a divine answer (" + c("Robertson","rwp",1583,"LXX and Josephus use it") + ")."],
+]);
+
+// ---------- Anna's age ----------
+const view = v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`;
+$("views").innerHTML = [
+ ["var(--c1)", "King James reading", "About 84 years old",
+  "“A widow of about fourscore and four years” gives her age. Barnes: “It does not mean that she had been a widow for that long time.” A woman past a hundred keeping fasts and night prayers seems unlikely.",
+  c("Clarke","clarke",908,"eighty-four years of age") + " · " + c("Barnes","barnes",979,"about eighty-four years of age") + " · " + c("Farrar","farrar",4250,"was now 84 years old") + " · " + c("Easton","easton",1240,"eighty-four years old")],
+ ["var(--c3)", "World English Bible reading", "A widow for 84 years: about 103 to 106",
+  "Luke counts the seven married years separately, and “up to” fits a span of time. Married at twelve, “she could not at this time be less than a hundred three years old”; at fifteen, 106. Godet: “This sense is not impossible,” and “about” would suit only “a round number.”",
+  c("JFB","jfb",461,"a hundred three years old") + " · " + c("Robertson","rwp",1710,"Montefiore makes it 106") + " · " + c("Godet","godet1",6953,"106 years old")],
+ ["var(--c4)", "Undecided", "The text can bear either",
+  "Plummer translates “a widow even for eighty-four years” and says over a hundred “is not incredible,” then adds that the eighty-four “may be intended to include” the earlier years. Calvin: “I leave that matter doubtful.” Henry gives both.",
+  c("Plummer","plummer",10809,"is not incredible") + " · " + c("Calvin","calvin1",6741,"leave that matter doubtful") + " · " + c("Henry","henry",421,"considerably above a hundred")],
+].map(view).join("");
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"“Their own city” (v. 39): the home of Joseph and Mary, a town “not mentioned in the Old Testament” (" + c("Easton","easton",12698,"not mentioned in the Old Testament") + "). “Bethlehem was indeed their city, their paternal city, Nazareth the place of their abode” (" + c("Theophylact","catena",1165,"paternal city") + ").", o:[10,4,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"The Temple. Luke's word is the whole complex, not the sanctuary building; the court meant is “probably… the Court of the Women” (" + c("Plummer","plummer",10489,"is probably meant the Court") + "; " + c("Barnes","barnes",899,"court of the women") + "). Godet suggests the Court of the Gentiles (" + c("Godet","godet1",6774,"court of the Gentiles") + "). Since Mary and Anna are both there, the Court of the Women fits best. On its west side “fifteen easy steps led through the so-called Gate of Nicanor” (" + c("Edersheim, <i>Temple</i>","etemple",959,"Gate of Nicanor") + ").", o:[10,-6,"start"]},
+ {n:"Bethlehem", lon:35.20, lat:31.705, r:"Where the family was staying, and where the child was circumcised. It is “so close to Jerusalem” (" + c("Plummer","plummer",10320,"close to Jerusalem") + ") and in fact higher: “Bethlehem stands higher than Jerusalem” (" + c("Plummer","plummer",10291,"Bethlehem stands higher") + "). “Up to Jerusalem” is how one spoke of going to the capital.", o:[10,12,"start"]},
+], {route:["Bethlehem","Jerusalem"], pad:0.25}, "places");
+
+$("orders").innerHTML = [
+ ["var(--c4)", "Most sources", "Temple → Bethlehem → Magi → Egypt → Nazareth",
+  "After the fortieth day the family returns to Bethlehem, where the Magi find them in “a house” (Matthew 2:11). Then Egypt, then Nazareth. Luke 2:39 passes over the middle. After the Magi the parents “would hardly have ventured to bring Him to the city.” Coming back from Egypt, Joseph's “first intention… seems to have been to settle in Bethlehem.”",
+  c("Henry","henry",431,"from Jerusalem they returned to Bethlehem") + " · " + c("Barnes","barnes",995,"Not immediately, but after a time") + " · " + c("Farrar","farrar",4295,"Visit of the Magi") + " · " + c("Edersheim","elt",12225,"Shortly after the Presentation") + " · " + c("Edersheim","elt",13090,"first intention of Joseph") + " · " + c("Plummer","plummer",10325,"Return to Bethlehem, Visit of the Magi") + " · " + c("Plummer","plummer",10309,"probably preceded the arrival of the Magi") + " · " + c("Theophylact","catena",1163,"sufficiently set forth by Matthew")],
+ ["var(--c1)", "Clarke", "Temple → Nazareth → (later) Magi and Egypt → Nazareth again",
+  "Takes verse 39 as strict sequence: the family went home at once, and Matthew's return to Nazareth is “a second return.” Clarke does not explain how they came to be in Bethlehem again. A Greek writer in the Catena reads it the same way.",
+  c("Clarke","clarke",936,"second return to Nazareth") + " · " + c("Catena","catena",1169,"before the descent to Egypt")],
+ ["var(--c3)", "Calvin", "Magi → Temple “in passing” → Egypt → Nazareth",
+  "The Magi come before the forty days are over; Joseph, already leaving, “in passing discharged a pious duty at Jerusalem.” Calvin rejects a return to live in Bethlehem, but agrees that Egypt comes before the settled life in Nazareth.",
+  c("Calvin","calvin1",7028,"period of child-bearing was not") + " · " + c("Calvin","calvin1",6798,"returned to Bethlehem, to live there") + " · " + c("Calvin","calvin1",6789,"departure to Egypt")],
+].map(view).join("");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Born under the law.", "Circumcised, redeemed, his mother purified: Jesus “put his neck under that yoke” (" + c("Henry","henry",368,"put his neck under that yoke") + "). Without circumcision “he could not have been admitted to any synagogue or to the temple” (" + c("Barnes","barnes",869,"could not have been admitted") + "). Henry sees the first blood of the cross: “Then he shed his blood by drops, which afterwards he poured out in purple streams” (" + c("Henry","henry",372,"purple streams") + ")."],
+ ["The Redeemer is redeemed.", "“By that Babe, in due time, we were to be redeemed” (" + c("JFB","jfb",405,"By that Babe") + "). As firstborn, Christ “was a priest by a title surer than that of Aaron's house” (" + c("Henry","henry",378,"surer than that of Aaron") + ")."],
+ ["He came poor, and was honored anyway.", "“By the side of every humiliation connected with the Humanity of the Messiah, the glory of His Divinity was also made to shine forth” (" + c("Edersheim","elt",11879,"by the side of every humiliation") + "). Presented “silently, and in the crowd of other children,” yet “Simeon and Anna now do him honour” (" + c("Henry","henry",387,"Simeon and Anna now do him honour") + ")."],
+ ["The Spirit, not the priests, recognizes him.", "“The Spirit of God, whose presence was not at all enjoyed by those rulers, dwelt in Simeon and Anna” (" + c("Calvin","calvin1",6719,"Spirit of God, whose presence") + "). “Many saw this child… who never saw in Him ‘God's Salvation’”; Simeon's sight “was pure faith” (" + c("JFB","jfb",437,"pure faith") + ")."],
+ ["God keeps his word to one old man.", "Plummer notes the “exact correspondence between his hymn and the previous promise” (" + c("Plummer","plummer",10562,"exact correspondence") + "). He names sight, not touch, “because sight was specially promised” (" + c("Plummer","plummer",10573,"sight was specially promised") + ")."],
+ ["Death becomes a release.", "Released “in blessed comfort from work and watch” (" + c("Edersheim","elt",11917,"from work and watch") + "). “Those that have welcomed Christ may welcome death” (" + c("Henry","henry",401,"Those that have welcomed Christ may welcome death") + "). Origen: “As long as I held not Christ, I was in prison” (" + c("Origen in the Catena","catena",1043,"I was in prison") + ")."],
+ ["Salvation is a person, and it is for every nation.", "“Your salvation” is “Him who is to procure salvation” (" + c("Barnes","barnes",919,"Him who is to procure salvation") + "). “All peoples” is “another illustration of the universality of Luke's Gospel” (" + c("Robertson","rwp",1625,"universality of Luke") + "). Henry: Christ is “not a candle in the Jewish candlestick, but the Sun of righteousness” (" + c("Henry","henry",405,"not a candle in the Jewish candlestick") + ")."],
+ ["Light for the nations, glory for Israel.", "“To the first this child brings light, to the second glory” (" + c("Godet","godet1",6793,"applied to the") + "). The nations lay “in the deepest darkness, being without the knowledge of God” (" + c("Athanasius in the Catena","catena",1067,"deepest darkness") + "). Why are the Gentiles named first? Theophylact: “because when the fullness of the Gentiles shall have come in, then shall Israel be safe” (" + c("Catena","catena",1075,"put before the glory of Israel") + "); Plummer doubts so much is meant (" + c("Plummer","plummer",10635,"It may be doubted") + ")."],
+ ["He divides.", "“The coming of the Messiah necessarily involves a crisis, a separation”; “Judas despairs, Peter repents; one robber blasphemes, the other confesses” (" + c("Plummer","plummer",10687,"necessarily involves a crisis") + "). “Jesus is the magnet of the ages. He draws some, he repels others” (" + c("Robertson","rwp",1677,"magnet of the ages") + "). The fall is a result, not the aim (" + c("Plummer","plummer",10694,"purpose is not") + ")."],
+ ["He exposes.", "“They will be compelled to take a stand for Christ or against him” (" + c("Robertson","rwp",1703,"take a stand") + "). Christ “discloses every artifice, and unmasks hypocrisy” (" + c("Calvin","calvin1",6707,"unmasks hypocrisy") + "); it will appear “that the reputedly godly were not really godly” (" + c("Bruce","bruce",2721,"reputedly godly") + ")."],
+ ["Glory comes through suffering.", "“To holy men like Zacharias and Simeon God had revealed that the Glory of the Messiah was to be perfected by suffering” (" + c("Farrar","farrar",4194,"perfected by suffering") + "). Plummer, quoting Neander, connects Simeon's words with the suffering servant of " + c("Isaiah 53","isa",3840,"Isaiah 52:13-54:1") + " (" + c("Plummer","plummer",10661,"sufferings which He was to") + ")."],
+ ["A real childhood.", "“The growth of our Lord is here described as a natural human growth” (" + c("Farrar","farrar",4303,"natural human growth") + "). “Jesus had a human soul… Nor is it any more inconsistent with his being God to say that his soul expanded, than to say that his body grew” (" + c("Barnes","barnes",999,"Jesus had a human soul") + "). And Luke says almost nothing more: the Gospels “furnish a history of the Saviour, not a biography of Jesus of Nazareth” (" + c("Edersheim","elt",13115,"history of the Saviour") + "). “As there was power in His actions, so is there power in His silence” (" + c("Farrar, quoting Bonaventura","farrar",4325,"power in His silence") + ")."],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did Jesus need to be circumcised, and Mary purified?", "Because he was born a Jew under the law and kept all of it. “Purification” was a ritual state after childbirth, not a moral fault. And an uncircumcised man could not later have entered a synagogue or the Temple.", c("Henry","henry",368,"made under the law") + "; " + c("Clarke","clarke",800,"no moral defilement") + "; " + c("Barnes","barnes",869,"could not have been admitted")],
+ ["Whose is “their” purification?", "The law purified only the mother. “Their” is taken as Mary and the child (Calvin, Henry), Mary and Joseph (Plummer, with Godet: “<i>they</i> brought him”), or the Jews' custom (Edersheim). Robertson: “not clear.” Luke is speaking loosely of a family visit.", c("Calvin","calvin1",6235,"Luke makes it apply both") + "; " + c("Plummer","plummer",10258,"Edersheim and Van Hengel") + "; " + c("Edersheim","elt",12037,"can only refer to their") + "; " + c("Robertson","rwp",1538,"clear whether")],
+ ["What does “holy to the Lord” mean for a firstborn?", "Belonging to God. Israel's firstborn were spared at the Passover, so God claimed them; they were bought back for five shekels. Luke's quotation blends Exodus 13:2 and 13:12.", c("Exodus 13","exod",369,"Exodus 12:1-14:31") + "; " + c("Calvin","calvin1",6282,"slew all the first-born of Egypt") + "; " + c("Plummer","plummer",10348,"combination of Ex")],
+ ["Why does Simeon want to die?", "He doesn't crave death; his watch is over. God promised he would live to see the Messiah. Now he has, and he can go “in peace.” The verb is a statement, not a request: God is letting him go.", c("Godet","godet1",6728,"image of a sentinel") + "; " + c("Plummer","plummer",10523,"servant or watchman released") + "; " + c("Barnes","barnes",909,"indicative mood")],
+ ["Who are “the many” who fall and rise?", "Two readings. (1) Two groups: some fall, others rise (Robertson, Barnes, Plummer, Origen). (2) The same people, brought low and then lifted, like Paul (Henry) or after Pentecost (JFB). Farrar combines them: “In some cases… they who fell afterwards rose.” The King James “again” “is not expressed in the Greek.” Isaiah 8 in the background favors two groups, without excluding the second.", c("Robertson","rwp",1671,"falling of some and the rising up of") + "; " + c("Barnes","barnes",959,"is not expressed in the Greek") + "; " + c("Origen","catena",1095,"fall of unbelievers") + "; " + c("Henry","henry",411,"Paul falls, and rises again") + "; " + c("JFB","jfb",451,"two stages") + "; " + c("Farrar","farrar",4181,"dying robber")],
+ ["What is “a sign spoken against”?", "A sign is something impossible to ignore that points beyond itself. Jesus will be seen by all and contradicted by many; the participle is present, “continuous action.” Calvin and Clarke hear a target that archers shoot at. Basil takes the sign to be the cross.", c("Plummer","plummer",10701,"impossible to") + "; " + c("Robertson","rwp",1679,"continuous action") + "; " + c("Calvin","calvin1",6606,"mark shot at by archers") + "; " + c("Clarke","clarke",890,"metaphor taken from archers") + "; " + c("Basil","catena",1115,"is called in Scripture, the cross")],
+ ["What is the sword?", "Mary's grief, above all at the cross. So nearly every source. Not martyrdom: “No history tells us that Mary departed this life by being slain with the sword.” Not mere doubt (Origen's and Augustine's reading): “Such a weapon better signifies extreme anguish than doubt.” Farrar: it began almost at once. Bruce: the words are strong enough for the cross but need not mean Simeon foresaw it.", c("Robertson","rwp",1694,"one day Mary will stand") + "; " + c("Barnes","barnes",967,"forewarned") + "; " + c("Catena","catena",1125,"No history tells us") + "; " + c("Augustine","catena",1129,"looked with doubt") + "; " + c("Plummer","plummer",10722,"extreme anguish than doubt") + "; " + c("Godet","godet1",6890,"more violent than") + "; " + c("Farrar","farrar",4204,"Almost from the very birth") + "; " + c("Bruce","bruce",2700,"compared vividly to a sword")],
+ ["Is the sword sentence a parenthesis?", "The King James brackets it, so that “that the thoughts… may be revealed” attaches to the sign (so Robertson, Clarke). Plummer says it “is not a parenthesis”: the mother's pain is part of the conflict. Calvin and Bruce attach the last clause to the whole saying. The sense is close either way.", c("Robertson","rwp",1697,"only a parenthesis") + "; " + c("Clarke","clarke",892,"transposed this clause") + "; " + c("Plummer","plummer",10709,"is not a parenthesis") + "; " + c("Calvin","calvin1",6701,"refer it to the whole passage") + "; " + c("Bruce","bruce",2715,"whole future career")],
+ ["Why did Mary and Joseph marvel? Hadn't an angel told them?", "Simeon said more than Gabriel had (the Gentiles), and it was astonishing that a stranger knew anything about the child. Edersheim: each event came to Mary “as a fresh discovery and a new surprise.”", c("Plummer","plummer",10678,"goes far beyond the Angel") + "; " + c("Robertson","rwp",1663,"prophecy had gone beyond") + "; " + c("Edersheim","elt",11725,"fresh")],
+ ["Why does Luke say “his father” and “the parents”?", "Ordinary speech. Joseph was Mary's husband and the child's legal father, and Luke has already told the virgin birth plainly.", c("Robertson","rwp",1644,"language of ordinary") + "; " + c("Plummer","plummer",10499,"commonly called His parents") + "; " + c("Theophylact","catena",1085,"called the father of the Savior")],
+ ["What did “redemption” mean to Anna's friends?", "Robertson: “not clear, whether political or spiritual or both.” Clarke: a redemption by ransom price. The same hope comes back, disappointed, on the Emmaus road: “we were hoping that it was he who would redeem Israel.”", c("Robertson","rwp",1747,"is not clear") + "; " + c("Clarke","clarke",928,"ransom price") + "; " + c("Luke 24:21","web",1192) + "; " + c("Farrar","farrar",4289,"xxiv. 21")],
+ ["Did the family go straight home to Nazareth?", "Most likely not. Matthew's Magi and the flight to Egypt fit between verses 38 and 39. See the three orders under Geography.", c("Barnes","barnes",995,"Not immediately, but after a time") + "; " + c("Henry","henry",431,"from Jerusalem they returned to Bethlehem") + "; " + c("Robertson","rwp",1760,"supplement each other")],
+]);
+
+// ---------- Callbacks ----------
+const ot = h => "<br><span class='src'>" + h + "</span>";
+Scene.rows("callbacks", [
+ ["2:32", "Isaiah 42:6; 49:6" + ot(c("Isaiah 42","isa",3098,"Isaiah 42:6-7")) + ot(c("Isaiah 49","isa",3301,"Isaiah 49:6")), "The Servant given “as a light for the nations” (" + c("Barnes","barnes",945,"Isa 42:6, 49:6") + "; " + c("Henry","henry",405,"Isa. xlix. 6") + "; " + c("Godet","godet1",6778,"xlii. 6") + ")", "Fulfillment (messianic)"],
+ ["2:30–31", "Isaiah 52:10" + ot(c("Isaiah","isa",3787,"Isaiah 52:9-10")), "“All the ends of the earth have seen the salvation of our God” (" + c("Plummer","plummer",10604,"especially lii. 10") + "; " + c("Barnes","barnes",921,"Isa 52:10") + ")", "Fulfillment (messianic)"],
+ ["2:34", "Isaiah 8:14–15" + ot(c("Isaiah","isa",781,"Isaiah 8:14-15")), "“A stumbling stone and a rock that makes them fall… Many will stumble over it” (" + c("Henry","henry",415,"Isa. viii. 14, 15") + "; " + c("Barnes","barnes",957,"plain reference") + "; " + c("Clarke","clarke",888,"Isa 8:14") + "; " + c("Plummer","plummer",10685,"In accordance with Is. viii") + "). Jesus takes up the stone himself in " + c("20:17–18","web","964-L965"), "Fulfillment (messianic)"],
+ ["2:25", "Isaiah 40:1" + ot(c("Isaiah","isa",2521,"Isaiah 40:1")), "“Comfort, comfort my people”: the consolation of Israel (" + c("Barnes","barnes",883,"Isa 40:1") + "; " + c("Robertson","rwp",1571,"Messianic hope") + "; " + c("Plummer","plummer",10446,"Comfort ye, comfort ye") + ")", "Allusion (messianic)"],
+ ["2:38", "Isaiah 52:9" + ot(c("Isaiah","isa",3787,"Isaiah 52:9-10")), "“He has redeemed Jerusalem.” The commentators cite Isaiah 40:2 (" + c("Plummer","plummer",10871,"redemption of Jerusalem") + "; " + c("Robertson","rwp",1750,"Isa. 40:2") + ")", "Allusion (messianic)"],
+ ["2:32", "Isaiah 46:13" + ot(c("Isaiah","isa",3246,"Isaiah 46:13")), "“Salvation to Zion, my glory to Israel.” Henry cites Isaiah 60:19 and 45:25 (" + c("Henry","henry",407,"Isa. lx. 19") + ")", "Allusion"],
+ ["2:29–30", "Genesis 46:30" + ot(c("Genesis","gen",3776,"Genesis 46:30")), "Jacob: “Now let me die, since I have seen your face” (" + c("Henry","henry",401,"Gen. xlvi. 30") + "; " + c("Barnes","barnes",915,"Gen 46:30") + ")", "Allusion"],
+ ["2:22, 27", "Malachi 3:1" + ot(c("Malachi","mal",251,"Malachi 3:1-3")), "“The Lord, whom you seek, will suddenly come to his temple” (" + c("Clarke","clarke",842,"Mal 3:1") + "; " + c("Henry","henry",395,"suddenly come") + "). Questioned below.", "Echo"],
+ ["2:21", "Genesis 17:12; Leviticus 12:3" + ot(c("Genesis","gen",2458,"Genesis 17:12")) + ot(c("Leviticus","lev",186,"Leviticus 12:2-6")), "Circumcision on the eighth day (" + c("Clarke","clarke",790,"Gen 17:12") + "; " + c("Barnes","barnes",845,"Lev 12:3") + ")", "Law"],
+ ["2:22", "Leviticus 12:2–6" + ot(c("Leviticus","lev",186,"Leviticus 12:2-6")), "Forty days, then an offering at the sanctuary", "Law"],
+ ["2:23", "Exodus 13:2, 12" + ot(c("Exodus","exod",369,"Exodus 12:1-14:31")), "“Sanctify to me all the firstborn… It is mine”", "Law (quoted)"],
+ ["2:24", "Leviticus 12:8" + ot(c("Leviticus","lev",303,"Leviticus 12:8")), "Two turtledoves or two young pigeons: the offering of the poor", "Law (quoted)"],
+ ["2:40", "Judges 13:24; 1 Samuel 2:26" + ot(c("Judges","judg",73,"Judges 13:24-25")) + ot(c("1 Samuel","sam1",424,"1 Samuel 2:26")), "The growing-child formula of Samson and Samuel, used of John in " + c("1:80","web",84) + " and of Jesus again in " + c("2:52","web",139) + " (" + c("Godet","godet1",7016,"John the Baptist") + ")", "Pattern"],
+]);
+$("extra").innerHTML = [
+ "<b>Questioned: Malachi 3:1 at 2:22 as a “fulfillment.”</b> Luke does not quote it, and no source in the archive says Luke had it in mind; Clarke and Henry apply it devotionally to Simeon. It is a fitting echo (the Lord does come to his Temple, unannounced), and Scene 2 used the same verse for John, its messenger. Teach it as an echo.",
+ "<b>Questioned: Isaiah 52:9 at 2:38.</b> The link depends on the reading “redemption <i>of</i> Jerusalem.” The archive's commentators cite Isaiah 40:2 instead. Kept, because 52:9 stands beside the verse Simeon sings.",
+ "<b>Numbers 18:15–16</b> (the five-shekel price) and <b>Numbers 3</b> (Levites in place of the firstborn), cited by nearly every source here (" + c("Plummer","plummer",10342,"xviii. 15, 16") + "; " + c("Clarke","clarke",844,"Num 18:15") + "). Not in the index, and not in the archive's Old Testament files.",
+ "<b>Psalm 98:2–3</b>, which Plummer says is combined with Isaiah 49:6 in verse 32 (" + c("Farrar","farrar",4152,"xcviii. 2, 3") + "); <b>Isaiah 60:3</b> (" + c("Barnes","barnes",929,"Isa 60:3") + "); <b>Isaiah 11:10</b> for “sign” (" + c("Clarke","clarke",890,"Isa 11:10") + "). Not in the archive's Old Testament files for these verses.",
+ "<b>Isaiah 25:6–9</b> at 2:31: salvation “prepared” like a feast for all peoples (" + c("Clarke","clarke",870,"Isa 25:6") + "; " + c("Isaiah","isa",1979,"Isaiah 25:6-9") + "). In the archive under other Luke verses.",
+ "<b>Genesis 49:18</b> for Simeon's waiting (" + c("Farrar","farrar",4083,"Gen. xlix") + "); <b>Genesis 15:15</b>, “go to your fathers in peace” (" + c("Plummer","plummer",10567,"Gen. xv. 15") + "); <b>Zechariah 13:7</b>, “Awake, O sword,” the same Greek word (" + c("Farrar","farrar",4203,"Awake, O sword") + "; " + c("Bruce","bruce",2701,"Zech. xiii. 7") + "). Not in the archive's Old Testament files.",
+ "<b>1 Samuel 1–2 as a pattern:</b> a child brought to the sanctuary and given to the Lord, an old man who blesses the parents, a woman named Hannah who prays there. Henry makes the Samuel link (" + c("Henry","henry",378,"not left in the temple as Samuel was") + ") and Farrar notes Anna is “the same name as Hannah” (" + c("Farrar","farrar",4236,"same name as Hannah") + "). The comparison of Simeon with Eli is mine. <span class='flag'>My observation</span>",
+].map(x => `<li>${x}</li>`).join("");
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The third trumpet", "As Mary or Joseph, find the right chest among thirteen and drop in the price of two birds. No one watches; that is the point of the chest. Teaches the poor's offering and a layout that returns in 21:1–4."],
+ ["Three rites, three ledgers", "A sorting task: which law (Genesis 17, Exodus 13, Leviticus 12) goes with which act (naming, five shekels, two birds) and which day (8, 31 or later, 40)."],
+ ["The watchman", "Play Simeon's morning: a prompting to go to the Temple, a crowded court, many babies. Pick out one poor couple with nothing to mark them. Faith, not sight."],
+ ["Lighting the map", "As Simeon sings, light spreads from the Temple past Israel's borders: the first time the game's map shows anything beyond Israel."],
+ ["A ledger entry that hurts", "“A sword will pierce your own soul” is recorded for Mary and stays open until the cross. “A sign spoken against” ticks each time a crowd turns, first at Nazareth."],
+ ["Anna's errand", "Afterward, carry Anna's news to a handful of households “looking for redemption,” quietly, in Herod's city."],
+ ["Widow's court", "Mark the place, so the player knows it again when another poor widow gives two coins here near the end."],
+ ["The gap", "Leaving the Temple, the road forks. Luke's story goes to Nazareth; a side path (Matthew 2) goes back to Bethlehem, the Magi and Egypt."],
+]);
+
+Scene.sources("srcs", {
+ web:"The passage; earlier and later verses it connects to", kjv:"The passage", grc:"The readings in verses 22 and 37",
+ rwp:"Greek words; “law” five times; release of a slave; universality; the sword; how Matthew and Luke fit",
+ plummer:"The three rites; the poor's offering and the Magi; the Nunc Dimittis; Isaiah parallels; Anna's age; order of events (exegesis only)",
+ godet1:"The sentinel; Gentiles and Israel; Anna's age; three parties; verse 39 (exegesis only)",
+ farrar:"Simeon's identity; “consolation”; Anna's name and tribe; fasting; verse 40 (exegesis only)",
+ bruce:"The poor woman's offering; universalism; the sword; thoughts revealed",
+ calvin1:"Poverty and the Magi; faith that sees; the sign; Anna; his own order of events",
+ elt:"The three rites in detail; prices; the trumpet chest; the service at Nicanor Gate; Simeon; Anna and Asher; corrections of older books",
+ etemple:"The Court of the Women: gates, thirteen trumpets, fifteen steps, the treasury",
+ henry:"Under the law; Simeon; welcome death; one of each sex; Bethlehem and Egypt",
+ jfb:"Degrees of offering; the Spirit's return; Asher; Anna's age; harmony",
+ clarke:"Forty days; “consolation” as an oath; Malachi 3:1; Asher; Anna as publisher; a second return",
+ barnes:"Firstborn; Court of the Women; cross-references; the Paul parallel for verse 39; human growth",
+ catena:"Theophylact, Ambrose, Origen, Athanasius, Basil, Augustine",
+ easton:"Anna, Asher, Consolation of Israel, First-born, Phanuel, Simeon, Turtle-dove, Nazareth",
+ gen:"Eighth-day circumcision; Jacob's “Now let me die”", exod:"The firstborn", lev:"Purification; the two birds",
+ judg:"Samson's childhood", sam1:"Samuel's childhood", isa:"Light for the nations; salvation seen by all; the stumbling stone; comfort and redemption", mal:"The Lord comes to his Temple",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

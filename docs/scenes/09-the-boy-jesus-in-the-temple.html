@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 9 breakdown: The boy Jesus in the Temple</title>
+<meta name="description" content="Luke 2:41–52: at twelve, Jesus stays behind in Jerusalem after Passover and is found among the teachers in the Temple. Follow the caravan, the three days and the Temple courts step by step, and compare the two translations of his first recorded words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the road strip (caravan out and back) above a schematic plan of the Temple courts. */
+#pic .sm{font-size:11px}
+#pic .b{font-weight:700}
+#pic .mut{opacity:.72}
+#pic .road{stroke:currentColor;stroke-width:2;stroke-dasharray:5 5;opacity:.5}
+#pic .stop circle{fill:currentColor}
+#pic .stop.on circle{fill:var(--red)}
+#pic .stop.on text{font-weight:700}
+#pic .par{fill:var(--c4);stroke:light-dark(#3b2e17,#fff);stroke-width:2}
+#pic .boy{fill:var(--red);stroke:light-dark(#fff,#221c14);stroke-width:2}
+#pic .outer{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:3}
+#pic .soreg{fill:none;stroke:light-dark(#8a7a5a,#a8946a);stroke-width:1.5;stroke-dasharray:3 3}
+#pic .chel{fill:light-dark(#ead9b0,#4a3d28);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .chel.lit{stroke:var(--red);stroke-width:3}
+#pic .inner{fill:light-dark(#f3ecdc,#221c14);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:2}
+#pic .sanct{fill:var(--purple);stroke:none}
+#pic .sanct-t{fill:var(--onp)}
+#pic .altar{fill:light-dark(#8a7a5a,#a8946a)}
+#pic .gatep{stroke:var(--red);stroke-width:4}
+#pic .tch circle{fill:light-dark(#6b5a36,#cdb98a)}
+#pic .tch.lit circle{fill:var(--c2)}
+#pic #plan{transition:opacity .4s}
+#pic #plan.dim{opacity:.4}
+#pic #plan.house .outer{stroke:var(--red);stroke-width:5}
+#pic .hide{display:none}
+@media(prefers-reduced-motion:no-preference){#pic .par,#pic #boyr{transition:transform .7s ease}}
+.say{font-family:"EB Garamond",serif;font-size:22px;line-height:1.35;margin:.2em 0 0}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 9 of 94</p>
+   <h1>Lost for three days, found in his Father's house</h1>
+   <p class="lede">At twelve, Jesus goes up to Jerusalem for Passover and stays behind when the caravan leaves. His parents find him in the Temple among the teachers, listening and asking questions. His first recorded words name God as "my Father." Then he goes home and obeys them for eighteen years.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 2:41–52 (the last scene of Arc 1)</dd>
+    <dt>Setting</dt><dd>The road from Nazareth to Jerusalem and back; the Temple courts at Passover; Nazareth</dd>
+    <dt>People</dt><dd>Jesus, aged twelve; Mary; Joseph (his last appearance); the teachers of the Law; the Nazareth caravan</dd>
+    <dt>When</dt><dd>A Passover about AD 8</dd>
+    <dt>Echoes</dt><dd>1 Samuel 2:26, the boy Samuel "in favor with Yahweh and with men"; the law of the pilgrim feasts (Exodus 23; Deuteronomy 16)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The road between Nazareth and Jerusalem, and a plan of the Temple courts">
+    <div class="chips" id="reads" role="group" aria-label="Verse 49, two translations">
+     <button type="button" data-r="house">“My Father's house”</button>
+     <button type="button" data-r="business">“My Father's business”</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 400" role="img" aria-label="Top: a strip showing the road from Nazareth to Jerusalem with the first night's halt. Markers show where the parents and the boy are at each step. Below: a schematic plan of the Temple courts with a circle of teachers on the terrace."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#culture">Culture</a><a href="#saying">Verse 49</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#growth">Verse 52</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The one story from thirty silent years</h2>
+ <p>Between the infancy and the baptism the Gospels tell a single incident, and only Luke tells it. "Once only is the great silence, which lies on the history of Christ's early life, broken" (<a class="cite" data-src="elt" data-line="13916" data-k="great silence">Edersheim</a>). Bruce says Luke gives it "as if to say: from this, learn all" (<a class="cite" data-src="bruce" data-line="2979" data-k="one solitary, significant">Bruce</a>). Verse 49 holds the first words of Jesus that any Gospel records (<a class="cite" data-src="rwp" data-line="1891" data-k="first words of">Robertson</a>). The two translations below differ there: "my Father's house" or "my Father's business."</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>41</b>His parents went every year to Jerusalem at the feast of the Passover. <b>42</b>When he was twelve years old, they went up to Jerusalem according to the custom of the feast; <b>43</b>and when they had fulfilled the days, as they were returning, the boy Jesus stayed behind in Jerusalem. Joseph and his mother didn’t know it, <b>44</b>but supposing him to be in the company, they went a day’s journey; and they looked for him among their relatives and acquaintances. <b>45</b>When they didn’t find him, they returned to Jerusalem, looking for him. <b>46</b>After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions. <b>47</b>All who heard him were amazed at his understanding and his answers. <b>48</b>When they saw him, they were astonished; and his mother said to him, “Son, why have you treated us this way? Behold, your father and I were anxiously looking for you.” <b>49</b>He said to them, “Why were you looking for me? Didn’t you know that I must be in my Father’s house?” <b>50</b>They didn’t understand the saying which he spoke to them. <b>51</b>And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart. <b>52</b>And Jesus increased in wisdom and stature, and in favor with God and men.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="128-L139">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>41</b>Now his parents went to Jerusalem every year at the feast of the passover. <b>42</b>And when he was twelve years old, they went up to Jerusalem after the custom of the feast. <b>43</b>And when they had fulfilled the days, as they returned, the child Jesus tarried behind in Jerusalem; and Joseph and his mother knew not of it. <b>44</b>But they, supposing him to have been in the company, went a day’s journey; and they sought him among their kinsfolk and acquaintance. <b>45</b>And when they found him not, they turned back again to Jerusalem, seeking him. <b>46</b>And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions. <b>47</b>And all that heard him were astonished at his understanding and answers. <b>48</b>And when they saw him, they were amazed: and his mother said unto him, Son, why hast thou thus dealt with us? behold, thy father and I have sought thee sorrowing. <b>49</b>And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father’s business? <b>50</b>And they understood not the saying which he spake unto them. <b>51</b>And he went down with them, and came to Nazareth, and was subject unto them: but his mother kept all these sayings in her heart. <b>52</b>And Jesus increased in wisdom and stature, and in favour with God and man.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="128-L139">Source text</a> · <a class="cite" data-src="grc" data-line="128-L139">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 41–42</div><h3>Going up</h3><p>His parents go to the Passover every year. When he is twelve they go up as usual, with the caravan from Nazareth.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 43–45</div><h3>Missing</h3><p>The caravan starts for home. The boy stays. A day out they look for him among relatives and friends, then turn back.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 46–47</div><h3>Found</h3><p>On the third day he is in the Temple, sitting among the teachers, listening and asking. Everyone is amazed at his answers.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 48–50</div><h3>Two fathers</h3><p>"Your father and I were anxiously looking for you." "Didn't you know that I must be in my Father's house?" They do not understand.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 51–52</div><h3>Home</h3><p>He goes down to Nazareth and is subject to them. His mother keeps it all in her heart. He grows in wisdom, stature and favor.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A Passover about AD 8, under Rome's first governor of Judea and a new high priest named Annas</h2>
+ <div class="two">
+  <div><h3>What had changed since his birth</h3>
+   <p>Herod was dead. His son Archelaus had ruled Judea for nine years and been banished to Gaul; Judea, Samaria and Idumea were now joined to the Roman province of Syria and run by a procurator based at Caesarea (<a class="cite" data-src="elt" data-line="13952" data-k="Archelaus had lasted only nine years">Edersheim</a>; <a class="cite" data-src="elt" data-line="13954" data-k="incorporated into the Roman">Edersheim</a>). The governor of Syria was Quirinius, the man of Luke 2:2. His census of AD 6–7 and the revolt of Judas the Galilean were just past (<a class="cite" data-src="elt" data-line="14170" data-k="Quirinius was">Edersheim</a>).</p>
+   <p>The first procurator, Coponius, would be in Jerusalem for the feast. The high priest was Annas, newly appointed: the same Annas who will question Jesus at his trial (<a class="cite" data-src="elt" data-line="14173" data-k="Ananos">Edersheim</a>; <a class="cite" data-src="elt" data-line="14199" data-k="Coponius">Edersheim</a>). Edersheim notes that Jesus' two public appearances match two turning points: this visit followed the Roman takeover and the rise of Annas; his ministry began under Pilate and Caiaphas (<a class="cite" data-src="elt" data-line="14190" data-k="His first visit to the Temple">Edersheim</a>).</p>
+   <p>The date: about AD 8 in this project's dating, as in the Treasury's margin (<a class="cite" data-src="tsk" data-line="249" data-k="A.D. 8">TSK</a>); Edersheim reckons spring AD 9 (<a class="cite" data-src="elt" data-line="14198" data-k="spring a.d. 9">Edersheim</a>).</p></div>
+  <div><h3>The law that brought them</h3>
+   <p>Three times a year every male was to appear before the Lord: at Passover, Weeks and Tabernacles. Passover had to be kept "at the place which Yahweh your God shall choose," which meant Jerusalem (<a class="cite" data-src="exod" data-line="3156" data-k="Exodus 23:15">Exodus 23:15</a>; <a class="cite" data-src="deut" data-line="534" data-k="Deuteronomy 16:1-6">Deuteronomy 16:1–6</a>; <a class="cite" data-src="etemple" data-line="5625" data-k="bound to appear">Edersheim, <i>Temple</i></a>). With Jews scattered across the world the rule could not be kept in full, but "most Palestinian Jews tried to go at least once a year" (<a class="cite" data-src="plummer" data-line="10941" data-k="since the Dispersion">Plummer</a>; <a class="cite" data-src="rwp" data-line="1790" data-k="pious Palestinian">Robertson</a>). Passover was the chief of the three (<a class="cite" data-src="easton" data-line="13387" data-k="chief of the three">Easton</a>).</p>
+   <p>The crowds were enormous. Josephus reports 256,500 lambs counted at one Passover, which at ten people to a lamb is over two and a half million (<a class="cite" data-src="etemple" data-line="5803" data-k="256,500">Edersheim, <i>Temple</i></a>). The Temple enclosure held 210,000 (<a class="cite" data-src="elt" data-line="14237" data-k="210,000">Edersheim</a>). "Nothing would be easier than to lose sight of one young boy" (<a class="cite" data-src="farrar" data-line="4414" data-k="nothing would be easier">Farrar</a>).</p></div>
+ </div>
+ <h3>Timeline (dates approximate)</h3>
+ <div class="tl" id="tl"></div><div class="axis"><span></span><div class="ticks" id="tl-ticks"></div></div>
+ <p class="src">Sources: <a class="cite" data-src="elt" data-line="14673" data-k="4 b.c.to 6 a.d.">Archelaus</a>; <a class="cite" data-src="elt" data-line="14685" data-k="6-11">Quirinius</a>; <a class="cite" data-src="elt" data-line="14173" data-k="Ananos">Annas</a>; <a class="cite" data-src="elt" data-line="14783" data-k="9-12 a.d.">the procurators</a>; <a class="cite" data-src="rwp" data-line="1926" data-k="eighteen years">the silent years</a>. The dates of the birth, this Passover and the ministry follow this project's dating table. Edersheim marks the end of Quirinius's term as uncertain. The bar for Annas ends where Edersheim's account leaves him; his family held the office much longer.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A devout family, a long caravan, and teachers who taught by question and answer</h2>
+ <div class="two">
+  <div><h3>Who had to go, and who went</h3>
+   <p>Men only. "About women the Law says nothing" (<a class="cite" data-src="plummer" data-line="10943" data-k="Hillel prescribed">Plummer</a>). But the rabbi Hillel recommended that women attend the Passover, and Edersheim says it was "the common practice" (<a class="cite" data-src="farrar" data-line="4334" data-k="Hillel">Farrar</a>; <a class="cite" data-src="godet1" data-line="7085" data-k="school of Hillel">Godet</a>; <a class="cite" data-src="etemple" data-line="5791" data-k="legally obliged">Edersheim, <i>Temple</i></a>). Mary went "as a pious habit, though not required by law," like Hannah, the mother of Samuel (<a class="cite" data-src="rwp" data-line="1792" data-k="not required by">Robertson</a>; <a class="cite" data-src="jfb" data-line="485" data-k="Hannah">JFB</a>). Calvin sees kindness in a law that "spares" women without shutting them out (<a class="cite" data-src="calvin1" data-line="7397" data-k="spares them by an exercise of kindness">Calvin</a>). "Every year" tells us what kind of home Jesus grew up in.</p></div>
+  <div><h3>How long they stayed</h3>
+   <p>The feast ran seven days. Attendance was required only on the first two; on the third the "half-holydays" began and many went home (<a class="cite" data-src="elt" data-line="14330" data-k="two first days">Edersheim</a>; <a class="cite" data-src="elt" data-line="14332" data-k="half-holydays">Edersheim</a>). Bruce thinks Joseph and Mary "would do their duty thoroughly" and stay the week (<a class="cite" data-src="bruce" data-line="3009" data-k="seven days">Bruce</a>). Edersheim thinks they left on the third day, because the teachers taught in public only on Sabbaths and feast days: when Jesus was found, the feast was still on (<a class="cite" data-src="elt" data-line="14338" data-k="well-known Rabbinic provision">Edersheim</a>; <a class="cite" data-src="plummer" data-line="11046" data-k="this public">Plummer</a>). The text allows either.</p></div>
+ </div>
+
+ <h3>Twelve years old: was he now "a son of the law"?</h3>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">View 1 · Robertson, Plummer, Bruce, Godet, Farrar, JFB</div><div class="s">At twelve a boy became "a son of the law"</div>
+   <p>He began to keep the fasts and feasts and to wear the phylacteries, the small leather boxes of Scripture worn at prayer (<a class="cite" data-src="rwp" data-line="1797" data-k="son of the law">Robertson</a>; <a class="cite" data-src="plummer" data-line="10968" data-k="son of the Law">Plummer</a>; <a class="cite" data-src="bruce" data-line="2997" data-k="son of the law, with the responsibility of">Bruce</a>; <a class="cite" data-src="godet1" data-line="7091" data-k="responsible for legal observances">Godet</a>; <a class="cite" data-src="farrar" data-line="4382" data-k="Son of the Law">Farrar</a>; <a class="cite" data-src="jfb" data-line="487" data-k="a son of the law">JFB</a>). Farrar calls the visit his "confirmation," in modern terms (<a class="cite" data-src="farrar" data-line="4362" data-k="confirmation">Farrar</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">View 2 · Edersheim, Henry</div><div class="s">The legal age was thirteen; boys were brought a year or two early</div>
+   <p>Edersheim quotes the Mishnah: "at thirteen years, bound to the commandments." Rabbinic rule had boys brought to the Temple one or two years before that, to learn the feasts (<a class="cite" data-src="elt" data-line="13940" data-k="thirteen years">Edersheim</a>; <a class="cite" data-src="elt" data-line="13942" data-k="anticipated by two years">Edersheim</a>; <a class="cite" data-src="esocial" data-line="2900" data-k="five years of age">Edersheim, <i>Social Life</i></a>). He calls View 1 "obviously erroneous," and says Luke's "twelve" shows his "accurate knowledge of Jewish customs" (<a class="cite" data-src="elt" data-line="14662" data-k="obviously erroneous">Edersheim</a>; <a class="cite" data-src="elt" data-line="14663" data-k="accurate knowledge of Jewish customs">Edersheim</a>). Henry agrees: fasting began at twelve, and "at thirteen years old a child begins to be a son of the commandment" (<a class="cite" data-src="henry" data-line="442" data-k="son of the commandment">Henry</a>).</p></div>
+ </div>
+ <p><b>Which the evidence favors.</b> View 2: Edersheim cites the rabbinic texts; the others repeat a general statement. Either way Jesus stands at the edge of adult responsibility before God. <b>On "bar mitzvah":</b> one archive source uses the term. Edersheim writes of a youth coming of age "as a 'Bar Mizvah,' or 'son of the commandment,'" and gives the age as "not twelve, but thirteen" (<a class="cite" data-src="esocial" data-line="3280" data-k="Bar Mizvah">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="esocial" data-line="3283" data-k="not twelve, but thirteen">Edersheim, <i>Social Life</i></a>). He means a status. No archive source describes a ceremony of that name in Jesus' day, and the ceremony is a later development. <span class="flag">Not from the archive</span></p>
+
+ <div class="two">
+  <div><h3>What a twelve-year-old already knew</h3>
+   <p>The Mishnah's scheme: "At five years of age, reading of the Bible; at ten years, learning the Mishnah; at thirteen years, bound to the commandments" (<a class="cite" data-src="esocial" data-line="2900" data-k="five years of age">Edersheim, <i>Social Life</i></a>). This early grounding in the Hebrew Scriptures explains how Jesus could take part: "the only qualification requisite, so far as learning was concerned, would be a thorough knowledge of the Scriptures in the Hebrew" (<a class="cite" data-src="esocial" data-line="3272" data-k="familiarity from earliest childhood">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="esocial" data-line="3303" data-k="only qualification requisite">Edersheim, <i>Social Life</i></a>). A boy of twelve in the East was "far more mature" than in the north and had more freedom (<a class="cite" data-src="farrar" data-line="4418" data-k="far more mature">Farrar</a>). It was also about the age for starting a trade (<a class="cite" data-src="clarke" data-line="954" data-k="begin to learn a trade">Clarke</a>).</p></div>
+  <div><h3>Pilgrims travelled by caravan</h3>
+   <p>A village, or several, went up together, "partly for protection, partly for company" (<a class="cite" data-src="plummer" data-line="10995" data-k="The caravan">Plummer</a>; <a class="cite" data-src="jfb" data-line="497" data-k="partly for protection">JFB</a>; <a class="cite" data-src="calvin1" data-line="7412" data-k="accustomed to travel in companies">Calvin</a>). They sang the Songs of Ascents (Psalms 120–134) on the way, to the flute (<a class="cite" data-src="plummer" data-line="10999" data-k="songs of degrees">Plummer</a>; <a class="cite" data-src="elt" data-line="14210" data-k="accompaniment of the flute">Edersheim</a>). Luke's word for "the company," <i>synodia</i>, means a "journeying together" (<a class="cite" data-src="rwp" data-line="1824" data-k="caravan going">Robertson</a>).</p></div>
+ </div>
+
+ <h3>How a boy could be missed for a whole day</h3>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">Apart</div><p>"The women usually went ahead and the men followed," older children with either. Joseph could think he was with Mary, and Mary with Joseph (<a class="cite" data-src="rwp" data-line="1828" data-k="went ahead">Robertson</a>; <a class="cite" data-src="plummer" data-line="11002" data-k="women commonly start first">Plummer</a>; <a class="cite" data-src="catena" data-line="1205" data-k="women and men to go separately">Theophylact</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">A long line</div><p>"The Nazareth caravan was so long that it took a whole day to look through it" (<a class="cite" data-src="plummer" data-line="10998" data-k="took a whole day">Plummer</a>). Among kin and friends, "the absence of one excites no surprise" (<a class="cite" data-src="bruce" data-line="3030" data-k="Had there been less">Bruce</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">Night halt</div><p>Families gathered only when the caravan camped. That is when he was missed (<a class="cite" data-src="plummer" data-line="11001" data-k="halted for the night">Plummer</a>; <a class="cite" data-src="godet1" data-line="7131" data-k="hour of encamp">Godet</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">Trust</div><p>It "shows what confidence they had in Him"; he "had never caused them anxiety" (<a class="cite" data-src="plummer" data-line="10988" data-k="what confidence they had">Plummer</a>). Clarke blames the parents (<a class="cite" data-src="clarke" data-line="1002" data-k="not his fault, but theirs">Clarke</a>); Plummer calls that "a groundless assertion," Bruce "not negligence, but human infirmity at worst" (<a class="cite" data-src="plummer" data-line="10990" data-k="groundless assertion">Plummer</a>; <a class="cite" data-src="bruce" data-line="3028" data-k="negligence, but human infirmity">Bruce</a>).</p></div>
+ </div>
+ <p style="margin-top:1em"><b>Did Jesus disobey by staying?</b> Luke says only that he "stayed behind." Robertson and Bruce: "involuntary preoccupation," his nature and not his will (<a class="cite" data-src="rwp" data-line="1822" data-k="involuntary preoccupation">Robertson</a>; <a class="cite" data-src="bruce" data-line="3015" data-k="involuntary preoccupation">Bruce</a>). Godet: he was "unintentionally separated," and then went where a child goes, to his father's house (<a class="cite" data-src="godet1" data-line="7121" data-k="unintentionally separated">Godet</a>; <a class="cite" data-src="godet1" data-line="7124" data-k="child is the house of his father">Godet</a>). Henry thinks he stayed on purpose, having "business to do there" (<a class="cite" data-src="henry" data-line="448" data-k="business to do there">Henry</a>). Luke's next words, "he was subject to them," rule out defiance (<a class="cite" data-src="godet1" data-line="7106" data-k="Nothing could be further">Godet</a>).</p>
+
+ <h3>"After three days": three ways to count</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Counting</th><th>Day 1</th><th>Day 2</th><th>Day 3</th><th>Who</th></tr></thead>
+  <tbody id="days"></tbody>
+ </table></div>
+ <p>"After three days" is the Jewish way of saying "on the third day" (<a class="cite" data-src="farrar" data-line="4435" data-k="Jewish idiom">Farrar</a>). Ambrose saw a sign of the resurrection: found after three days, as he would be seen alive after three days (<a class="cite" data-src="catena" data-line="1213" data-k="victorious suffering">Ambrose</a>). Luke does not draw that connection here. Worth noting; not to be asserted.</p>
+
+ <h3>Where the teachers sat, and how they taught</h3>
+ <div class="two">
+  <div>
+   <p>"Temple" here means the whole sacred enclosure, not the sanctuary, which only priests entered (<a class="cite" data-src="barnes" data-line="1047" data-k="court of the temple">Barnes</a>; <a class="cite" data-src="jfb" data-line="501" data-k="enclosures around it">JFB</a>). Three places are proposed:</p>
+   <ul>
+    <li><b>The terrace.</b> On Sabbaths and feast days members of the Temple Sanhedrin came out "upon the Terrace of the Temple, and there to teach," with "the utmost latitude of questioning"; the audience sat on the ground around them (<a class="cite" data-src="elt" data-line="14359" data-k="Terrace">Edersheim</a>; <a class="cite" data-src="elt" data-line="14361" data-k="latitude of questioning">Edersheim</a>; <a class="cite" data-src="plummer" data-line="11043" data-k="probably on the terrace">Plummer</a>; <a class="cite" data-src="rwp" data-line="1842" data-k="terrace where">Robertson</a>). The terrace was a raised walk, fourteen steps up and about fifteen feet broad, round the wall of the inner courts (<a class="cite" data-src="etemple" data-line="850" data-k="terrace 15 feet broad">Edersheim, <i>Temple</i></a>).</li>
+    <li><b>A chamber</b> off the courts: Farrar, Bruce, Henry (<a class="cite" data-src="farrar" data-line="4441" data-k="numerous chambers">Farrar</a>; <a class="cite" data-src="bruce" data-line="3142" data-k="chamber in the temple court">Bruce</a>; <a class="cite" data-src="henry" data-line="454" data-k="apartments belonging to the temple">Henry</a>).</li>
+    <li><b>A Temple synagogue</b> or the Sanhedrin's hall: Godet, after Lightfoot (<a class="cite" data-src="godet1" data-line="7145" data-k="three synagogues">Godet</a>). Edersheim answers that there is no historical evidence of a synagogue in the Temple (<a class="cite" data-src="elt" data-line="14347" data-k="Synagogue in the Temple">Edersheim</a>).</li>
+   </ul>
+   <p>The terrace has the best support: a stated rabbinic source, and it explains both the public setting and the freedom to ask.</p></div>
+  <div>
+   <p><b>Question and answer, both ways.</b> "It was the usual mode of instruction that the pupil should ask as well as answer questions" (<a class="cite" data-src="plummer" data-line="11063" data-k="usual mode of">Plummer</a>). A teacher set a problem from the Law, and "both master and disciples had an opportunity of showing their sagacity" (<a class="cite" data-src="godet1" data-line="7171" data-k="method of teaching was by">Godet</a>; <a class="cite" data-src="easton" data-line="5118" data-k="a teacher">Easton</a>). Teachers sat on benches; learners sat on the ground at their feet, as Paul sat "at the feet of Gamaliel" (<a class="cite" data-src="plummer" data-line="11051" data-k="Rabbis sat on benches">Plummer</a>; <a class="cite" data-src="rwp" data-line="1845" data-k="benches in a circle">Robertson</a>; <a class="cite" data-src="farrar" data-line="23343" data-k="the ground asking questions">Farrar</a>).</p>
+   <p><b>Learner or teacher?</b> Luke puts "listening" first. Plummer, Godet, Farrar, Barnes, Bruce and Calvin: he sat as a learner, "with all modest humility" (<a class="cite" data-src="plummer" data-line="11049" data-k="learner">Plummer</a>; <a class="cite" data-src="godet1" data-line="7151" data-k="in no way attributes">Godet</a>; <a class="cite" data-src="farrar" data-line="4452" data-k="modest">Farrar</a>; <a class="cite" data-src="calvin1" data-line="7436" data-k="modest questions">Calvin</a>). Origen and Clarke: he asked "not that He might learn, but that asking He might instruct" (<a class="cite" data-src="catena" data-line="1217" data-k="asking He might instruct">Origen</a>; <a class="cite" data-src="clarke" data-line="988" data-k="as a teacher">Clarke</a>). Luke's wording favors the first. A boy asking questions was normal; the surprise was the quality of his answers (<a class="cite" data-src="bruce" data-line="3162" data-k="rare insight and felicity">Bruce</a>; <a class="cite" data-src="elt" data-line="14368" data-k="precocious">Edersheim</a>).</p>
+   <p><b>Who were they?</b> Unnamed. Farrar lists rabbis who "may have been present" (Hillel, Shammai and others); Plummer lists "possibilities" (Gamaliel, Annas, Nicodemus) (<a class="cite" data-src="farrar" data-line="4449" data-k="Hillel, his rival Shammai">Farrar</a>; <a class="cite" data-src="plummer" data-line="11058" data-k="Gamaliel, Annas">Plummer</a>). These are guesses.</p></div>
+ </div>
+
+ <h3>Luke's boy and the boy of the later legends</h3>
+ <div class="then">
+  <div><div class="lbl">Luke 2:46–51</div><div class="s">Listening, asking, answering. Then home.</div>
+   <ul><li>Sits among the teachers as a learner.</li><li>Works no miracle. Chrysostom: "The Lord truly did no miracle in His childhood, yet this one fact St. Luke mentions" (<a class="cite" data-src="catena" data-line="1225" data-k="did no miracle in His childhood">Catena</a>).</li><li>Goes down to Nazareth and obeys his parents.</li></ul></div>
+  <div><div class="lbl">Apocryphal infancy gospels, second century and later, as the sources report them</div><div class="s">A child professor and wonder-worker</div>
+   <ul><li>In the Gospel of Thomas he leaves the teachers stupefied; in an Arabic gospel he lectures on astronomy and metaphysics (<a class="cite" data-src="godet1" data-line="7205" data-k="Gospel of Thomas">Godet</a>; <a class="cite" data-src="plummer" data-line="11066" data-k="Gospel of the Infancy">Plummer</a>).</li><li>"The blaze of foolish and dishonouring miracles" (<a class="cite" data-src="farrar" data-line="4368" data-k="dishonouring">Farrar</a>).</li><li>"There we have the legend grafted on the fact" (<a class="cite" data-src="godet1" data-line="7187" data-k="legend grafted on the fact">Godet</a>). An early Greek writer already rejected these "acts of His childhood" (<a class="cite" data-src="catena" data-line="1243" data-k="devilish mind">Catena</a>).</li></ul></div>
+ </div>
+ <p>Farrar: the Gospels' silence "is a proof of their simple faithfulness" (<a class="cite" data-src="farrar" data-line="4367" data-k="simple faithfulness">Farrar</a>). Bruce: so little to tell "favours the historicity of the tradition" (<a class="cite" data-src="bruce" data-line="2986" data-k="favours the historicity">Bruce</a>). Edersheim: "we dread gathering around our thoughts of Him the artificial flowers of legend" (<a class="cite" data-src="elt" data-line="14645" data-k="artificial flowers of legend">Edersheim</a>).</p>
+
+ <div class="two">
+  <div><h3>Eighteen years in one sentence</h3>
+   <p>"He was subject to them" covers everything until he is "about thirty" (3:23) (<a class="cite" data-src="rwp" data-line="1926" data-k="eighteen years">Robertson</a>; <a class="cite" data-src="godet1" data-line="7266" data-k="eighteen years">Godet</a>; <a class="cite" data-src="catena" data-line="1253" data-k="sums up in one word">Catena</a>). He worked: Mark 6:3 calls him "the carpenter," and learning a trade was a religious duty with no shame in it (<a class="cite" data-src="elt" data-line="14547" data-k="trade of Joseph">Edersheim</a>; <a class="cite" data-src="elt" data-line="14550" data-k="learn some trade">Edersheim</a>; <a class="cite" data-src="farrar" data-line="4550" data-k="sanctified labour">Farrar</a>). He "never attended the schools of the Rabbis" (<a class="cite" data-src="farrar" data-line="4371" data-k="never attended the schools of the Rabbis">Farrar</a>). Joseph is never mentioned again, and the commentators infer he died in these years (<a class="cite" data-src="plummer" data-line="11160" data-k="last mention of Joseph">Plummer</a>; <a class="cite" data-src="rwp" data-line="1929" data-k="mentioned here for the last time">Robertson</a>; <a class="cite" data-src="jfb" data-line="509" data-k="no more mention of Joseph">JFB</a>). Why not stay in Jerusalem? Godet: he would have been drawn too early into its disputes (<a class="cite" data-src="godet1" data-line="7276" data-k="thrown too early">Godet</a>).</p></div>
+  <div><h3>How Luke knows: Mary remembered</h3>
+   <p>For the second time Luke says Mary kept these things in her heart (2:19, 51). Ramsay: "The historian who wrote like that believed that he had the authority of the Mother herself" (<a class="cite" data-src="ramsayb" data-line="1566" data-k="authority of the Mother herself">Ramsay</a>). Plummer: verses 50–51 show "clearly who was the source" (<a class="cite" data-src="plummer" data-line="11153" data-k="was the source of">Plummer</a>). Godet: only someone who understood later could say that at the time they did not. "From whom else could it emanate, but from Mary herself?" (<a class="cite" data-src="godet1" data-line="7260" data-k="From whom else could it emanate">Godet</a>). Calvin: it would have been forgotten "had not Mary kept it for us laid up in her heart" (<a class="cite" data-src="calvin1" data-line="7426" data-k="had not Mary kept it">Calvin</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="saying" class="band"><div class="wrap">
+ <h2>The first words of Jesus: "house" fits the question his mother asked</h2>
+ <p>The Greek, <i>en tois tou patros mou</i>, has no noun: "in the [things] of my Father." Translators must supply one.</p>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">WEB, and most commentators · Robertson, Plummer, Farrar, Godet, Bruce</div><div class="s">"I must be in my Father's house"</div>
+   <p>Robertson: "Not 'about my Father's business,' but 'in my Father's house'" (<a class="cite" data-src="rwp" data-line="1899" data-k="en tois tou patros mou">Robertson</a>). It is a common Greek idiom, and old versions (Syriac, Armenian, the Latin Vulgate) translate it so (<a class="cite" data-src="plummer" data-line="11122" data-k="is probably right">Plummer</a>; <a class="cite" data-src="farrar" data-line="22445" data-k="Vulgate, Arabic, Ethiopic">Farrar</a>). It answers what Mary asked. She complained of the search, so he speaks of the place: "His Father's business could have been done elsewhere" (<a class="cite" data-src="plummer" data-line="11128" data-k="could have been done elsewhere">Plummer</a>; <a class="cite" data-src="godet1" data-line="7219" data-k="former sense is required">Godet</a>). Farrar once chose "business" and changed his mind (<a class="cite" data-src="farrar" data-line="22400" data-k="deliberately adopted">Farrar</a>; <a class="cite" data-src="farrar" data-line="22436" data-k="natural meaning of the words">Farrar</a>). Bruce: "house" is "the real meaning Jesus wished to suggest" (<a class="cite" data-src="bruce" data-line="3184" data-k="latter is the real meaning">Bruce</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">KJV · Clarke, Calvin, Edersheim</div><div class="s">"I must be about my Father's business"</div>
+   <p>Clarke: "My Father's concerns" (<a class="cite" data-src="clarke" data-line="1010" data-k="Grotius, Pearce">Clarke</a>). Calvin: "in those things which belong to my Father," the office laid on him (<a class="cite" data-src="calvin1" data-line="7527" data-k="those things which belong to my Father">Calvin</a>). Edersheim grants that "house" "is adopted by most modern commentators," but objects that the word "house" would hardly have been left out, and that calling the Temple his Father's house would not have astonished his parents coming from "any Jewish child" (<a class="cite" data-src="elt" data-line="14882" data-k="most modern commentators">Edersheim</a>; <a class="cite" data-src="elt" data-line="14890" data-k="any Jewish child">Edersheim</a>).</p></div>
+ </div>
+ <p><b>Both?</b> Henry gives both (<a class="cite" data-src="henry" data-line="456" data-k="so some read it">Henry</a>). JFB: "in My Father's courts," a sense "which includes the former" (<a class="cite" data-src="jfb" data-line="505" data-k="which includes the former">JFB</a>). Godet: "Where my Father's affairs are carried on, there you are sure to find me" (<a class="cite" data-src="godet1" data-line="7221" data-k="affairs are carried on">Godet</a>). Farrar disagrees: the boy meant one thing (<a class="cite" data-src="farrar" data-line="22451" data-k="only one of the meanings">Farrar</a>). <b>Which the evidence favors:</b> "house." On either reading the weight falls on the word "my."</p>
+
+ <h3>"Your father and I" · "my Father"</h3>
+ <div class="ledger">
+  <div class="end"><span class="r">Mary, verse 48</span><q>"Your father and I were anxiously looking for you."</q></div>
+  <div class="mid"><div class="arrow">→</div>"A gentle but decisive correction"</div>
+  <div class="end"><span class="r">Jesus, verse 49</span><q>"Didn't you know that I must be in my Father's house?"</q></div>
+ </div>
+ <p>Mary speaks as everyone did, and as Luke does ("his parents"): Joseph was his father in law (<a class="cite" data-src="barnes" data-line="1063" data-k="legally so">Barnes</a>; <a class="cite" data-src="catena" data-line="1229" data-k="honored Joseph by the name of father">Origen</a>). Jesus "does not accept the phrase" (<a class="cite" data-src="farrar" data-line="4492" data-k="does not accept the phrase">Farrar</a>); "He speaks of no Father but one" (<a class="cite" data-src="jfb" data-line="505" data-k="no Father but one">JFB</a>). The words in the middle are Plummer's (<a class="cite" data-src="plummer" data-line="11128" data-k="gentle but decisive">Plummer</a>); Godet says nearly the same (<a class="cite" data-src="godet1" data-line="7230" data-k="delicate but decisive reply">Godet</a>). It is surprise, "not a reproof" (<a class="cite" data-src="plummer" data-line="11111" data-k="Not a reproof">Plummer</a>). And "I must" is the word Jesus will use of his mission all the way to the cross (<a class="cite" data-src="rwp" data-line="1895" data-k="Messianic">Robertson</a>; <a class="cite" data-src="farrar" data-line="4494" data-k="I must">Farrar</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>About 70 miles each way, and a first night's halt nobody can name</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Ginea, Shechem, Akrabah, Beeroth, Jericho and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The two lines join the stops of each road with straight segments; they are not the roads' real course. Coordinates are modern map values, and the sites of Beeroth and Akrabah are identifications, not certainties. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">70 miles</div><p>Nazareth to Jerusalem (<a class="cite" data-src="barnes" data-line="1017" data-k="70 miles">Barnes</a>): "at the very least, three days' journey" (<a class="cite" data-src="elt" data-line="11231" data-k="three days">Edersheim</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">16–20 miles</div><p>"A day's journey in the East" (<a class="cite" data-src="easton" data-line="10089" data-k="16 to 20 miles">Easton</a>). Luke names no halting place. Farrar says "probably" Beeroth; Edersheim says Shechem or Akrabah (<a class="cite" data-src="farrar" data-line="4428" data-k="Beeroth">Farrar</a>; <a class="cite" data-src="elt" data-line="14416" data-k="Sichem">Edersheim</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">"Went down"</div><p>Jerusalem stands high. Pilgrims "constantly went up" to it, and Luke's "he went down with them" is literal (<a class="cite" data-src="esocial" data-line="1639" data-k="constantly went up">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="barnes" data-line="1083" data-k="high, mountainous">Barnes</a>).</p></div>
+ </div>
+ <h3>What a Nazareth boy could see</h3>
+ <p>Nazareth "rests in a basin among hills." From the rim, "everywhere within the limit of the village boys' playground," the view takes in Esdraelon and its battlefields, Carmel, Gilead and the sea: "It is a map of Old Testament history" (<a class="cite" data-src="smith" data-line="19071" data-k="basin among hills">Smith</a>; <a class="cite" data-src="smith" data-line="19084" data-k="map of Old">Smith</a>). Across the plain came "the road from Jerusalem, thronged annually with pilgrims" (<a class="cite" data-src="smith" data-line="19091" data-k="thronged annually">Smith</a>). Smith mentions the boys of Nazareth going up to Jerusalem "after their twelfth year" (<a class="cite" data-src="smith" data-line="19114" data-k="twelfth year">Smith</a>). Farrar stresses how secluded the town was, so that "none could say" Jesus learned from Gentiles or rabbis (<a class="cite" data-src="farrar" data-line="4535" data-k="none could say">Farrar</a>). Both are true: a quiet town beside busy roads.</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Only in Luke</h3>
+ <p>No other Gospel has this scene. Matthew goes straight from the infancy to John the Baptist; Mark and John begin with John (<a class="cite" data-src="calvin1" data-line="7311" data-k="From the infancy of Christ Matthew passes">Calvin</a>).</p>
+ <h3>Arc 1 ends where it began</h3>
+ <div class="then">
+  <div><div class="lbl">Scene 2 · Luke 1:5–25</div><div class="s">An old priest in the Temple</div><ul><li>Hears God's word from an angel.</li><li>Does not believe it, and is struck silent.</li></ul></div>
+  <div><div class="lbl">Scene 9 · Luke 2:41–52</div><div class="s">A boy in the Temple</div><ul><li>Listens, asks and answers.</li><li>Calls the place "my Father's house."</li></ul></div>
+  <div><div class="lbl">The last verse · Luke 24:53</div><div class="s">The disciples in the Temple</div><ul><li>"Continually in the temple, praising and blessing God."</li></ul></div>
+ </div>
+ <p>The scene list names the pattern "Temple bookends." The comparison of Zechariah with the boy is mine. <span class="flag">My observation</span> Calvin calls this scene "a sort of prelude to his public calling" (<a class="cite" data-src="calvin1" data-line="7423" data-k="prelude to his public calling">Calvin</a>).</p>
+ <h3>Threads to other scenes</h3>
+ <div class="cards" id="threads"></div>
+</div></section>
+
+<section id="growth" class="band"><div class="wrap">
+ <h2>"Jesus increased in wisdom": the growth was real</h2>
+ <p>Luke's verb means to keep cutting a way forward, like pioneers clearing a path (<a class="cite" data-src="rwp" data-line="1942" data-k="cutting his way">Robertson</a>; <a class="cite" data-src="farrar" data-line="4556" data-k="pioneers cutting down trees">Farrar</a>). How can the Son of God grow wiser? The sources give two answers.</p>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Calvin, Henry, Plummer, Godet, Bruce, Robertson; Cyril</div><div class="s">He truly grew, in his human nature</div>
+   <p>Calvin: the advance "relates to his human nature: for the Divine nature could receive no increase." Being made like us in all things includes "that his soul was subject to ignorance," taken on willingly, the not-knowing of a sinless human being. "We are not at liberty to suppose, that knowledge lay concealed in Christ" (<a class="cite" data-src="calvin1" data-line="7318" data-k="relates to his human nature">Calvin</a>; <a class="cite" data-src="calvin1" data-line="7331" data-k="subject to ignorance">Calvin</a>; <a class="cite" data-src="calvin1" data-line="7345" data-k="not at liberty to suppose">Calvin</a>). Henry: "this is meant of his human nature" (<a class="cite" data-src="henry" data-line="464" data-k="by degrees">Henry</a>). Plummer: "Actual growth is expressed by the word," and "At each stage He was perfect for that stage" (<a class="cite" data-src="plummer" data-line="11203" data-k="progressive manifestation is inadequate">Plummer</a>; <a class="cite" data-src="plummer" data-line="11223" data-k="perfect for that stage">Plummer</a>). The Council of Constantinople (381) said the same against Apollinaris, who denied Jesus a human mind (<a class="cite" data-src="plummer" data-line="11227" data-k="against Apollinaris">Plummer</a>). Cyril: "not that the Word, but Jesus, increases"; "as He was humbled for us, so for us He increased" (<a class="cite" data-src="catena" data-line="1275" data-k="Eunomian">Cyril</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Theophylact</div><div class="s">He only showed more of the wisdom he always had</div>
+   <p>"Not that He became wise by making progress, but that by degrees He revealed His wisdom" (<a class="cite" data-src="catena" data-line="1273" data-k="by degrees He revealed His wisdom">Theophylact</a>). Calvin calls those who say this "excessively timid" (<a class="cite" data-src="calvin1" data-line="7339" data-k="excessively timid persons">Calvin</a>). Bruce calls it a "docetic gloss": it makes the humanity of Jesus a phantom (<a class="cite" data-src="bruce" data-line="3221" data-k="docetic gloss">Bruce</a>).</p></div>
+ </div>
+ <p><b>Which the evidence favors.</b> The first. Luke's verb means real advance, he sets wisdom beside bodily growth, and Hebrews 5:8 says he "learned" (<a class="cite" data-src="plummer" data-line="11208" data-k="capable of growth in learning">Plummer</a>). Nothing is taken from his deity: there is no "double Christ," and for our salvation "the Son of God kept his divine power concealed" (<a class="cite" data-src="calvin1" data-line="7352" data-k="double Christ">Calvin</a>; <a class="cite" data-src="calvin1" data-line="7356" data-k="divine power concealed">Calvin</a>).</p>
+ <div class="kv" id="grow"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>No prophecy is quoted here. Luke shows the Law kept, and describes the boy in words written of Samuel</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">1 Samuel 2:26 · about 1100 BC</span><q>"The child Samuel grew on, and increased in favor both with Yahweh and also with men."</q></div>
+  <div class="mid"><div class="arrow">→</div>The same growth, the same double favor</div>
+  <div class="end"><span class="r">Luke 2:52</span><q>"And Jesus increased in wisdom and stature, and in favor with God and men."</q></div>
+ </div>
+ <p>Plummer: the verse "is very similar to 1 Sam. ii. 26, of which it is perhaps a quotation" (<a class="cite" data-src="plummer" data-line="11175" data-k="very similar to 1 Sam">Plummer</a>; <a class="cite" data-src="sam1" data-line="424" data-k="1 Samuel 2:26">1 Samuel 2:26</a>). Samuel was the child given to a praying mother and brought to the sanctuary, growing up before the Lord while the priests around him were corrupt; Henry notes how 1 Samuel sets the two households "the one over against the other" (<a class="cite" data-src="sam1" data-line="447" data-k="set the one over against the other">Henry on 1 Samuel</a>). Luke has drawn on Samuel's story through all of Arc 1. Jewish tradition made Samuel twelve when God called him (<a class="cite" data-src="farrar" data-line="4386" data-k="Samuel was called">Farrar</a>). The date for Samuel follows Henry's heading, 1130 BC (<a class="cite" data-src="sam1" data-line="444" data-k="1130">Henry on 1 Samuel</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p><b>Predictions.</b> None is made in this scene. Simeon's word to Mary, "a sword will pierce through your own soul" (2:35), has a first foretaste in her three days of anguish: the sword "has already begun its work" (<a class="cite" data-src="plummer" data-line="11106" data-k="has already begun its work">Plummer</a>). Its fulfillment is at the cross.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>This is the only story the Gospels tell of Jesus between infancy and age thirty, and only Luke has it.</li>
+  <li>He grew up in a home that kept the Law. His parents went to the Passover every year, though his mother was not obliged to.</li>
+  <li>Losing him was easy and blameless: pilgrims travelled in long caravans of kin and neighbors, and he was a boy they trusted.</li>
+  <li>He was found in the Temple courts, sitting with the teachers as a learner. His answers amazed them. He did no miracle.</li>
+  <li>His first recorded words are "my Father's house." At twelve he knew God as his Father in a way that left even Mary and Joseph behind.</li>
+  <li>Then he went home and obeyed them. Being God's Son did not cancel the fifth commandment.</li>
+  <li>He really grew, in body, wisdom and favor. Luke describes it in words taken from the boy Samuel.</li>
+  <li>Eighteen years of ordinary work in Nazareth follow. Scripture is silent about them; the later tales that fill the silence are not from the apostles.</li>
+  <li>Mary remembered, and is the likely source of the story.</li>
+  <li>Arc 1 begins and ends in the Temple. So does the whole Gospel.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 2:41–52, especially (1) the age of religious responsibility in the first century and what "son of the commandment" meant then; (2) where in the Temple teachers taught, and whether the terrace tradition is accepted; (3) "house" or "business" in verse 49, and a third reading sometimes proposed, "among my Father's people," which is not in the archive; (4) the pilgrims' usual road and the first night's halt; (5) whether the family stayed the whole week.</li>
+  <li><b>From my own knowledge, not the archive:</b> that the bar mitzvah ceremony is a later development; the modern coordinates on the map and the rough distance from Jerusalem to Shechem (about 30 miles); the comparison of Zechariah in the Temple with the boy in the Temple; the contrast between Samuel in the sanctuary and Jesus calling it his Father's house; the link from the boy among the teachers to Jesus teaching in the Temple in chapters 19–21.</li>
+  <li><b>Not verified:</b> that the Greek Old Testament uses Luke's exact verb at Genesis 37:11 and Daniel 7:28 (Robertson and Plummer say so; those verses are not in the archive); Farrar's "six miles" for Beeroth. The Temple plan in the centerpiece is schematic: it shows the order of the courts as Edersheim describes them, not their true proportions, and the exact spot where the teachers sat is unknown.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="09-the-boy-jesus-in-the-temple.md">Scene 9 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 9. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece ----------
+// Road strip: x positions of the three stops. Temple plan below it. Schematic, not to scale.
+const NAZ = 40, HALT = 250, JER = 385, RY = 80;
+let teachers = "";
+for (const [x, y] of [[311,268],[306,283],[311,298],[341,268],[345,283],[341,298]]) teachers += `<circle cx="${x}" cy="${y}" r="4"/>`;
+$("pic").innerHTML = `
+ <text class="sm b" x="30" y="24">The road (not to scale)</text>
+ <text class="sm mut" x="145" y="60" text-anchor="middle">about 70 miles in all</text>
+ <text class="sm mut" x="318" y="60" text-anchor="middle">a day's journey</text>
+ <line class="road" x1="${NAZ}" y1="${RY}" x2="${JER}" y2="${RY}"/>
+ <g class="stop" id="s-naz"><circle cx="${NAZ}" cy="${RY}" r="4"/><text x="30" y="108">Nazareth</text></g>
+ <g class="stop" id="s-halt"><circle cx="${HALT}" cy="${RY}" r="4"/><text x="${HALT}" y="108" text-anchor="middle">first night's halt</text></g>
+ <g class="stop" id="s-jer"><circle cx="${JER}" cy="${RY}" r="4"/><text x="392" y="108" text-anchor="end">Jerusalem</text></g>
+ <g class="par" id="par"><circle cx="0" cy="${RY}" r="7"/></g>
+ <circle class="boy" id="boyr" cx="0" cy="${RY}" r="6"/>
+ <circle class="par" cx="36" cy="134" r="6"/><text class="sm" x="48" y="138">his parents</text>
+ <circle class="boy" cx="136" cy="134" r="5"/><text class="sm" x="147" y="138">the boy Jesus</text>
+ <g class="tch"><circle cx="246" cy="134" r="4"/></g><text class="sm" x="256" y="138">teachers</text>
+ <g id="plan">
+  <text class="sm b" x="30" y="166">The Temple courts (schematic)</text>
+  <rect class="outer" x="30" y="175" width="360" height="212"/>
+  <text class="sm" x="40" y="193">Court of the Gentiles</text>
+  <rect class="soreg" x="90" y="203" width="272" height="160"/>
+  <text class="sm mut" x="96" y="377">dashed line: barrier no Gentile might pass</text>
+  <rect class="chel" id="chel" x="100" y="211" width="254" height="144"/>
+  <rect class="inner" x="112" y="223" width="186" height="120"/>
+  <line class="inner" x1="238" y1="223" x2="238" y2="343"/>
+  <text class="sm" x="268" y="278" text-anchor="middle">Court of</text><text class="sm" x="268" y="292" text-anchor="middle">the Women</text>
+  <text class="sm" x="175" y="240" text-anchor="middle">Israel · Priests</text>
+  <rect class="sanct" x="124" y="262" width="66" height="40" rx="2"/><text class="sm sanct-t" x="157" y="286" text-anchor="middle">Sanctuary</text>
+  <rect class="altar" x="208" y="275" width="14" height="14"/><text class="sm mut" x="215" y="304" text-anchor="middle">altar</text>
+  <line class="gatep" x1="298" y1="274" x2="298" y2="292"/>
+  <text class="sm b" x="326" y="232" text-anchor="middle">Terrace</text><text class="sm mut" x="326" y="245" text-anchor="middle">(Chel)</text>
+  <g class="tch hide" id="tch">${teachers}</g>
+  <circle class="boy hide" id="boyt" cx="326" cy="285" r="5"/>
+  <circle class="par hide" id="part" cx="326" cy="318" r="6"/>
+  <text class="sm mut" x="384" y="193" text-anchor="end">east →</text>
+ </g>`;
+
+const P = [150, JER, 330, HALT, JER, JER, JER, NAZ];      // parents' x on the road at each step
+const B = [137, 372, 372, 372, 372, 372, 372, 53];         // the boy's x
+let read = null;
+const setRead = r => {
+ read = r;
+ document.querySelectorAll("#reads button").forEach(x => { const on = x.dataset.r === r; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
+ $("plan").classList.toggle("house", r === "house");
+ $("tch").classList.toggle("lit", r === "business");
+};
+const steps = Scene.stepper("steps", [
+ {t:`Verses 41–42`, h:`Up to Jerusalem with the Nazareth caravan`, p:`His parents went “every year.” The Law required it only of men; Mary went out of devotion. Now Jesus is twelve, the age when boys were brought to learn the feasts. Villages travelled together, singing the Songs of Ascents on the climb.`, s:`<a class="cite" data-src="plummer" data-line="10938" data-k="habitual annual practice">Plummer</a> · <a class="cite" data-src="rwp" data-line="1792" data-k="not required by">Robertson</a> · <a class="cite" data-src="elt" data-line="13942" data-k="anticipated by two years">Edersheim</a> · <a class="cite" data-src="plummer" data-line="10999" data-k="songs of degrees">Plummer</a>`},
+ {t:`Verse 43`, h:`The days of the feast`, p:`Passover: the lamb, the unleavened bread, and crowds past counting. The Temple rose “terrace upon terrace.” From the outside in: the Court of the Gentiles, a barrier, steps up to the terrace, the Court of the Women, the courts of Israel and of the priests, the Sanctuary. The plan below shows the order only.`, s:`<a class="cite" data-src="elt" data-line="14240" data-k="snowy marble">Edersheim</a> · <a class="cite" data-src="elt" data-line="14282" data-k="Soreg">Edersheim</a> · <a class="cite" data-src="elt" data-line="14294" data-k="Court of the Women">Edersheim</a> · <a class="cite" data-src="etemple" data-line="5803" data-k="256,500">Edersheim, <i>Temple</i></a>`},
+ {t:`Verse 43`, h:`The caravan leaves. The boy stays.`, p:`“Stayed behind” carries the idea of persisting after others have gone. Not defiance: the commentators call it “involuntary preoccupation.” His parents did not know. Men and women often walked apart, and each could suppose he was with the other.`, s:`<a class="cite" data-src="plummer" data-line="10982" data-k="persistence and perseverance">Plummer</a> · <a class="cite" data-src="bruce" data-line="3015" data-k="involuntary preoccupation">Bruce</a> · <a class="cite" data-src="rwp" data-line="1828" data-k="went ahead">Robertson</a>`},
+ {t:`Verse 44`, h:`Day one: a day's journey, and an empty place at night`, p:`Sixteen to twenty miles. When the caravan camps, families gather, and he is not there. They search “up and down” among relatives and neighbors. “The Nazareth caravan was so long that it took a whole day to look through it.” Luke does not name the halting place.`, s:`<a class="cite" data-src="easton" data-line="10089" data-k="16 to 20 miles">Easton</a> · <a class="cite" data-src="rwp" data-line="1833" data-k="up and down">Robertson</a> · <a class="cite" data-src="plummer" data-line="10998" data-k="took a whole day">Plummer</a> · <a class="cite" data-src="godet1" data-line="7131" data-k="hour of encamp">Godet</a>`},
+ {t:`Verse 45`, h:`Day two: back up the road`, p:`They turn round and climb back to Jerusalem, searching as they go. Mary's word for these days is “in great anguish.” Plummer: the sword Simeon spoke of “has already begun its work.”`, s:`<a class="cite" data-src="plummer" data-line="11031" data-k="This is probably correct">Plummer</a> · <a class="cite" data-src="plummer" data-line="11104" data-k="In great anguish">Plummer</a> · <a class="cite" data-src="plummer" data-line="11106" data-k="has already begun its work">Plummer</a>`},
+ {t:`Verses 46–47`, h:`Day three: found among the teachers`, p:`Most likely on the terrace, where members of the Sanhedrin taught the public on feast days and anyone might ask questions. The teachers sat on benches; he sat on the ground among the listeners, “both listening to them and asking them questions.” Everyone was amazed at his answers.`, s:`<a class="cite" data-src="elt" data-line="14359" data-k="Terrace">Edersheim</a> · <a class="cite" data-src="plummer" data-line="11051" data-k="Rabbis sat on benches">Plummer</a> · <a class="cite" data-src="plummer" data-line="11063" data-k="usual mode of">Plummer</a> · <a class="cite" data-src="bruce" data-line="3162" data-k="rare insight and felicity">Bruce</a>`},
+ {t:`Verses 48–50`, h:`“Your father and I.” “My Father's house.”`, p:`His mother speaks first. He answers with surprise, not rebuke: where else would he be? These are his first recorded words, and they name God as “my Father.” They did not understand. Use the two buttons above to compare the translations.`, s:`<a class="cite" data-src="plummer" data-line="11132" data-k="first recorded words of the Messiah">Plummer</a> · <a class="cite" data-src="plummer" data-line="11128" data-k="gentle but decisive">Plummer</a> · <a class="cite" data-src="plummer" data-line="11111" data-k="Not a reproof">Plummer</a>`},
+ {t:`Verses 51–52`, h:`Down to Nazareth, and eighteen silent years`, p:`“He went down with them … He was subject to them.” A carpenter's bench, a village, no miracles. Joseph is not mentioned again. His mother kept all these things in her heart, and Jesus grew in wisdom, stature and favor, as Samuel had.`, s:`<a class="cite" data-src="rwp" data-line="1926" data-k="eighteen years">Robertson</a> · <a class="cite" data-src="elt" data-line="14547" data-k="trade of Joseph">Edersheim</a> · <a class="cite" data-src="plummer" data-line="11160" data-k="last mention of Joseph">Plummer</a> · <a class="cite" data-src="plummer" data-line="11175" data-k="very similar to 1 Sam">Plummer</a>`}
+], (i) => {
+ setRead(null);
+ $("par").style.transform = `translate(${P[i]}px,0)`;
+ $("boyr").style.transform = `translate(${B[i]}px,0)`;
+ $("s-naz").classList.toggle("on", i === 7);
+ $("s-halt").classList.toggle("on", i === 3);
+ $("s-jer").classList.toggle("on", i >= 1 && i <= 6 && i !== 3);
+ $("plan").classList.toggle("dim", i === 0 || i === 3 || i === 7);
+ $("tch").classList.toggle("hide", i < 1 || i > 6);
+ $("boyt").classList.toggle("hide", i < 2 || i > 6);
+ $("part").classList.toggle("hide", i < 5 || i > 6);
+ $("chel").classList.toggle("lit", i === 5 || i === 6);
+}, {unit:"Moment", next:"Next moment"});
+
+const READS = {
+ house: [`Verse 49 · WEB, and most commentators`, `“I must be in my Father's house”`, `<span class="say">Where should a child be, but in his father's house?</span><br>The Greek says only “in the [things] of my Father.” “House” is the common idiom, the old versions translate it so, and it answers Mary's complaint about the search. The whole Temple is outlined: this is the place he means. <a class="cite" data-src="rwp" data-line="1899" data-k="en tois tou patros mou">Robertson</a> · <a class="cite" data-src="plummer" data-line="11122" data-k="is probably right">Plummer</a> · <a class="cite" data-src="farrar" data-line="22436" data-k="natural meaning of the words">Farrar</a> · <a class="cite" data-src="bruce" data-line="3184" data-k="latter is the real meaning">Bruce</a>`],
+ business: [`Verse 49 · KJV; Clarke, Calvin, Edersheim`, `“I must be about my Father's business”`, `<span class="say">Occupied with the things of his Father.</span><br>On this reading the weight is on what he was doing among the teachers, who are highlighted. Edersheim argues that calling the Temple his Father's house would not have puzzled his parents. Most others answer that the Father's business could be done anywhere; the question was where to look. <a class="cite" data-src="elt" data-line="14882" data-k="most modern commentators">Edersheim</a> · <a class="cite" data-src="calvin1" data-line="7527" data-k="those things which belong to my Father">Calvin</a> · <a class="cite" data-src="plummer" data-line="11128" data-k="could have been done elsewhere">Plummer</a>`]
+};
+for (const b of document.querySelectorAll("#reads button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => {
+  steps.show(6);
+  setRead(b.dataset.r);
+  steps.custom(...READS[b.dataset.r]);
+ });
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ [`41`, `“every year”`, `<i>kat' etos</i>`, `Their “habitual annual practice.” The phrase is found only here in the New Testament. <a class="cite" data-src="rwp" data-line="1786" data-k="Every year">Robertson</a>; <a class="cite" data-src="plummer" data-line="10938" data-k="habitual annual practice">Plummer</a>`],
+ [`43`, `“the boy Jesus”`, `<i>Iēsous ho pais</i>`, `In verse 40 he was “the child” (<i>paidion</i>); now “the boy.” Luke marks each stage: babe (2:16), little child (2:40), boy (2:43), “Jesus” (2:52). <a class="cite" data-src="rwp" data-line="1812" data-k="Jesus the boy">Robertson</a>; <a class="cite" data-src="plummer" data-line="11180" data-k="growth is very clearly marked">Plummer</a>; <a class="cite" data-src="farrar" data-line="4409" data-k="babe (ii. 16)">Farrar</a>`],
+ [`44`, `“the company”`, `<i>synodia</i>`, `A “journeying together” (<i>syn</i>, with; <i>hodos</i>, road): a caravan. Only here in the New Testament. <a class="cite" data-src="rwp" data-line="1824" data-k="caravan going">Robertson</a>; <a class="cite" data-src="bruce" data-line="3019" data-k="here only in N. T.">Bruce</a>`],
+ [`46`, `“in the middle of the teachers”`, `<i>en mesō tōn didaskalōn</i>`, `KJV “doctors” means teachers. Teachers sat on each side, “possibly in a semicircle”; he was not hidden. <a class="cite" data-src="easton" data-line="5118" data-k="a teacher">Easton</a>; <a class="cite" data-src="plummer" data-line="11054" data-k="semicircle">Plummer</a>`],
+ [`47`, `“were amazed”`, `<i>existanto</i>`, `“Stood out of themselves,” and went on doing so. <a class="cite" data-src="rwp" data-line="1858" data-k="Were amazed">Robertson</a>`],
+ [`47`, `“his understanding”`, `<i>synesei</i>`, `The power of putting things together: “combinative insight.” <a class="cite" data-src="rwp" data-line="1868" data-k="At his understanding">Robertson</a>; <a class="cite" data-src="elt" data-line="14389" data-k="combinative insight">Edersheim</a>`],
+ [`48`, `“astonished”`, `<i>exeplagēsan</i>`, `Stronger still: “struck out,” as by a blow. His parents' reaction. <a class="cite" data-src="rwp" data-line="1876" data-k="astonished">Robertson</a>`],
+ [`49`, `“I must”`, `<i>dei</i>`, `“It is necessary.” Jesus' word for his mission, up to the cross (9:22; 24:26). <a class="cite" data-src="rwp" data-line="1895" data-k="Messianic">Robertson</a>`],
+ [`51`, `“was subject”`, `<i>ēn hypotassomenos</i>`, `Continuing, and willing. <a class="cite" data-src="rwp" data-line="1922" data-k="subject unto them">Robertson</a>; <a class="cite" data-src="godet1" data-line="7269" data-k="permanence of this submission">Godet</a>; <a class="cite" data-src="elt" data-line="14893" data-k="voluntariness">Edersheim</a>`],
+ [`51`, `“kept”`, `<i>dietērei</i>`, `“Kept thoroughly.” A different word from 2:19; the Greek Old Testament uses it of Jacob keeping Joseph's dreams in mind (Gen 37:11). <a class="cite" data-src="rwp" data-line="1933" data-k="Acts 15:29">Robertson</a>; <a class="cite" data-src="plummer" data-line="11167" data-k="careful and continual keeping">Plummer</a>`],
+ [`52`, `“increased”`, `<i>proekopten</i>`, `“Kept cutting his way forward.” Only here in the Gospels. <a class="cite" data-src="rwp" data-line="1941" data-k="Advanced in wisdom">Robertson</a>; <a class="cite" data-src="plummer" data-line="11197" data-k="Here only in the Gospels">Plummer</a>`],
+ [`52`, `“stature”`, `<i>hēlikia</i>`, `“Stature” or “age.” Plummer and Godet: stature, since “age” would say nothing. Farrar prefers “age.” <a class="cite" data-src="plummer" data-line="11213" data-k="empty truism">Plummer</a>; <a class="cite" data-src="godet1" data-line="7310" data-k="does not here denote age">Godet</a>; <a class="cite" data-src="farrar" data-line="4559" data-k="Rather, age">Farrar</a>`]
+]);
+
+// ---------- Three days ----------
+Scene.rows("days", [
+ [`<b>1. Probably right</b>`, `A day's journey out; missed at night`, `The journey back`, `Found in the Temple`, `<a class="cite" data-src="plummer" data-line="11031" data-k="This is probably correct">Plummer</a>; <a class="cite" data-src="rwp" data-line="1840" data-k="One day out">Robertson</a>; <a class="cite" data-src="barnes" data-line="1045" data-k="on the third day after">Barnes</a>; <a class="cite" data-src="godet1" data-line="7142" data-k="three days must certainly date">Godet</a>; <a class="cite" data-src="catena" data-line="1209" data-k="returned on the third day">the Gloss</a>`],
+ [`<b>2.</b>`, `The journey out`, `Searching the caravans and Jerusalem`, `Found in the Temple`, `<a class="cite" data-src="farrar" data-line="4435" data-k="Jewish idiom">Farrar</a>; <a class="cite" data-src="elt" data-line="14877" data-k="day would be that of missing">Edersheim</a>`],
+ [`<b>3. Improbable</b>`, `Searching Jerusalem`, `Searching Jerusalem`, `Found`, `Plummer rejects it: “Jerusalem was not a large place.” <a class="cite" data-src="plummer" data-line="11034" data-k="This is improbable">Plummer</a>`]
+]);
+
+// ---------- Timeline ----------
+Scene.timeline("tl", [
+ {l:"Birth of Jesus", a:-6, b:-4, k:""},
+ {l:"Archelaus rules Judea", a:-4, b:6, k:""},
+ {l:"Quirinius governs Syria", a:6, b:11, k:""},
+ {l:"Annas high priest", a:7, b:15, k:""},
+ {l:"This Passover", a:8, b:9, k:"key"},
+ {l:"The silent years at Nazareth", a:9, b:26, k:""},
+ {l:"Ministry begins", a:26, b:29, k:"after"}
+], -8, 32, [-4, 1, 8, 15, 29]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:`Home. A town in a basin among hills, never named in the Old Testament. He “came to Nazareth” and stayed eighteen years. <a class="cite" data-src="easton" data-line="12698" data-k="not mentioned in the Old Testament">Easton</a>; <a class="cite" data-src="smith" data-line="19071" data-k="basin among hills">Smith</a>`, o:[-10,4,"end"]},
+ {n:"Ginea", lon:35.30, lat:32.46, r:`Border village of Samaria on the direct road. Josephus: “It was the custom of the Galileans, when they came to the holy city at the festivals, to take their journeys through the country of the Samaritans”; here, some decades later, pilgrims were attacked. <a class="cite" data-src="jos" data-line="12892" data-k="custom of the Galileans">Josephus, <i>Antiquities</i> 20.6.1</a>; <a class="cite" data-src="smith" data-line="15787" data-k="bitter quarrel at">Smith</a>`, o:[-10,4,"end"]},
+ {n:"Shechem", lon:35.28, lat:32.21, r:`Edersheim's first suggestion for the night halt, if they took “the direct road north, through Samaria.” About 30 miles from Jerusalem, a very long day. <span class="flag">My observation</span> <a class="cite" data-src="elt" data-line="14416" data-k="Sichem">Edersheim</a>`, o:[-10,4,"end"]},
+ {n:"Akrabah", lon:35.35, lat:32.13, r:`Edersheim's alternative for the halt, from the Mishnah. <a class="cite" data-src="elt" data-line="14418" data-k="Akrabah">Edersheim</a>`, o:[10,4,"start"]},
+ {n:"Beeroth", lon:35.22, lat:31.91, r:`Farrar: the day's journey was “probably to Beeroth,” which he puts six miles north of Jerusalem. <a class="cite" data-src="farrar" data-line="4428" data-k="Beeroth">Farrar</a>`, o:[-10,4,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:`The place God chose for the Passover. The Temple Mount was a square of about 1,000 feet with the Roman garrison's Castle of Antonia at one corner. <a class="cite" data-src="elt" data-line="14241" data-k="1,000">Edersheim</a>; <a class="cite" data-src="elt" data-line="14244" data-k="Castle of Antonia">Edersheim</a>`, o:[-10,6,"end"]},
+ {n:"Jericho", lon:35.46, lat:31.87, r:`On the other road. To avoid Samaria, travellers crossed the Jordan, came down its valley through Perea and came up by Jericho: longer, but on Jewish soil all the way. Through Samaria there were only about 23 miles of Samaritan ground. <a class="cite" data-src="smith" data-line="11758" data-k="cross the Jordan north of">Smith</a>; <a class="cite" data-src="smith" data-line="23550" data-k="Jewish soil">Smith</a>; <a class="cite" data-src="smith" data-line="11756" data-k="twenty-three miles">Smith</a>; <a class="cite" data-src="esocial" data-line="1220" data-k="eschewed">Edersheim, <i>Social Life</i></a>`, o:[10,4,"start"]}
+], {routes:[["Nazareth","Ginea","Shechem","Beeroth","Jerusalem"],["Nazareth","Jericho","Jerusalem"]]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ [`Jesus knows God as “my Father.”`, `“The first recorded words of the Messiah are an expression of His Divine Sonship as man.” They “must mean more than that Jesus is a son of Abraham,” or his parents would have understood at once (<a class="cite" data-src="plummer" data-line="11132" data-k="first recorded words of the Messiah">Plummer</a>; <a class="cite" data-src="plummer" data-line="11142" data-k="They must mean more">Plummer</a>). Until now Luke has called God “the Highest” and “Master.” The new name is “the dawn of a new era” (<a class="cite" data-src="bruce" data-line="3187" data-k="new name for">Bruce</a>; <a class="cite" data-src="bruce" data-line="3193" data-k="dawn of a new era">Bruce</a>). Jesus always says “my Father” and teaches us to say “our Father”: God “is our Father only because He is His Father” (<a class="cite" data-src="farrar" data-line="4504" data-k="only because He is His Father">Farrar</a>).`],
+ [`He was the Son before his baptism.`, `The early church used this verse against the claim that Jesus became the Christ only at thirty: “from His very childhood He acknowledged both the temple and His Father” (<a class="cite" data-src="catena" data-line="1241" data-k="Ebion">Epiphanius</a>). And against those who said the God of the Temple was not the Father of Christ (<a class="cite" data-src="catena" data-line="1239" data-k="Valentinus">Cyril</a>).`],
+ [`“They didn't understand.”`, `After Gabriel and Simeon, how not? They learned “only gradually” what his being the Messiah involved (<a class="cite" data-src="plummer" data-line="11148" data-k="learnt only gradually">Plummer</a>). They expected a throne, not the Temple (<a class="cite" data-src="henry" data-line="456" data-k="royal palace">Henry</a>). And had they fully known who he was, he could not have been “subject to” them or had a true human upbringing (<a class="cite" data-src="elt" data-line="14464" data-k="could not have been subject">Edersheim</a>). Bruce: “no wonder! Even we do not yet fully understand” (<a class="cite" data-src="bruce" data-line="3198" data-k="not yet fully understand">Bruce</a>). The same words are used of the disciples later (9:45; 18:34) (<a class="cite" data-src="farrar" data-line="4507" data-k="epitome">Farrar</a>).`],
+ [`Then he obeyed.`, `Luke adds it at once, so no one will think verse 49 threw off his parents' authority (<a class="cite" data-src="plummer" data-line="11163" data-k="The main object of the statement">Plummer</a>; <a class="cite" data-src="jfb" data-line="509" data-k="filial yoke">JFB</a>). The one who has just named God his Father keeps the fifth commandment (<a class="cite" data-src="henry" data-line="460" data-k="fifth commandment">Henry</a>). “The Lord and head of angels voluntarily became subject to mortal creatures” (<a class="cite" data-src="calvin1" data-line="7543" data-k="Lord and head of angels">Calvin</a>).`],
+ [`God first, and parents honored under God.`, `Calvin: what we owe to people yields to what we owe to God, and is not cancelled by it (<a class="cite" data-src="calvin1" data-line="7517" data-k="preferred to all human duties">Calvin</a>). An early Greek writer finds three lessons here: love of God, honor to parents, and God before parents (<a class="cite" data-src="catena" data-line="1257" data-k="honor to parents">Catena</a>).`],
+ [`He really grew.`, `Body, mind and favor. As man he learned; his divine nature did not change. See <a href="#growth">verse 52</a>.`],
+ [`Favor with God and with people.`, `He never lacked God's favor (<a class="cite" data-src="barnes" data-line="1095" data-k="ever lacked the favour">Barnes</a>). “And men”: nothing like that is said of John the Baptist, growing up in the desert (<a class="cite" data-src="plummer" data-line="11233" data-k="Nothing of the kind is said of John">Plummer</a>; <a class="cite" data-src="godet1" data-line="7322" data-k="between Jesus and John the Baptist">Godet</a>).`],
+ [`A glimpse, then silence.`, `Henry compares Moses' early attempt to deliver Israel (Acts 7:25): the hearers might have taken the hint and did not, so he withdrew into obscurity for many years (<a class="cite" data-src="henry" data-line="454" data-k="early attempt">Henry</a>).`]
+]);
+
+Scene.cards("threads", [
+ [`Scene 7 · 2:19`, `Mary “kept all these sayings, pondering them in her heart.” Now a second time.`],
+ [`Scene 8 · 2:35`, `Simeon's sword. Her anguish here is its first touch (<a class="cite" data-src="plummer" data-line="11106" data-k="has already begun its work">Plummer</a>).`],
+ [`Scene 11 · 3:22`, `The Father answers: “You are my beloved Son.” The next thing Luke tells of Jesus, at “about thirty” (3:23).`],
+ [`Nazareth · 4:16–30`, `He returns to the town “where he had been brought up.” They ask, “Isn't this Joseph's son?”`],
+ [`“Must” · 4:43; 9:22; 24:26`, `The necessity first spoken at twelve runs through his whole mission.`],
+ [`The Temple again · 19:45–21:38`, `He calls it “my house” in God's name and teaches there daily. The learner's seat becomes the teacher's. <span class="flag">My observation</span>`],
+ [`Passover · 22:1–15`, `Another Passover in Jerusalem: his last.`],
+ [`The third day · 24:21, 46`, `Lost and found on the third day here; the phrase returns at the resurrection. Ambrose made the link (<a class="cite" data-src="catena" data-line="1213" data-k="victorious suffering">Catena</a>).`]
+]);
+
+// ---------- Growth ----------
+$("grow").innerHTML = [
+ [`1:80`, `John: “The child was growing and becoming strong in spirit, and was in the desert.”`],
+ [`2:40`, `Jesus the child: “growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.”`],
+ [`2:52`, `Jesus the youth: “increased in wisdom and stature, and in favor with God and men.”`]
+].map(r => `<b>${r[0]}</b><span>${r[1]}</span>`).join("") + `<b></b><span class="src">Luke closes each childhood with a matching summary (<a class="cite" data-src="godet1" data-line="7294" data-k="describes the youth of Jesus">Godet</a>). Only of Jesus does he add favor with people.</span>`;
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ [`How could good parents lose their son for a whole day?`, `They travelled in a long caravan of relatives and neighbors, men and women often apart, and families gathered only at the night halt. Each could suppose he was with the other, and he had never given them cause to worry.`, `<a class="cite" data-src="plummer" data-line="10995" data-k="The caravan">Plummer</a>; <a class="cite" data-src="rwp" data-line="1828" data-k="went ahead">Robertson</a>; <a class="cite" data-src="bruce" data-line="3028" data-k="negligence, but human infirmity">Bruce</a>`],
+ [`Was Jesus being disobedient?`, `No. He was absorbed in the Temple; the sources call it “involuntary preoccupation.” Luke adds at once that he went home and “was subject to them.”`, `<a class="cite" data-src="rwp" data-line="1822" data-k="involuntary preoccupation">Robertson</a>; <a class="cite" data-src="godet1" data-line="7106" data-k="Nothing could be further">Godet</a>`],
+ [`Why twelve? Was this his bar mitzvah?`, `Luke does not say. Many commentators say a boy became “a son of the law” at twelve. Edersheim, quoting the Mishnah, says the legal age was thirteen and boys were brought to the feasts a year or two early to learn. He uses “Bar Mizvah” for the status, not a ceremony.`, `<a class="cite" data-src="elt" data-line="13940" data-k="thirteen years">Edersheim</a>; <a class="cite" data-src="esocial" data-line="3280" data-k="Bar Mizvah">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="rwp" data-line="1797" data-k="son of the law">Robertson</a>`],
+ [`Did Mary have to go to the Passover?`, `No. The Law required only men. Devout women went anyway, and Hillel encouraged it.`, `<a class="cite" data-src="plummer" data-line="10943" data-k="Hillel prescribed">Plummer</a>; <a class="cite" data-src="etemple" data-line="5791" data-k="legally obliged">Edersheim, <i>Temple</i></a>`],
+ [`Was he missing for three days in Jerusalem?`, `Probably not. Most count one day out, one day back, and found on the third.`, `<a class="cite" data-src="plummer" data-line="11031" data-k="This is probably correct">Plummer</a>; <a class="cite" data-src="rwp" data-line="1840" data-k="One day out">Robertson</a>`],
+ [`Where did he sleep and eat?`, `Luke does not say. Henry guesses the house where the family had lodged, or friends. Pilgrims found ready hospitality in Jerusalem.`, `<a class="cite" data-src="henry" data-line="448" data-k="house where they lodged">Henry</a>; <a class="cite" data-src="elt" data-line="14215" data-k="difficulty in finding hospitality">Edersheim</a>`],
+ [`Was a twelve-year-old lecturing the professors?`, `No. He was “listening to them and asking them questions,” which is how pupils learned. What amazed them was the insight of his answers. The boy who instructs the rabbis comes from later apocryphal gospels.`, `<a class="cite" data-src="plummer" data-line="11063" data-k="usual mode of">Plummer</a>; <a class="cite" data-src="godet1" data-line="7187" data-k="legend grafted on the fact">Godet</a>; <a class="cite" data-src="farrar" data-line="4453" data-k="characteristically degrade">Farrar</a>`],
+ [`Where exactly in the Temple was he?`, `In the outer courts, not the sanctuary. Most likely on the terrace where members of the Sanhedrin taught the public on feast days.`, `<a class="cite" data-src="elt" data-line="14359" data-k="Terrace">Edersheim</a>; <a class="cite" data-src="plummer" data-line="11043" data-k="probably on the terrace">Plummer</a>; <a class="cite" data-src="barnes" data-line="1047" data-k="court of the temple">Barnes</a>`],
+ [`“My Father's house” or “my Father's business”?`, `The Greek says “in the things of my Father.” Nearly all the commentators read “house”: it is a common idiom and it answers “why were you looking?” Edersheim and the King James Version prefer “business.” See <a href="#saying">verse 49</a>.`, `<a class="cite" data-src="plummer" data-line="11122" data-k="is probably right">Plummer</a>; <a class="cite" data-src="farrar" data-line="22436" data-k="natural meaning of the words">Farrar</a>; <a class="cite" data-src="elt" data-line="14882" data-k="most modern commentators">Edersheim</a>`],
+ [`Was Jesus rude to his mother?`, `No. His question is surprise: “Not a reproof,” says Plummer. Calvin hears a gentle correction. Godet: “It should have occurred to you at once that you would find me here.”`, `<a class="cite" data-src="plummer" data-line="11111" data-k="Not a reproof">Plummer</a>; <a class="cite" data-src="calvin1" data-line="7514" data-k="justly blames his mother">Calvin</a>; <a class="cite" data-src="godet1" data-line="7202" data-k="inadvertence">Godet</a>`],
+ [`Why does Mary call Joseph “your father”?`, `He was Jesus' father in law and in everyday speech; Luke himself writes “his parents.” Jesus' answer points gently to another Father.`, `<a class="cite" data-src="barnes" data-line="1063" data-k="legally so">Barnes</a>; <a class="cite" data-src="catena" data-line="1229" data-k="honored Joseph by the name of father">Origen</a>`],
+ [`After the angel and Simeon, how could they not understand?`, `Twelve quiet years had passed. They knew he was the Messiah; they did not yet see what that meant for a boy in the Temple. Understanding came by stages.`, `<a class="cite" data-src="plummer" data-line="11148" data-k="learnt only gradually">Plummer</a>; <a class="cite" data-src="elt" data-line="14462" data-k="necessary gradualness">Edersheim</a>`],
+ [`If Jesus is God, how could he grow in wisdom?`, `As a man he had a human mind that learned and grew, as his body did. His divine nature did not grow. See <a href="#growth">verse 52</a>.`, `<a class="cite" data-src="calvin1" data-line="7318" data-k="relates to his human nature">Calvin</a>; <a class="cite" data-src="plummer" data-line="11203" data-k="progressive manifestation is inadequate">Plummer</a>`],
+ [`What did Jesus do from twelve to thirty?`, `He lived at Nazareth, obeyed his parents and worked as a carpenter. The Gospels tell nothing more; the tales of childhood miracles are later inventions.`, `<a class="cite" data-src="rwp" data-line="1926" data-k="eighteen years">Robertson</a>; <a class="cite" data-src="elt" data-line="14547" data-k="trade of Joseph">Edersheim</a>; <a class="cite" data-src="farrar" data-line="4367" data-k="simple faithfulness">Farrar</a>`],
+ [`What happened to Joseph?`, `This is his last appearance. He is absent from Jesus' ministry, and the commentators infer that he died before it began.`, `<a class="cite" data-src="plummer" data-line="11160" data-k="last mention of Joseph">Plummer</a>; <a class="cite" data-src="jfb" data-line="509" data-k="no more mention of Joseph">JFB</a>`],
+ [`How does Luke know this story?`, `Most likely from Mary. Twice he says she kept these things in her heart, and only she could say that at the time they did not understand.`, `<a class="cite" data-src="ramsayb" data-line="1566" data-k="authority of the Mother herself">Ramsay</a>; <a class="cite" data-src="godet1" data-line="7260" data-k="From whom else could it emanate">Godet</a>`]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ [`2:41`, `Exod 23:15 (with 23:14–17)<br><span class="src"><a class="cite" data-src="exod" data-line="3156" data-k="Exodus 23:15">Exodus</a></span>`, `Three times a year all males appear before the Lord; “no one shall appear before me empty.” <a class="cite" data-src="rwp" data-line="1789" data-k="Ex. 23:14-17">Robertson</a>; <a class="cite" data-src="barnes" data-line="1011" data-k="Ex 23:15">Barnes</a>; <a class="cite" data-src="calvin1" data-line="7395" data-k="appear before the Lord">Calvin</a>`, `Law kept`],
+ [`2:41`, `Deut 16:1–6 (with 16:16)<br><span class="src"><a class="cite" data-src="deut" data-line="534" data-k="Deuteronomy 16:1-6">Deuteronomy</a></span>`, `The Passover must be sacrificed “at the place which Yahweh your God shall choose”: hence the journey to Jerusalem. <a class="cite" data-src="farrar" data-line="4348" data-k="Deut. xvi">Farrar</a>`, `Law kept`],
+ [`2:52`, `1 Sam 2:26<br><span class="src"><a class="cite" data-src="sam1" data-line="424" data-k="1 Samuel 2:26">1 Samuel</a></span>`, `The boy Samuel grew “in favor both with Yahweh and also with men.” <a class="cite" data-src="plummer" data-line="11175" data-k="very similar to 1 Sam">Plummer</a>; <a class="cite" data-src="godet1" data-line="7052" data-k="young Samuel">Godet</a>; <a class="cite" data-src="barnes" data-line="1097" data-k="1Sam 2:26">Barnes</a>`, `Echo of a figure`],
+ [`2:52`, `Prov 3:4<br><span class="src"><a class="cite" data-src="prov" data-line="21" data-k="Proverbs 3:4">Proverbs</a></span>`, `“Favor, and good understanding in the sight of God and man”: Farrar calls Prov 3:3–4 “the description of an ideal youth.” <a class="cite" data-src="farrar" data-line="4557" data-k="ideal youth">Farrar</a>; <a class="cite" data-src="plummer" data-line="11239" data-k="Prov. iii. 4">Plummer</a>`, `Echo of wording`],
+ [`2:41`, `1 Sam 1:3, 7`, `Elkanah and Hannah went up yearly to worship; the commentators compare Mary. Not in the archive's Old Testament files. <a class="cite" data-src="jfb" data-line="485" data-k="Hannah">JFB</a>; <a class="cite" data-src="plummer" data-line="10947" data-k="natural piety">Plummer</a>`, `Not yet in the index`],
+ [`2:51`, `Gen 37:11; Dan 7:28`, `Jacob “kept the saying in mind”; Daniel “kept the matter in my heart.” Plummer calls Gen 37:11 “a close parallel.” Not in the archive's Old Testament files. <a class="cite" data-src="plummer" data-line="11168" data-k="close parallel">Plummer</a>; <a class="cite" data-src="tsk" data-line="269" data-k="Ge 37:11">TSK</a>; <a class="cite" data-src="barnes" data-line="1091" data-k="Dan 7:28">Barnes</a>`, `Not yet in the index`],
+ [`2:47`, `Ps 119:99`, `“I have more understanding than all my teachers.” A commentators' application. <a class="cite" data-src="henry" data-line="454" data-k="more understanding than all his teachers">Henry</a>; <a class="cite" data-src="tsk" data-line="261" data-k="Ps 119:99">TSK</a>`, `Not yet in the index`],
+ [`2:49`, `Mal 3:1<br><span class="src"><a class="cite" data-src="mal" data-line="251" data-k="Malachi 3:1-3">Malachi</a></span>`, `“The Lord, whom you seek, will suddenly come to his temple.” Only a cross-reference in the Treasury; the index places it at 2:22 and 19:45. Do not present it as fulfilled here. <a class="cite" data-src="tsk" data-line="265" data-k="Mal 3:1">TSK</a>`, `Cross-reference only`]
+]);
+
+// ---------- Ideas ----------
+Scene.cards("ideas", [
+ [`The road up`, `Travel with the Nazareth caravan: other villages joining, the Songs of Ascents on the climb, the first sight of the Temple. A chance to teach the two roads from Galilee.`],
+ [`Counting heads at the night halt`, `Play as Mary or Joseph. Tents go up, families gather, and one place is empty. Ask among relatives and neighbors; each thought he was with someone else. No one is to blame.`],
+ [`The search back`, `A day's walk against the stream of departing pilgrims, then a crowded city. Where would you look? The answer was the obvious place.`],
+ [`The terrace`, `Find the circle of teachers. A boy sits on the ground among the listeners. The player hears a question put and an answer given, without the game inventing his words: Luke records none.`],
+ [`Two fathers`, `Verses 48–49, shown exactly. “Your father and I.” “My Father's house.” Let the player notice the two phrases, and offer both translations.`],
+ [`What Mary kept`, `A memory mechanic. What Mary has kept in her heart since Scene 3 (Gabriel's words, the shepherds' report, Simeon's sword, now this saying) is stored and opened later, at the cross and after the resurrection.`],
+ [`The workshop years`, `A quiet interlude at Nazareth: a carpenter's bench, and the view from the hill that Smith calls “a map of Old Testament history.” No miracles. Time passes. Joseph is no longer there.`],
+ [`Temple bookends`, `Close Arc 1 by returning to its first image, the Temple of Scene 2, now with a boy in its courts. The same place will close the game.`]
+]);
+
+Scene.sources("srcs", {
+ elt:"Book II chapter 10: the political setting, the age of thirteen, the days of the feast, the Temple and its terrace, the silent years",
+ esocial:"“Bar Mizvah”; a boy's education; the roads",
+ etemple:"The pilgrim feasts, who attended, numbers, the terrace",
+ rwp:"Greek words; “my Father's house”",
+ plummer:"Exegesis throughout; the three days; verses 49 and 52",
+ godet1:"The method of teaching; verse 49; Mary as source; Nazareth",
+ farrar:"Hillel; “son of the law”; the rabbis; the apocryphal gospels; Excursus I on verse 49",
+ bruce:"The single anecdote; verses 49 and 52",
+ calvin1:"Real growth in wisdom; duty to God and to parents; Mary's memory",
+ henry:"The law of the feasts; thirteen as the age of obligation; verse 52",
+ jfb:"Hannah; the caravan; “no Father but one”",
+ clarke:"Older views on verses 46 and 49",
+ barnes:"The feast; distances; Joseph as legal father",
+ catena:"Origen, Ambrose, Cyril, Theophylact, Chrysostom, Epiphanius",
+ tsk:"Cross-references; the marginal date",
+ ramsayb:"Mary as Luke's source",
+ jos:"Galilean pilgrims' road through Samaria",
+ easton:"Doctor, Journey, Nazareth, Passover",
+ smith:"Nazareth and its view; the roads to Jerusalem",
+ exod:"The pilgrim feasts", deut:"Passover at the chosen place", sam1:"The boy Samuel", prov:"Favor with God and man", mal:"Cross-reference at verse 49"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
