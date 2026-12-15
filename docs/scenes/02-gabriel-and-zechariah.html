@@ -121,6 +121,8 @@ a.cite{color:inherit;text-decoration:underline;text-decoration-color:color-mix(i
 a.cite:hover{color:var(--red)}
 .textlinks{font-size:14px;color:var(--mute);margin-top:4px}
 /* Scene 2 additions */
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)!important}.step+.step{border-left:0}}
+
 .plan-sheet{background:light-dark(#f3ecdc,#221c14);color:light-dark(#3b2e17,#efe2c2);border-radius:6px;padding:clamp(14px,2.4vw,22px);box-shadow:0 14px 0 -6px #00000033}
 .plan{width:100%;height:auto;display:block}
 .plan text{font:12.5px Inter,sans-serif;fill:currentColor}

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 30 breakdown: Storm calmed</title>
+<meta name="description" content="Luke 8:22–25: Jesus sleeps in a boat as a squall falls on the lake of Galilee, then rebukes the wind and the water. Step through the storm in a cross-section of the lake basin, compare Jonah's ship and Psalm 107, and follow Luke's question: Who is this?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a west-east cross-section of the lake basin, evening to storm to calm. */
+#pic .sky{transition:fill .8s}
+#pic.eve .sky{fill:light-dark(#f0dcc6,#2b2433)}
+#pic.storm .sky{fill:light-dark(#a9b2bf,#11161f)}
+#pic.calm .sky{fill:light-dark(#dfe7ee,#1a2333)}
+#pic .water{fill:light-dark(#c6dfe8,#12313c)}
+#pic .surf{fill:none;stroke:light-dark(#5b8fa0,#5fb3c9);stroke-width:1.5}
+#pic .foam{fill:none;stroke:light-dark(#fff,#d8eef5);stroke-width:2;stroke-dasharray:4 7;opacity:.9}
+#pic .ground{fill:light-dark(#e3d6b4,#2d261a);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .gorge{fill:none;stroke:light-dark(#9c8455,#8a7550);stroke-width:1.4;stroke-dasharray:2 4}
+#pic .sea{stroke:currentColor;stroke-width:1;stroke-dasharray:6 5;opacity:.55}
+#pic .hull{fill:light-dark(#8a5a2b,#b98552);stroke:light-dark(#4f3216,#e0b27c);stroke-width:1.5}
+#pic .mast{stroke:light-dark(#4f3216,#e0b27c);stroke-width:2}
+#pic .bilge{fill:light-dark(#4f8ea3,#5fb3c9);opacity:.85}
+#pic .p{stroke:light-dark(#3b2e17,#fff);stroke-width:1.2}
+#pic .jes{fill:var(--red)}
+#pic .dis{fill:var(--c2)}
+#pic .dis2{fill:var(--c4)}
+#pic .cushion{fill:light-dark(#c9a36a,#7a6040)}
+#pic .wind{fill:none;stroke:light-dark(#2f6b93,#8cc4e8);stroke-width:2.4;stroke-linecap:round}
+#pic .ahd{fill:light-dark(#2f6b93,#8cc4e8)}
+#pic .cloud{fill:light-dark(#7d8796,#2a3240)}
+#pic .moon{fill:light-dark(#fff,#f1ecd2);stroke:light-dark(#9aa3bd,#f1ecd2)}
+#pic .box rect{fill:light-dark(#fffaf0,#221c14);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.2}
+#pic .big{font-size:14px;font-weight:700}
+#pic .sm{font-size:11px}
+#pic .mut{opacity:.72}
+#pic .q{font:italic 600 13px "EB Garamond",serif}
+#pic .off{display:none}
+@media(prefers-reduced-motion:no-preference){#pic .boat{transition:transform .9s ease}#pic .wv{transition:d .9s ease}}
+.who .step{border-top-width:6px}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 30 of 94</p>
+   <h1>A tired man asleep in a boat speaks, and the sea obeys him</h1>
+   <p class="lede">Crossing the lake at evening, Jesus falls asleep in the stern. A squall falls on the water from the heights and the boat begins to fill. The fishermen wake him: “Master, Master, we are dying!” He rebukes the wind and the waves, and there is calm. In the Psalms only the LORD does that, and the disciples ask the question Luke wants every reader to ask: “Who is this then?”</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 8:22–25</dd>
+    <dt>Setting</dt><dd>A boat crossing the lake of Gennesaret toward the eastern shore</dd>
+    <dt>People</dt><dd>Jesus; his disciples, fishermen among them</dd>
+    <dt>When</dt><dd>The Galilean ministry, about AD 30; evening, by Mark's account</dd>
+    <dt>Echoes</dt><dd>Psalm 107:23–30; Psalm 89:9; Psalm 65:7; Jonah 1, by contrast</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A cross-section of the lake basin from west to east, step by step from evening to storm to calm">
+    <div class="chips" id="cmp" role="group" aria-label="Compare with two Old Testament storms">
+     <button type="button" data-n="jonah">Jonah's ship</button>
+     <button type="button" data-n="ps107">Psalm 107's sailors</button>
+    </div>
+    <svg id="pic" class="eve" viewBox="0 0 420 380" role="img" aria-label="A schematic slice through the lake basin from west (left) to east (right), not to scale. Hills rise on both sides, cut by gorges. A dashed line marks sea level, high above the lake's surface. A small boat crosses the lake from left to right. In the storm steps, arrows show cold air falling down the gorges onto the water, the waves rise and the boat fills; then the water goes flat."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#winds">The winds</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#whoisthis">Who is this?</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Four verses that drive toward one question</h2>
+ <p>Luke tells it in fewer words than Mark, and keeps the words that matter: the storm “came down,” the disciples cry “Master, Master,” Jesus rebukes “the raging of the water,” and asks only “Where is your faith?” It is the first of a group of “representative miracles exhibiting Christ's power over the forces of nature and the powers of hell, over disease and over death” (<a class="cite" data-src="plummer" data-line="20008" data-k="representative miracles">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>22</b>Now on one of those days, he entered into a boat, himself and his disciples, and he said to them, “Let’s go over to the other side of the lake.” So they launched out. <b>23</b>But as they sailed, he fell asleep. A wind storm came down on the lake, and they were taking on dangerous amounts of water. <b>24</b>They came to him and awoke him, saying, “Master, Master, we are dying!” He awoke and rebuked the wind and the raging of the water; then they ceased, and it was calm. <b>25</b>He said to them, “Where is your faith?” Being afraid, they marveled, saying to one another, “Who is this then, that he commands even the winds and the water, and they obey him?”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="399-L402">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>22</b>Now it came to pass on a certain day, that he went into a ship with his disciples: and he said unto them, Let us go over unto the other side of the lake. And they launched forth. <b>23</b>But as they sailed he fell asleep: and there came down a storm of wind on the lake; and they were filled with water, and were in jeopardy. <b>24</b>And they came to him, and awoke him, saying, Master, master, we perish. Then he arose, and rebuked the wind and the raging of the water: and they ceased, and there was a calm. <b>25</b>And he said unto them, Where is your faith? And they being afraid wondered, saying one to another, What manner of man is this! for he commandeth even the winds and water, and they obey him.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="399-L402">Source text</a> · <a class="cite" data-src="grc" data-line="399-L402">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 22</div><h3>The order</h3><p>Jesus says, “Let's go over to the other side.” They push off from the busy western shore toward the quiet, Gentile east.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verse 23</div><h3>The sleep and the squall</h3><p>He falls asleep as they sail. A storm comes down on the lake and the boat starts to fill.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 24a</div><h3>The cry</h3><p>They wake him: “Master, Master, we are dying!”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 24b</div><h3>The rebuke</h3><p>He rebukes the wind and the raging water. Both stop, and there is calm.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 25</div><h3>Two questions</h3><p>His: “Where is your faith?” Theirs, in fear: “Who is this then, that he commands even the winds and the water?”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Three Gospels tell the crossing, and Luke's Jesus is the gentlest</h2>
+ <p>Matthew 8:23–27 and Mark 4:35–41 tell the same night. In Mark it is “an escape from the crowd, a very real and credible account”; Luke says only that it happened “on one of the days” (<a class="cite" data-src="bruce" data-line="9331" data-k="escape from the">Bruce</a>), a phrase that shows he “gives himself little concern as to the question which of the events was earlier or later” (<a class="cite" data-src="calvin1" data-line="17788" data-k="little concern">Calvin</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Mark 4:35–41</th><th>Matthew 8:23–27</th><th>Luke 8:22–25</th></tr></thead>
+  <tbody id="three"></tbody>
+ </table></div>
+ <p class="src">From Calvin's harmony of the three texts (<a class="cite" data-src="calvin1" data-line="17736" data-k="great storm of wind">Calvin</a>), Augustine in the Catena (<a class="cite" data-src="catena" data-line="3177" data-k="Master, save us">Catena</a>; <a class="cite" data-src="catena" data-line="3183" data-k="no faith">Catena</a>) and Plummer on the order (<a class="cite" data-src="plummer" data-line="20083" data-k="precedes the rebuke">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>Why the words differ</h3>
+   <p>Augustine: “whether they said one of these three, or some other words which no Evangelist has mentioned, but of the same import, what matter is it?” Several frightened men may each have shouted something (<a class="cite" data-src="catena" data-line="3177" data-k="what matter is it">Catena</a>; <a class="cite" data-src="plummer" data-line="20067" data-k="no need to inquire">Plummer</a>). Edersheim suggests Matthew, who was in the boat, remembered the rebuke first, and Mark and Luke, who heard it from others, the rescue (<a class="cite" data-src="elt" data-line="32336" data-k="each recorded that">Edersheim</a>).</p></div>
+  <div><h3>Not a legend</h3>
+   <p>A legend that wanted to show his power would not show him “faint and asleep in the ship”; one that wanted to show his weariness would not have him still the storm. “Their coincidence is due to the incidence of truth” (<a class="cite" data-src="elt" data-line="32288" data-k="devised">Edersheim</a>). And “the Old Testament contains no analogous history which it might have been wished to imitate” (<a class="cite" data-src="elt" data-line="32399" data-k="no analogous history">Edersheim</a>). Godet mocks the theory that the story was built from Psalm 107 and Jonah: not how the history was made, but “how the trick was done” (<a class="cite" data-src="godet1" data-line="18285" data-k="Ps. cvii. 23">Godet</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="winds" class="band"><div class="wrap">
+ <h2>The storm “came down”: cold air falls through the gorges into a trench below sea level</h2>
+ <p>Robertson on Luke's word <i>katebē</i>: “It was literally true.” Mark's “arises” is “not so precise as Luke's ‘came down’” (<a class="cite" data-src="rwp" data-line="5313" data-k="literally true">Robertson</a>; <a class="cite" data-src="rwp" data-line="5318" data-k="not so precise">Robertson</a>). Scene 17 covers the lake's size and shores; this is why it is dangerous.</p>
+ <div class="odds">
+  <div style="--k:var(--c3)"><div class="big">680 ft</div><p>Below sea level: “the bottom of a trench” (<a class="cite" data-src="smith" data-line="19228" data-k="bottom of a trench">Smith</a>; <a class="cite" data-src="easton" data-line="7008" data-k="682 feet">Easton</a>). The air in the basin “hangs still and heavy” (<a class="cite" data-src="smith" data-line="19294" data-k="hangs still and heavy">Smith</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">Funnels</div><p>The heights round the lake “are furrowed with ravines like funnels, down which winds rush with great velocity” (<a class="cite" data-src="plummer" data-line="20046" data-k="ravines like funnels">Plummer</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">Clear sky</div><p>The storms “are not only violent, but sudden; they often take place when the weather is perfectly clear” (Thomson, in <a class="cite" data-src="godet1" data-line="18262" data-k="deep mountain gorges">Godet</a>).</p></div>
+ </div>
+ <div class="cards" id="windcards"></div>
+ <p><b>Which way the wind came:</b> the sources disagree. Smith says the cold currents come from the west, Thomson from the north and north-east, Farrar and Robertson from Hermon. They agree on how it works: cold air falling through gorges onto warm water far below. The centerpiece shows wind falling from both rims and does not pick a direction.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A fishing boat, a steersman's cushion, and men who feared the sea</h2>
+ <div class="two">
+  <div><h3>The boat that waited for him</h3>
+   <p>Matthew says “<i>the</i> boat,” the one that “usually waited on His movements; very probably the one which had belonged to Peter” (<a class="cite" data-src="farrar" data-line="10131" data-k="usually waited">Farrar</a>): “always ready for His service, whether as pulpit, resting-place, or means of journeying” (<a class="cite" data-src="elt" data-line="32279" data-k="well-known boat">Edersheim</a>). In Luke's day such fishing boats “were called ‘ships’” (<a class="cite" data-src="easton" data-line="16206" data-k="fishermen's boats">Easton</a>).</p>
+   <h3>The other boats</h3>
+   <p>Mark says other boats set out with them. The storm “perhaps frightened back the boats which started with Him” (<a class="cite" data-src="farrar" data-line="10160" data-k="frightened back">Farrar</a>); Edersheim pictures them reaching “friendly shelter” and carrying “anxious tidings” back to Capernaum (<a class="cite" data-src="elt" data-line="33016" data-k="friendly shelter">Edersheim</a>).</p>
+   <h3>Fishermen who knew</h3>
+   <p>“Their experience as fishermen told them how impossible it was in the natural course that such a storm should be followed immediately by a great calm” (<a class="cite" data-src="plummer" data-line="20103" data-k="experience as fishermen">Plummer</a>).</p></div>
+  <div><h3>Asleep in the stern</h3>
+   <p>Mark: “in the stern, on the cushion.” Farrar: “on the steersman's leather cushion” (<a class="cite" data-src="farrar" data-line="10150" data-k="steers-">Farrar</a>). Edersheim: “on the low bench where the steersman sometimes takes rest, was pillowed the Head of Jesus” (<a class="cite" data-src="elt" data-line="32283" data-k="low bench where the steersman">Edersheim</a>). They had taken him “even as He was,” probably “without refreshment of food” (<a class="cite" data-src="elt" data-line="32270" data-k="even as He was">Edersheim</a>). Plummer: “utterly tired, overcome by the demands which the multitude made upon Him” (<a class="cite" data-src="plummer" data-line="20023" data-k="utterly tired">Plummer</a>).</p>
+   <h3>Israel and the sea</h3>
+   <p>“The Israelites dealt not much in merchandise” by sea; Tyre and Sidon did (<a class="cite" data-src="ps" data-line="3401" data-k="Israelites dealt not much">Henry on Psalm 107</a>). The sea was “the most mighty and unstable object in nature” (<a class="cite" data-src="ps" data-line="2495" data-k="most mighty and unstable">JFB on Psalm 89</a>). “The deep” can mean “the chaos mentioned in Gen. 1:2” (<a class="cite" data-src="easton" data-line="4906" data-k="chaos mentioned">Easton</a>), and the sea can stand for “the tumultuous changes among the nations” (<a class="cite" data-src="easton" data-line="15967" data-k="tumultuous changes">Easton</a>). The ancient Near Eastern stories of gods battling a chaos sea, which the Old Testament answers by making the LORD its master, are not covered in the archive <span class="flag">Not from the archive</span>.</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From the busy western shore to the steep, quiet, Gentile east</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of the lake of Galilee's shore towns, plotted by latitude and longitude, with the crossing from Capernaum to Khersa"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline is drawn; the line is the crossing. The landing place is uncertain. Coordinates are from my own knowledge, not the archive.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two">
+  <div><h3>“The other side”</h3>
+   <p>“The Peraean side of the Lake of Galilee has always been comparatively uninhabited, mainly because the escarpment of barren hills approaches within a quarter of a mile of the shore,” a solitude after the crowds of Gennesaret (<a class="cite" data-src="farrar" data-line="10136" data-k="Peraean side">Farrar</a>). Up the whole east side “runs a wall of hills, the edge of the plateau of Jaulan,” cut by gorges, some “wild and impassable” (<a class="cite" data-src="smith" data-line="19430" data-k="wall of hills">Smith</a>; <a class="cite" data-src="smith" data-line="19439" data-k="farther north">Smith</a>). Godet: the trip was to preach “in the country situated on the other side,” in line with 8:1 (<a class="cite" data-src="godet1" data-line="18210" data-k="other side">Godet</a>).</p></div>
+  <div><h3>Gentile country</h3>
+   <p>The eastern shore belonged to Greek cities of the Decapolis: Hippos above the gorge of Fik, and Gadara looking up the lake from south of the Yarmuk (<a class="cite" data-src="smith" data-line="20164" data-k="Hippos">Smith</a>; <a class="cite" data-src="smith" data-line="25961" data-k="GREECE OVER JORDAN">Smith</a>). Smith places the landing at Khersa, “the only portion of that coast on which the steep hills come down to the shore” (<a class="cite" data-src="smith" data-line="20135" data-k="Down the east coast">Smith</a>; <a class="cite" data-src="rwp" data-line="5357" data-k="Khersa">Robertson</a>). Luke calls it “opposite Galilee” (<a class="cite" data-src="web" data-line="403">8:26</a>). Scene 31 takes it from there.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>The man who sleeps is the God who rules the sea</h2>
+ <div class="pair" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+  <div style="--k:var(--c4)"><div class="lbl">Verse 23 · truly human</div><div class="s">“He fell asleep”</div><p>“This is the only passage in which we read of Jesus sleeping” (<a class="cite" data-src="plummer" data-line="20042" data-k="only passage in which we read">Plummer</a>). “Weariness, faintness, hunger, exhaustion, asserted their mastery over His true humanity” (<a class="cite" data-src="elt" data-line="32285" data-k="true humanity">Edersheim</a>).</p></div>
+  <div style="--k:var(--red)"><div class="lbl">Verse 24 · doing what God does</div><div class="s">“He rebuked the wind”</div><p>“Herein He shows Himself to be God, to Whom it is said, You rule the raging of the sea” (Cyril, in the <a class="cite" data-src="catena" data-line="3179" data-k="You rule the raging">Catena</a>). He rebuked them “as Jehovah had of old” (<a class="cite" data-src="elt" data-line="32371" data-k="as Jehovah had of old">Edersheim</a>).</p></div>
+ </div>
+ <p class="src">Edersheim: “every deepest manifestation of His Humanity is immediately attended by highest display of His Divinity” (<a class="cite" data-src="elt" data-line="32297" data-k="deepest manifestation">Edersheim</a>).</p>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="whoisthis" class="band"><div class="wrap">
+ <h2>Luke keeps asking who he is, until Peter answers</h2>
+ <p>At the first miracle in Capernaum the crowd asked “What is this word?” (<a class="cite" data-src="web" data-line="219">4:36</a>). Here it becomes “Who, then, is this?” (<a class="cite" data-src="elt" data-line="32381" data-k="What is this?">Edersheim</a>). The same question runs through these chapters. Gathering them into one thread is <span class="flag">My observation</span>; every line is Luke's.</p>
+ <div class="steps who" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v"><a class="cite" data-src="web" data-line="251">5:21</a> · scribes</div><h3>“Who is this who speaks blasphemies?”</h3><p>He forgives a paralyzed man's sins (Scene 19).</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v"><a class="cite" data-src="web" data-line="373">7:49</a> · dinner guests</div><h3>“Who is this who even forgives sins?”</h3><p>He forgives a sinful woman (Scene 27).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v"><a class="cite" data-src="web" data-line="402">8:25</a> · disciples</div><h3>“Who is this then, that he commands even the winds?”</h3><p>He rules the sea, as only the LORD does.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v"><a class="cite" data-src="web" data-line="445">9:9</a> · Herod</div><h3>“Who is this about whom I hear such things?”</h3><p>The ruler of Galilee wonders too (Scene 33).</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v"><a class="cite" data-src="web" data-line="456">9:20</a> · Peter</div><h3>“The Christ of God.”</h3><p>Jesus asks, “But who do you say that I am?” (Scene 35).</p></div>
+ </div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>In the Old Testament only the LORD commands the sea; Jonah could only be thrown into it</h2>
+ <p>No prophecy is quoted or said to be fulfilled here. The links are patterns and allusions, and they converge on one point: the disciples' question has an Old Testament answer. “It is God's prerogative to still the noise of the seas” (<a class="cite" data-src="henry" data-line="1154" data-k="God's prerogative">Henry</a>, on Psalm 65:7).</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 107:28–29</span><q>“Then they cry to Yahweh in their trouble, and he brings them out of their distress. He makes the storm a calm, so that its waves are still.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Sailors cry out; the one they cry to stills the sea</div>
+  <div class="end"><span class="r">Luke 8:24</span><q>“Master, Master, we are dying!” He awoke and rebuked the wind and the raging of the water; then they ceased, and it was calm.</q></div>
+ </div>
+ <p>Henry on the Psalm: “By this Christ proved himself to be more than a man that even the winds and the seas obeyed him” (<a class="cite" data-src="ps" data-line="3405" data-k="more than a man">Henry on Psalm 107</a>). Farrar cites Psalm 107:23–30 at “Who, then, is this?” (<a class="cite" data-src="farrar" data-line="10206" data-k="Ps. cvii. 23">Farrar</a>); the Treasury links them both ways (<a class="cite" data-src="tsk" data-line="769" data-k="107:23-30">TSK</a>; <a class="cite" data-src="ps" data-line="3525" data-k="Lu 8:23-25">TSK on Psalm 107</a>). In the Greek Old Testament's wording, the LORD “commands the storm, and it is calmed” (<a class="cite" data-src="ps" data-line="3376" data-k="commands the storm">Psalm 107</a>); in Luke they marvel that Jesus “commands even the winds.”</p>
+ <h3>Psalm 107 beside Luke 8, line by line</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Psalm 107:23–30</th><th>Luke 8:22–26</th></tr></thead>
+  <tbody id="ps107"></tbody>
+ </table></div>
+ <p class="src">The table is my own arrangement <span class="flag">My observation</span>. Henry on Luke 8:26 has them “brought to their desired haven” (<a class="cite" data-src="henry" data-line="1156" data-k="desired haven">Henry</a>), the psalm's last line.</p>
+ <h3>Jonah's storm and Jesus' storm: the same scene, the opposite sleeper</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Jonah 1</th><th>Luke 8</th></tr></thead>
+  <tbody id="jonah"></tbody>
+ </table></div>
+ <p>Farrar, at Jesus asleep on the cushion: “contrast with this Jonah i. 5” (<a class="cite" data-src="farrar" data-line="10151" data-k="Jonah i. 5">Farrar</a>). JFB on Jonah: “Sleep is no necessary proof of innocence... How different was Jesus' sleep on the Sea of Galilee!” (<a class="cite" data-src="jonah" data-line="152" data-k="How different was Jesus">JFB on Jonah</a>), and on Jonah 1:15, “so at Jesus' word (Lu 8:24)” (<a class="cite" data-src="jonah" data-line="204" data-k="so at Jesus' word">JFB on Jonah</a>). Clarke: Luke's “were in jeopardy” is the Greek Old Testament's word for Jonah's ship (<a class="cite" data-src="clarke" data-line="2198" data-k="parallel passage">Clarke</a>). The table is my arrangement <span class="flag">My observation</span>. Jesus will later say, “one greater than Jonah is here” (<a class="cite" data-src="web" data-line="578">11:32</a>); linking that saying back to this boat is <span class="flag">My observation</span>.</p>
+ <h3>All the Old Testament links</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">“Not yet in the index” rows are links the archive's sources make that <code>data/luke-ot-references.tsv</code> does not list. No predictions are made in this scene.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The lake lies in a hot trench about 680 feet below sea level, ringed by heights cut with gorges. Cold air falls down them and raises sudden squalls. Luke's word is exact: the storm “came down.”</li>
+  <li>Jesus fell asleep in the stern, worn out. It is the only time the Gospels say he slept: he was truly human.</li>
+  <li>Experienced fishermen thought they were going under: “Master, Master, we are dying!”</li>
+  <li>He rebuked the wind and the water, the word he used for a demon and a fever, and both obeyed at once. Wind can drop suddenly; waves do not. The calm was the proof.</li>
+  <li>“Where is your faith?” is Luke's gentle form. He blamed not their prayer but their panic.</li>
+  <li>Their fear turned from the storm to him: “Who is this then?” In the Psalms only the LORD commands the sea and stills its waves.</li>
+  <li>Jonah slept in a storm running from God, and the sea went calm when he was thrown in. Jesus slept in a storm doing God's work, and the sea went calm at his word.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 8:22–25, especially (1) whether the Greek Old Testament of Psalm 107:29 uses Luke's verb <i>epitassō</i> (the archive has only Brenton's English); (2) how far Luke means Psalm 107 and Jonah to be heard; (3) the sea as chaos in the Old Testament and its background; (4) whether “rebuked” implies a hostile power behind the storm; (5) the landing place on the eastern shore.</li>
+  <li><b>From my own knowledge, not the archive:</b> the distance across (five or six miles); all map coordinates; the wording of Psalm 104:7, Psalm 44:23 and Isaiah 51:9–10; the ancient Near Eastern background of the chaos sea; the “Who is this?” thread, the Psalm 107 and Jonah tables, and the link to Luke 11:32.</li>
+  <li><b>Not verified:</b> the direction of the winds (the sources disagree); Easton's reference for “Peace, be still,” printed as Mark 7:31–35, should be Mark 4:35–41 (<a class="cite" data-src="easton" data-line="7035" data-k="stilled its tempest">Easton</a>).</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="30-storm-calmed.md">Scene 30 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 30. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece: west-east cross-section of the lake basin ----------
+const SURF = 236, X0 = 112, X1 = 300, SEA = 150;
+const waveY = (x, a, ph) => SURF - 4 - a * Math.sin(x / 13 + ph);
+function wavePath(a, ph) {
+ let d = `M${X0} ${waveY(X0, a, ph).toFixed(1)}`;
+ for (let x = X0 + 4; x <= X1; x += 4) d += ` L${x} ${waveY(x, a, ph).toFixed(1)}`;
+ return d;
+}
+const person = (cls, x, y, id) => `<circle ${id ? `id="${id}" ` : ""}class="p ${cls}" cx="${x}" cy="${y}" r="4.6"/>`;
+$("pic").innerHTML = `
+ <defs><marker id="ah" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path class="ahd" d="M0 0 L8 4 L0 8 z"/></marker></defs>
+ <rect class="sky" x="0" y="0" width="420" height="${SURF + 30}"/>
+ <circle class="moon" id="moon" cx="236" cy="42" r="11"/>
+ <g class="off" id="clouds"><ellipse class="cloud" cx="120" cy="40" rx="70" ry="18"/><ellipse class="cloud" cx="230" cy="30" rx="80" ry="20"/><ellipse class="cloud" cx="330" cy="38" rx="60" ry="16"/></g>
+ <path class="water" id="wv" d="${wavePath(1.5, 0)} L${X1} ${SURF + 30} L${X0} ${SURF + 30} Z"/>
+ <rect class="water" x="${X0}" y="${SURF + 20}" width="${X1 - X0}" height="${380 - SURF - 20}"/>
+ <path class="surf wv" id="surf" d="${wavePath(1.5, 0)}"/>
+ <path class="foam off" id="foam" d="${wavePath(14, 0.6)}"/>
+ <path class="ground" d="M0 92 L40 84 L64 122 L82 160 L98 204 L${X0} ${SURF} Q156 304 206 316 Q258 304 ${X1} ${SURF} L316 196 L330 146 L344 98 L354 62 L420 58 L420 380 L0 380 Z"/>
+ <path class="gorge" d="M34 88 Q70 150 106 228"/><path class="gorge" d="M376 60 Q336 140 304 228"/>
+ <line class="sea" x1="80" y1="${SEA}" x2="334" y2="${SEA}"/>
+ <text class="sm mut" x="206" y="${SEA - 5}" text-anchor="middle">sea level (Mediterranean)</text>
+ <line class="sea" id="brk" x1="206" y1="${SEA + 4}" x2="206" y2="${SURF - 24}"/>
+ <text class="sm mut" x="212" y="${SEA + 28}">≈ 680 ft</text>
+ <text class="sm" x="6" y="112">Galilee hills</text><text class="sm mut" x="6" y="125">west</text>
+ <text class="sm" x="414" y="82" text-anchor="end">Jaulan plateau</text><text class="sm mut" x="414" y="95" text-anchor="end">east</text>
+ <text class="sm mut" x="14" y="${SURF + 20}">Capernaum side</text>
+ <text class="sm mut" x="410" y="${SURF + 20}" text-anchor="end">“the other side”</text>
+ <text class="sm mut" x="206" y="372" text-anchor="middle">schematic, not to scale</text>
+ <g class="off" id="wind">
+  <path class="wind" marker-end="url(#ah)" d="M30 70 Q66 136 100 214"/><path class="wind" marker-end="url(#ah)" d="M108 222 L156 226"/>
+  <path class="wind" marker-end="url(#ah)" d="M382 46 Q342 124 308 214"/><path class="wind" marker-end="url(#ah)" d="M300 222 L254 226"/>
+  <text class="sm" x="36" y="62">cold air falls</text><text class="sm" x="410" y="38" text-anchor="end">down the gorges</text>
+ </g>
+ <g class="boat" id="boat">
+  <line class="mast" x1="6" y1="-8" x2="6" y2="-46"/><line class="mast" id="yard" x1="-10" y1="-40" x2="22" y2="-40"/>
+  <path class="hull" d="M-36 -8 L36 -8 L27 7 L-27 7 Z"/>
+  <rect class="bilge" id="bilge" x="-27" y="7" width="54" height="0"/>
+  <rect class="cushion" x="-36" y="-14" width="9" height="5" rx="2"/>
+  <g id="sleep"><ellipse class="p jes" cx="-21" cy="-12" rx="8" ry="3.4"/><circle class="p jes" cx="-31" cy="-15" r="3.6"/></g>
+  <g id="stand" class="off">${person("jes", -24, -24)}<line class="p" x1="-24" y1="-19" x2="-24" y2="-9"/></g>
+  <g id="crew">${person("dis", -2, -14, "d1")}${person("dis2", 10, -14, "d2")}${person("dis", 20, -14, "d3")}${person("dis2", 29, -14, "d4")}</g>
+ </g>
+ <g class="off box" id="answer"><rect x="8" y="8" width="404" height="96" rx="6"/>
+  <text class="sm mut" x="18" y="25">Psalm 89:9</text><text class="q" x="96" y="25">“You rule the pride of the sea... you calm them.”</text>
+  <text class="sm mut" x="18" y="46">Psalm 65:7</text><text class="q" x="96" y="46">“You still the roaring of the seas.”</text>
+  <text class="sm mut" x="18" y="67">Psalm 107:29</text><text class="q" x="96" y="67">“He makes the storm a calm.”</text>
+  <text class="sm" x="18" y="92" font-weight="700">“Who is this then, that he commands even the winds?”</text></g>
+ <text class="big" id="cap" x="12" y="24"></text>
+ <g class="off" id="demo"></g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+// [sky, boat x, wave amplitude, wind, bilge height, tilt, Jesus standing, crew gathered, clouds, caption]
+const LAYOUT = [
+ ["eve", 132, 1.5, 0, 0, 0, 0, 0, 0, "evening: setting out"],
+ ["eve", 186, 1.5, 0, 0, 0, 0, 0, 0, "he fell asleep"],
+ ["storm", 206, 9, 1, 2, -8, 0, 0, 1, "a storm came down"],
+ ["storm", 214, 14, 1, 10, 10, 0, 0, 1, "the boat is filling"],
+ ["storm", 214, 14, 1, 11, -9, 0, 1, 1, "“Master, Master!”"],
+ ["calm", 222, 0, 0, 11, 0, 1, 1, 0, "“and it was calm”"],
+ ["calm", 228, 0, 0, 4, 0, 1, 0, 0, "“Where is your faith?”"],
+ ["calm", 236, 0, 0, 0, 0, 1, 0, 0, ""]
+];
+function scene(i) {
+ const L = LAYOUT[i];
+ $("pic").setAttribute("class", L[0]);
+ show("demo", false);
+ document.querySelectorAll("#cmp button").forEach(b => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
+ const d = wavePath(L[2], i * 0.9);
+ $("surf").setAttribute("d", d);
+ $("wv").setAttribute("d", `${d} L${X1} ${SURF + 30} L${X0} ${SURF + 30} Z`);
+ show("foam", L[2] > 10);
+ show("wind", L[3]); show("clouds", L[8]); show("moon", L[0] !== "storm");
+ const y = waveY(L[1], L[2], i * 0.9) - 4 + (L[4] > 8 ? 4 : 0);
+ $("boat").style.transform = `translate(${L[1]}px,${y.toFixed(1)}px) rotate(${L[5]}deg)`;
+ $("bilge").setAttribute("y", 7 - L[4]); $("bilge").setAttribute("height", L[4]);
+ show("sleep", !L[6]); show("stand", L[6]);
+ const pos = L[7] ? [[-14, -16], [-6, -18], [4, -16], [13, -15]] : [[-2, -14], [10, -14], [20, -14], [29, -14]];
+ ["d1", "d2", "d3", "d4"].forEach((id, k) => { $(id).setAttribute("cx", pos[k][0]); $(id).setAttribute("cy", pos[k][1]); });
+ show("yard", L[0] !== "storm");
+ show("answer", i === 7);
+ $("cap").textContent = L[9];
+}
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 22", h:"“Let's go over to the other side”", p:"Evening, after a long day of teaching. Jesus gives the order, and they push off from the busy western shore toward the quiet eastern side, where “the escarpment of barren hills approaches within a quarter of a mile of the shore.” Luke's word for launching is a sailor's word he uses again and again in Acts.", s:c("Edersheim","elt",32259,"evening of that day of new teaching") + " · " + c("Farrar","farrar",10136,"Peraean side") + " · " + c("Robertson","rwp",5297,"nautical sense")},
+ {t:"Verse 23", h:"He fell asleep in the stern", p:"Worn out and unfed, he lies on the steersman's cushion and falls asleep. “This is the only passage in which we read of Jesus sleeping.” Look at the dashed line: the lake's surface lies about 680 feet below the level of the sea, at “the bottom of a trench.”", s:c("Plummer","plummer",20042,"only passage in which we read") + " · " + c("Edersheim","elt",32283,"low bench where the steersman") + " · " + c("Smith","smith",19228,"bottom of a trench")},
+ {t:"Verse 23", h:"A storm “came down” on the lake", p:"The air in the basin “hangs still and heavy,” but cold currents are “sucked down... by the narrow gorges that break upon the lake.” The heights are “furrowed with ravines like funnels, down which winds rush with great velocity.” It can happen in clear weather, especially toward evening after a hot day. Luke's word <i>katebē</i>, “came down,” is exact.", s:c("Smith","smith",19294,"hangs still and heavy") + " · " + c("Plummer","plummer",20046,"ravines like funnels") + " · " + c("Godet","godet1",18228,"lakes surrounded by mountains") + " · " + c("Robertson","rwp",5313,"literally true")},
+ {t:"Verse 23", h:"The boat is filling", p:"“The squall came down with a single rush; the filling of the boat continued and was not completed.” The fishermen say “we” were filling, as sailors do of their boat. “They were in danger”: the word the Greek Old Testament uses of Jonah's ship. Jesus sleeps on.", s:c("Plummer","plummer",20057,"single rush") + " · " + c("Bruce","bruce",9424,"we were getting full") + " · " + c("Clarke","clarke",2198,"parallel passage")},
+ {t:"Verse 24", h:"“Master, Master, we are dying!”", p:"They crowd to the stern and wake him. Luke alone doubles the name, and uses his own word, <i>epistata</i>, “one standing over.” “The repetition here shows the uneasiness of the disciples.” The verb is present: “we are perishing,” now. Mark has “Teacher, don't you care?”; Matthew, “Save us, Lord!”", s:c("Robertson","rwp",5328,"Master, Master (Epistata, epistata)") + " · " + c("Plummer","plummer",20062,"doubling of the") + " · " + c("Farrar","farrar",10186,"we are perishing")},
+ {t:"Verse 24", h:"He rebuked the wind and the raging water", p:"He stands and rebukes them, the word he used on a demon and a fever. The wind stops, and so does the water, which is the proof: “Wind may cease suddenly, but the water which it has agitated continues to work for a long time afterwards.” Here the surface goes flat at once.", s:c("Plummer","plummer",20080,"sudden calm") + " · " + c("Godet","godet1",18242,"not only to the wind") + " · " + c("Edersheim","elt",32373,"rebuked' the fever") + " · " + c("Henry","henry",1152,"by degrees")},
+ {t:"Verse 25", h:"“Where is your faith?”", p:"Gentler than Mark's “How is it that you have no faith?” “They had some faith, but it was not ready at hand.” He does not blame them for calling on him, but for panicking as if he could not or would not help.", s:c("Bruce","bruce",9430,"mild rebuke") + " · " + c("Farrar","farrar",10201,"not ready at") + " · " + c("Plummer","plummer",20090,"not their praying") + " · " + c("Godet","godet1",18256,"what He blames")},
+ {t:"Verse 25", h:"“Who is this then?” The Psalms answer", p:"Now they are afraid of him: “a sudden recognition of the presence of supernatural power of a kind that was new to them.” In the Psalms it is the LORD who rules the sea, stills its roaring and makes the storm a calm. Henry: “what manner of man then was the Lord Jesus, whom the winds and seas obeyed?”", s:c("Plummer","plummer",20106,"not that which the storm produced") + " · " + c("Psalm 89","ps",2487,"what manner of man") + " · " + c("Psalm 65","ps",1993,"Psalm 65:7") + " · " + c("Psalm 107","ps",3327,"Psalm 107:23-30")}
+], scene, {unit:"Moment", next:"Next moment"});
+
+// Comparison overlays: two Old Testament storms
+const bg = `<rect class="sky" x="0" y="0" width="420" height="380" style="fill:light-dark(#a9b2bf,#11161f)"/>`;
+const CMP = {
+ jonah: [`${bg}<path class="water" d="M0 230 Q50 200 100 230 T200 230 T300 230 T420 230 L420 380 L0 380 Z"/>
+  <path class="hull" d="M90 190 L330 190 L300 262 L120 262 Z"/><line class="mast" x1="210" y1="190" x2="210" y2="96"/>
+  <line class="mast" x1="124" y1="214" x2="306" y2="214"/>
+  ${person("dis", 150, 182)}${person("dis2", 176, 182)}${person("dis", 240, 182)}${person("dis2", 270, 182)}
+  <rect class="cushion" x="300" y="160" width="14" height="12"/><path class="wind" marker-end="url(#ah)" d="M312 160 Q340 140 352 190"/>
+  <g><ellipse class="p jes" cx="210" cy="234" rx="11" ry="4.4" style="fill:var(--mute)"/><circle class="p" cx="196" cy="231" r="4.4" style="fill:var(--mute)"/></g>
+  <text class="sm" x="210" y="252" text-anchor="middle" fill="#fff">Jonah, below deck, fast asleep</text>
+  <text class="sm" x="150" y="166">the crew pray to their gods</text><text class="sm" x="296" y="148">cargo thrown over</text>
+  <text class="big" x="12" y="24">Jonah 1:4–6: a great wind on the sea</text>
+  <text class="sm" x="12" y="300">“the ship was likely to break up”</text>`,
+  "Jonah's ship · Jonah 1:4–16", "A storm “sent out” by the LORD, a ship in danger, a man asleep below deck, a frightened crew who wake him: “What do you mean, sleeper? Arise, call on your God!... so that we won't perish.” But Jonah sleeps because he is running “from the presence of Yahweh”; the sea goes calm only when he is thrown in, and then “the men feared Yahweh exceedingly.” Jesus sleeps after doing his Father's work, and calms the sea with a word from the boat. JFB: “How different was Jesus' sleep on the Sea of Galilee!” " + c("Jonah 1","jonah",16,"Jonah 1:4-17") + " · " + c("JFB on Jonah","jonah",152,"How different was Jesus") + " · " + c("Farrar","farrar",10151,"Jonah i. 5")],
+ ps107: [`${bg}<path class="water" d="M0 250 Q60 110 120 250 Q180 390 240 250 Q300 110 360 250 Q390 320 420 290 L420 380 L0 380 Z"/>
+  <g transform="translate(60,170) rotate(-30)"><path class="hull" d="M-26 -6 L26 -6 L19 5 L-19 5 Z"/></g>
+  <g transform="translate(182,300) rotate(25)"><path class="hull" d="M-26 -6 L26 -6 L19 5 L-19 5 Z"/></g>
+  <line class="surf" x1="250" y1="196" x2="414" y2="196" style="stroke-width:2.5"/>
+  <g transform="translate(334,190)"><path class="hull" d="M-26 -6 L26 -6 L19 5 L-19 5 Z"/></g>
+  <text class="sm" x="20" y="134">v. 26 “they mount up to the sky”</text>
+  <text class="sm" x="120" y="350">“they go down again to the depths”</text>
+  <text class="sm" x="268" y="178">v. 29 “a calm”</text>
+  <text class="big" x="12" y="24">Psalm 107:23–30: the sailors' psalm</text>
+  <text class="sm" x="12" y="44">v. 28 “they cry to Yahweh in their trouble”</text>`,
+  "Psalm 107's sailors · Psalm 107:23–30", "“Those who go down to the sea in ships... He commands, and raises the stormy wind... They mount up to the sky; they go down again to the depths... Then they cry to Yahweh in their trouble... He makes the storm a calm, so that its waves are still... so he brings them to their desired haven.” In Luke the disciples cry to Jesus, and he does what the psalm says the LORD does. Henry on the psalm: “By this Christ proved himself to be more than a man.” " + c("Psalm 107","ps",3327,"Psalm 107:23-30") + " · " + c("Henry on Psalm 107","ps",3405,"more than a man") + " · " + c("TSK","ps",3525,"Lu 8:23-25")]
+};
+for (const b of document.querySelectorAll("#cmp button")) {
+ b.setAttribute("aria-pressed", "false");
+ b.addEventListener("click", () => {
+  const n = CMP[b.dataset.n];
+  document.querySelectorAll("#cmp button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+  $("demo").innerHTML = n[0];
+  show("demo", true);
+  $("cap").textContent = "";
+  steps.custom("Compare", n[1], n[2] + " <span class='src'>Press Next moment to return to the story.</span>");
+ });
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["22", "“one of those days”", "<i>en mia tōn hēmerōn</i>", "A phrase only Luke uses. Mark fixes the evening of the parables. " + c("Plummer","plummer",20017,"peculiar to Lk") + "; " + c("Godet","godet1",18206,"Mark places this embarkation")],
+ ["22", "“they launched out”", "<i>anēchthēsan</i>", "To put out to sea, “going up from the land.” The sailing sense is Luke's alone in the New Testament. " + c("Robertson","rwp",5294,"launched forth") + "; " + c("Robertson","rwp",5297,"nautical sense")],
+ ["23", "“he fell asleep”", "<i>aphypnōsen</i>", "“To fall off to sleep”; “possibly a medical use.” The only mention of Jesus sleeping. " + c("Robertson","rwp",5310,"possibly a medical use") + "; " + c("Bruce","bruce",9415,"fatigued with heat")],
+ ["23", "“came down”", "<i>katebē</i>", "“It was literally true”: the squall fell from the heights. " + c("Robertson","rwp",5313,"literally true") + "; " + c("Godet","godet1",18231,"well-known phenomenon")],
+ ["23", "“wind storm”", "<i>lailaps anemou</i>", "“A violent squall of wind.” " + c("Plummer","plummer",20045,"violent squall")],
+ ["23", "“taking on water”", "<i>syneplērounto</i>", "Imperfect: “were being filled,” and the filling went on. A word Hobart counts as medical, used by Luke alone. " + c("Plummer","plummer",20057,"single rush") + "; " + c("Hobart","hobart",8405,"peculiar to St. Luke")],
+ ["23", "“in jeopardy”", "<i>ekindyneuon</i>", "“Were in danger.” The Greek Old Testament's word for Jonah's ship. Clarke: “jeopardy” is French <i>jeu perdu</i>, “the game is lost!” " + c("Robertson","rwp",5324,"jeopardy (ekinduneuon)") + "; " + c("Clarke","clarke",2198,"Jeu perdu")],
+ ["24", "“Master, Master”", "<i>Epistata, epistata</i>", "Luke's word; doubled only by him. “The repetition here shows the uneasiness of the disciples.” " + c("Robertson","rwp",5330,"uneasiness") + "; " + c("Plummer","plummer",20062,"doubling of the")],
+ ["24", "“we are dying”", "<i>apollymetha</i>", "Present tense: “we are perishing!” " + c("Robertson","rwp",5332,"we are perishing")],
+ ["24", "“rebuked”", "<i>epetimēsen</i>", "The verb used on the demon (4:35) and the fever (4:39). " + c("Robertson","rwp",3100,"bade the fever")],
+ ["24", "“the raging of the water”", "<i>klydōn</i>", "“A boisterous surge,” bigger than an ordinary wave (<i>kyma</i>). " + c("Robertson","rwp",5334,"boisterous") + "; " + c("Plummer","plummer",20076,"is larger than")],
+ ["24", "“calm”", "<i>galēnē</i>", "In the New Testament only in this story. " + c("Robertson","rwp",5337,"calm (galene)")],
+ ["25", "“Where is your faith?”", "<i>pou hē pistis hymōn</i>", "“A mild rebuke compared with Mt. and Mk.” " + c("Bruce","bruce",9430,"mild rebuke")],
+ ["25", "“he commands”", "<i>epitassei</i>", "“Peculiar to Luke.” The psalm's LORD “commands the storm.” " + c("Robertson","rwp",5342,"He commandeth") + "; " + c("Psalm 107","ps",3376,"commands the storm")]
+]);
+
+// ---------- Three Gospels ----------
+Scene.rows("three", [
+ ["<b>When</b>", "Evening of the parables", "After the Sermon on the Mount", "“One of those days”"],
+ ["<b>Other boats</b>", "“Other little boats were with him”", "—", "—"],
+ ["<b>Jesus</b>", "Asleep “in the stern, on the cushion”", "Asleep", "“Fell asleep” as they sailed"],
+ ["<b>The cry</b>", "“Teacher, don't you care that we are dying?”", "“Save us, Lord! We are dying!”", "“Master, Master, we are dying!”"],
+ ["<b>The word to the sea</b>", "“Peace! Be still!”", "—", "—"],
+ ["<b>Order</b>", "Calm first, then the question", "Rebuke first, then the calm", "Calm first, then the question"],
+ ["<b>To the disciples</b>", "“How is it that you have no faith?”", "“O you of little faith”", "“Where is your faith?”"]
+]);
+
+// ---------- Winds ----------
+Scene.cards("windcards", [
+ ["Smith", "“The cold currents, as they pass from the west, are sucked down in vortices of air, or by the narrow gorges that break upon the lake. Then arise those sudden storms for which the region is notorious.” " + c("Smith","smith",19294,"hangs still and heavy") + "; " + c("Smith","smith",19314,"narrow gorges")],
+ ["Godet", "“Sudden and violent storms of wind descend from the neighbouring heights, especially towards evening, after a warm day. This well-known phenomenon is described by the word <i>katebē</i>.” " + c("Godet","godet1",18228,"lakes surrounded by mountains")],
+ ["Farrar", "Winds “rush down the Peraean ravines into the burning tropical air of the lake-basin... The lake may look like a sheet of silver, when in one moment there will be a darkening ripple, and in the next it will be lashed into storm.” " + c("Farrar","farrar",10155,"snowy peaks of Hermon") + "; " + c("Farrar","farrar",10158,"sheet of silver")],
+ ["Robertson and Bruce", "Squalls “rushed from Hermon down through the Jordan gorge.” “The storm implies sultry conditions.” " + c("Robertson","rwp",5314,"rushed from Hermon") + "; " + c("Bruce","bruce",9416,"sultry conditions")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' base on the north-west shore; the likely starting point, though Luke does not name it. " + c("Edersheim","elt",33015,"shore at Capernaum"), o:[-10,-8,"end"]},
+ {n:"Bethsaida", lon:35.630, lat:32.910, r:"Near where the Jordan enters the lake; site debated (Scene 17).", o:[10,-8,"start"]},
+ {n:"Magdala", lon:35.517, lat:32.825, r:"On the busy western plain of Gennesaret.", o:[-10,4,"end"]},
+ {n:"Tiberias", lon:35.531, lat:32.795, r:"Herod's new city on the west shore, which the Gospels' Galilean ministry avoids. " + c("Smith","smith",19668,"avoided the half"), o:[-10,4,"end"]},
+ {n:"Khersa (Gergesa?)", lon:35.651, lat:32.826, r:"Smith's landing place: the one spot on the east coast where steep hills come down to the shore. Uncertain. " + c("Smith","smith",20135,"Down the east coast"), o:[10,4,"start"]},
+ {n:"Hippos", lon:35.659, lat:32.778, r:"Greek city of the Decapolis above the gorge of Fik. " + c("Smith","smith",20164,"Hippos"), o:[10,4,"start"]},
+ {n:"Gadara", lon:35.686, lat:32.655, r:"Greek city on the heights south of the Yarmuk, “looking up the lake.” " + c("Smith","smith",20167,"Gadara looked up"), o:[10,4,"start"]}
+], {route:["Capernaum", "Khersa (Gergesa?)"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He slept for real.", "Ambrose stressed “the security of power”: “He alone lay fearless” (" + c("Catena","catena",3171,"security of power") + "). Calvin will not say he pretended: he slept “as the condition and necessity of human nature required” (" + c("Calvin","calvin1",17802,"pretended") + "). The evidence favors a real, tired man's sleep."],
+ ["He did what only God does.", "In the Psalms the LORD rules the sea and stills its waves. Henry on Psalm 89: “what manner of man then was the Lord Jesus, whom the winds and seas obeyed?” (" + c("Henry on Psalm 89","ps",2487,"what manner of man") + "). Godet reads it as man “calmly confident in God... controlling the wild fury of the blind forces of nature” (" + c("Godet","godet1",18237,"sublimest scenes") + "); the disciples' question and the Psalms point further."],
+ ["Three rebukes, one authority.", "The demon (4:35), the fever (4:39), now the wind: “all are His creatures, even when lashed to frenzy of the hostile power” (" + c("Edersheim","elt",32373,"rebuked' the fever") + "). Godet hears “the hostile character of this power” (" + c("Godet","godet1",18240,"hostile character") + "); Plummer: it “does not prove that Lk. regarded the storm as a personal agent” (" + c("Plummer","plummer",20073,"personal agent") + "). Henry's guess that the devil raised the storm is his own (" + c("Henry","henry",1146,"prince of the power of the air") + "). The thread from Scenes 15–16 completes here."],
+ ["The water obeyed too.", "“The sudden calm in the sea showed the reality of the miracle” (" + c("Plummer","plummer",20080,"sudden calm") + "). “Not, as at other times, by degrees, but all of a sudden” (" + c("Henry","henry",1152,"by degrees") + ")."],
+ ["Not the prayer, the panic.", "“It is not their praying for succour that is blamed, but their want of faith in the result of their prayer” (" + c("Plummer","plummer",20090,"not their praying") + "). “It is not every kind of fear which indicates a want of faith” (" + c("Calvin","calvin1",17859,"not every kind of fear") + "). Clarke: “Many are looking for more faith without using that which they have” (" + c("Clarke","clarke",2204,"using that which they have") + ")."],
+ ["A new fear.", "“Those that had feared the storm, now that the danger was over with good reason feared him that had stilled it” (" + c("Henry","henry",1154,"feared him that had stilled it") + "). It was “probably the first time that they had seen Him controlling the forces of nature” (" + c("Plummer","plummer",20101,"first time") + "). Compare Simon after the catch, Scene 17."],
+ ["The second Adam.", "Edersheim sees “the Second and Unfallen Adam's real dominion over creation, and the pledge of its restoration” (" + c("Edersheim","elt",32451,"Second and Unfallen Adam") + "); Godet, “the prelude of the regeneration of the visible world” (" + c("Godet","godet1",18199,"prelude of the regeneration") + ")."],
+ ["The boat and the church.", "An application, not the meaning: “The tossing ship (Navicella) has been accepted in all ages as the type of the Church in seasons of peril” (" + c("Farrar","farrar",10183,"Navicella") + "). “When Christ sleepeth, there is storm; when He waketh, great peace” (" + c("Edersheim","elt",32378,"when Christ sleepeth") + ")."]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did experienced fishermen panic?", "Squalls on this lake fall suddenly from the heights, sometimes in clear weather, and the boat was filling. They knew the danger was real.", c("Godet","godet1",18262,"deep mountain gorges") + "; " + c("Farrar","farrar",10188,"most imminent")],
+ ["How could anyone sleep through that?", "He was worn out after a day of teaching, with no food, lying on the steersman's cushion. It is the only time the Gospels say he slept.", c("Edersheim","elt",32270,"even as He was") + "; " + c("Plummer","plummer",20023,"utterly tired")],
+ ["Why do storms “come down” on this lake?", "The lake lies about 680 feet below sea level in a hot basin ringed by heights cut with gorges. Cold air pours down them onto the warm water.", c("Smith","smith",19314,"narrow gorges") + "; " + c("Plummer","plummer",20046,"ravines like funnels")],
+ ["Was it wrong to wake him?", "No. Calvin: their asking “was rather a proof of their faith,” had they asked calmly. What he blames is the panic.", c("Calvin","calvin1",17834,"rather a proof of") + "; " + c("Godet","godet1",18256,"what He blames")],
+ ["How do we know it wasn't just the wind dropping?", "Wind can drop suddenly, but waves keep running long afterwards. Here the water went calm at once.", c("Plummer","plummer",20082,"Wind may cease suddenly") + "; " + c("Godet","godet1",18244,"hurricane is appeased")],
+ ["Why is Luke's Jesus gentler than Mark's?", "Mark: “How is it that you have no faith?” Luke: “Where is your faith?” They had faith but did not use it. Luke “ever spares the Twelve.”", c("Plummer","plummer",20086,"ever spares the Twelve") + "; " + c("Farrar","farrar",10201,"not ready at")],
+ ["Didn't they already know who he was?", "Partly. Edersheim calls it “a vague, undefined belief”; this was the first time they saw him command nature, and the fear was new.", c("Edersheim","elt",32346,"vague, undefined belief") + "; " + c("Godet","godet1",18275,"first time")],
+ ["Is this like Jonah?", "Both sleep in a storm and are woken by frightened men, and both storms end. Jonah slept running from God and the sea calmed when he was thrown in; Jesus stills it by a word.", c("JFB on Jonah","jonah",152,"How different was Jesus") + "; " + c("Farrar","farrar",10151,"Jonah i. 5")],
+ ["Who asked “Who is this?”: the Twelve or others?", "Luke says the disciples. Calvin and Theophylact think others in the boats may have said it too.", c("Calvin","calvin1",17882,"more properly to others") + "; " + c("Catena","catena",3187,"sailors")],
+ ["Why go to “the other side” at all?", "To take the message to the eastern, Gentile shore, where a possessed man was waiting (Scene 31).", c("Godet","godet1",18210,"other side") + "; " + c("Henry","henry",1144,"good work to do there")]
+]);
+
+// ---------- Old Testament ----------
+Scene.rows("ps107", [
+ ["“Those who go down to the sea in ships” (23)", "“He entered into a boat... they launched out” (22)"],
+ ["“He commands, and raises the stormy wind, which lifts up its waves” (25)", "“A wind storm came down on the lake” (23)"],
+ ["“Their soul melts away because of trouble” (26)", "“Taking on dangerous amounts of water” (23)"],
+ ["“Then they cry to Yahweh in their trouble” (28)", "“They came to him and awoke him... ‘Master, Master, we are dying!’” (24)"],
+ ["“He makes the storm a calm, so that its waves are still” (29)", "“He rebuked the wind and the raging of the water... and it was calm” (24)"],
+ ["“So he brings them to their desired haven” (30)", "“They arrived at the country of the Gadarenes” (26)"]
+]);
+Scene.rows("jonah", [
+ ["<b>The storm</b>", "“Yahweh sent out a great wind on the sea” " + c("1:4","jonah",26,"great wind"), "“A wind storm came down on the lake”"],
+ ["<b>The sleeper</b>", "“Gone down into the innermost parts of the ship... fast asleep” " + c("1:5","jonah",27,"fast asleep"), "Asleep in the stern, on the cushion"],
+ ["<b>Why he sleeps</b>", "Fleeing “from the presence of Yahweh”; “Jonah only, the person concerned, was unconcerned” " + c("Henry on Jonah","jonah",73,"Jonah only, the person concerned"), "Worn out from his work"],
+ ["<b>The waking</b>", "“What do you mean, sleeper? Arise, call on your God!... so that we won't perish” " + c("1:6","jonah",28,"sleeper"), "“Master, Master, we are dying!”"],
+ ["<b>The calm</b>", "Thrown overboard: “the sea ceased its raging” " + c("1:15","jonah",37,"ceased its raging"), "A word from the boat: “then they ceased”"],
+ ["<b>Afterward</b>", "“The men feared Yahweh exceedingly” " + c("1:16","jonah",38,"feared Yahweh exceedingly"), "“Being afraid, they marveled”"]
+]);
+Scene.rows("callbacks", [
+ ["8:23–25", "Ps 107:23–30<br><span class='src'>" + c("Psalms","ps",3327,"Psalm 107:23-30") + "</span>", "The LORD stills the storm for sailors who cry to him and brings them to haven. " + c("Henry","henry",1154,"Ps. cvii. 30") + "; " + c("Farrar","farrar",10206,"Ps. cvii. 23"), "Pattern / type"],
+ ["8:24", "Ps 89:9<br><span class='src'>" + c("Psalms","ps",2402,"Psalm 89:9-10") + "</span>", "“You rule the pride of the sea.” Quoted by Cyril at this verse. The index's check file finds no source; the Catena and Henry on the psalm supply one. " + c("Catena","catena",3179,"You rule the raging") + "; " + c("Clarke on Psalm 89","ps",2505,"omnipotent power") + "; " + c("TSK on Psalm 89","ps",2519,"Mt 8:24-27"), "Allusion"],
+ ["8:25", "Ps 65:7<br><span class='src'>" + c("Psalms","ps",1993,"Psalm 65:7") + "</span>", "“You still the roaring of the seas.” " + c("Henry on Psalm 65","ps",2038,"commanded the winds and waves") + "; " + c("TSK on Psalm 65","ps",2064,"Mt 8:26,27"), "Allusion"],
+ ["8:23–24", "Jonah 1:4–16<br><span class='src'>" + c("Jonah","jonah",16,"Jonah 1:4-17") + "</span>", "A storm, a sleeper woken by frightened men, a sea that ceases its raging: by contrast. " + c("Clarke","clarke",2198,"Jon 1:4") + "; " + c("TSK on Jonah","jonah",340,"Lu 8:24"), "Pattern (contrast)"],
+ ["8:24", "Ps 106:9", "“He rebuked the Red Sea.” The same verb of God and the sea. Not in the archive's Old Testament files. " + c("Farrar","farrar",10193,"rebuked the Red Sea") + "; " + c("Edersheim","elt",32528,"Ps. cvi. 9"), "Not yet in the index"],
+ ["8:24", "Nah 1:4", "“He rebukes the sea.” Not in the archive's Old Testament files. " + c("Edersheim","elt",32528,"Nah. i. 4") + "; " + c("TSK","tsk",771,"Na 1:4"), "Not yet in the index"],
+ ["8:24", "Ps 104:6–9", "The waters flee at God's rebuke. Not in the archive's Old Testament files. " + c("TSK","tsk",771,"104:6-9"), "Not yet in the index"],
+ ["8:24", "Ps 44:23; Isa 51:9–10", "“Awake! Why do you sleep, Lord?” Israel called on God to wake; here men wake a sleeping man who acts as God. Neither is in the archive's Old Testament files. " + c("Barnes","barnes",2736,"Ps 44:23"), "Not yet in the index"],
+ ["8:23", "Ps 93:3–4", "The floods lift up their voice; the LORD on high is mightier. " + c("TSK","tsk",769,"Ps 93:3,4"), "Not yet in the index"],
+ ["8:25", "Job 38:8–11", "God sets the sea its bounds. " + c("TSK","tsk",773,"Job 38:8-10"), "Not yet in the index"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The cross-section", "Show the lake as a slice through the land, with the sea-level line far above the water. Let the player watch cold air pour down the gorges and the surface go from silver to ripple to foam."],
+ ["Wake him or bail?", "As one of the crew, the player sees Jesus asleep on the cushion while the sky changes, and must choose between bailing and waking him."],
+ ["The two calms", "When he speaks the wind stops, and so do the waves. A fisherman character can say what the player may not know: that never happens."],
+ ["Three rebukes", "Complete the collection from Scenes 15–16: a demon, a fever, a storm. What obeys his word?"],
+ ["Who is this?", "A journal question that opens at 5:21 and gathers answers at 7:49, 8:25 and 9:9, until Peter answers at 9:20."],
+ ["Psalm 107 card", "At the calm, a callback card lays the sailors' psalm beside the scene line by line."],
+ ["Jonah's ship", "A comparison the player can open: Jonah asleep below deck running from God; Jesus asleep in the stern doing God's work."],
+ ["The other boats", "Lights of other boats turn back toward Capernaum as the storm hits; in the calm morning the crowd waits on the shore for news."]
+]);
+
+Scene.sources("srcs", {rwp:"Greek words; <i>katebē</i>; the only mention of Jesus sleeping", plummer:"Ravines like funnels; the filling boat; the calm as proof; the new fear", godet1:"Mountain lakes and evening storms; Thomson on the gorges; what Jesus blamed", farrar:"The eastern shore; the cushion and Jonah; Hermon winds; Psalm 106:9", bruce:"Mark's setting; heat; “a mild rebuke”", calvin1:"The three texts; real sleep; fear and faith", elt:"The evening; the steersman's bench; humanity and divinity; “Who, then, is this?”", smith:"The trench below sea level; gorges; the eastern shore; Khersa; the Decapolis", easton:"Ships; Deep; Sea; Galilee (Sea of)", hobart:"<i>Symplēroō</i>", henry:"Psalm 65:7; the new fear", clarke:"Jonah 1:4; faith", barnes:"Psalm 44:23", catena:"Cyril on Psalm 89:9; Ambrose; Augustine", tsk:"Cross-references", ps:"Psalms 65, 89, 107 and their commentaries", jonah:"Jonah 1 and its commentaries"});
+Scene.done();
+}
+</script>
+</body>
+</html>

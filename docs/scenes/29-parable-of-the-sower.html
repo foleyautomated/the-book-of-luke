@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 29 breakdown: the parable of the sower, the lamp, and Jesus’ true family</title>
+<meta name="description" content="Luke 8:4–21: Jesus tells his first full parable, a sower whose seed falls on the path, the rock, the thorns and good soil, explains it, warns his hearers to listen well, and names as his family those who hear God’s word and do it. Walk the field soil by soil, and switch between the field and the heart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a schematic field (top view) with four kinds of ground, and four cross-sections below. */
+#pic .road{fill:light-dark(#c9b89a,#4a3f31)}
+#pic .rocky{fill:light-dark(#dccaa4,#54442f)}
+#pic .good{fill:light-dark(#a7804f,#6b4f2c)}
+#pic .thorny{fill:light-dark(#cdb68a,#5a4a32)}
+#pic .stone{fill:light-dark(#9a958c,#77726a);opacity:.75}
+#pic .zone{transition:opacity .3s}
+#pic .zone.dim{opacity:.35}
+#pic .zone.on .edge{stroke:var(--red);stroke-width:3}
+#pic .edge{fill:none;stroke:transparent}
+#pic .zone:hover .edge{stroke:var(--red);stroke-width:2}
+#pic .seed{fill:light-dark(#f4e4b8,#f0dca0);stroke:light-dark(#6b5530,#2a2014);stroke-width:.8}
+#pic .live{stroke:var(--c3);stroke-width:2.4;fill:none;stroke-linecap:round}
+#pic .ear{fill:var(--c4)}
+#pic .dead{stroke:var(--c4);stroke-width:2.2;fill:none;stroke-linecap:round;opacity:.9}
+#pic .thorn{stroke:light-dark(#3d3a33,#cfc7b8);stroke-width:1.6;fill:none;stroke-linecap:round}
+#pic .bird{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+#pic .sun{fill:var(--c4)}
+#pic .man{stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round}
+#pic .lbl{font:700 13px Inter,sans-serif}
+#pic .sub{font:12px Inter,sans-serif;fill:var(--mute)}
+#pic .big{font:700 22px "EB Garamond",serif;fill:var(--c4)}
+#pic .xs{transition:opacity .3s}
+#pic .xs.dim{opacity:.35}
+#pic .xs.on rect.frame{stroke:var(--red);stroke-width:2.5}
+#pic rect.frame{fill:none;stroke:var(--rule);stroke-width:1}
+#pic .soil{fill:light-dark(#b8915e,#6b4f2c)}
+#pic .hard{fill:light-dark(#8d7a5c,#3e3427)}
+#pic .bed{fill:light-dark(#9a958c,#77726a)}
+#pic .root{stroke:light-dark(#f7efdc,#e8dcc0);stroke-width:1.6;fill:none}
+#pic .troot{stroke:light-dark(#3d3a33,#20190f);stroke-width:2.2;fill:none}
+#pic #sow,#pic #grow{pointer-events:none}
+#mode{margin:10px 0 0}
+@media(prefers-reduced-motion:reduce){#pic .zone,#pic .xs{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 29 of 94</p>
+   <h1>One seed, four kinds of ground: hear the word, hold it fast, and do it</h1>
+   <p class="lede">A huge crowd gathers from town after town, and Jesus tells his first full parable: a sower whose seed falls on the path, the rock, the thorns and good soil. To his disciples he explains it: the seed is the word of God and the ground is the heart. A lamp is lit to be seen, so listen well. And when his mother and brothers cannot reach him through the crowd, he names his true family: those who hear the word of God and do it.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 8:4–21</dd>
+    <dt>Setting</dt><dd>By the Lake of Galilee (Luke names no place); then a crowded house</dd>
+    <dt>People</dt><dd>Jesus, the Twelve and the women of 8:1–3, a crowd “from every city,” his mother and brothers</dd>
+    <dt>When</dt><dd>On the tour of 8:1, in the Galilean ministry, about AD 29–30</dd>
+    <dt>Fulfills</dt><dd>Isaiah 6:9–10: “seeing they may not see”</dd>
+    <dt>Echoes</dt><dd>Isaiah 55:10–11 (the word like seed), Isaiah 6:5 and 6:13, Genesis 26:12 (Isaac’s hundredfold), Jeremiah 4:3, Psalm 78:2</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A field seen from above with four kinds of ground, and a cross-section of each below">
+    <p class="src" style="margin:0 0 8px">Step through the field, or pick a patch of ground. Switch between <b>the field</b> and <b>the heart</b>.</p>
+    <svg id="pic" viewBox="0 0 620 400" role="img" aria-label="Top: a field seen from above. Along its top edge runs a hard path; the left part is thin soil over rock, the middle is deep good soil, the right part is full of thorns. A sower walks along the path. Bottom: four cross-sections showing what lies under each kind of ground."></svg>
+    <div class="chips" id="mode" role="group" aria-label="Field or heart"><button type="button" data-m="0" class="on" aria-pressed="true">The field (vv. 5–8)</button><button type="button" data-m="1" aria-pressed="false">The heart (vv. 11–15)</button></div>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#parable">What a parable is</a><a href="#culture">Culture</a><a href="#soils">Four soils</a><a href="#isaiah">Isaiah 6</a><a href="#family">His family</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p id="textintro"></p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>4</b>When a great multitude came together and people from every city were coming to him, he spoke by a parable: <b>5</b>“The farmer went out to sow his seed. As he sowed, some fell along the road, and it was trampled under foot, and the birds of the sky devoured it. <b>6</b>Some seed fell on the rock, and as soon as it grew, it withered away, because it had no moisture. <b>7</b>Some fell amid the thorns, and the thorns grew with it and choked it. <b>8</b>Some fell into the good ground and grew and produced one hundred times as much fruit.” As he said these things, he called out, “He who has ears to hear, let him hear!” <b>9</b>Then his disciples asked him, “What does this parable mean?” <b>10</b>He said, “To you it is given to know the mysteries of God’s Kingdom, but to the rest it is given in parables, that ‘seeing they may not see, and hearing they may not understand.’ <b>11</b>“Now the parable is this: The seed is the word of God. <b>12</b>Those along the road are those who hear; then the devil comes and takes away the word from their heart, that they may not believe and be saved. <b>13</b>Those on the rock are they who, when they hear, receive the word with joy; but these have no root. They believe for a while, then fall away in time of temptation. <b>14</b>What fell among the thorns, these are those who have heard, and as they go on their way they are choked with cares, riches, and pleasures of life; and they bring no fruit to maturity. <b>15</b>Those in the good ground, these are those who with an honest and good heart, having heard the word, hold it tightly, and produce fruit with perseverance. <b>16</b>“No one, when he has lit a lamp, covers it with a container or puts it under a bed; but puts it on a stand, that those who enter in may see the light. <b>17</b>For nothing is hidden that will not be revealed, nor anything secret that will not be known and come to light. <b>18</b>Be careful therefore how you hear. For whoever has, to him will be given; and whoever doesn’t have, from him will be taken away even that which he thinks he has.” <b>19</b>His mother and brothers came to him, and they could not come near him for the crowd. <b>20</b>Some people told him, “Your mother and your brothers stand outside, desiring to see you.” <b>21</b>But he answered them, “My mother and my brothers are these who hear the word of God and do it.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="381-L398">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>4</b>And when much people were gathered together, and were come to him out of every city, he spake by a parable: <b>5</b>A sower went out to sow his seed: and as he sowed, some fell by the way side; and it was trodden down, and the fowls of the air devoured it. <b>6</b>And some fell upon a rock; and as soon as it was sprung up, it withered away, because it lacked moisture. <b>7</b>And some fell among thorns; and the thorns sprang up with it, and choked it. <b>8</b>And other fell on good ground, and sprang up, and bare fruit an hundredfold. And when he had said these things, he cried, He that hath ears to hear, let him hear. <b>9</b>And his disciples asked him, saying, What might this parable be? <b>10</b>And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand. <b>11</b>Now the parable is this: The seed is the word of God. <b>12</b>Those by the way side are they that hear; then cometh the devil, and taketh away the word out of their hearts, lest they should believe and be saved. <b>13</b>They on the rock are they, which, when they hear, receive the word with joy; and these have no root, which for a while believe, and in time of temptation fall away. <b>14</b>And that which fell among thorns are they, which, when they have heard, go forth, and are choked with cares and riches and pleasures of this life, and bring no fruit to perfection. <b>15</b>But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience. <b>16</b>No man, when he hath lighted a candle, covereth it with a vessel, or putteth it under a bed; but setteth it on a candlestick, that they which enter in may see the light. <b>17</b>For nothing is secret, that shall not be made manifest; neither any thing hid, that shall not be known and come abroad. <b>18</b>Take heed therefore how ye hear: for whosoever hath, to him shall be given; and whosoever hath not, from him shall be taken even that which he seemeth to have. <b>19</b>Then came to him his mother and his brethren, and could not come at him for the press. <b>20</b>And it was told him by certain which said, Thy mother and thy brethren stand without, desiring to see thee. <b>21</b>And he answered and said unto them, My mother and my brethren are these which hear the word of God, and do it.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="381-L398">Source text</a> · <a class="cite" data-src="grc" data-line="381-L398">Greek (Majority Text)</a></p></div>
+ </div>
+ <p id="textnote"></p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))" id="movesgrid"></div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The crowds grew and the opposition hardened: Jesus begins to teach in parables</h2>
+ <div class="two"><div id="hist1"></div><div id="hist2"></div></div>
+</div></section>
+
+<section id="parable" class="band"><div class="wrap">
+ <h2>A parable lays a story from daily life beside a truth about God</h2>
+ <div class="cards" id="parcards"></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Broadcast seed, thin soil over rock, thorn hedges, clay lamps: the story is built from a Galilean year</h2>
+ <div class="cards" id="cult"></div>
+ <div class="odds" id="yield"></div>
+ <p class="src" id="yieldnote"></p>
+</div></section>
+
+<section id="soils" class="band"><div class="wrap">
+ <h2>Four kinds of ground, four kinds of hearer: Jesus explains his own parable</h2>
+ <p id="soilintro"></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Ground</th><th>In the field (vv. 5–8)</th><th>In the heart (vv. 12–15)</th><th>Luke’s own touches</th></tr></thead>
+  <tbody id="soilrows"></tbody>
+ </table></div>
+ <p id="soilnote"></p>
+</div></section>
+
+<section id="isaiah" class="band"><div class="wrap">
+ <h2>“Seeing they may not see”: Isaiah’s hard commission, and why the sources call it judgment, not a closed door</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 6:9–10 · Isaiah’s call, 8th century BC</span><q>“You hear indeed, but don’t understand. You see indeed, but don’t perceive.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The hearers of Isaiah’s day, and of Jesus’ day</div>
+  <div class="end"><span class="r">Luke 8:10</span><q>“To the rest it is given in parables, that ‘seeing they may not see, and hearing they may not understand.’”</q></div>
+ </div>
+ <p id="isactx"></p>
+ <div class="cards" id="views"></div>
+ <p id="isafavor"></p>
+</div></section>
+
+<section id="family" class="band"><div class="wrap">
+ <h2>Outside the door: the family Jesus names is everyone who hears the word of God and does it</h2>
+ <div class="two"><div id="fam1"></div><div id="fam2"></div></div>
+ <h3>Who were “his brothers”? Three views</h3>
+ <div class="cards" id="bros"></div>
+ <p id="brosnote"></p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Fields running down to the lake: the Plain of Gennesaret and the hills behind it</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Capernaum, Bethsaida, the Plain of Gennesaret and Nazareth, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The coordinates are modern map figures; Luke names no place for the parable, and the site of Bethsaida is uncertain. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Isaiah’s hard word, applied by Jesus in Galilee and by Paul in Rome</h2>
+ <p id="prointro"></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Questioned, and not yet in the index</h3>
+ <ul id="questioned"></ul>
+ <h3>Predictions made in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Given</th><th>Speaker</th><th>Prediction</th><th>Fulfilled</th></tr></thead>
+  <tbody id="preds"></tbody>
+ </table></div>
+ <p id="prednote"></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>With huge crowds and hardening opposition, Jesus begins teaching in full parables: stories from daily life laid beside a truth, which open it to the willing and hide it from the careless.</li>
+  <li>The parable pictures a real Galilean field: seed thrown broadcast falls on the hard path, on thin soil over rock, among thorn roots, and into deep good soil.</li>
+  <li>Jesus explains it himself: the seed is the word of God and the ground is the heart. The devil snatches it from the careless; testing withers the shallow; cares, riches and pleasures choke the divided; the honest and good heart holds it fast and bears fruit with perseverance.</li>
+  <li>A hundredfold was a bumper harvest, like Isaac’s. Luke gives only the highest yield.</li>
+  <li>“Seeing they may not see” comes from Isaiah’s call. The sources read it as judgment on those who had already refused, while the same word enlightens those who listen. Paul applies it again at the end of Acts.</li>
+  <li>A lamp is lit to be seen: the disciples must spread what they have been shown. So listen carefully, because truth taken in grows and truth ignored is lost.</li>
+  <li>Jesus’ true family are those who hear God’s word and do it. That honors Mary, who first heard and kept the word, rather than shutting her out.</li>
+  <li>Who the “brothers” were is debated: Mary’s later sons, Joseph’s sons by an earlier marriage, or cousins. All three views deserve a fair hearing.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 8:4–21, especially Palestinian sowing practice (whether seed was sown before ploughing, which the archive’s sources do not say); how unusual a hundredfold yield was; the meaning of “that” (<i>hina</i>) in 8:10 and Luke’s use of Isaiah 6; the identity of Jesus’ brothers and the three views; whether Luke placed 8:19–21 by theme or by time; and the lamp, “container” and “bed” in a Galilean house.</li>
+  <li><b>From my own knowledge, not the archive:</b> the modern view that seed was sown before ploughing (named only to say the archive does not support it); that Genesis 26:12 says the Lord blessed Isaac; the wording of Jeremiah 4:3; the names of the three views of the brothers and which churches usually hold each; the map coordinates; the schematic field and cross-sections; the links from Isaiah 6:13’s “holy seed” to the parable, from Mary’s “according to your word” and “kept these sayings” to 8:15 and 8:21, and from the <i>kairos</i> of 4:13 to 8:13.</li>
+  <li><b>Looked for and not found:</b> Genesis 26, Psalm 78, Jeremiah 4, Deuteronomy 29, Ezekiel 33 and Isaiah 58:2 are not in the archive’s Old Testament files.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="29-parable-of-the-sower.md">Scene 29 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 29. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+const fill = (id, html) => { $(id).innerHTML = html; };
+
+// ---------- Centerpiece: the field ----------
+const Z = [
+ {k:"path", x0:10, x1:610, y0:46, y1:72, cls:"road", n:18},
+ {k:"rock", x0:10, x1:200, y0:72, y1:240, cls:"rocky", n:12},
+ {k:"thorns", x0:420, x1:610, y0:72, y1:240, cls:"thorny", n:12},
+ {k:"good", x0:200, x1:420, y0:72, y1:240, cls:"good", n:14},
+];
+const LBL = [["the path","the devil snatches it"],["the rock","no root"],["the thorns","choked by cares"],["good soil","holds it fast"]];
+const seedsOf = z => { const w = z.x1 - z.x0 - 30, h = z.y1 - z.y0 - 14, out = []; for (let k = 0; k < z.n; k++) out.push([z.x0 + 15 + (k * 47 + z.x0) % w, z.y0 + 7 + (k * 29 + 11) % h]); return out; };
+const SEEDS = Z.map(seedsOf);
+const live = (x, y, h) => `<path class="live" d="M${x} ${y} q-2 ${-h / 2} 0 ${-h}"/><path class="live" d="M${x} ${y - h * .45} q6 -4 9 -10"/>`;
+const ear = (x, y, h) => live(x, y, h) + `<ellipse class="ear" cx="${x}" cy="${y - h - 5}" rx="3.4" ry="7"/>`;
+const dead = (x, y) => `<path class="dead" d="M${x} ${y} q1 -10 7 -12 q4 0 5 6"/>`;
+const thorn = (x, y, s) => `<path class="thorn" d="M${x} ${y} l${-s} ${-s * 1.6} M${x} ${y} l${s} ${-s * 1.5} M${x} ${y} l0 ${-s * 1.9} M${x - s * .5} ${y - s * .8} l-4 -1 M${x + s * .5} ${y - s * .8} l4 -1 M${x} ${y - s * 1.2} l3 -3"/>`;
+const bird = (x, y) => `<path class="bird" d="M${x - 8} ${y} q4 -6 8 0 q4 -6 8 0"/>`;
+const pic = $("pic");
+{
+ let h = "";
+ Z.forEach((z, i) => {
+  h += `<g class="zone pick" data-z="${i}" tabindex="0" role="button" aria-label="Show ${LBL[i][0]}"><rect class="${z.cls}" x="${z.x0}" y="${z.y0}" width="${z.x1 - z.x0}" height="${z.y1 - z.y0}"/>`;
+  if (z.k === "rock") h += [[50,110,26,12],[120,150,34,14],[70,200,30,11],[160,214,22,9],[150,96,18,8]].map(s => `<ellipse class="stone" cx="${s[0]}" cy="${s[1]}" rx="${s[2]}" ry="${s[3]}"/>`).join("");
+  if (z.k === "thorns") { for (let k = 0; k < 9; k++) h += thorn(596 - (k % 2) * 6, 86 + k * 18, 5); }
+  h += `<rect class="edge" x="${z.x0 + 1.5}" y="${z.y0 + 1.5}" width="${z.x1 - z.x0 - 3}" height="${z.y1 - z.y0 - 3}"/></g>`;
+ });
+ h += `<g id="grow"></g><g id="sow"></g>`;
+ h += `<g class="man"><circle cx="40" cy="12" r="6"/><path d="M40 18 V36 M40 36 l-7 10 M40 36 l7 10 M40 24 l14 -6 M40 24 l-8 8"/></g><text class="sub" x="62" y="16">the sower</text>`;
+ h += `<text class="lbl" x="604" y="64" text-anchor="end" id="zl0"></text><text class="lbl" x="18" y="234" id="zl1"></text><text class="lbl" x="602" y="234" text-anchor="end" id="zl2"></text><text class="lbl" x="310" y="234" text-anchor="middle" id="zl3"></text>`;
+ // cross-sections
+ const X = i => 10 + i * 152;
+ Z.forEach((z, i) => {
+  const x = X(i);
+  let s = `<g class="xs" data-x="${i}"><rect class="frame" x="${x}" y="256" width="144" height="140" rx="4"/><text class="lbl" x="${x + 72}" y="274" text-anchor="middle">${LBL[i][0]}</text>`;
+  if (i === 0) s += `<rect class="hard" x="${x + 1}" y="300" width="142" height="14"/><rect class="soil" x="${x + 1}" y="314" width="142" height="81" opacity=".55"/><ellipse class="seed" cx="${x + 72}" cy="297" rx="4" ry="2.6"/>` + bird(x + 100, 288);
+  if (i === 1) s += `<rect class="soil" x="${x + 1}" y="300" width="142" height="14"/><rect class="bed" x="${x + 1}" y="314" width="142" height="81"/><path class="root" d="M${x + 72} 300 v12 l-14 2 M${x + 72} 312 l12 2"/>` + dead(x + 72, 300);
+  if (i === 2) s += `<rect class="soil" x="${x + 1}" y="300" width="142" height="95"/><path class="troot" d="M${x + 30} 300 q-8 30 4 60 M${x + 30} 320 q20 6 40 30 M${x + 114} 300 q8 34 -6 70 M${x + 114} 322 q-26 10 -44 36"/><path class="root" d="M${x + 72} 300 v18"/>` + thorn(x + 30, 300, 9) + thorn(x + 114, 300, 9) + live(x + 72, 300, 14);
+  if (i === 3) s += `<rect class="soil" x="${x + 1}" y="300" width="142" height="95"/><path class="root" d="M${x + 72} 300 v70 M${x + 72} 322 l-14 18 M${x + 72} 322 l14 18 M${x + 72} 346 l-10 14 M${x + 72} 346 l10 14"/>` + ear(x + 60, 300, 16) + ear(x + 72, 300, 18) + ear(x + 84, 300, 16);
+  s += `<text class="sub" x="${x + 72}" y="390" text-anchor="middle" id="xl${i}"></text></g>`;
+  h += s;
+ });
+ pic.innerHTML = h;
+}
+const zones = [...pic.querySelectorAll(".zone")], xs = [...pic.querySelectorAll(".xs")];
+const XSUB = [["packed hard","no depth of earth","thorns already rooted","soft, deep, clean"],["snatched away","falls away when tested","never ripens","fruit with perseverance"]];
+let mode = 0, step = 0;
+function draw() {
+ const focus = step >= 1 && step <= 4 ? step - 1 : -1;
+ zones.forEach((g, i) => { g.classList.toggle("dim", focus >= 0 && i !== focus); g.classList.toggle("on", i === focus); });
+ xs.forEach((g, i) => { g.classList.toggle("dim", focus >= 0 && i !== focus); g.classList.toggle("on", i === focus); });
+ for (let i = 0; i < 4; i++) { $("zl" + i).textContent = LBL[i][mode]; $("xl" + i).textContent = XSUB[mode][i]; }
+ const all = step === 5;
+ let sow = "", grow = "";
+ SEEDS.forEach((pts, i) => {
+  const shown = all || step === i + 1;
+  pts.forEach(([x, y], k) => {
+   if (!shown) { sow += `<ellipse class="seed" cx="${x}" cy="${y}" rx="3" ry="2"/>`; return; }
+   if (i === 0) { if (k % 3) sow += `<ellipse class="seed" cx="${x}" cy="${y}" rx="3" ry="2"/>`; else sow += bird(x, y - 6); }
+   if (i === 1) grow += dead(x, y + 4);
+   if (i === 2) grow += live(x, y + 6, 9) + thorn(x + 9, y + 8, 6);
+   if (i === 3) grow += ear(x, y + 10, 16);
+  });
+ });
+ if (all || step === 2) grow += `<circle class="sun" cx="180" cy="92" r="9"/>`;
+ if (all || step === 4) grow += `<text class="big" x="310" y="96" text-anchor="middle">×100</text>`;
+ $("sow").innerHTML = sow; $("grow").innerHTML = grow;
+}
+const M = [
+ {t:"Verses 4–5", h:"A sower goes out to sow",
+  p:["A huge crowd has come from town after town. Jesus tells of “the sower,” the man whose business it is, scattering seed broadcast by hand. Edersheim notes that seed was also shaken from “a sack with holes” on an animal’s back, so it “would fall indiscriminately.” Watch where it lands.",
+     "“The seed is the word of God” (v. 11), and the ground is the human heart. Henry: “The heart of man is as soil to the seed of God’s word.” The power is in the seed; what differs is the ground. Edersheim: “no other Sower than He, no other Seed of the Kingdom than His Word.”"],
+  s:[c("Plummer","plummer",19596,"whose business it is") + " · " + c("Edersheim","elt",31526,"twofold sowing") + " · " + c("Easton","easton",794,"sown broadcast"),
+     c("Robertson","rwp",5107,"The seed is the word of") + " · " + c("Henry","henry",1111,"soil to the seed") + " · " + c("Plummer","plummer",19719,"vital power") + " · " + c("Edersheim","elt",31547,"no other Sower")]},
+ {t:"The path · v. 5, 12", h:["Beside the path: trampled, then eaten","Beside the path: the devil takes the word"],
+  p:["Some fell by the side of the path, where feet beat the ground hard, “like a pavement.” Only Luke says it was “trampled under foot.” Birds took it before it could sprout. Farrar saw in Gennesaret “the hard beaten paths into which no seed can penetrate; the flights of innumerable birds ready to peck it up.”",
+     "Those who hear, and then “the devil comes and takes away the word from their heart, that they may not believe and be saved.” The word never gets in. Plummer: this is “Christ’s own interpretation of the birds,” a personal enemy. Farrar: it is done “by a smile at the end of the sermon; by a silly criticism at the Church door; by foolish gossip on the way home.”"],
+  s:[c("Plummer","plummer",19616,"by the side of the") + " · " + c("Calvin","calvin2",4543,"stiff and dry soil") + " · " + c("Robertson","rwp",5036,"trodden under foot") + " · " + c("Farrar","farrar",9780,"hard beaten paths"),
+     c("Plummer","plummer",19745,"Christ's own interpretation") + " · " + c("Godet","godet1",17885,"existence of Satan") + " · " + c("Farrar","farrar",9946,"smile at the end of the sermon")]},
+ {t:"The rock · v. 6, 13", h:["On the rock: up fast, dried out","On the rock: joy, no root, gone when tested"],
+  p:["Some fell where rock lay under a thin skin of soil, common on the slopes that rise steeply from the lake. The warm soil made it sprout fast, but the root met rock, and “it withered away, because it had no moisture.” Luke’s word, <i>ikmas</i>, was a medical writers’ term for the juices “of the body, of plants, and of the earth.”",
+     "Those who “receive the word with joy” but “have no root”; they “believe for a while, then fall away in time of temptation.” Farrar: enthusiasm “hot and transient as a blaze in the straw.” The testing (<i>peirasmos</i>) may be persecution or inward trial. Calvin: “as the heat of the sun discovers the barrenness of the soil, so persecution and the cross lay open” a shallow faith."],
+  s:[c("Godet","godet1",17703,"soil rises very rapidly") + " · " + c("Plummer","plummer",19630,"rapid germination") + " · " + c("Hobart","hobart",5258,"medical expression for"),
+     c("Farrar","farrar",9955,"Shallow, impulsive") + " · " + c("Bruce","bruce",9110,"inward trial") + " · " + c("Calvin","calvin2",4591,"heat of the sun") + " · " + c("Robertson","rwp",5145,"They fall away")]},
+ {t:"The thorns · v. 7, 14", h:["Among the thorns: grows, but never ripens","Among the thorns: choked on the way"],
+  p:["Some fell where thorn roots were already in the ground, or where “undergrowth from the thorn-hedge crept into the field.” The thorns “grew with it and choked it.” In Gennesaret thistles grew “so tall and so dense that no horse can break through.” The seed sprouts and grows, but never ripens.",
+     "Those who “as they go on their way are choked with cares, riches, and pleasures of life,” and “bring no fruit to maturity.” Godet: cares for the poor, riches for those making their fortune, pleasures for those already rich. The choking “takes time.” Only Luke adds “pleasures”: Henry, “even lawful delights, indulged.”"],
+  s:[c("Plummer","plummer",19649,"young thorns were growing") + " · " + c("Edersheim","elt",31532,"thorn-hedge") + " · " + c("Farrar","farrar",9820,"no horse can break through"),
+     c("Godet","godet1",17927,"one and threefold") + " · " + c("Plummer","plummer",19793,"not a sudden process") + " · " + c("Henry","henry",1121,"pleasures of this life") + " · " + c("Robertson","rwp",5164,"Bring no fruit to")]},
+ {t:"Good soil · v. 8, 15", h:["Into the good ground: a hundredfold","An honest and good heart: hold fast, bear fruit, endure"],
+  p:["Some fell “into the good ground”: “soft, deep, and free from other seeds.” It grew and gave a hundred times what was sown, a bumper harvest like Isaac’s (Genesis 26:12). Luke gives only the hundredfold; Matthew and Mark add thirty and sixty. Then Jesus raised his voice: “He who has ears to hear, let him hear!”",
+     "Those who “with an honest and good heart, having heard the word, hold it tightly, and produce fruit with perseverance.” Each word answers a failure: they hold fast (not like the path), bear fruit (not like the thorns), endure (not like the rock). Robertson: “The best fruits require time, cultivation, patience.”"],
+  s:[c("Godet","godet1",17721,"nor thin as the second") + " · " + c("Plummer","plummer",19665,"Isaac is said to have reaped") + " · " + c("Robertson","rwp",5063,"Luke omits the thirty") + " · " + c("Plummer","plummer",19675,"He cried aloud"),
+     c("Robertson","rwp",5169,"honest and good heart") + " · " + c("Plummer","plummer",19828,"opposite of all three") + " · " + c("Robertson","rwp",5194,"best fruits") + " · " + c("Bruce","bruce",9138,"noble and generous")]},
+ {t:"All four · vv. 8, 18", h:["One seed, four grounds","Can the ground change?"],
+  p:["The sower and the seed are the same everywhere; only the ground differs. Godet: on the path the seed is lost to outside causes, among the thorns to “a single cause, and this altogether internal.” Each loss comes later than the last: never sprouts, sprouts and dies, grows but never ripens.",
+     "Chrysostom: in a real field “it is impossible that the rocks should become earth,” “But in rational things it is otherwise. For it is possible that the rock should be converted into a fruitful soil.” Calvin: the four are not quarters, as if “one hearer only out of four” bore fruit. So Jesus ends: “Be careful therefore how you hear.”"],
+  s:[c("Godet","godet1",17739,"two external causes") + " · " + c("Edersheim","elt",31567,"threefold faultiness"),
+     c("Chrysostom","catena",3077,"rock should be converted") + " · " + c("Calvin","calvin2",4524,"one hearer only out of four") + " · " + c("Plummer","plummer",19892,"gives a welcome")]},
+];
+M[0].h = ["A sower goes out to sow", "The seed is the word of God"];
+const moments = M.map(m => ({t:m.t, h:m.h[0], p:m.p[0], s:m.s[0]}));
+const setMode = () => moments.forEach((m, i) => { m.h = M[i].h[mode]; m.p = M[i].p[mode]; m.s = M[i].s[mode]; });
+const steps = Scene.stepper("steps", moments, i => { step = i; draw(); }, {unit:"Step", next:"Next ground", prev:"Previous"});
+zones.forEach((g, i) => {
+ g.addEventListener("click", () => steps.show(i + 1));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(i + 1); } });
+});
+$("mode").addEventListener("click", e => {
+ const b = e.target.closest("button"); if (!b) return;
+ mode = +b.dataset.m;
+ for (const x of $("mode").children) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); }
+ setMode(); steps.show(steps.index);
+});
+
+// ---------- Text ----------
+fill("textintro", "Luke tells the parable more briefly than Matthew and Mark, but only he has “his seed,” the seed “trampled under foot,” “no moisture,” the devil taking the word “that they may not believe and be saved,” “pleasures,” “an honest and good heart” and fruit “with perseverance” (" + c("Robertson","rwp",5035,"Peculiar to Luke") + "; " + c("Robertson","rwp",5129,"Peculiar to Luke") + "; " + c("Robertson","rwp",5170,"Peculiar to Luke") + "; " + c("Plummer","plummer",19827,"not in Mt. or Mk.") + "). The thread of the passage is hearing.");
+fill("textnote", "<b>Parallels.</b> Matthew 13:1–23 and Mark 4:1–25 give the parable and its meaning; Matthew 12:46–50 and Mark 3:31–35 the family’s visit, which both tell <i>before</i> the parable. Matthew gives seven parables here; Luke only the sower and the lamp (" + c("Robertson","rwp",5025,"only two in Luke") + "; " + c("Farrar","farrar",9723,"St Luke here only reports") + "). Where Mark and Matthew have “the will of God,” Luke has “the word of God” (" + c("Robertson","rwp",5115,"the will of God") + "). Robertson calls the parable “almost like a footnote” to the Sermon on the Plain, which ended with the man who hears and does (6:47, Scene 23) (" + c("Robertson","rwp",5290,"almost like a footnote") + ").");
+
+// ---------- Moves ----------
+fill("movesgrid", [
+ ["var(--c1)", "Verse 4", "The crowd from every town", "The crowd keeps growing as people arrive from city after city. Godet: “the cities are emptied, so to speak.” " + c("Plummer","plummer",19566,"imperf. part.") + " · " + c("Godet","godet1",17680,"cities are emptied")],
+ ["var(--c2)", "Verses 5–8", "The parable", "A sower’s seed falls on the path, the rock, the thorns and good ground. “He who has ears to hear, let him hear!” " + c("Godet","godet1",17700,"four classes") + " · " + c("Godet","godet1",17751,"raises His voice")],
+ ["var(--c3)", "Verses 9–10", "Why parables", "The disciples ask what it means. To them the mysteries are given; to the rest, parables, “that seeing they may not see.” " + c("Robertson","rwp",5071,"eager and repeated") + " · " + c("Godet","godet1",17769,"The Parables in general")],
+ ["var(--c4)", "Verses 11–18", "The meaning, and the lamp", "The seed is the word; four hearers. A lamp is lit to be seen; “Be careful therefore how you hear.” " + c("Godet","godet1",17858,"Explanation of the Parable") + " · " + c("Plummer","plummer",19846,"Practical Inference")],
+ ["var(--red)", "Verses 19–21", "His true family", "His mother and brothers cannot reach him. “My mother and my brothers are these who hear the word of God and do it.” " + c("Godet","godet1",18100,"Visit of the Mother") + " · " + c("Plummer","plummer",19908,"Visit of His Mother")],
+].map(m => `<div class="step" style="--k:${m[0]}"><div class="v">${m[1]}</div><h3>${m[2]}</h3><p>${m[3]}</p></div>`).join(""));
+
+// ---------- History ----------
+fill("hist1", "<h3>A turning point in his teaching</h3><p>Godet: “a change in His mode of teaching; a crisis, therefore, has been reached”; from now on Jesus “habitually makes use of this method” (" + c("Godet","godet1",17590,"change in His mode") + "). Parables “have the double property of revealing and concealing,” and “As the hostility to His teaching increased, Jesus would be likely to make more use of parables, which would benefit disciples without giving opportunity to His enemies” (" + c("Plummer","plummer",19544,"double property") + "; " + c("Plummer","plummer",19549,"hostility to His teaching") + "). The Pharisees had decided his works were “of Satanic origin”; the Kingdom must now be presented “for decision” (" + c("Edersheim","elt",31458,"Satanic origin") + "; " + c("Edersheim","elt",31461,"for decision") + "). Godet: the Sermon on the Mount had “cast the net”; “Now begins the second, the work of selection” (" + c("Godet","godet1",17793,"spiritual fishing") + ").</p><p>This was “The first parable He uttered that was fully worked out” (" + c("Godet","godet1",17633,"first parable He uttered") + "), and “in some respects chief among the parables” (" + c("Plummer","plummer",19551,"chief among the parables") + ").</p>");
+fill("hist2", "<h3>A boat, a shore, and a field in view</h3><p>Matthew and Mark seat Jesus in a boat, teaching the people on the shore; Luke, who told a boat scene at 5:3 (Scene 17), leaves it out (" + c("Godet","godet1",17690,"seated in a vessel") + "; " + c("Bruce","bruce",8904,"preaching from a boat") + "). Edersheim pictures him “in the prow of the boat, as He points His hearers to the rich plain over against Him” on “a spring morning” (" + c("Edersheim","elt",31518,"prow of the boat") + "; " + c("Edersheim","elt",31198,"spring morning") + "). Plummer: “it is possible that Jesus here applies what was going on before their eyes” (" + c("Plummer","plummer",19602,"comparison of teaching with sowing") + "). These are the sources’ pictures, not details the Gospels give.</p><h3>Why the family comes after</h3><p>Matthew and Mark tell the family’s visit first; “none of the three state which preceded in order of time” (" + c("Plummer","plummer",19910,"none of the three") + "). Luke’s placing makes a point: the family scene shows “who are they who represent the good, fruitful soil” (" + c("Bruce","bruce",9306,"purely topical") + "). Godet links verse 15, “those who keep the word,” with verse 21 (" + c("Godet","godet1",17669,"those who keep the word") + ").</p>");
+
+// ---------- Parable ----------
+Scene.cards("parcards", [
+ ["<i>Parabolē</i> and <i>mashal</i>", "Greek <i>parabolē</i>, “a placing beside; a comparison; equivalent to the Heb. <i>mashal</i>.” In the Old Testament <i>mashal</i> covers a proverb, a prophetic saying and “an enigmatic saying.” Godet: “by the side of the truth, is placed the image which represents it.” " + c("Easton","easton",13351,"placing beside") + " · " + c("Easton","easton",13352,"mashal") + " · " + c("Godet","godet1",17602,"place side by side")],
+ ["Not a fable", "A fable may make animals talk. In a parable “There must be nothing in the picture to violate probability.” Farrar: it uses “actual and not fanciful elements.” Origen: an action told “as done, yet not done according to the letter, though it might have been.” " + c("Godet","godet1",17621,"violate probability") + " · " + c("Farrar","farrar",9746,"pictorial or narrative") + " · " + c("Origen","catena",3089,"narration of an action")],
+ ["Shadows of heaven on daily life", "Parables “bear reference to well-known scenes, such as those of daily life.” Edersheim: they are “the outlined shadows ... as the light of heavenly things falls on well-known scenes.” Easton: “an earthly story with a heavenly meaning.” " + c("Edersheim","elt",31339,"well-known scenes") + " · " + c("Edersheim","elt",31350,"outlined shadows") + " · " + c("Easton","easton",13359,"earthly story")],
+ ["Parables in the Old Testament", "Edersheim counts only two true parables there: Nathan’s ewe lamb, which made David condemn himself (2 Samuel 12), and God’s vineyard (Isaiah 5). Farrar adds Ecclesiastes 9:14–16. " + c("Edersheim","elt",32045,"only two Parables") + " · " + c("2 Samuel 12:6","sam2",235,"2 Samuel 12:6") + " · " + c("Isaiah 5:1–7","isa",328,"Isaiah 5:1-7") + " · " + c("Farrar","farrar",9763,"Old Testament parables")],
+ ["They reveal and they veil", "Bacon, quoted by Plummer and Farrar: a parable “tends to vail, and it tends to illustrate a truth.” Godet: it is “admirably fitted for making a selection from the hearers.” Theophylact: it makes hearers “more attentive.” " + c("Plummer","plummer",19548,"it tends to vail") + " · " + c("Godet","godet1",17601,"making a selection") + " · " + c("Theophylact","catena",3049,"more attentive")],
+ ["Luke loves the word", "Luke already used “parable” for a proverb (“Physician, heal yourself,” 4:23) and for short comparisons (5:36; 6:39). From here on parables become “more common ... and also more elaborate.” " + c("Plummer","plummer",19540,"brief and incidental") + " · " + c("Edersheim","elt",31332,"Physician")],
+]);
+
+// ---------- Culture ----------
+Scene.cards("cult", [
+ ["The farming year", "The autumn rains loosen soil “hardened and cracked by the long summer,” and “the farmer begins ploughing.” Easton’s calendar puts sowing from about the autumn equinox into December, with harvest in spring. " + c("Smith","smith",3664,"farmer begins ploughing") + " · " + c("Easton, “Agriculture”","easton",729,"SOWING TIME")],
+ ["Broadcast, by hand or by donkey", "“When the soil was prepared, the seed was sown broadcast over the field.” Edersheim: seed was “cast by the hand” or shaken from “a sack with holes” on an animal, “so that, as it moved onwards, the seed was thickly scattered.” " + c("Easton","easton",794,"sown broadcast") + " · " + c("Edersheim","elt",31528,"sack with holes")],
+ ["Plough first, or seed first?", "The archive’s sources describe ploughing before sowing: a field “ploughed in the autumn, and sowed”; Edersheim cannot see how a road “could be within the ploughed and sowed field,” so the path is the road along its edge. Some modern writers think seed was sown first and then ploughed in; no source in the archive says so. " + c("Edersheim, Temple","etemple",7274,"ploughed in the autumn") + " · " + c("Edersheim","elt",32076,"ploughed and sowed field") + " <span class='flag'>The seed-first view is not from the archive</span>"],
+ ["Thin soil over rock", "Not stones in the soil but rock beneath it, “with rock appearing at intervals and with ‘no depth of earth.’” By the lake the land rises steeply, and the upper part of a field “has only a thin layer of mould.” " + c("Plummer","plummer",19626,"slight covering of soil") + " · " + c("Godet","godet1",17703,"soil rises very rapidly")],
+ ["Thorns and thistles", "Rich hot valleys like Gennesaret grow weeds as fast as grain; Smith still found “a scattering of thorn bushes all round the coast.” The seed fell where thorns “had not been cleared away.” " + c("Farrar","farrar",9816,"Gennesareth the") + " · " + c("Smith","smith",19472,"scattering of thorn") + " · " + c("Edersheim","elt",31531,"thorns had not been cleared")],
+ ["Rich Galilean ground", "Lower Galilee had “olive orchards and stretches of fat corn-land”; Josephus: “Their soil ... is universally rich and fruitful.” Farrar: “the rich deep loam on which the harvests grew with unwonted luxuriance.” " + c("Smith","smith",18438,"fat corn-land") + " · " + c("Smith","smith",18495,"universally rich") + " · " + c("Farrar","farrar",9783,"rich deep loam")],
+ ["A clay lamp", "“Just a saucer filled with oil in which a wick is placed — the mode of lighting most used in the East.” It burned “night and day in an eastern cottage,” covered only when it needed dimming. " + c("Godet","godet1",17993,"saucer filled with oil") + " · " + c("Bruce","bruce",9175,"Nobody puts the lamp") + " · " + c("Easton, “Lamp”","easton",10690,"Domestic lamps")],
+ ["Under the measure, under the divan", "Mark and Matthew’s “bushel” was a grain measure that “serves at once for measure, table, and dish amongst the poor.” The “bed” was a divan, “a bench furnished with cushions and raised from the floor from one to three feet.” " + c("Godet","godet1",17996,"measure, table, and dish") + " · " + c("Godet","godet1",17998,"divan") + " · " + c("Easton, “Bed”","easton",2184,"divan") + " · " + c("Farrar","farrar",10024,"under a couch")],
+]);
+fill("yield", `<div style="--k:var(--c3)"><div class="big">×100</div><p>Luke’s only yield (v. 8). Matthew and Mark: 30, 60 and 100.</p></div><div style="--k:var(--c4)"><div class="big">×100</div><p>Isaac’s harvest in Genesis 26:12; Easton: wheat “sometimes produced an hundredfold.”</p></div><div style="--k:var(--c2)"><div class="big">×200–300</div><p>Herodotus on the plain of Babylon, as Plummer reports.</p></div>`);
+fill("yieldnote", "A hundredfold was a bumper harvest, counted in Genesis as God’s blessing, but not impossible. " + c("Robertson","rwp",5063,"Luke omits the thirty") + " · " + c("Plummer","plummer",19665,"Isaac is said to have reaped") + " · " + c("Easton","easton",762,"hundredfold") + " · " + c("Barnes","barnes",2654,"Gen 26:12") + ". That Genesis credits the Lord’s blessing is from my own knowledge (Genesis 26 is not in the archive). <span class='flag'>Not from the archive</span>");
+
+// ---------- Soils table ----------
+fill("soilintro", "Jesus explains the parable himself, one of the few he does (" + c("Plummer","plummer",19553,"one of the three") + "). Luke’s four prepositions trace the seed’s fate: <i>beside</i> the path, <i>upon</i> the rock, <i>in the midst of</i> the thorns, <i>into</i> the good ground (" + c("Godet","godet1",17723,"four prep") + "; " + c("Plummer","plummer",19610,"graphic change of prepositions") + ").");
+Scene.rows("soilrows", [
+ ["<b>The path</b>", "Beside the road; trampled; birds eat it. It never sprouts.", "Those who hear; the devil takes the word from their heart.", "“Trampled under foot,” “birds of the sky,” and “that they may not believe and be saved” " + c("Robertson","rwp",5035,"His seed") + " · " + c("Robertson","rwp",5129,"Peculiar to Luke")],
+ ["<b>The rock</b>", "Thin soil on rock; sprouts fast, withers for lack of moisture.", "Receive the word with joy, have no root, believe for a while, fall away when tested.", "“No moisture” where Matthew and Mark have “no root” " + c("Farrar","farrar",9790,"lack of moisture") + " · " + c("Hobart","hobart",5253,"three words peculiar")],
+ ["<b>The thorns</b>", "Thorns grow up with it and choke it. It never ripens.", "Choked, as they go on their way, by cares, riches and pleasures; no fruit to maturity.", "“Pleasures,” and “bring no fruit to maturity,” a word used “of fruits, animals, pregnant women” " + c("Henry","henry",1121,"not in the other evangelists") + " · " + c("Robertson","rwp",5166,"pregnant women")],
+ ["<b>Good soil</b>", "Into the ground; grows; a hundredfold.", "An honest and good heart: hear, hold fast, bear fruit with perseverance.", "“Honest and good heart” and “with perseverance”; only the hundredfold " + c("Robertson","rwp",5170,"Peculiar to Luke") + " · " + c("Plummer","plummer",19823,"endurance, perseverance")],
+]);
+fill("soilnote", "<b>Who in the crowd?</b> Plummer: “We may safely identify the Eleven and the ministering women with the fourth class. Judas is an instance of the third” (" + c("Plummer","plummer",19837,"Eleven") + "). Godet imagines Jesus reading four kinds of faces in the crowd: thoughtless, enthusiastic, careworn and serene (" + c("Godet","godet1",17866,"four kinds of expression") + ").");
+
+// ---------- Isaiah ----------
+fill("isactx", "<b>Isaiah’s own context.</b> Isaiah 6 is the prophet’s call: he sees the Lord enthroned, cries “Woe is me!” (the cry Peter echoed at 5:8, Scene 17), is cleansed, and says “Here am I; send me” (" + c("Isaiah 6:5","isa",557,"Isaiah 6:5") + "). Then God sends him to a people who will hear and not understand (" + c("Isaiah 6:9–10","isa",622,"Isaiah 6:9-10") + "). The Greek Old Testament puts it as a fact already true: “the heart of this people has become gross” (" + c("LXX","isa",636,"has become gross") + "). Isaiah asks “Lord, how long?”, and is told: until the land is desolate, “But yet in it shall be a tenth ... so the holy seed shall be the substance thereof” (" + c("Henry on Isaiah 6","isa",645,"holy seed") + "). Henry: “a remnant should be reserved” (" + c("Henry","isa",655,"remnant should be reserved") + "). JFB: “Light enough is given ... darkness enough is left to confound the wilfully blind ... So in Jesus’ use of parables” (" + c("JFB","isa",663,"Light enough is given") + ").");
+Scene.cards("views", [
+ ["1 · Judgment on those who already refused", "The most common reading. Godet: not God’s “first will or His last. It is an intermediate decree; it is a chastisement.” Farrar: parables “did not create the hardness ... but only educed it”; “The natural punishment of spiritual perversity is spiritual blindness.” Edersheim: “it seems impossible to believe” Jesus taught so as to hide truth “which might have saved those who heard Him.” Henry on Isaiah: “wilfully blind should be judicially blinded.” " + c("Godet","godet1",17826,"intermediate decree") + " · " + c("Farrar","farrar",9893,"did not create the") + " · " + c("Edersheim","elt",31437,"seems impossible to believe") + " · " + c("Henry","isa",651,"judicially blinded")],
+ ["2 · Both because and in order that", "Matthew says “because,” Luke and Mark “in order that.” Plummer, followed by Robertson: Jesus speaks in parables “because the multitude see without seeing,” and also “in order that” they may; but what they hear “they remember, because of its impressive form; and whenever their minds become fitted for it, its meaning will become manifest.” Theophylact sees mercy: one “who understands and afterwards despises, shall be more severely punished.” " + c("Plummer","plummer",19695,"explains both") + " · " + c("Robertson","rwp",5089,"Plummer sensibly argues") + " · " + c("Theophylact","catena",3095,"more severely punished")],
+ ["3 · God’s sovereign choice", "Calvin: “there are certain and elect men, on whom God specially bestows this honor of revealing to them his secrets.” Yet “the blame rests wholly on themselves, because this blindness is voluntary,” and the word blinds only “by accident,” as sunshine dims weak eyes. Gregory of Nazianzus warns against reading it as two kinds of human nature: add “if willing and truly worthy.” " + c("Calvin","calvin2",4112,"elect men") + " · " + c("Calvin","calvin2",4249,"blindness is voluntary") + " · " + c("Calvin","calvin2",4265,"persons of a weak") + " · " + c("Gregory","catena",3093,"different natures")],
+]);
+fill("isafavor", "<b>What the evidence favors.</b> Every source holds the hearers responsible, and all agree that the word which blinds the unwilling lights up the willing. The passage itself points that way: the next saying is the lamp that is <i>not</i> hidden, and “Be careful therefore how you hear.” Godet: “a designed antithesis” between growing light and growing darkness (" + c("Godet","godet1",17981,"designed antithesis") + "). Luke tones the saying down compared with Mark (" + c("Bruce","bruce",9027,"sombre saying") + "). Clarke on Isaiah: the prophet “speaks of the event, the fact as it would actually happen” (" + c("Clarke","isa",685,"speaks of the event") + ").");
+
+// ---------- Family ----------
+fill("fam1", "<h3>They could not get in</h3><p>Mark says the family came because people were saying “He is beside himself,” after the Pharisees accused him of casting out demons by Beelzebul; they meant to take him home (" + c("Godet","godet1",18104,"According to Mark") + "; " + c("Robertson","rwp",5258,"take Jesus home") + "). Robertson: “Certainly the mother of Jesus could give no credence to that slander,” but she “was deeply concerned” (" + c("Robertson","rwp",5267,"Certainly the mother of Jesus") + "). Calvin: they were “led by pious zeal” (" + c("Calvin","calvin2",3560,"pious zeal") + "). The message was passed in from hand to hand (" + c("Calvin","calvin2",3563,"from one hand to another") + ").</p><h3>“Mother to me and brothers to me”</h3><p>No article in the Greek: those who hear and do are “equally dear” (" + c("Plummer","plummer",19975,"Mother to Me") + "). “Christ’s reply is not a denial of the claims of family ties ... Family ties at the best are temporal; spiritual ties are eternal” (" + c("Plummer","plummer",19990,"not a denial of the claims") + "). He does not say “my father”: that place is God’s (" + c("Godet","godet1",18156,"no mention of father") + "). Ambrose: he “does not disown His mother ... since she is also acknowledged from the cross” (" + c("Ambrose","catena",3151,"bonds of the mind") + "). Edersheim notes the Jews’ “deep reverence ... for parents,” so “There must have been higher meaning in His words” (" + c("Edersheim","elt",31016,"deep reverence among the Jews") + ").</p>");
+fill("fam2", "<h3>Was Mary rebuked?</h3><p>Calvin, a Protestant, thinks the words gently “reprove Mary’s eagerness” to interrupt, while rejecting Ambrose’s and Chrysostom’s charge of ambition (" + c("Calvin","calvin2",3567,"reprove Mary's eagerness") + "; " + c("Calvin","calvin2",3555,"Ambrose and Chrysostom accuse Mary") + "). Chrysostom, in the Catena, says it was “not ... by way of reproof to His mother, but to greatly assist her” (" + c("Chrysostom","catena",3155,"not say this by way of reproof") + "). Edersheim reads it as a rebuke of later devotion to Mary (" + c("Edersheim","elt",31010,"sternest prophetic rebuke") + "), a Protestant polemic of his day; Catholic readers take it as praise of Mary, who heard the word and did it. Plummer: no censure is required by the words.</p><h3>Mary already fits the description</h3><p>Luke has shown Mary hearing and keeping the word: “let it be done to me according to your word” (" + c("1:38","web",42) + "); she “kept all these sayings” (" + c("2:19","web",106) + "; " + c("2:51","web",138) + "). Luke returns to it at 11:28: “blessed are those who hear the word of God, and keep it” (" + c("11:28","web",574) + "), which Plummer cross-refers here (" + c("Plummer","plummer",19911,"Comp. x‘, 27, 28") + "). So the saying tells why she is blessed. <span class='flag'>My observation</span></p>");
+Scene.cards("bros", [
+ ["1 · Sons of Joseph and Mary, born after Jesus", "Held by most Protestant writers in the archive. Robertson: “younger sons of Joseph and Mary, I take the words to mean.” Plummer: “the antecedently natural view,” citing “firstborn” (2:7) and Matthew 1:25. Easton and Godet: “the most natural.” Edersheim: questioned only because of “a theory of false asceticism.” " + c("Robertson","rwp",5250,"Joseph and Mary, I take") + " · " + c("Plummer","plummer",19936,"antecedently natural view") + " · " + c("Easton","easton",2741,"Brethren of Jesus") + " · " + c("Godet","godet1",18141,"literal interpretation of the word brother") + " · " + c("Edersheim","elt",14509,"brothers and sisters")],
+ ["2 · Sons of Joseph by an earlier marriage", "Older half-brothers: the usual Orthodox view. Plummer reports it as “The Epiphanian theory” and objects that it takes from Jesus “His rights as the heir of Joseph” and seems “of apocryphal origin.” Theophylact mentions it as what “some say.” " + c("Plummer","plummer",19944,"Epiphanian theory") + " · " + c("Theophylact","catena",3145,"children of Joseph by another wife") + " <span class='flag'>Church labels: not from the archive</span>"],
+ ["3 · Cousins or near kinsmen", "The usual Catholic view, from Jerome. “Brother” could mean “A near relation, a cousin.” Theophylact: not Mary’s children “as Helvidius thinks,” nor Joseph’s, “but rather believe to be their kinsfolk.” The Protestant Calvin agrees: he calls them “cousins,” says the word follows “the Hebrew idiom,” and that “Helvidius displayed excessive ignorance.” Godet’s form: sons of Cleopas, Joseph’s brother. " + c("Easton","easton",2723,"a cousin") + " · " + c("Theophylact","catena",3145,"rather believe to be their kinsfolk") + " · " + c("Calvin","calvin2",3536,"cousins") + " · " + c("Calvin","calvin2",8656,"Hebrew idiom") + " · " + c("Godet","godet1",18137,"Cleopas")],
+]);
+fill("brosnote", "Their names: James, Joses, Simon and Judas (" + c("Farrar","farrar",10095,"James, Joses, Simon, Judas") + "). Plummer: the question “will probably never be determined or cease to be discussed” (" + c("Plummer","plummer",19934,"will probably never be determined") + "); Calvin on Matthew 1:25: “no just and well-grounded inference can be drawn” (" + c("Calvin","calvin1",4873,"no just and well-grounded inference") + "). The plain sense of the words, taken alone, favors the first view, as most of the archive’s commentators say; the other two rest on the later teaching that Mary remained a virgin, held by Catholic and Orthodox Christians. All agree that the brothers did not yet believe (John 7:5) and came to faith after the resurrection (" + c("Farrar","farrar",10091,"did not believe in Him") + "; " + c("Edersheim","elt",67834,"brothers of Jesus") + ").");
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Bethsaida?", lon:35.63, lat:32.91, r:"Farrar suggests Jesus taught from a boat off the shore near Bethsaida, after leaving “the house,” perhaps Peter’s (" + c("Farrar","farrar",9716,"the house") + "). The site is uncertain.", o:[10,-6,"start"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus’ base by the lake. Edersheim places the family’s visit after his return here (" + c("Edersheim","elt",30998,"We place this visit") + "); Mary and the brothers had moved here with him (John 2:12) (" + c("Robertson","rwp",5252,"John 2:12") + ").", o:[10,14,"start"]},
+ {n:"Plain of Gennesaret", lon:35.505, lat:32.855, r:"The level shore land, “four miles broad,” with “soil so fruitful, that all sorts of trees would grow upon it” (" + c("Smith","smith",19375,"four miles") + "; " + c("Smith","smith",19508,"Plain of Gennesaret") + "). Farrar and Edersheim picture its fields as the scene Jesus pointed to (" + c("Farrar","farrar",9776,"plain of") + "; " + c("Edersheim","elt",31519,"rich plain") + ").", o:[-10,4,"end"]},
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Jesus’ home town, where he was rejected (Scene 14). His sisters “had settled at Nazareth” (" + c("Plummer","plummer",19985,"settled at Nazareth") + ").", o:[10,4,"start"]},
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The power is in the seed; the difference is in the ground.", "The likeness between seed and word is “the vital power which it secretly contains” (" + c("Plummer","plummer",19719,"vital power") + "). Calvin: “the Gospel is always a fruitful seed as to its power, but not as to its produce” (" + c("Calvin","calvin2",4560,"fruitful seed as to its power") + "). “The word of God” here means the word that comes from God (" + c("Plummer","plummer",19734,"word which comes from God") + ")."],
+ ["There is a real enemy.", "Jesus explains the birds as the devil: “strong evidence for the existence of a personal devil” (" + c("Plummer","plummer",19745,"Christ's own interpretation") + "). He snatches the word “that they may not believe and be saved,” words only Luke records. The devil who left Jesus “until another time” (4:13, Scene 13) is at work again (" + c("4:13","web",196) + "). <span class='flag'>The 4:13 link is my observation</span>"],
+ ["Joy is not the same as root.", "“In every awakening, such men form a considerable portion of the new converts” (" + c("Godet","godet1",17902,"In every awakening") + "). Faith must last through testing; Luke’s “perseverance” answers the rock’s “for a while” (" + c("Plummer","plummer",19828,"opposite of all three") + ")."],
+ ["Ordinary life can choke faith slowly.", "Cares, riches and pleasures are “one and threefold,” a divided heart (" + c("Godet","godet1",17927,"one and threefold") + "); the choking happens “as they go on their way through life” (" + c("Plummer","plummer",19793,"not a sudden process") + "). Calvin: every heart has “a thick forest, of thorns” (" + c("Calvin","calvin2",4636,"thick forest") + ")."],
+ ["The mysteries are given, not earned.", "A New Testament mystery is “something once hidden now revealed” (" + c("Farrar","farrar",9850,"once hidden now revealed") + "). The surprise was a Kingdom that came not “by a display of power” but by the word received in the heart (" + c("Edersheim","elt",31549,"According to Jewish view") + ")."],
+ ["Hardening is a judgment on refusal.", "The parables “did not create the hardness ... but only educed it” (" + c("Farrar","farrar",9893,"did not create the") + "). Isaiah’s hard commission came with a promise of a “holy seed” (" + c("Henry on Isaiah 6","isa",645,"holy seed") + ")."],
+ ["Light is meant to spread.", "“Jesus had kindled a light within them. They must not hide it” (" + c("Plummer","plummer",19848,"kindled a light within") + "). What is told in private will be told to all: “by the apostolic preaching” (" + c("Godet","godet1",18012,"apostolic preaching") + ")."],
+ ["Hearing well brings more.", "“Whoever gives a welcome to the word and appropriates it, becomes worthy and capable of receiving more” (" + c("Plummer","plummer",19892,"gives a welcome") + "). Godet: “one of the profoundest laws of the moral world” (" + c("Godet","godet1",18058,"profoundest laws") + ")."],
+ ["God’s family is made by hearing and doing.", "“No one becomes a child of God in virtue of human parentage” (" + c("Plummer","plummer",19996,"No one becomes a child of God") + "). Bengel, quoted by Edersheim: “He contemns not the Mother, but He places the Father first” (" + c("Edersheim","elt",31036,"Bengel aptly") + ")."],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did Jesus start teaching in parables now?", "Opposition had hardened and the crowds were mixed. Parables both reveal and conceal: they draw the willing in and leave the careless outside.", c("Plummer","plummer",19544,"double property") + " · " + c("Godet","godet1",17682,"number of His hearers") + " · " + c("Edersheim","elt",31461,"for decision")],
+ ["Why would a farmer throw seed on a path or rock?", "Seed was thrown broadcast by hand or shaken from a sack on an animal, so some fell at the field’s edge, on thin soil over rock and among thorn roots. Some modern writers think the field was sown before ploughing; the archive’s sources describe ploughing first.", c("Easton","easton",794,"sown broadcast") + " · " + c("Edersheim","elt",31526,"twofold sowing") + " · " + c("Edersheim","elt",32076,"ploughed and sowed field")],
+ ["Was a hundredfold realistic?", "It was a bumper crop. Isaac reaped a hundredfold (Gen 26:12), and ancient writers report even more in Babylon. Luke gives only the highest figure.", c("Plummer","plummer",19665,"Isaac is said to have reaped") + " · " + c("Easton","easton",762,"hundredfold")],
+ ["Does Jesus want some people not to understand?", "The sources say the hiding is a judgment on those who had already refused, not a refusal to save the willing. The same story that blinds the careless teaches the eager, and the next saying is about a lamp that is not hidden. Calvin adds God’s choice.", c("Godet","godet1",17826,"intermediate decree") + " · " + c("Farrar","farrar",9893,"did not create the") + " · " + c("Calvin","calvin2",4112,"elect men")],
+ ["What does Isaiah 6 have to do with it?", "God sent Isaiah to a people who would hear and not understand, until judgment came; yet a remnant, “the holy seed,” would remain. Jesus’ hearers repeat the pattern.", c("Isaiah 6:9–10","isa",622,"Isaiah 6:9-10") + " · " + c("Henry on Isaiah 6","isa",655,"remnant should be reserved")],
+ ["Can the rock or the path change?", "Not in a field, but in people, yes, said Chrysostom.", c("Chrysostom","catena",3077,"rock should be converted")],
+ ["Why put a lamp under a bed?", "No one would. The “bed” was a raised divan and the “container” a grain measure. The truth Jesus has explained is meant to be spread.", c("Godet","godet1",17998,"divan") + " · " + c("Plummer","plummer",19848,"kindled a light within")],
+ ["What does “even what he thinks he has” mean?", "Truth heard but not taken in is not really held, and it is lost. Robertson: “Self-deception is a common complaint.”", c("Plummer","plummer",19896,"thinketh he hath") + " · " + c("Robertson","rwp",5243,"Self-deception")],
+ ["Did Jesus snub his mother?", "The sources say no: he puts God’s family first without denying earthly ties, and he cares for her from the cross. Some (Calvin) see a gentle rebuke of the interruption; others (Chrysostom) none.", c("Plummer","plummer",19990,"not a denial of the claims") + " · " + c("Ambrose","catena",3151,"bonds of the mind") + " · " + c("Calvin","calvin2",3560,"pious zeal")],
+ ["Did Jesus have brothers?", "Luke calls them his brothers. Three views: Mary and Joseph’s later sons (most Protestants); Joseph’s sons by an earlier wife (Orthodox); cousins (Catholic, and also Calvin).", c("Godet","godet1",18134,"Are these brethren") + " · " + c("Plummer","plummer",19936,"antecedently natural view") + " · " + c("Theophylact","catena",3145,"rather believe to be their kinsfolk")],
+]);
+
+// ---------- Prophecy ----------
+fill("prointro", "Matthew quotes Isaiah 6:9–10 in full; Luke and Mark allude to it (" + c("Godet","godet1",17782,"prophecy of Isaiah") + "; " + c("Barnes","barnes",2660,"Is 6:9") + "). Luke quotes it in full at the very end of Acts, when Paul speaks to the Jews in Rome (Acts 28:26–27), so the saying frames his whole two-volume work (" + c("Farrar","farrar",9890,"Acts xxviii") + "; " + c("Calvin","calvin2",4200,"Acts 28:26") + "). Henry: these verses are quoted “six times, in the New Testament” (" + c("Henry","isa",647,"six times") + ").");
+Scene.rows("callbacks", [
+ ["8:10", "Isa 6:9–10<br><span class='src'>" + c("Isaiah","isa",622,"Isaiah 6:9-10") + "</span>", "Hearing without understanding (" + c("Treasury","tsk",743,"Isa 6:9") + ")", "Quotation · fulfillment"],
+ ["8:10", "Isa 6:5<br><span class='src'>" + c("Isaiah","isa",557,"Isaiah 6:5") + "</span>", "The same chapter Peter echoed at 5:8 (Scene 17)", "Pattern"],
+ ["8:5–8, 11", "Isa 55:10–11<br><span class='src'>" + c("Isaiah","isa",4507,"Isaiah 55:10-11") + "</span>", "“Seed to the sower”; the word does not return empty (" + c("WEB","isa",4515,"seed to the sower") + ")", "Allusion · questioned"],
+ ["8:5–15", "Isa 6:13<br><span class='src'>" + c("Henry","isa",645,"holy seed") + "</span>", "The “holy seed” left after the judgment", "Echo · my observation"],
+ ["8:11–13", "Isa 40:8<br><span class='src'>" + c("Isaiah","isa",2637,"Isaiah 40:3-8") + "</span>", "“The word of our God stands forever”; Calvin’s “incorruptible seed” (" + c("Calvin","calvin2",4602,"Isaiah 40:8") + ")", "Allusion · not yet in index"],
+ ["8:4", "2 Sam 12; Isa 5:1–7<br><span class='src'>" + c("2 Samuel","sam2",235,"2 Samuel 12:6") + " · " + c("Isaiah","isa",328,"Isaiah 5:1-7") + "</span>", "The Old Testament’s two parables (" + c("Edersheim","elt",32045,"only two Parables") + ")", "Pattern · not yet in index"],
+ ["8:4", "Ps 78:2", "“I will open my mouth in parables” (" + c("Theophylact","catena",3049,"open my mouth in parables") + ")", "Allusion · not in archive"],
+ ["8:8", "Gen 26:12", "Isaac’s hundredfold (" + c("Plummer","plummer",19665,"Isaac is said to have reaped") + "; " + c("Treasury","tsk",739,"Ge 26:12") + ")", "Pattern · not in archive"],
+ ["8:7, 14", "Jer 4:3", "“Don’t sow among thorns” (" + c("Barnes","barnes",2648,"Jer 4:3") + "; " + c("Farrar","farrar",9977,"broken up their fallow ground") + ")", "Allusion · not in archive"],
+ ["8:13", "Isa 58:2; Ezek 33:32", "Hearers who delight in the word but do not do it (" + c("Farrar","farrar",9958,"Is.") + ")", "Allusion · not in archive"],
+]);
+fill("questioned",
+ "<li><b>Isaiah 55:10–11 at 8:5–8.</b> The index lists it, but its check file shows only chapter-level support from the Treasury, and no commentator in the archive links it to the sower. The image fits (the word makes seed grow and does not return empty), but in Isaiah the word is the rain, not the seed. Keep it as an echo.</li>"
+ + "<li><b>Isaiah 6:13 at 8:5–15.</b> The “holy seed” that survives Isaiah’s judgment and the seed that bears fruit only in good soil: no source draws this link. <span class='flag'>My observation</span></li>"
+ + "<li><b>Not yet in the index:</b> Isaiah 40:8 (Calvin; " + c("Treasury","tsk",745,"1Pe 1:23-25") + "), 2 Samuel 12 and Isaiah 5 (Edersheim), and, not in the archive’s files, Psalm 78:2, Genesis 26:12, Jeremiah 4:3, Isaiah 58:2, Ezekiel 33:32 (" + c("Treasury","tsk",749,"Eze 33:32") + "), Deuteronomy 29:4 and Jeremiah 5:21 (" + c("Treasury","tsk",743,"De 29:4") + ").</li>");
+Scene.rows("preds", [
+ ["8:17", "Jesus", "Nothing hidden will stay hidden: what the disciples hear in private will be made known to all", "In the apostles’ preaching. Clarke: “Whatever I teach you in private, ye shall teach publicly” (" + c("Clarke","clarke",2160,"teach publicly") + "); Farrar: “flashed over all the world” (" + c("Farrar","farrar",10041,"revealed privately") + ")"],
+ ["8:18", "Jesus", "To whoever has, more will be given; from whoever has not, even what he thinks he has will be taken", "A standing rule, repeated in the parable of the minas, 19:26, Scene 67 (" + c("Farrar","farrar",10067,"xix. 26") + ")"],
+ ["8:10", "Jesus, quoting Isaiah", "Many will see and not perceive", "Applied again by Paul in Rome, Acts 28:26–27 (" + c("Calvin","calvin2",4200,"Acts 28:26") + ")"],
+]);
+fill("prednote", "<b>An echo of the temptation.</b> The rocky ground believes “for a while” (<i>pros kairon</i>) and falls “in time (<i>kairos</i>) of temptation”; at 4:13 the devil left Jesus “until another time” (<i>achri kairou</i>). Plummer: “The repetition of <i>kairos</i> is impressive” (" + c("Plummer","plummer",19777,"repetition of") + "). The link to 4:13 is <span class='flag'>My observation</span>.");
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The field", "Walk the sower’s field: the trampled path with birds, the warm strip over rock where shoots spring up and wilt, the thorn hedge creeping in, the deep soil. Then see the same field as four hearers in the crowd."],
+ ["Toss the seed", "Sow broadcast by hand, or shake seed from a sack on a donkey (Edersheim), and see where it lands. Then wait through the seasons."],
+ ["Ears to hear", "After the story the crowd thins and only some follow Jesus to ask what it meant. The player chooses whether to ask."],
+ ["Isaiah’s call", "A flashback to Isaiah 6: the coal, “Here am I; send me,” the hard message, and the holy seed left in the stump. Then back to the lakeside."],
+ ["The lamp", "In a one-room house the player decides where to put a lit clay lamp: under the grain measure, under the divan, or on the stand."],
+ ["Outside the door", "The family cannot reach Jesus through the crowd. The message is passed from hand to hand, and the player hears his answer from inside."],
+ ["Mary’s thread", "A collectible line linking “let it be done to me according to your word” (1:38), the sayings Mary kept (2:19, 51), this scene, and 11:28."],
+ ["The brothers", "A short, fair card showing the three views and who holds each."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words, Luke’s unique details, the hundredfold, the honest and good heart, the brothers",
+ plummer:"Why parables now, rock and thorns, Isaac’s hundredfold, “because” and “in order that,” the devil, the lamp, the brothers, family ties",
+ godet1:"Parable defined, the lakeside slopes, the four soils, hardening as chastisement, the lamp and divan, the three views",
+ farrar:"Parable and fable, the plain of Gennesaret, thistles, “mystery,” the hard saying, the family",
+ bruce:"The boat left out, “temptation,” the noble heart, the lamp, the family’s placing",
+ calvin1:"Helvidius and Matthew 1:25",
+ calvin2:"Election and hardening, the four hearers, Mary’s motive, “cousins”",
+ elt:"Why parables now, the spring morning, twofold sowing, the road, the Kingdom’s mystery, the family’s visit, the brothers",
+ etemple:"Ploughing before sowing",
+ easton:"Parable, Agriculture, Bed, Lamp, Brother",
+ smith:"Rains and ploughing, Galilee’s farmland, the Plain of Gennesaret, thorn bushes",
+ hobart:"Medical words: moisture, growth, bringing to maturity",
+ henry:"The heart as soil, “pleasures,” patience",
+ clarke:"Private and public teaching",
+ barnes:"Cross-references",
+ catena:"Theophylact, Origen, Chrysostom, Gregory, Ambrose",
+ tsk:"Cross-references",
+ isa:"Isaiah 5:1–7, 6:5, 6:9–10 with Henry, JFB and Clarke, 40:3–8, 55:10–11",
+ sam2:"2 Samuel 12: Nathan’s parable",
+});
+draw();
+Scene.done();
+}
+</script>
+</body>
+</html>

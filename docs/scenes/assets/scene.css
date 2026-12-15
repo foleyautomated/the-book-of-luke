@@ -185,3 +185,6 @@ mark.ot{background:color-mix(in srgb,var(--c4) 28%,transparent);color:inherit;bo
 
 /* Long flags must wrap on narrow screens. */
 .flag{white-space:normal}
+
+/* Pages set the moves grid inline (repeat(N,...)); stack it on phones regardless. */
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)!important}.step+.step{border-left:0}}
