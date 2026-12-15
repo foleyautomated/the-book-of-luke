@@ -306,11 +306,13 @@ def breakdown_page(n, st):
     keys = set(re.findall(r"data-src=[\"'](\w+)[\"']", page)) | set(re.findall(r"""\b(?:c|cite|Scene\.cite)\(\s*(?:"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`)\s*,\s*["'](\w+)["']""", page))
     for k in keys & set(REGISTRY):
         SOURCES[REGISTRY[k]] = True
+    # Rewrite the page's own repo links first; the bar and pager added below already use site paths.
+    page = rewrite_links(page, "docs/scenes", "scenes")
     extra = f'<a class="sub" href="{st["stem"]}-notes.html">Research notes →</a>' if st["notes"] else ""
     page = page.replace("</head>", f"<style>{TOPBAR_CSS}</style></head>", 1)
     page = page.replace("<body>", "<body>" + topbar(out, a["n"], extra), 1)
     page = page.replace("</footer>", f'<div class="wrap" style="margin-top:14px">{pager(n)}</div></footer>', 1)
-    write(out, rewrite_links(page, "docs/scenes", "scenes"))
+    write(out, page)
 
 
 def build_doc(md_rel, out_rel, title, lede):

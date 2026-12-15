@@ -40,8 +40,9 @@ Points the scene writers raised that need a decision or a cross-scene fix. The r
 | 13:35 | Ps 118:26 | Only partly fulfilled at 19:38; most sources look beyond the entry | 52 |
 | 14:13, 21 | Lev 21:17–23 | Bars disabled priests from altar service only; "once excluded" overstates it | 53 |
 | 14:34 | Lev 2:13 | Only TSK links it; light allusion | 54 |
+| 16:18 | Mal 2:16 | The note "I hate divorce" doesn't match the WEB wording | 56 |
 | … | (more to come) | | |
 
 ## Predictions to add
 
-- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45); 13:3, 13:5 "you will all perish in the same way" (AD 70) (Scene 49); 13:35 "your house is left to you desolate" (AD 70) (Scene 52); 14:14, 14:24 (Scene 53).
+- 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45); 13:3, 13:5 "you will all perish in the same way" (AD 70) (Scene 49); 13:35 "your house is left to you desolate" (AD 70) (Scene 52); 14:14, 14:24 (Scene 53); 17:24, 17:30 (future; Scene 60).

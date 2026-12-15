@@ -27,11 +27,20 @@ for p in SITE.rglob("*.html"):
         for key, line in re.findall(r"data-src=[\"'](\w+)[\"']\s+data-line=[\"']([^\"']*)[\"']", t) + re.findall(rf'\b(?:c|cite|Scene\.cite)\(\s*(?:{STR})\s*,\s*["\'](\w+)["\']\s*,\s*["\']?([0-9L-]+)', t):
             if key in REG: links.append(f"../source/{REG[key]}.html" + (f"#L{line}" if line else ""))
     for h in links:
+        g = re.match(r"https://github\.com/foleyautomated/the-book-of-luke/blob/main/([^#?]+)", h)
+        if g:                                     # links back into the repository must exist there
+            n += 1
+            if not (ROOT / g[1]).exists(): bad.append((rel, h))
         if re.match(r"[a-z]+:|#|//", h) or "${" in h: continue
         n += 1
         path, _, frag = h.partition("#")
         tgt = posixpath.normpath(posixpath.join(posixpath.dirname(rel), path)) if path else rel
         if not (SITE / tgt).is_file() or not anchor_ok(tgt, frag): bad.append((rel, h))
+for p in (SITE / "scenes").glob("[0-9][0-9]-*.html"):      # navigation on every scene page
+    t = p.read_text(encoding="utf-8")
+    need = ['href="../index.html"'] + [f'href="../arc-{i}.html"' for i in range(1, 8)]
+    if not p.stem.endswith("-notes"): need.append(f'href="{p.stem}-notes.html"')
+    bad += [(p.name, "missing navigation " + x) for x in need if x not in t]
 print(f"{n} links checked; {len(bad)} bad")
 for b in bad[:40]: print("  ", *b)
 sys.exit(1 if bad else 0)

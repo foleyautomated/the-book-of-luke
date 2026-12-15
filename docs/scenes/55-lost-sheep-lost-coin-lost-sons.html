@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 55 breakdown: Lost sheep, lost coin, lost sons</title>
+<meta name="description" content="Luke 15:1–32: Pharisees grumble that Jesus eats with sinners, and he answers with a shepherd, a woman with a lamp, and a father with two lost sons. Walk the younger son from the house to the far country and back, and see where the elder brother is left standing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the house, the road, the far country, and three figures who move between them. */
+#pic .sky{fill:light-dark(#f7f0e0,#1c1711)}
+#pic .ground{fill:light-dark(#e3d2ad,#3a2f1f)}
+#pic .far{fill:light-dark(#d9cdbb,#2a241d)}
+#pic .road{stroke:light-dark(#8a6a3a,#c9a56a);stroke-width:3;stroke-dasharray:8 5}
+#pic .wall{fill:light-dark(#fffaf0,#2a2219);stroke:light-dark(#8a7446,#8d7950);stroke-width:2}
+#pic .door{fill:light-dark(#cdb98c,#0f0c08)}
+#pic .lit .wall{fill:light-dark(#ffe9a8,#5a4413)}
+#pic .lit .door{fill:light-dark(#ffd45e,#e0b23f)}
+#pic .furrow{stroke:light-dark(#8a7446,#8d7950);stroke-width:1.6}
+#pic text{font-size:13.5px}
+#pic .nm{font-weight:700}
+#pic .sm{font-size:12px}
+#pic .b{stroke-width:4;stroke-linecap:round}
+#pic .fa{fill:var(--c1);stroke:var(--c1)}
+#pic .yo{fill:var(--c2);stroke:var(--c2)}
+#pic .el{fill:var(--c3);stroke:var(--c3)}
+#pic text.fa,#pic text.yo,#pic text.el{stroke:none}
+#pic .cloak{fill:var(--c1);stroke:var(--c1);opacity:.9}
+#pic .tree{fill:light-dark(#5d7a3a,#7f9c58)}
+#pic .trunk{stroke:light-dark(#6b4c26,#a98353);stroke-width:4}
+#pic .pod{stroke:light-dark(#6b3a1c,#d39a6a);stroke-width:2.4;stroke-linecap:round;fill:none}
+#pic .pig{fill:light-dark(#b9857c,#c99a91)}
+#pic .ic{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+#pic .gone{fill:none;stroke-dasharray:4 4}
+#pic .note{font-size:20px;fill:var(--red)}
+#pic .off{display:none}
+#say{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.4;min-height:4.4em;margin:10px 0 0;padding-left:12px;border-left:4px solid var(--red);max-width:none}
+#say s{opacity:.6}
+@media(prefers-reduced-motion:no-preference){#pic .mv{transition:transform .9s ease}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 55 of 94</p>
+   <h1>The father runs to one lost son and walks out to the other</h1>
+   <p class="lede">Religious leaders grumble: “This man welcomes sinners, and eats with them.” Jesus answers with three stories. A man goes after one sheep. A woman sweeps the house for one coin. A father runs to a ruined son, throws a feast, and then goes outside to beg his angry older boy to come in. Jesus does not say whether he did.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 15:1–32 (the coin and the two sons only in Luke)</dd>
+    <dt>Setting</dt><dd>On the journey to Jerusalem; Luke names no place. Sinners press in to listen, Pharisees and scribes stand by</dd>
+    <dt>People</dt><dd>Jesus; tax collectors and sinners; Pharisees and scribes. In the stories: a shepherd, a woman, a father and two sons</dd>
+    <dt>When</dt><dd>Late in the journey, in the last months before the cross</dd>
+    <dt>OT callbacks</dt><dd>Ezekiel 34:11–16, God searches for his own sheep; Isaiah 40:11 and 53:6; the embraces of Esau and Joseph; Jonah's anger at mercy</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The two sons' journeys: the house, the road, and the far country.">
+    <div class="chips" id="lens" role="group" aria-label="Choose how to label the people">
+     <button type="button" data-m="0">The story</button>
+     <button type="button" data-m="1">Who they stand for</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 222" role="img" aria-label="Schematic side view, not to scale. On the left a field, then a house with its door open toward a road. The road runs right to a far country with a carob tree and pigs. The steps move the younger son out and back, the father from the house to the road, and the elder son from the field to a spot just outside the door."></svg>
+    <p id="say"></p>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#three">Three lost things</a><a href="#history">History</a><a href="#culture">Culture</a><a href="#coin">The coin</a><a href="#brothers">Two brothers</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#elder">Who is the elder son?</a><a href="#allegory">Allegories</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>One complaint, three stories</h2>
+ <p>“Properly to understand these Parables, the circumstance which elicited them must be kept in view” (<a class="cite" data-src="elt" data-line="49630" data-k="Properly to understand these Parables">Edersheim</a>). That circumstance is verse 2. Matthew 18:12–14 also has the lost sheep, told to the disciples for another purpose (<a class="cite" data-src="rwp" data-line="8978" data-k="Jesus gave this same">Robertson</a>; <a class="cite" data-src="jfb" data-line="1700" data-k="Occurring again">JFB</a>). The coin and the two sons are in Luke alone (<a class="cite" data-src="rwp" data-line="9061" data-k="This parable is peculiar to Luke">Robertson</a>; <a class="cite" data-src="rwp" data-line="9078" data-k="most famous of all the parables">Robertson</a>).</p>
+ <h3>World English Bible</h3>
+ <p class="quote"><b>1</b>Now all the tax collectors and sinners were coming close to him to hear him. <b>2</b>The Pharisees and the scribes murmured, saying, “This man welcomes sinners, and eats with them.” <b>3</b>He told them this parable: <b>4</b>“Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it? <b>5</b>When he has found it, he carries it on his shoulders, rejoicing. <b>6</b>When he comes home, he calls together his friends and his neighbors, saying to them, ‘Rejoice with me, for I have found my sheep which was lost!’ <b>7</b>I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance. <b>8</b>“Or what woman, if she had ten drachma coins, if she lost one drachma coin, wouldn’t light a lamp, sweep the house, and seek diligently until she found it? <b>9</b>When she has found it, she calls together her friends and neighbors, saying, ‘Rejoice with me, for I have found the drachma which I had lost!’ <b>10</b>Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.” <b>11</b>He said, “A certain man had two sons. <b>12</b>The younger of them said to his father, ‘Father, give me my share of your property.’ So he divided his livelihood between them. <b>13</b>Not many days after, the younger son gathered all of this together and traveled into a far country. There he wasted his property with riotous living. <b>14</b>When he had spent all of it, there arose a severe famine in that country, and he began to be in need. <b>15</b>He went and joined himself to one of the citizens of that country, and he sent him into his fields to feed pigs. <b>16</b>He wanted to fill his belly with the pods that the pigs ate, but no one gave him any. <b>17</b>But when he came to himself, he said, ‘How many hired servants of my father’s have bread enough to spare, and I’m dying with hunger! <b>18</b>I will get up and go to my father, and will tell him, “Father, I have sinned against heaven and in your sight. <b>19</b>I am no more worthy to be called your son. Make me as one of your hired servants.”’ <b>20</b>“He arose and came to his father. But while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him. <b>21</b>The son said to him, ‘Father, I have sinned against heaven and in your sight. I am no longer worthy to be called your son.’ <b>22</b>“But the father said to his servants, ‘Bring out the best robe and put it on him. Put a ring on his hand and sandals on his feet. <b>23</b>Bring the fattened calf, kill it, and let’s eat and celebrate; <b>24</b>for this, my son, was dead and is alive again. He was lost and is found.’ Then they began to celebrate. <b>25</b>“Now his elder son was in the field. As he came near to the house, he heard music and dancing. <b>26</b>He called one of the servants to him and asked what was going on. <b>27</b>He said to him, ‘Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.’ <b>28</b>But he was angry and would not go in. Therefore his father came out and begged him. <b>29</b>But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends. <b>30</b>But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.’ <b>31</b>“He said to him, ‘Son, you are always with me, and all that is mine is yours. <b>32</b>But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.’”</p>
+ <p class="textlinks"><a class="cite" data-src="web" data-line="742-L773">Source text</a> · <a class="cite" data-src="grc" data-line="742-L773">Greek (Majority Text)</a></p>
+ <details><summary>King James Version</summary>
+ <p class="quote"><b>1</b>Then drew near unto him all the publicans and sinners for to hear him. <b>2</b>And the Pharisees and scribes murmured, saying, This man receiveth sinners, and eateth with them. <b>3</b>And he spake this parable unto them, saying, <b>4</b>What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it? <b>5</b>And when he hath found it, he layeth it on his shoulders, rejoicing. <b>6</b>And when he cometh home, he calleth together his friends and neighbours, saying unto them, Rejoice with me; for I have found my sheep which was lost. <b>7</b>I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance. <b>8</b>Either what woman having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it? <b>9</b>And when she hath found it, she calleth her friends and her neighbours together, saying, Rejoice with me; for I have found the piece which I had lost. <b>10</b>Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth. <b>11</b>And he said, A certain man had two sons: <b>12</b>And the younger of them said to his father, Father, give me the portion of goods that falleth to me. And he divided unto them his living. <b>13</b>And not many days after the younger son gathered all together, and took his journey into a far country, and there wasted his substance with riotous living. <b>14</b>And when he had spent all, there arose a mighty famine in that land; and he began to be in want. <b>15</b>And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine. <b>16</b>And he would fain have filled his belly with the husks that the swine did eat: and no man gave unto him. <b>17</b>And when he came to himself, he said, How many hired servants of my father’s have bread enough and to spare, and I perish with hunger! <b>18</b>I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and before thee, <b>19</b>And am no more worthy to be called thy son: make me as one of thy hired servants. <b>20</b>And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him. <b>21</b>And the son said unto him, Father, I have sinned against heaven, and in thy sight, and am no more worthy to be called thy son. <b>22</b>But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: <b>23</b>And bring hither the fatted calf, and kill it; and let us eat, and be merry: <b>24</b>For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry. <b>25</b>Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing. <b>26</b>And he called one of the servants, and asked what these things meant. <b>27</b>And he said unto him, Thy brother is come; and thy father hath killed the fatted calf, because he hath received him safe and sound. <b>28</b>And he was angry, and would not go in: therefore came his father out, and intreated him. <b>29</b>And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: and yet thou never gavest me a kid, that I might make merry with my friends: <b>30</b>But as soon as this thy son was come, which hath devoured thy living with harlots, thou hast killed for him the fatted calf. <b>31</b>And he said unto him, Son, thou art ever with me, and all that I have is thine. <b>32</b>It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found.</p>
+ <p class="textlinks"><a class="cite" data-src="kjv" data-line="742-L773">Source text</a></p></details>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in six moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 1–3</div><h3>The grumble</h3><p>Tax collectors and sinners come close to listen. Pharisees and scribes mutter about the company Jesus keeps.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 4–7</div><h3>The sheep</h3><p>One of a hundred is missing. The owner searches until he finds it, carries it home, and calls the neighbors.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 8–10</div><h3>The coin</h3><p>One of ten is missing. A woman lights a lamp, sweeps, finds it, and calls her friends.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 11–19</div><h3>Away</h3><p>The younger son takes his share, wastes it abroad, and ends up hungry among pigs. He decides to go home as a hired hand.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 20–24</div><h3>Home</h3><p>His father sees him far off, runs, kisses him, and dresses him as a son. The feast begins.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 25–32</div><h3>Outside</h3><p>The elder son will not go in. His father comes out and begs him. The story stops there.</p></div>
+ </div>
+</div></section>
+
+<section id="three" class="band"><div class="wrap">
+ <h2>The loss grows each time: one in a hundred, one in ten, one of two sons</h2>
+ <p>“The three Episodes form a climax: The Pasture—the House—the Home; the Herdsman—the Housewife—the Father; the Sheep—the Treasure—the Beloved Son” (Ragg, in <a class="cite" data-src="rwp" data-line="8984" data-k="form a climax">Robertson</a>). All three end in shared joy.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>The sheep (4–7)</th><th>The coin (8–10)</th><th>The sons (11–32)</th></tr></thead>
+  <tbody id="triad"></tbody>
+ </table></div>
+ <p style="margin-top:1em"><b>One Greek word runs through all of it.</b> <i>Apollymi</i> means “lose,” “be lost” and “perish.” It is used of the sheep, the coin and the son, and it is also the son's own word beside the pigs: “I'm dying with hunger” (<a class="cite" data-src="grc" data-line="758">Greek 15:17</a>; <a class="cite" data-src="rwp" data-line="9184" data-k="I perish">Robertson</a>). He says he is “lost” before he is found. <span class="flag">My observation</span></p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>The grumblers believed in repentance. They had the order the other way around</h2>
+ <div class="two">
+  <div><h3>Welcome first</h3>
+   <p>Other teaching “would first make him a penitent, and then bid him welcome to God; Christ first welcomes him to God, and so makes him a penitent” (<a class="cite" data-src="elt" data-line="27528" data-k="They">Edersheim</a>). Rabbinic teaching “placed acceptance at the end of repentance, and made it its wages” (<a class="cite" data-src="elt" data-line="49710" data-k="Rabbinism placed acceptance">Edersheim</a>).</p>
+   <p>The charge was old. They had said it at Levi's feast (5:30, Scene 20), and the crowd will say it at Zacchaeus' house (19:7) (<a class="cite" data-src="rwp" data-line="8968" data-k="old charge">Robertson</a>; <a class="cite" data-src="plummer" data-line="28718" data-k="only here and xix. 7">Plummer</a>).</p></div>
+  <div><h3>What makes heaven glad?</h3>
+   <div class="pair">
+    <div style="--k:var(--mute)"><div class="lbl">A saying Edersheim found in an old rabbinic work</div><div class="s">“There is joy before God when those who provoke Him perish from the world.”</div><p class="src"><a class="cite" data-src="elt" data-line="49758" data-k="There is joy">Edersheim</a> · <a class="cite" data-src="plummer" data-line="28918" data-k="They had a saying">Plummer</a></p></div>
+    <div style="--k:var(--red)"><div class="lbl">Jesus, 15:10</div><div class="s">“There is joy in the presence of the angels of God over one sinner repenting.”</div><p class="src"><a class="cite" data-src="web" data-line="751">15:10</a></p></div>
+   </div></div>
+ </div>
+ <p style="margin-top:1em"><b>To be fair:</b> leading Rabbis also taught that penitents “would stand nearer to God” than the perfectly righteous (<a class="cite" data-src="elt" data-line="49814" data-k="high place which Christ">Edersheim</a>). And one Jewish parable comes close to this one: a king sends after his runaway son, “My son, is there a son who is ashamed to return to his father?” (<a class="cite" data-src="elt" data-line="49831" data-k="Parable in which a king">Edersheim</a>). These sayings were written down after Jesus' day. <span class="flag">Last point not from the archive</span></p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>An early inheritance, a herd of pigs, and an old man running</h2>
+ <div class="cards">
+  <div class="card"><h3>“Give me my share”</h3><p>The firstborn got a double portion (<a class="cite" data-src="deut" data-line="769" data-k="Deuteronomy 21:15-17">Deuteronomy 21:15–17</a>), so the younger of two sons got a third (<a class="cite" data-src="rwp" data-line="9086" data-k="alloted one">Robertson</a>). Edersheim: he “had no right to claim it during the lifetime of his father,” and it was “most heartless” (<a class="cite" data-src="elt" data-line="49875" data-k="by law, fully entitled">Edersheim</a>). Plummer: “not making an unheard-of claim,” since fathers sometimes handed over property while living (<a class="cite" data-src="plummer" data-line="28984" data-k="was not making">Plummer</a>). The popular line that he was saying “I wish you were dead” is <span class="flag">Not from the archive</span></p></div>
+  <div class="card"><h3>Pigs</h3><p>“The pig... is unclean to you” (<a class="cite" data-src="lev" data-line="143" data-k="Leviticus 11:7">Leviticus 11:7</a>). Keeping them was forbidden “under a curse” (<a class="cite" data-src="elt" data-line="49916" data-k="To a Jew, there was more than degradation">Edersheim</a>). Jews “would not even name them,” but called a pig “the other thing” (<a class="cite" data-src="farrar" data-line="15620" data-k="The  intensity  of  this  climax">Farrar</a>). The young man is working for a foreigner, at the job a Jew would hate most.</p></div>
+  <div class="card"><h3>Carob pods</h3><p>Sweetish brown pods “from 6 to 10 inches long,” eaten “only by the poorest of the poor” (<a class="cite" data-src="easton" data-line="8615" data-k="Husk">Easton</a>). The Greek name means “little horns” (<a class="cite" data-src="rwp" data-line="9155" data-k="diminutive of keras">Robertson</a>). A Jewish saying: “When Israel is reduced to the carob-tree, they become repentant” (<a class="cite" data-src="elt" data-line="49923" data-k="What perhaps gives">Edersheim</a>).</p></div>
+  <div class="card"><h3>The father ran</h3><p>“Regardless of Eastern dignity and the pace safe for advancing years” (<a class="cite" data-src="bruce" data-line="17772" data-k="running, in the excitement">Bruce</a>). Barnes: “The son came slowly—the father ran” (<a class="cite" data-src="barnes" data-line="5326" data-k="opposed to the manner">Barnes</a>). Some modern teachers say the village would have attacked the boy and the father ran to shield him. That is <span class="flag">Not from the archive</span></p></div>
+  <div class="card"><h3>Robe, ring, sandals</h3><p>The best robe in the house; probably a signet ring; sandals, because “slaves went barefoot” (<a class="cite" data-src="plummer" data-line="29208" data-k="the best">Plummer</a>; <a class="cite" data-src="plummer" data-line="29224" data-k="signet-ring">Plummer</a>; <a class="cite" data-src="plummer" data-line="29227" data-k="were marks of a">Plummer</a>). “A threefold symbol of freedom and honor, restored” (<a class="cite" data-src="jfb" data-line="1784" data-k="threefold symbol">JFB</a>). Every one of them says <i>son</i>, not <i>hired hand</i>.</p></div>
+  <div class="card"><h3>The fattened calf</h3><p>“There is only one, reserved for some special occasion. But there can be no occasion better than this” (<a class="cite" data-src="plummer" data-line="29240" data-k="There is only one">Plummer</a>). Compare the elder son's complaint: never even a young goat (<a class="cite" data-src="plummer" data-line="29355" data-k="never gavest me a kid">Plummer</a>).</p></div>
+ </div>
+ <h3>Shepherds and lost sheep</h3>
+ <p>“Wilderness” here is ordinary open pasture, “not a place of danger” (<a class="cite" data-src="rwp" data-line="8989" data-k="usual pasturage">Robertson</a>). The ninety-nine would be left with helpers (<a class="cite" data-src="bruce" data-line="17286" data-k="it is left under the care">Bruce</a>; <a class="cite" data-src="farrar" data-line="15386" data-k="minor  shepherds">Farrar</a>). And the shoulders are a necessity as well as a kindness: “He must carry the sheep. It cannot walk” (<a class="cite" data-src="bruce" data-line="17314" data-k="from necessity">Bruce</a>).</p>
+</div></section>
+
+<section id="coin" class="band"><div class="wrap">
+ <h2>Savings or a headdress? Luke says only “ten drachma coins”</h2>
+ <p>One drachma was about a day's wage (<a class="cite" data-src="godet2" data-line="7179" data-k="The  drachma  was  worth">Godet</a>). The house had no light but the door, so she needed a lamp even by day, and the floor was probably dirt (<a class="cite" data-src="rwp" data-line="9058" data-k="The house was probably">Robertson</a>). Why did one coin matter so much?</p>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Her savings</div><div class="s">She “had painfully earned it, and had kept it in reserve for some important purpose.”</div><p class="src"><a class="cite" data-src="godet2" data-line="7157" data-k="painfully  earned  it">Godet</a> · Edersheim: it was lost while “using or counting her money” <a class="cite" data-src="elt" data-line="49766" data-k="The drachm">Edersheim</a> · Barnes: “it was all she had” <a class="cite" data-src="barnes" data-line="5188" data-k="The sum was small">Barnes</a></p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Part of a headdress</div><div class="s">Such coins “were worn by women as a sort of ornamental fringe round the forehead.”</div><p class="src"><a class="cite" data-src="farrar" data-line="15442" data-k="ornamental">Farrar</a> · But “ignored by most commentators” <a class="cite" data-src="bruce" data-line="17437" data-k="The finding would appeal">Bruce</a> · and “a thought imported into the parable” <a class="cite" data-src="plummer" data-line="28874" data-k="formed an ornament for the head">Plummer</a></p></div>
+ </div>
+ <p style="margin-top:1em">The story works either way. A shepherd's story and a housewife's story side by side let men and women both see themselves looking for the lost (<a class="cite" data-src="plummer" data-line="28861" data-k="there may be something in the remark">Plummer</a>).</p>
+</div></section>
+
+<section id="brothers" class="band"><div class="wrap">
+ <h2>Two brothers, both far from their father</h2>
+ <p>Set the two halves of the parable next to each other.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>The younger son</th><th>The elder son</th></tr></thead>
+  <tbody id="two"></tbody>
+ </table></div>
+ <h3>The words that change hands</h3>
+ <div class="ledger">
+  <div class="end"><span class="r">The elder son · verse 30</span><q>this your son</q></div>
+  <div class="mid"><div class="arrow">→</div>The father takes the sneer and gives it back as a family tie: “If I have gained a son, thou hast gained a brother” (<a class="cite" data-src="plummer" data-line="29426" data-k="clearly involve a rebuke">Plummer</a>)</div>
+  <div class="end"><span class="r">The father · verse 32</span><q>this, your brother</q></div>
+ </div>
+ <p>The elder son calls his brother nothing but “this your son” (<a class="cite" data-src="rwp" data-line="9326" data-k="Contempt and">Robertson</a>), just as the Pharisees said “this man” of Jesus (<a class="cite" data-src="rwp" data-line="8950" data-k="contemptuous">Robertson</a>). The prostitutes are his addition; the story never mentioned them, and he “did not know it to be true” (<a class="cite" data-src="rwp" data-line="9331" data-k="may be true">Robertson</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>The distances that matter: a pasture, a room, a far country, a doorway</h2>
+ <p>Luke gives “no indication of time or place” (<a class="cite" data-src="plummer" data-line="28685" data-k="no indication of time or place">Plummer</a>), and the stories name no town, so this page has no map.</p>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="elder" class="band"><div class="wrap">
+ <h2>The elder son is the man grumbling in verse 2, and he is still invited</h2>
+ <div class="cards">
+  <div class="card"><span class="tag yes">Best fits the setting</span><h3>The Pharisees and scribes</h3><p>Plummer, Godet, Calvin, Robertson, Barnes and Edersheim. His boast, “I never disobeyed,” is “the blind self-complacency of the Pharisee” (<a class="cite" data-src="plummer" data-line="29347" data-k="The blind self-complacency">Plummer</a>; <a class="cite" data-src="godet2" data-line="7261" data-k="the  elder  son,  the  representative">Godet</a>; <a class="cite" data-src="rwp" data-line="9349" data-k="The third does it">Robertson</a>). But were they really obedient sons? Calvin: Jesus speaks “by way of concession,” granting what they “falsely boast of” (<a class="cite" data-src="calvin2" data-line="14208" data-k="utterly unworthy">Calvin</a>).</p></div>
+  <div class="card"><span class="tag fun">A wider application</span><h3>Israel, with the Gentiles as the younger son</h3><p>Augustine and Ambrose read it so (<a class="cite" data-src="catena" data-line="5905" data-k="The elder son is the people of Israel">Catena</a>; <a class="cite" data-src="catena" data-line="5911" data-k="the Gentile people">Catena</a>). Farrar sees it happen in Acts, yet says it “only lies indirectly in the parable” (<a class="cite" data-src="farrar" data-line="15495" data-k="only  lies">Farrar</a>). Calvin thinks it misses the setting (<a class="cite" data-src="calvin2" data-line="14199" data-k="the Jewish nation is described">Calvin</a>).</p></div>
+  <div class="card"><span class="tag fun">A fair use</span><h3>Good people who resent grace</h3><p>Henry, JFB and Clarke also think of those who have long lived decently (<a class="cite" data-src="henry" data-line="2211" data-k="those who are really good">Henry</a>; <a class="cite" data-src="jfb" data-line="1820" data-k="true-hearted faithful son">JFB</a>; <a class="cite" data-src="clarke" data-line="3834" data-k="regular moral life">Clarke</a>). “You are always with me” is then plainly true of them.</p></div>
+ </div>
+ <p style="margin-top:1em">In every reading the father is gentle. The Pharisees are rebuked “in the gentlest manner. They are reminded that they are sons” (<a class="cite" data-src="plummer" data-line="29275" data-k="murmuring of the">Plummer</a>). Edersheim calls it “not so much of warning, as of loving correction and entreaty” (<a class="cite" data-src="elt" data-line="49696" data-k="highest personal application">Edersheim</a>).</p>
+</div></section>
+
+<section id="allegory" class="band"><div class="wrap">
+ <h2>Where is the cross in this story? And is the calf Christ?</h2>
+ <div class="two">
+  <div><h3>“No mediator in this parable?”</h3>
+   <p>The father forgives, and no sacrifice is mentioned. Godet: this “is at once explained when we remember that we have here to do with a parable, and that expiation has no place in the relations between man and man” (<a class="cite" data-src="godet2" data-line="7474" data-k="The  absence  of  every  feature">Godet</a>). JFB, on how God changes a heart: “How this is brought about the parable says not” (<a class="cite" data-src="jfb" data-line="1764" data-k="How this is brought about the parable says not">JFB</a>).</p>
+   <p>One story does not say everything. The man telling it is on his way to Jerusalem to die, and Isaiah 53:6 joins the two halves: <mark class="ot">“All we like sheep have gone astray... and Yahweh has laid on him the iniquity of us all”</mark> (<a class="cite" data-src="isa" data-line="3872" data-k="All we like sheep">Isaiah</a>).</p></div>
+  <div><h3>The Fathers' allegories</h3>
+   <p>Early teachers gave every detail a meaning. This is the history of how the story was read, not what Jesus says it means.</p>
+   <div class="scrollx"><table class="stack"><thead><tr><th>Detail</th><th>Meaning</th><th>Who</th></tr></thead><tbody id="fathers"></tbody></table></div>
+   <p style="margin-top:1em">Farrar calls these “pious and instructive afterthoughts,” but “We must not confuse Parable with Allegory” (<a class="cite" data-src="farrar" data-line="15757" data-k="Such  applications  are  pious">Farrar</a>). Plummer calls the robe, ring and sandal meanings “misapplied labour” (<a class="cite" data-src="plummer" data-line="29231" data-k="The attempts to make the">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>God had said it through Ezekiel: “I myself, even I, will search for my sheep”</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Ezekiel 34:11, 16 · 6th century BC</span><q>Behold, I myself, even I, will search for my sheep, and will seek them out... I will seek that which was lost.</q></div>
+  <div class="mid"><div class="arrow">→</div>In Ezekiel the shepherds of Israel had failed, so God would come himself. Farrar hears this behind the grumbling: “In all ages it had been their sin that they ‘sought not the lost’” (<a class="cite" data-src="farrar" data-line="15364" data-k="In  all  ages">Farrar</a>)</div>
+  <div class="end"><span class="r">Luke 15:4</span><q>Which of you men, if you had one hundred sheep and lost one of them, wouldn't... go after the one that was lost, until he found it?</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Genesis 33:4</span><q>Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept.</q></div>
+  <div class="mid"><div class="arrow">→</div>In Genesis it is the wronged <i>older brother</i> who runs. Here the father runs, and the older brother stays outside. <span class="flag">My observation</span></div>
+  <div class="end"><span class="r">Luke 15:20</span><q>His father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.</q></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus told these stories because religious leaders grumbled, “This man welcomes sinners, and eats with them.”</li>
+  <li>God is like a shepherd who goes after one sheep, a woman who searches for one coin, and a father who runs to a ruined son. When one sinner turns back, heaven celebrates.</li>
+  <li>Through Ezekiel God had promised to search for his sheep himself. Jesus answers his critics by doing it.</li>
+  <li>The younger son wanted his father's goods without his father. It ended in hunger beside pigs, animals his Law called unclean.</li>
+  <li>He came home hoping to be a servant. His father saw him far off, ran, and dressed him as a son before he could ask.</li>
+  <li>The elder son never left, but he talked like a slave and would not say “my brother.” He was near the house and outside it.</li>
+  <li>The father went out to both sons. The story stops at the door because the grumblers had to finish it, and so does anyone who hears it.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 15, especially whether a living father could be asked for an inheritance and what the request implied; whether an older man's running was shameful; whether villagers would have shunned the son; the coin headdress; the manuscript evidence at 15:16 and 15:21; how Bock answers the “no mediator” question.</li>
+  <li><b>From my own knowledge, not the archive:</b> the <i>apollymi</i> link between verses 17 and 24; “one of two” as the third step in the loss; Deuteronomy 21:18–21 set beside this parable; the wider Jacob and Joseph patterns; the contrast with Pharaoh; Jonah's open ending; the doorway as the last distance; the late date of the written rabbinic collections. The centerpiece drawing is schematic and not to scale.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="55-lost-sheep-lost-coin-lost-sons.md">Scene 55 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 55. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+
+// ---------- Centerpiece: the two sons' journeys ----------
+const G = 178;   // ground line
+const body = k => `<line class="b ${k}" x1="0" y1="-17" x2="0" y2="-3"/><circle class="${k}" cx="0" cy="-23" r="5.5"/>`;
+const name = (id, k, y, story, means) => `<text id="${id}" class="nm ${k}" x="0" y="${y}" text-anchor="middle" data-s="${story}" data-m="${means}">${story}</text>`;
+const icon = (x, d, t) => `<g transform="translate(${x},30)"><path class="ic" d="${d}"/><text class="sm" x="0" y="32" text-anchor="middle">${t}</text></g>`;
+
+$("pic").innerHTML = `
+ <rect class="sky" x="0" y="0" width="420" height="222"/>
+ <rect class="ground" x="0" y="${G}" width="420" height="44"/>
+ <rect class="far" x="326" y="${G}" width="94" height="44"/>
+ ${[6, 18, 30, 42, 54].map(x => `<path class="furrow" d="M${x},${G + 5} l-4,9"/>`).join("")}
+ <line class="road" x1="186" y1="${G + 2}" x2="418" y2="${G + 2}"/>
+ <g id="house"><rect class="wall" x="66" y="104" width="118" height="${G - 104}"/><rect class="wall" x="60" y="97" width="130" height="8"/><rect class="door" x="170" y="138" width="14" height="${G - 138}"/></g>
+ <text class="sm" x="125" y="90" text-anchor="middle">the father's house</text>
+ <text class="sm" x="372" y="90" text-anchor="middle">the far country</text>
+ <line class="trunk" x1="404" y1="${G}" x2="404" y2="124"/><ellipse class="tree" cx="403" cy="112" rx="15" ry="15"/>
+ <path class="pod" d="M395,122 q3,5 0,10 M402,126 q3,5 0,10 M411,122 q3,5 0,10"/>
+ <g id="pigs">${[[336, 0], [380, 0]].map(([x, y]) => `<g transform="translate(${x},${G + y})"><ellipse class="pig" cx="0" cy="-8" rx="10" ry="6"/><circle class="pig" cx="-10" cy="-9" r="4"/><rect class="pig" x="-7" y="-4" width="3" height="5"/><rect class="pig" x="4" y="-4" width="3" height="5"/></g>`).join("")}</g>
+ <g id="share"><rect class="el" x="114" y="20" width="62" height="18"/><rect class="el" x="178" y="20" width="62" height="18"/><rect id="third" class="yo mv" x="242" y="20" width="62" height="18"/>
+  <text class="sm" x="177" y="54" text-anchor="middle">elder: two shares</text><text id="thirdT" class="sm" x="273" y="54" text-anchor="middle">younger: one</text></g>
+ <g id="gifts">${icon(60, "M-9,10 L-6,-9 L6,-9 L9,10 Z M-6,-9 L-13,0 M6,-9 L13,0", "best robe")}${icon(160, "M0,-1 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 M-3,-8 L0,-12 L3,-8", "ring")}${icon(260, "M-13,7 L13,7 M-9,7 L-1,-4 L7,7", "sandals")}${icon(360, "M-11,9 L-11,-3 L7,-3 L7,9 M7,-3 L14,-9 L17,-3 L12,0 L7,2 M-11,-3 L-15,4", "fattened calf")}</g>
+ <text id="music" class="note" x="125" y="72" text-anchor="middle">♪ ♫ ♪</text>
+ <g id="fa" class="mv">${body("fa")}${name("nFa", "fa", 17, "father", "God")}</g>
+ <g id="yo" class="mv"><path id="cloak" class="cloak" d="M-4,-18 L4,-18 L9,-2 L-9,-2 Z"/>${body("yo")}${name("nYo", "yo", -34, "younger son", "sinners")}</g>
+ <g id="el" class="mv">${body("el")}${name("nEl", "el", 17, "elder son", "Pharisees")}</g>`;
+
+const show = (id, on) => $(id).classList.toggle("off", !on);
+const at = (id, x) => { $(id).style.transform = `translate(${x}px,${G}px)`; };
+let lens = 0;
+function label() {
+ for (const id of ["nFa", "nYo", "nEl"]) $(id).textContent = lens ? $(id).dataset.m : $(id).dataset.s;
+ document.querySelectorAll("#lens button").forEach(b => { const on = +b.dataset.m === lens; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+}
+document.querySelectorAll("#lens button").forEach(b => b.addEventListener("click", () => { lens = +b.dataset.m; label(); }));
+
+// For each step: x positions, what is drawn above, and the words being spoken.
+const V = [
+ {fa:98, yo:142, el:32, share:1, say:`“Father, give me my share of your property.” So he divided his livelihood between them.`},
+ {fa:98, yo:350, el:32, share:1, say:`“...traveled into a far country. There he wasted his property with riotous living.”`},
+ {fa:98, yo:356, el:32, share:2, say:`“He wanted to fill his belly with the pods that the pigs ate, but no one gave him any.”`},
+ {fa:98, yo:356, el:32, share:2, say:`He practices: “I have sinned against heaven and in your sight. / I am no more worthy to be called your son. / Make me as one of your hired servants.”`},
+ {fa:228, yo:292, el:32, share:0, say:`“But while he was still far off, his father saw him and was moved with compassion, and ran...”`},
+ {fa:262, yo:274, el:32, share:0, say:`“I have sinned against heaven and in your sight. / I am no longer worthy to be called your son.” / <s>Make me as one of your hired servants.</s>`},
+ {fa:206, yo:240, el:32, gifts:1, cloak:1, say:`“Bring out the best robe and put it on him. Put a ring on his hand and sandals on his feet. Bring the fattened calf...”`},
+ {fa:98, yo:142, el:32, feast:1, cloak:1, say:`“This, my son, was dead and is alive again. He was lost and is found.”`},
+ {fa:98, yo:142, el:226, feast:1, cloak:1, say:`“But he was angry and would not go in.”`},
+ {fa:206, yo:142, el:262, feast:1, cloak:1, say:`“These many years I have served you... but you never gave me a goat... But when this your son came...”`},
+ {fa:206, yo:142, el:262, feast:1, cloak:1, share:3, say:`“Son, you are always with me, and all that is mine is yours... This, your brother, was dead, and is alive again. He was lost, and is found.”`}
+];
+function draw(i) {
+ const v = V[i];
+ for (const k of ["fa", "yo", "el"]) at(k, v[k]);
+ show("share", !!v.share); show("gifts", !!v.gifts); show("cloak", !!v.cloak); show("music", !!v.feast && !v.share);
+ $("third").classList.toggle("gone", v.share >= 2);
+ $("thirdT").textContent = v.share >= 2 ? "spent" : "younger: one";
+ $("house").classList.toggle("lit", !!v.feast);
+ $("say").innerHTML = v.say.split(" / ").join("<br>");
+ label();
+}
+
+Scene.stepper("steps", [
+ {t:`Verses 11–12`, h:`He asks for his share`, p:`With two sons, the younger's part is one third. The father divides the property, and the elder gets his share too. Remember that at the end.`, s:`${c("Robertson","rwp",9086,"alloted one")} · ${c("Robertson","rwp",9100,"The elder son got his share also")}`},
+ {t:`Verse 13`, h:`A far country`, p:`He takes everything, “nothing to guarantee his return,” and scatters what it cost him nothing to gather.`, s:`${c("Plummer","plummer",29005,"leaves nothing behind")} · ${c("Plummer","plummer",29022,"The opposite of")}`},
+ {t:`Verses 14–16`, h:`Famine, pigs, and pods`, p:`The money and the harvest fail together. He glues himself to a foreigner, who sends him to feed pigs, “for a Jew an unspeakable degradation.” With all his spending he has not made one friend.`, s:`${c("Plummer","plummer",29037,"coincid")} · ${c("Robertson","rwp",9145,"most degrading")} · ${c("Farrar","farrar",15613,"We  observe  that  in  this  far-off  land")}`},
+ {t:`Verses 17–19`, h:`“He came to himself”`, p:`“As if he had been far from himself as he was from home.” Hunger starts it; a plan follows. He writes a speech with three lines and no excuses.`, s:`${c("Robertson","rwp",9169,"As if he had been far from himself")} · ${c("Plummer","plummer",29152,"full confession, but no excuse")}`},
+ {t:`Verse 20`, h:`His father runs`, p:`“The son came slowly—the father ran,” forgetting “Eastern dignity.” He moves before he has heard one word of regret.`, s:`${c("Barnes","barnes",5326,"opposed to the manner")} · ${c("Bruce","bruce",17772,"running, in the excitement")} · ${c("Plummer","plummer",29171,"As yet the son has said nothing")}`},
+ {t:`Verse 21`, h:`The third line is never said`, p:`He gets out two lines of his speech. The father “cannot wait till the son has made his confession,” says Clarke; “his father interrupted him,” says Henry. A few old manuscripts do include the last line.`, s:`${c("Clarke","clarke",3810,"tale of contrition")} · ${c("Henry","henry",2203,"his father interrupted him")} · ${c("Plummer","plummer",29181,"it is doubtful whether")}`},
+ {t:`Verses 22–23`, h:`Dressed as a son`, p:`Robe, ring, sandals. “None of the three things ordered are necessaries... He is doing him honour.” The servants put them on him, so everyone knows whose son he is.`, s:`${c("Plummer","plummer",29228,"None of the three things")} · ${c("Edersheim","elt",49986,"the servants were not only")}`},
+ {t:`Verse 24`, h:`Lost and found`, p:`The same word as for the sheep and the coin. Music starts. The first two stories ended here. This one does not.`, s:`${c("Robertson","rwp",9244,"alive (kai")} · ${c("Plummer","plummer",29268,"the first part of the parable ends")}`},
+ {t:`Verses 25–28`, h:`The elder brother stops at the door`, p:`He comes in from a day's work, hears the music, and asks a servant instead of walking in. Then “he flew into a rage” and kept refusing to enter.`, s:`${c("Godet","godet2",7501,"Eather  than  go  straight")} · ${c("Robertson","rwp",9299,"he flew into")}`},
+ {t:`Verses 28–30`, h:`The father comes out again`, p:`“He treats both sons with equal tenderness.” The son talks like a slave owed wages, never says “Father,” and will not say “my brother.”`, s:`${c("Plummer","plummer",29333,"He treats both")} · ${c("Robertson","rwp",9313,"which the elder son uses")} · ${c("Farrar","farrar",15829,"He  does  not  say")}`},
+ {t:`Verses 31–32`, h:`The door is open. Does he go in?`, p:`Everything left in the house is already his. The father asks him only to be glad. “Here Jesus stops.” It lay with the Pharisees “to decide this question and finish the narrative.”`, s:`${c("Plummer","plummer",29408,"the property had been apportioned")} · ${c("Godet","godet2",7604,"Here  Jesus  stops")} · ${c("Plummer","plummer",29431,"Not the least skilful touch")}`}
+], draw, {unit:"Moment", next:"Next moment"});
+
+// ---------- Tables and lists ----------
+Scene.rows("words", [
+ [`2`, `“murmured”`, `<i>diegongyzon</i>`, `The grumbling spread through the whole group. Plummer compares Israel in the wilderness. ${c("Plummer","plummer",28717,"Murmured among themselves")}`],
+ [`2`, `“welcomes”`, `<i>prosdechetai</i>`, `“Allows them access, gives them a welcome.” ${c("Plummer","plummer",28724,"gives them a welcome")}`],
+ [`4`, `“until he found it”`, `<i>heōs heurē auto</i>`, `“There is no cessation of the seeking until the lost is found.” ${c("Plummer","plummer",28780,"no cessation of the")}`],
+ [`5`, `“on his shoulders”`, `<i>epi tous ōmous</i>`, `“He carries it himself.” ${c("Plummer","plummer",28784,"does not drive it back")}`],
+ [`7`, `“who need no repentance”`, `<i>ou chreian echousin metanoias</i>`, `Jesus takes their claim about themselves “for the sake of argument.” ${c("Robertson","rwp",9032,"Jesus does not")}`],
+ [`8`, `“drachma”`, `<i>drachmē</i>`, `A silver coin, only here in the New Testament. ${c("Robertson","rwp",9043,"The only instance")}`],
+ [`10`, `“in the presence of the angels”`, `<i>enōpion tōn angelōn</i>`, `“The joy of God himself,” shared with the angels. ${c("Robertson","rwp",9073,"the joy of God himself")}`],
+ [`13`, `“riotous living”`, `<i>zōn asōtōs</i>`, `Living without saving anything. “Prodigal” means wasteful, not “runaway.” ${c("Robertson","rwp",9116,"The late adverb")}`],
+ [`15`, `“joined himself”`, `<i>ekollēthē</i>`, `“He was glued to” the man. ${c("Robertson","rwp",9139,"He was glued to")}`],
+ [`16`, `“pods”`, `<i>keratia</i>`, `“Little horns,” carob pods. ${c("Robertson","rwp",9155,"diminutive of keras")}`],
+ [`20`, `“moved with compassion”`, `<i>esplanchnisthē</i>`, `The word for Jesus at Nain and for the Good Samaritan. ${c("Greek 7:13","grc",337)}; ${c("Greek 10:33","grc",534)}`],
+ [`20`, `“kissed him”`, `<i>katephilēsen</i>`, `“Kissed him again and again.” ${c("Robertson","rwp",9210,"perfective use of")}`],
+ [`27`, `“safe and healthy”`, `<i>hygiainonta</i>`, `“In good health.” The servant gives the fact, not its meaning. ${c("Robertson","rwp",9294,"from hugi")}`],
+ [`29`, `“I have served you”`, `<i>douleuō</i>`, `From <i>doulos</i>, “slave.” ${c("Robertson","rwp",9313,"which the elder son uses")}`],
+ [`31`, `“Son”`, `<i>teknon</i>`, `“Child,” a warmer word than the usual one. ${c("Plummer","plummer",29396,"More affectionate")}`],
+ [`32`, `“it was appropriate”`, `<i>edei</i>`, `“A necessity in the father's heart.” ${c("Robertson","rwp",9340,"expressed a")}`]
+]);
+
+Scene.rows("triad", [
+ [`<b>How many</b>`, `One of a hundred`, `One of ten`, `One of two <span class="flag">My observation</span>`],
+ [`<b>How it was lost</b>`, `It strayed “through its own ignorance and folly” ${c("Plummer","plummer",28796,"The sheep went astray")}`, `“Through the woman's want of care” ${c("Plummer","plummer",28797,"lost through the woman")}`, `By “the personal, free choice of the individual” ${c("Edersheim","elt",49842,"the main interest centres in his")}`],
+ [`<b>Why it matters</b>`, `It is pitied: “more to be pitied than a strayed sheep?” ${c("Godet","godet2",7032,"Is  there,  in  reality,  a  creature")}`, `It is “a precious being” ${c("Godet","godet2",7161,"precious")}`, `Both: “the son was lost, and the father had lost something” ${c("Godet","godet2",7484,"parable  of  the  prodigal  son  combines")}`],
+ [`<b>What the owner does</b>`, `Goes after it, carries it`, `Lights a lamp, sweeps, searches`, `Sees, runs, embraces; then goes out to the other son`],
+ [`<b>Who is called to rejoice</b>`, `Friends and neighbors`, `Women friends and neighbors ${c("Robertson","rwp",9063,"Her friends and neighbours")}`, `The whole house, and one brother who refuses`],
+ [`<b>Bengel's label for the sinner</b>`, `Foolish`, `Unaware`, `Knowing and willful ${c("Bengel, in JFB","jfb",1694,"in his stupidity")}`]
+]);
+
+Scene.rows("two", [
+ [`<b>Where he is lost</b>`, `In a far country`, `In his father's own field`],
+ [`<b>What he wants</b>`, `His father's goods, away from his father`, `A goat, “with my friends”: to enjoy himself apart from his father, much like his brother ${c("Plummer","plummer",29368,"exhibiting much the same spirit")}`],
+ [`<b>How he speaks</b>`, `“Father, I have sinned”`, `“Behold, these many years I have served you.” No “Father” ${c("Farrar","farrar",15829,"He  does  not  say")}`],
+ [`<b>How he sees himself</b>`, `“No longer worthy to be called your son”`, `“I never disobeyed a commandment of yours”`],
+ [`<b>Farrar's summary</b>`, `“Confesses with no excuse”`, `“Boasts with no confession” ${c("Farrar","farrar",15857,"Observe  that")}`],
+ [`<b>What the father does</b>`, `Runs out to him`, `Comes out to him, and keeps begging ${c("Plummer","plummer",29331,"unwillingness to go in")}`],
+ [`<b>Where the story leaves him</b>`, `Inside, at the feast`, `Outside, with the door open`]
+]);
+
+Scene.rows("places", [
+ [`<b>The wilderness</b>`, `“Uncultivated plains, pasturage,” where flocks normally grazed. ${c("Godet","godet2",7013,"denotes  in  the  East")}`],
+ [`<b>The woman's house</b>`, `A room with “no other light than that which is admitted by the door.” ${c("Godet","godet2",7184,"She  lights  her  lamp")}`],
+ [`<b>The far country</b>`, `“Beyond all danger of interference from home,” and Gentile. ${c("JFB","jfb",1728,"a far country")} · ${c("Plummer","plummer",29051,"presumably a heathen")}<br>George Adam Smith stood by a great road in Galilee and pictured the son on one like it: roads “which so easily carried willing feet from the pious homes of Asher and Naphtali to the harlot cities of Phoenicia.” ${c("Smith","smith",18976,"prodigal")}`],
+ [`<b>The doorway</b>`, `The shortest distance in the chapter, and the one nobody is seen to cross. The elder son is a few steps from the music. <span class="flag">My observation</span>`]
+]);
+
+Scene.points("theo", [
+ [`God looks for the lost.`, `The first two parables give “the Divine side of grace; the seeking love of God. The third gives the human side; the rise and growth of repentance in the heart of the sinner” (${c("Plummer","plummer",28930,"give the Divine")}).`],
+ [`Jesus does what God does.`, `“The shepherd seeking, the woman finding, the father welcoming,—is it not in His person that God accomplishes all those divine works?” (${c("Godet","godet2",7127,"struck  with  the  manner")}). Accused of welcoming sinners, he answers with Ezekiel's picture of the LORD.`],
+ [`One person matters.`, `“This is the point of the first two parables,—the particular love of God for each individual soul” (${c("Plummer","plummer",28755,"This is the point of the first two")}).`],
+ [`Repentance is coming home.`, `It starts with hunger, “the last resource of a desperate man.” Bruce adds: “Well to be brought out of that land, under home influences, by any motive” (${c("Bruce","bruce",17731,"the motive is not")}). Calvin: the hope of being received “gave this young man courage to repent” (${c("Calvin","calvin2",13999,"It must also be observed")}).`],
+ [`Grace outruns the speech.`, `He is dressed as a son before he has done a day's work. “No humbling novitiate; no passing through inferior positions” (${c("Godet","godet2",7446,"Pardon  involves  restoration")}).`],
+ [`You can be lost at home.`, `“Self-righteousness is sin as well as unrighteousness” (${c("Farrar","farrar",15803,"Self-righteousness  is  sin")}). The elder son “regarded all as of merit and reward, as work and return” (${c("Edersheim","elt",50009,"the error of the elder son")}).`],
+ [`Joy is the right response.`, `“Every human being knows the joy of finding things lost. It is only in religion that men lose the scent” (${c("Bruce","bruce",17273,"Every")}).`]
+]);
+
+Scene.rows("fathers", [
+ [`The ninety-nine`, `The angels; the lost sheep is the human race`, `Gregory ${c("Catena","catena",5719,"One sheep then perished")}`],
+ [`The coin`, `Stamped with the King's image, as we are`, `Chrysostom ${c("Catena","catena",5741,"impress of the king")}`],
+ [`Shepherd, woman, father`, `Christ, the Church, God the Father`, `Ambrose ${c("Catena","catena",5763,"the Church as the woman")}`],
+ [`The best robe`, `The dignity Adam lost`, `Augustine ${c("Catena","catena",5873,"the dignity which Adam lost")}`],
+ [`The ring`, `The pledge of the Holy Spirit`, `Augustine ${c("Catena","catena",5879,"pledge of the Holy Spirit")}`],
+ [`The calf`, `Christ slain for us`, `Augustine ${c("Catena","catena",5887,"the fatted calf is our Lord")}`]
+]);
+
+Scene.qa("qa", [
+ [`Wasn't it reckless to leave ninety-nine sheep?`, `No. They were in their usual pasture, probably with helpers. Jesus says any of his hearers would do the same.`, `${c("Plummer","plummer",28760,"does not expose them to danger")} · ${c("Bruce","bruce",17284,"untilled, unfenced pasture")} · ${c("Farrar","farrar",15386,"minor  shepherds")}`],
+ [`Are there really ninety-nine people who need no repentance?`, `Jesus borrows the Pharisees' view of themselves and turns it on them. Barnes thinks instead of the angels. Calvin thinks of people who do not need that first turning around from open sin. Bruce says the point would hold even if the ninety-nine were truly righteous: finding what was lost brings a special joy.`, `${c("Robertson","rwp",9032,"Jesus does not")} · ${c("Plummer","plummer",28815,"both expressions may be ironical")} · ${c("Barnes","barnes",5180,"There are no just men on earth")} · ${c("Calvin","calvin2",13849,"Those who have already")} · ${c("Bruce","bruce",17394,"the principle holds true")}`],
+ [`Why did the father say yes?`, `The sources disagree on whether he had to. In the story he lets his son go. Godet: God sometimes gives a person over to his own wishes, which “can only be cured by the bitter experiences of sin.”`, `${c("Bruce","bruce",17599,"the father complies")} · ${c("Clarke","clarke",3758,"immemorial custom")} · ${c("Godet","godet2",7292,"In  the  father's  consenting")}`],
+ [`What did the Law say about a son like this?`, `In the worst case, a “stubborn and rebellious son,” “a glutton, and a drunkard,” could be brought to the town gate and stoned (Deuteronomy 21:18–21), right after the law on inheritance. Easton says the word for “glutton” there means “one who is prodigal, who wastes his means.” Jesus tells of a father who runs to his son instead. No commentator in the archive makes this link at Luke 15. <span class="flag">My observation</span>`, `${c("Deuteronomy 21:18–21 in Henry","deut",855,"stubborn and rebellious son")} · ${c("Easton","easton",7278,"Deut. 21:20")}`],
+ [`Was he really sorry, or just hungry?`, `Hunger got him moving. But he plans a confession with no excuses, and he still makes it after the kiss.`, `${c("Bruce","bruce",17737,"It is in the right direc")} · ${c("Plummer","plummer",29152,"full confession, but no excuse")} · ${c("JFB","jfb",1774,"This confession is uttered after the kiss")}`],
+ [`Why doesn't he finish his speech?`, `Either his father cut him off, or love made the last line impossible to say. A few old manuscripts include it; most do not, and neither the WEB nor the KJV has it.`, `${c("Henry","henry",2203,"his father interrupted him")} · ${c("Plummer","plummer",29181,"it is doubtful whether")} · ${c("Edersheim","elt",49954,"Such a reception rendered")}`],
+ [`Why did nobody go searching for the son, as for the sheep and the coin?`, `Bruce gives two reasons. No one knew where he was. And “a sinning man cannot be brought back to God like a straying sheep to the fold”: he has to turn.`, `${c("Bruce","bruce",17906,"his where")} · ${c("Bruce","bruce",17473,"the subject of the finding")}`],
+ [`Did the elder son have a point?`, `He had worked hard, and nobody had sent for him. But the property was already divided, and “his life with him might have been a feast all along.” His father answers gently and does not take back the party.`, `${c("Bruce","bruce",18023,"the")} · ${c("Godet","godet2",7580,"Then  he  reminds")} · ${c("Plummer","plummer",29400,"In emphatic contrast")}`],
+ [`Did the elder brother go in?`, `Jesus doesn't say. “We are not told whether the elder brother at last went in and rejoiced with the rest.” Farrar writes, “Let us hope that after this appeal the elder son also went in.”`, `${c("Plummer","plummer",29431,"Not the least skilful touch")} · ${c("Farrar","farrar",15883,"Let  us  hope")} · ${c("Godet","godet2",7604,"Here  Jesus  stops")}`]
+]);
+
+const b = s => `<br><span class='src'>${s}</span>`;
+Scene.rows("callbacks", [
+ [`15:4–7`, `Ezek 34:11–16${b(`${c("Ezekiel","ezek",1018,"Ezekiel 34:11-16")}`)}`, `God searches for his own sheep. Jesus will use the same words of himself in 19:10. Cited by ${c("Plummer","plummer",28744,"Ezek. xxxiv")} and ${c("TSK","tsk",1431,"Eze 34:8,11,12,16,31")}`, `Messianic allusion`],
+ [`15:5`, `Isa 40:11${b(`${c("Isaiah","isa",2795,"Isaiah 40:11")}`)}`, `“He will gather the lambs in his arm, and carry them in his bosom.” ${c("Plummer","plummer",28785,"Comp. Is. xl. 11")}`, `Messianic allusion`],
+ [`15:4–6`, `Isa 53:6${b(`${c("Isaiah","isa",3840,"Isaiah 52:13-54:1")}`)}`, `“All we like sheep have gone astray.” ${c("Henry","henry",2116,"Isa. liii. 6")} ${c("Farrar","farrar",15398,"Is.  liii.  6")}`, `Allusion (not yet in the index)`],
+ [`15:4`, `Ps 23:1–4; 119:176${b(`${c("Psalm 23","ps",620,"Psalm 22:1-23:5")} · ${c("Psalm 119","ps",4025,"Psalm 119:176")}`)}`, `The LORD my shepherd; “I have gone astray like a lost sheep. Seek your servant.” ${c("Plummer","plummer",28797,"Ps. cxix. 176")}`, `Allusion`],
+ [`15:12`, `Deut 21:15–17${b(`${c("Deuteronomy","deut",769,"Deuteronomy 21:15-17")}`)}`, `The firstborn's double share leaves the younger a third. ${c("Robertson","rwp",9088,"Deut. 21:17")}`, `Law`],
+ [`15:11–24`, `Deut 21:18–21${b(`${c("text in Henry","deut",855,"stubborn and rebellious son")}`)}`, `The next law: the rebellious son stoned at the gate. The father in the story does the opposite. <span class="flag">My observation</span>`, `Law (not yet in the index)`],
+ [`15:15`, `Lev 11:7${b(`${c("Leviticus","lev",143,"Leviticus 11:7")}`)}`, `Pigs are unclean. ${c("Easton","easton",16821,"Swine")}`, `Law`],
+ [`15:18`, `Exod 10:16${b(`${c("Exodus","exod",255,"Exodus 10:16")}`)}`, `Pharaoh: “I have sinned against Yahweh your God, and against you.” He said it under the locusts and did not change; the son comes home. ${c("Plummer","plummer",29123,"Comp. Pharaoh")} <span class="flag">Contrast mine</span>`, `Allusion`],
+ [`15:18–20`, `Jer 31:18–20${b(`${c("Greek Old Testament, 38:18–20","jer",959,"Ephraim lamenting")}`)}`, `Ephraim repents; God says, “Ephraim is a beloved son... I will surely have mercy upon him.” ${c("Henry","henry",2203,"Jer. xxxi. 18-20")} ${c("JFB","jfb",1770,"Jr 31:20")}`, `Allusion (not yet in the index)`],
+ [`15:20`, `Gen 33:4; 45:14–15${b(`${c("Esau","gen",3448,"Genesis 33:4")} · ${c("Joseph","gen",3713,"Genesis 45:14-15")}`)}`, `Two wronged brothers who ran, wept and kissed: Esau with Jacob, Joseph with his brothers. ${c("Plummer","plummer",29166,"Gen. xxxiii. 4")} ${c("Farrar","farrar",15699,"kissed  him  warmly")}`, `Allusion`],
+ [`15:22`, `Gen 41:42${b(`${c("Genesis","gen",3619,"Genesis 41:42")}`)}`, `Pharaoh gives Joseph his ring and fine robes. Clarke and Barnes also think of the robe Rebekah put on Jacob (Gen 27:15). ${c("JFB","jfb",1782,"Ge 41:42")} ${c("Clarke","clarke",3812,"Rebecca had laid by")}`, `Allusion`],
+ [`15:28–32`, `Jonah 4:1–4${b(`${c("Jonah","jonah",346,"Jonah 3:1-4:4")}`)}`, `“Is it right for you to be angry?” God reasons with Jonah “as the father of the prodigal reasoned with his elder son.” ${c("Henry on Jonah","jonah",461,"reproved Jonah")} ${c("Henry","henry",2221,"Jonah, whose case was very parallel")}`, `Allusion`]
+]);
+
+Scene.cards("ideas", [
+ [`Two crowds, one teacher`, `The player stands between the people listening and the people grumbling, and hears verse 2 whispered along the line.`],
+ [`Count the flock`, `Ninety-eight, ninety-nine... Notice the gap, cross the pasture, carry the sheep back. Carrying slows you down.`],
+ [`The dark house`, `One lamp, one broom, a dirt floor. Sweep until something glints.`],
+ [`The speech`, `Help the younger son practice three lines on the road. When the moment comes, the third cannot be chosen: the father is already calling for the robe.`],
+ [`Dress him`, `Robe, ring, sandals: each explained as it goes on.`],
+ [`At the door`, `The chapter ends with the elder son outside, music coming out, and the father beside him. The screen does not say what he did.`]
+]);
+
+Scene.sources("srcs", {
+ web:`The passage`, kjv:`The passage`, grc:`Greek words compared across Luke`, rwp:`Greek words`, plummer:`Exegesis, customs, Old Testament links`, godet2:`Structure, the elder son, the atonement question`,
+ farrar:`Ezekiel 34, the headdress idea, warnings about allegory`, bruce:`The father's running, the elder brother`, calvin2:`Grace and repentance, the elder son`, henry:`The father's welcome, Jonah and Jeremiah`,
+ jfb:`Robe, ring and shoes; the open questions`, clarke:`The unfinished speech, the robe`, barnes:`The coin, the running, the ninety-nine`, catena:`The Fathers' allegories`, tsk:`Cross-references`,
+ elt:`Rabbinic parallels, inheritance, pigs and carobs`, easton:`Carob pods, swine`, smith:`The roads out of Galilee`
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

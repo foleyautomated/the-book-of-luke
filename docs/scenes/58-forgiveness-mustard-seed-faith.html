@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 58 breakdown: Stumbling, forgiveness, mustard-seed faith, unworthy servants</title>
+<meta name="description" content="Luke 17:1–10: four short sayings to the disciples about a trap, a returning brother, a tree told to move into the sea, and a servant's long evening. Step through all four as pictures, and count how often to forgive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: four sayings as four small pictures (six steps). One <g class="sc"> shows at a time. */
+#pic text{font-size:14.5px}
+#pic .b{font-weight:700}
+#pic .hd{font-weight:700;font-size:17px}
+#pic .sc{opacity:0;visibility:hidden;transition:opacity .5s}
+#pic .sc.on{opacity:1;visibility:visible}
+#pic .land{fill:light-dark(#cdb68c,#4a3a24)}
+#pic .sea{fill:var(--c3);opacity:.25}
+#pic .wave{fill:none;stroke:var(--c3);stroke-width:2.5}
+#pic .ln{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round}
+#pic .slab{fill:light-dark(#8a7a5a,#a8946a)}
+#pic .hot{stroke:var(--red);fill:none;stroke-width:5;stroke-linecap:round}
+#pic .hotf{fill:var(--red)}
+#pic .p1{fill:var(--c1)}#pic .p2{fill:var(--c4)}
+#pic .belt{stroke:var(--red);stroke-width:4}
+#pic .leaf{fill:var(--c3)}
+#pic .wood{stroke:var(--c4);stroke-width:7;fill:none;stroke-linecap:round}
+#pic .root{stroke:var(--c4);stroke-width:3;fill:none;stroke-linecap:round}
+#pic .day{fill:none;stroke:var(--c4);stroke-width:2;stroke-dasharray:3 6}
+#pic .ct circle{fill:light-dark(#fffaf0,#2c251b);stroke:currentColor;stroke-width:2}
+#pic .ct.on circle{fill:var(--c3);stroke:var(--c3)}
+#pic .ct.on text{fill:light-dark(#fff,#141017);font-weight:700}
+#pic .lim{stroke:var(--red);stroke-width:2;stroke-dasharray:6 5;transition:opacity .5s}
+#pic .limt{fill:var(--red);font-weight:700}
+#pic .sink{transition:transform 1.8s ease-in}
+#pic .on .sink{transform:translateY(95px)}
+#pic .on .fly{animation:s58fly 3s ease-in-out .5s both}
+@keyframes s58fly{0%{transform:translate(0,0)}35%{transform:translate(0,-38px)}75%{transform:translate(206px,-38px)}100%{transform:translate(206px,12px)}}
+#cap{font-size:14.5px;margin:8px 0 10px;min-height:3em}
+#again{display:none}#again.show{display:inline-block}
+@media(prefers-reduced-motion:reduce){#pic .sc,#pic .sink,#pic .lim{transition:none}#pic .on .fly{animation:none;transform:translate(206px,12px)}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 4 · Scene 58 of 94</p>
+   <h1>Don't trip the weak, don't count the pardons, and don't send God a bill</h1>
+   <p class="lede">Jesus turns from the Pharisees to his own followers with four short sayings: a trap, a brother who keeps coming back, a tree told to move into the sea, and a servant who still has supper to cook. Halfway through, the apostles break in and ask for help: “Increase our faith.”</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 17:1–10 (compare Matthew 17:20; 18:6–7, 15, 21–22; Mark 9:42; 11:23)</dd>
+    <dt>Setting</dt><dd>On the journey; no place named. Edersheim: Peraea</dd>
+    <dt>People</dt><dd>Jesus, the disciples and the apostles; in the sayings, a “little one,” a brother, a servant and his master</dd>
+    <dt>When</dt><dd>About the winter of AD 32–33</dd>
+    <dt>Behind it</dt><dd>Leviticus 19:17, “You shall surely rebuke your neighbor”</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Four sayings as four pictures">
+    <svg id="pic" viewBox="0 0 420 300" role="img" aria-label="Six drawings shown one at a time: a trap propped on a bait-stick beside three small figures; a man tied to a millstone sinking in the sea; seven numbered marks across one day; a tree lifting out of the ground and settling in the sea; a servant going from field to his master's supper to his own; and a master wearing the servant's belt, serving his servants."></svg>
+    <p id="cap" aria-live="polite"></p>
+    <button id="again" class="nb" type="button">“I repent.” Forgive him again</button>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The four sayings</a><a href="#links">Are they connected?</a><a href="#history">The millstone</a><a href="#culture">Little ones and forgiving</a><a href="#tree">The tree</a><a href="#servant">The servant</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Ten verses, four sayings, one interruption</h2>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>He said to the disciples, “It is impossible that no occasions of stumbling should come, but woe to him through whom they come! <b>2</b>It would be better for him if a millstone were hung around his neck, and he were thrown into the sea, rather than that he should cause one of these little ones to stumble. <b>3</b>Be careful. If your brother sins against you, rebuke him. If he repents, forgive him. <b>4</b>If he sins against you seven times in the day, and seven times returns, saying, ‘I repent,’ you shall forgive him.” <b>5</b>The apostles said to the Lord, “Increase our faith.” <b>6</b>The Lord said, “If you had faith like a grain of mustard seed, you would tell this sycamore tree, ‘Be uprooted and be planted in the sea,’ and it would obey you. <b>7</b>But who is there among you, having a servant plowing or keeping sheep, that will say when he comes in from the field, ‘Come immediately and sit down at the table’? <b>8</b>Wouldn’t he rather tell him, ‘Prepare my supper, clothe yourself properly, and serve me while I eat and drink. Afterward you shall eat and drink’? <b>9</b>Does he thank that servant because he did the things that were commanded? I think not. <b>10</b>Even so you also, when you have done all the things that are commanded you, say, ‘We are unworthy servants. We have done our duty.’”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="811-L820">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>Then said he unto the disciples, It is impossible but that offences will come: but woe unto him, through whom they come! <b>2</b>It were better for him that a millstone were hanged about his neck, and he cast into the sea, than that he should offend one of these little ones. <b>3</b>Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him. <b>4</b>And if he trespass against thee seven times in a day, and seven times in a day turn again to thee, saying, I repent; thou shalt forgive him. <b>5</b>And the apostles said unto the Lord, Increase our faith. <b>6</b>And the Lord said, If ye had faith as a grain of mustard seed, ye might say unto this sycamine tree, Be thou plucked up by the root, and be thou planted in the sea; and it should obey you. <b>7</b>But which of you, having a servant plowing or feeding cattle, will say unto him by and by, when he is come from the field, Go and sit down to meat? <b>8</b>And will not rather say unto him, Make ready wherewith I may sup, and gird thyself, and serve me, till I have eaten and drunken; and afterward thou shalt eat and drink? <b>9</b>Doth he thank that servant because he did the things that were commanded him? I trow not. <b>10</b>So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="811-L820">Source text</a> · <a class="cite" data-src="grc" data-line="811-L820">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>Each saying deals with something that goes wrong among people who already follow him</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 1–2</div><h3>The trap</h3><p>Hurting the weak. Stumbling will come, but woe to the one who causes it. The sea would be better.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 3–4</div><h3>The returning brother</h3><p>Keeping count of wrongs. Tell him; if he repents, forgive him, even seven times in one day.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 5–6</div><h3>The tree and the seed</h3><p>Feeling too weak to obey. “Increase our faith.” The smallest real faith is enough to move a tree.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 7–10</div><h3>The servant's evening</h3><p>Expecting God to be grateful. When everything is done, say: “We have done our duty.”</p></div>
+ </div>
+</div></section>
+
+<section id="links" class="band"><div class="wrap">
+ <h2>Luke gives no linking words, so the sources disagree about how the four fit together</h2>
+ <div class="cards" id="conn"></div>
+ <p><b>What the evidence favors:</b> no chain of thought can be proved. But verse 5 follows naturally on verse 4, and Edersheim's summary fits without forcing it. Part of this “had already been spoken on a previous occasion, and that more fully, to the disciples in Galilee” (<a class="cite" data-src="elt" data-line="52280" data-k="already been spoken">Edersheim</a>), which is why Matthew and Mark have similar sayings in other places. Only Luke has the apostles' request, the tree and the servant parable (<a class="cite" data-src="godet2" data-line="9073" data-k="peculiar to Luke">Godet</a>; <a class="cite" data-src="bruce" data-line="19412" data-k="parable of extra service">Bruce</a>).</p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Drowning was a real punishment, and the Romans may have used it in Galilee</h2>
+ <div class="two">
+  <div>
+   <p>“According to St. Jerome, the punishment which seems alluded to in the words of Christ, and which we know to have been inflicted by Augustus, was actually practised by the Romans in Galilee on some of the leaders of the insurrection under Judas of Galilee” (<a class="cite" data-src="elt" data-line="42698" data-k="according to St. Jerome">Edersheim</a>).</p>
+   <p>Josephus tells of an earlier drowning, with no millstones mentioned: Galileans “took those of Herod's party, and drowned them in the lake” (<a class="cite" data-src="jos" data-line="2393" data-k="Galileans revolted">Josephus</a>). Bede calls it a punishment “among the ancient Jews” for “the greater crimes” (<a class="cite" data-src="catena" data-line="6261" data-k="custom of the province of Palestine">Catena</a>); Godet says it was “usual among many ancient peoples” (<a class="cite" data-src="godet2" data-line="8930" data-k="usual among many ancient peoples">Godet</a>).</p>
+   <p>The sources differ on who used it, and none shows how common it was in Jesus' day.</p></div>
+  <div>
+   <h3>A saying made deadly serious</h3>
+   <p>“A millstone round the neck” was also what the rabbis called the money worries of supporting a family; it “seems to have become proverbial” (<a class="cite" data-src="esocial" data-line="4035" data-k="a millstone round">Edersheim, <i>Social Life</i></a>). Jesus takes the familiar phrase and throws it into the sea.</p>
+   <h3>How big a stone?</h3>
+   <p>The Majority Text has the big stone turned by a donkey, as in Matthew (<a class="cite" data-src="grc" data-line="812">Greek</a>). Other manuscripts have simply “a stone fit for a mill” (<a class="cite" data-src="plummer" data-line="30621" data-k="A stone fit for a mill">Plummer</a>), and Godet thinks of the smaller kind turned by hand (<a class="cite" data-src="godet2" data-line="8928" data-k="smaller dimensions">Godet</a>). Edersheim: the Talmud knows both kinds (<a class="cite" data-src="elt" data-line="42690" data-k="The Talmud also speaks">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The “little ones” are the easily hurt, and the rabbis' rule was to forgive three times</h2>
+ <div class="two">
+  <div><h3>Who are the little ones?</h3>
+   <div class="scrollx"><table class="stack">
+    <thead><tr><th>View</th><th>Who holds it</th></tr></thead>
+    <tbody id="little"></tbody>
+   </table></div>
+   <p>When Jesus said this in Galilee, a child was beside him (<a class="cite" data-src="elt" data-line="42676" data-k="condescension of receiving a child">Edersheim</a>). Luke mentions no child here. The common idea is someone new, weak or looked down on.</p>
+   <h3>Who sets the traps?</h3>
+   <p>Henry names three kinds: persecutors who discourage the weak, seducers who “corrupt the truths of Christ,” and professing Christians who “live scandalously” (<a class="cite" data-src="henry" data-line="2352" data-k="To persecutors">Henry</a>).</p></div>
+  <div><h3>How many times must I forgive?</h3>
+   <div class="odds">
+    <div style="--k:var(--c2)"><div class="big">3</div><p>The rabbis: “a settled rule, that forgiveness should not be extended more than three times” (<a class="cite" data-src="elt" data-line="42870" data-k="settled rule">Edersheim</a>)</p></div>
+    <div style="--k:var(--c4)"><div class="big">7</div><p>Peter's guess, to him “quite a stretch of charity” (Matthew 18:21) (<a class="cite" data-src="elt" data-line="42881" data-k="quite a stretch">Edersheim</a>)</p></div>
+    <div style="--k:var(--c3)"><div class="big">7 a day</div><p>Jesus here, each time he repents (<a class="cite" data-src="web" data-line="814">Luke 17:4</a>); to Peter, “seventy times seven” (<a class="cite" data-src="elt" data-line="42885" data-k="seventy times seven">Edersheim</a>)</p></div>
+   </div>
+   <p>None of Jesus' numbers is a limit. “The very act of numbering offences marked an externalism which had never entered into, nor comprehended the spirit of Christ” (<a class="cite" data-src="elt" data-line="42883" data-k="very act of numbering">Edersheim</a>).</p>
+   <p><b>To be fair to the rabbis:</b> they called it cruel to refuse pardon to someone who had made things right and asked, and the Jerusalem Talmud says, “each time that thou showest mercy, God will show mercy on thee” (<a class="cite" data-src="elt" data-line="42866" data-k="cruelty in such circumstances">Edersheim</a>; <a class="cite" data-src="elt" data-line="42868" data-k="each time that thou showest">Edersheim</a>). The Talmud was written down after Jesus' time, so it is a guide to his day, not proof. <span class="flag">My caution</span></p></div>
+ </div>
+</div></section>
+
+<section id="tree" class="band"><div class="wrap">
+ <h2>“This sycamine tree” was probably a mulberry, and the sea is the last place a tree can live</h2>
+ <div class="pair">
+  <div style="--k:var(--c1)"><div class="lbl">Mulberry · Easton, Farrar, Robertson, Hobart, JFB</div><div class="s">“Most probably the correct rendering.”</div><p>Luke uses another word, <i>sykomorea</i>, for Zacchaeus' tree in 19:4. Both were used as medicines, and “a physician would readily make the distinction.” <a class="cite" data-src="easton" data-line="16846" data-k="most probably the correct">Easton</a> · <a class="cite" data-src="hobart" data-line="10065" data-k="physician would readily">Hobart</a> · <a class="cite" data-src="rwp" data-line="9863" data-k="Luke, as a physi">Robertson</a></p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Sycamore-fig · Barnes, Clarke, Bruce</div><div class="s">“The fig mulberry tree,” the same as in 19:4.</div><p>The Greek Old Testament uses Luke's word for the sycamore-fig, and one writer doubted the mulberry grew in Palestine then. <a class="cite" data-src="bruce" data-line="19404" data-k="the fig mulberry tree">Bruce</a> · <a class="cite" data-src="clarke" data-line="4222" data-k="probably the same as the sycamore">Clarke</a> · <a class="cite" data-src="plummer" data-line="30728" data-k="identify the two trees">Plummer</a></p></div>
+ </div>
+ <p style="margin-top:14px">The weight of the archive favors the mulberry, because Luke has two words for two trees. It is not certain.</p>
+ <div class="two">
+  <div><h3>Why a tree? Its roots</h3>
+   <p>“A tree with very deep roots” (<a class="cite" data-src="farrar" data-line="16541" data-k="very deep roots">Farrar</a>). Thomson, quoted by Barnes, says the sycamore-fig's “enormous roots” make it “the very best type of invincible steadfastness” (<a class="cite" data-src="barnes" data-line="5869" data-k="enormous roots">Barnes</a>). One writer disagrees about the mulberry, which he says is “more easily plucked up by the roots than any other tree of the same size in the country” (<a class="cite" data-src="plummer" data-line="30789" data-k="more easily plucked up">Plummer</a>).</p>
+   <h3>Why the sea?</h3>
+   <p>“What is ever planted in the waves?” (<a class="cite" data-src="catena" data-line="6293" data-k="ever planted in the waves">Theophylact</a>). Bruce: the wonder “is not rooting it out of the earth but replanting it in the sea” (<a class="cite" data-src="bruce" data-line="19406" data-k="not rooting it">Bruce</a>).</p></div>
+  <div><h3>Uprooters of mountains</h3>
+   <p>The rabbis called a great teacher “one who uprooted mountains,” and used the phrase for “apparently impossible things” (<a class="cite" data-src="elt" data-line="42281" data-k="uprooted mountains">Edersheim</a>; <a class="cite" data-src="elt" data-line="42283" data-k="apparently impossible things">Edersheim</a>). Farrar: it meant “remover of difficulties” (<a class="cite" data-src="farrar" data-line="16534" data-k="uprooter of mountains">Farrar</a>). So Jesus speaks in a style his hearers knew.</p>
+   <p>Calvin calls it “a hyperbolical mode of expression” (deliberate overstatement) meaning “that God will never forsake us, if we keep the door open for receiving his grace” (<a class="cite" data-src="calvin2" data-line="13215" data-k="hyperbolical mode">Calvin</a>).</p>
+   <p>The mustard seed itself has its own page: <a href="51-mustard-seed-and-leaven.html">Scene 51</a>.</p></div>
+ </div>
+</div></section>
+
+<section id="servant" class="band"><div class="wrap">
+ <h2>The servant eats last; in two other places in Luke, the Master puts himself in his place</h2>
+ <div class="two">
+  <div><h3>A slave's long day</h3>
+   <p>He plows or tends sheep all day, then cooks, ties up his robe and waits at table. One man doing farm and house work suggests a small household. <span class="flag">My inference</span> He was a slave, not hired help: slaves “gained nothing for themselves” (<a class="cite" data-src="calvin2" data-line="7872" data-k="gained nothing for themselves">Calvin</a>).</p>
+   <p>Farrar sees “none of the harshness which some have imagined”: the master “merely says, Get me my dinner, and then take your own” (<a class="cite" data-src="farrar" data-line="16560" data-k="none of the harshness">Farrar</a>). Jesus describes the custom; he does not praise it. Farrar even hears in “I think not” “a passing shade of disapproval at the thanklessness and discourtesy with which dependents are too often treated” (<a class="cite" data-src="farrar" data-line="16593" data-k="touch of irony">Farrar</a>).</p></div>
+  <div><h3>What “unworthy” means</h3>
+   <p>The Greek word is <i>achreioi</i>, “without profit.” Not “vile,” nor “good for nothing,” says Plummer, but unprofitable “because nothing has been gained by them for their master. He has got no more than his due” (<a class="cite" data-src="plummer" data-line="30812" data-k="because nothing has been">Plummer</a>). Godet: “one who has rendered no service (beyond what was due)” (<a class="cite" data-src="godet2" data-line="9085" data-k="here signifies">Godet</a>).</p>
+   <p>The same word in Matthew 25:30 is the “useless” servant who buried his talent; Henry keeps the two apart (<a class="cite" data-src="rwp" data-line="9899" data-k="Matt. 25:30">Robertson</a>; <a class="cite" data-src="henry" data-line="2364" data-k="bury their talents">Henry</a>).</p></div>
+ </div>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">Luke 17:8 · what any master says</div><div class="s">“Prepare my supper, clothe yourself properly, and serve me while I eat and drink.”</div></div>
+  <div style="--k:var(--c1)"><div class="lbl">Luke 12:37 · what this Master does</div><div class="s">“He will dress himself, make them recline, and will come and serve them.”</div></div>
+  <div style="--k:var(--red)"><div class="lbl">Luke 22:27 · at the last supper</div><div class="s">“I am among you as one who serves.”</div></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="818">17:8</a> · <a class="cite" data-src="web" data-line="640">12:37</a> · <a class="cite" data-src="web" data-line="1065">22:27</a>. “Gird thyself” is the same verb in 17:8 and 12:37 (<a class="cite" data-src="rwp" data-line="7904" data-k="He shall gird himself">Robertson</a>).</p>
+ <p>Godet resolves the “apparent contradiction”: here Jesus gives “the feeling which should animate the servant”; there, “the feeling of the master himself” (<a class="cite" data-src="godet2" data-line="5163" data-k="apparent contradiction">Godet</a>; <a class="cite" data-src="godet2" data-line="5168" data-k="describing the feeling">Godet</a>). Beyond rights there is “a sphere higher than that of right, that of love” (<a class="cite" data-src="godet2" data-line="9092" data-k="sphere higher">Godet</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>No place is named, but the sayings carry Galilee with them</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map from Mount Hermon in the north to Jerusalem and Machaerus in the south, showing Capernaum on the lake and Pella and Machaerus marking the ends of Peraea, plotted by latitude and longitude"></svg>
+   <p class="src">Plotted by latitude and longitude; no coastline or terrain is drawn. Coordinates are approximate and mine. <span class="flag">Not from the archive</span> The place where Jesus said these words is unknown, so no point is drawn for it.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p><b>Millstones.</b> Smith, in a note on the Lejah, says it is the region from which North Syria “chiefly derives its great basalt mill-stones” (<a class="cite" data-src="smith" data-line="29525" data-k="basalt mill-stones">Smith</a>). It is a lava field south of Damascus. <span class="flag">Location not from the archive</span></p>
+   <p><b>The tree.</b> “This” tree suggests Jesus was “teaching in the open air, and pointed to the tree as He spoke” (<a class="cite" data-src="farrar" data-line="16527" data-k="teaching in the open air">Farrar</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Merit and reward: how Catholics and Protestants have read verse 10</h3>
+ <div class="cards" id="merit"></div>
+ <p><b>What the text says:</b> it is about the servant's attitude, what <i>we</i> should say about ourselves. Plummer: rewards are not “here brought into question. The point is that man can make no just claim for having done more than was due” (<a class="cite" data-src="plummer" data-line="30816" data-k="rewards which He gives">Plummer</a>). Both sides can affirm that.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>“Rebuke him” comes straight from Leviticus, right beside “love your neighbor”</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Leviticus 19:17 · law of Moses, c. 1446 BC</span><q>“You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Tell him, rather than hate him in silence; then Jesus adds: forgive him, every time</div>
+  <div class="end"><span class="r">Luke 17:3</span><q>“If your brother sins against you, rebuke him. If he repents, forgive him.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="lev" data-line="1018" data-k="Leviticus 19:17-18">Leviticus 19:17–18</a> · <a class="cite" data-src="web" data-line="813">Luke 17:3</a>. Henry on Leviticus: “this is the rule our Saviour gives in this case, Luke xvii. 3” (<a class="cite" data-src="lev" data-line="1058" data-k="rule our Saviour gives">Henry</a>). Farrar: rebuke “had been fully recognised in the old dispensation”; forgiveness is taught “far more distinctly and emphatically in the new” (<a class="cite" data-src="farrar" data-line="16490" data-k="former duty">Farrar</a>). The next verse is “you shall love your neighbor as yourself,” quoted in Scene 41 (<a class="cite" data-src="web" data-line="528">Luke 10:27</a>).</p>
+ <p>No prophecy is quoted or fulfilled here. The date of the law follows the project's <a href="../dating.md">dating notes</a>.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>A general forecast, with one dark echo</h3>
+ <p>“It is impossible that no occasions of stumbling should come, but woe to him through whom they come.” Plummer compares 22:22: “woe to that man through whom he is betrayed” (<a class="cite" data-src="plummer" data-line="30603" data-k="comp. xxii. 22">Plummer</a>; <a class="cite" data-src="web" data-line="1060">Luke 22:22</a>). Luke's later chapters act out each lesson: Judas brings the woe, Jesus prays that Peter's faith won't fail (22:32), asks forgiveness for others from the cross (23:34), and serves at his own table (22:27) (<a class="cite" data-src="web" data-line="1070">22:32</a>; <a class="cite" data-src="web" data-line="1146">23:34</a>). <span class="flag">My observation</span></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus gave his own followers four short lessons: don't trip the weak, forgive again and again, trust God with the faith you have, and serve without expecting him to owe you.</li>
+  <li>A “stumbling block” is a trap-stick: something that pulls a person down. Jesus said a millstone and the sea would be better than doing that to one “little one.”</li>
+  <li>When someone wrongs you, tell him, as Leviticus said. When he says he is sorry, forgive him, even seven times in one day. The rabbis' rule stopped at three; Jesus said not to keep count.</li>
+  <li>The apostles asked for more faith. Jesus said even a mustard seed of real faith is enough.</li>
+  <li>A servant who has done his job hasn't put his master in debt. We can't send God a bill.</li>
+  <li>That is only our side of it. In 12:37 and 22:27 the Master takes the servant's place and serves.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 17:1–10, especially (1) whether the four sayings form a unit; (2) evidence for drowning with a weight as a punishment; (3) who the “little ones” are in Luke; (4) how early the rabbis' limit of three is; (5) which tree is meant, and its roots; (6) the meaning of <i>achreios</i>; (7) verse 10 in a Catholic source. No Evidence Unseen page was fetched for this scene.</li>
+  <li><b>From my own knowledge, not the archive:</b> the year; the Council of Trent on merit; the content of Job 22:2–3, Psalm 16:2, 1 Chronicles 29:14–16, Genesis 50:15–21 and Proverbs 24:16; the link to Leviticus 19:14; where the Lejah lies; when the Talmud was written down; the small household; the application to people being harmed; the later scenes that act out each lesson; the map coordinates; the drawn shape of the trap.</li>
+  <li><b>Not verified:</b> Jerome's report of drownings in Galilee (known only through Edersheim); the kind of tree; whether the sayings were spoken together.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="58-forgiveness-mustard-seed-faith.md">Scene 58 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 58. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: four sayings, six pictures ----------
+// A standing figure with feet at (x, y); s = scale; belt = the servant's belt.
+const man = (x, y, s, k, belt) => `<g transform="translate(${x} ${y}) scale(${s})"><circle class="${k}" cx="0" cy="-47" r="9"/><path class="${k}" d="M-8 -36H8L14 0H-14Z"/>${belt ? `<line class="belt" x1="-11" y1="-20" x2="11" y2="-20"/>` : ""}</g>`;
+// A figure reclining on one elbow, head to the left.
+const lie = (x, y, k) => `<g transform="translate(${x} ${y})"><circle class="${k}" cx="0" cy="-19" r="8"/><path class="${k}" d="M-7 0C-8 -12 6 -14 14 -10L46 -5V0Z"/></g>`;
+const wave = (x0, x1, y) => { let d = `M${x0} ${y}`; for (let x = x0; x < x1; x += 20) d += `q5 -7 10 0t10 0`; return `<path class="wave" d="${d}"/>`; };
+const table = (x, y) => `<path class="ln" d="M${x - 24} ${y - 16}H${x + 24}M${x - 18} ${y - 16}V${y}M${x + 18} ${y - 16}V${y}"/><path class="hotf" d="M${x - 6} ${y - 24}H${x + 6}L${x + 3} ${y - 17}H${x - 3}Z"/>`;
+{
+ let h = "";
+ // 1. the trap
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">1 · The trap</text><rect class="land" x="0" y="225" width="420" height="10"/>`;
+ h += man(40,225,.8,"p1") + man(76,225,.65,"p1") + man(108,225,.8,"p1");
+ h += `<path class="slab" d="M214 222L338 128L350 144L226 230Z"/><line class="hot" x1="316" y1="222" x2="322" y2="156"/><circle class="hotf" cx="298" cy="210" r="7"/><path class="ln" d="M298 210L317 206"/>`;
+ h += `<text x="74" y="258" text-anchor="middle">“little ones”</text><text x="300" y="258" text-anchor="middle" class="b">skandalon</text><text x="300" y="278" text-anchor="middle">the bait-stick of a trap</text></g>`;
+ // 2. the millstone
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">1 · The millstone</text><rect class="sea" x="0" y="112" width="420" height="188"/>${wave(0,420,112)}`;
+ h += `<g class="sink"><g>${man(210,112,.85,"p2")}</g><path class="ln" d="M210 80C236 92 222 112 214 124"/><circle class="slab" cx="210" cy="148" r="27"/><circle cx="210" cy="148" r="7" fill="light-dark(#f3ecdc,#221c14)"/></g>`;
+ h += `<text x="18" y="100">the sea</text><text x="402" y="196" text-anchor="end">“It would be</text><text x="402" y="215" text-anchor="end">better for him”</text></g>`;
+ // 3. seven times
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">2 · Seven times in one day</text><path class="day" d="M30 190Q210 0 390 190"/><text x="30" y="220" text-anchor="middle">dawn</text><text x="390" y="220" text-anchor="middle">dusk</text>`;
+ [.06,.2,.35,.5,.65,.8,.94].forEach((t, i) => { const x = (30 + 360 * t).toFixed(1), y = (190 - 380 * t * (1 - t)).toFixed(1); h += `<g class="ct"><circle cx="${x}" cy="${y}" r="17"/><text x="${x}" y="${+y + 5}" text-anchor="middle">${i + 1}</text></g>`; });
+ h += `<g id="lim"><line class="lim" x1="183" y1="66" x2="183" y2="196"/><text class="limt" x="183" y="216" text-anchor="middle">rabbis' rule: stop at 3</text></g><text id="tally" class="hd" x="210" y="266" text-anchor="middle"></text></g>`;
+ // 4. the tree
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">3 · A tree told to move</text><rect class="sea" x="226" y="206" width="194" height="94"/>${wave(226,420,206)}<path class="land" d="M0 200H226V300H0Z"/>`;
+ h += `<g class="fly"><path class="root" d="M104 202C96 226 74 232 58 252M104 202C102 232 96 246 98 268M104 202C114 230 130 236 150 250M104 202C122 214 144 216 160 224"/><path class="wood" d="M104 202V142M104 160L82 136M104 154L128 130"/><circle class="leaf" cx="78" cy="122" r="23"/><circle class="leaf" cx="130" cy="120" r="24"/><circle class="leaf" cx="104" cy="100" r="28"/></g>`;
+ h += `<circle class="hotf" cx="22" cy="52" r="2.6"/><text x="32" y="57">faith: one mustard seed</text><text x="408" y="290" text-anchor="end">the sea</text></g>`;
+ // 5. the servant's evening
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">4 · The servant's evening</text><rect class="land" x="0" y="205" width="420" height="8"/><path class="ln" d="M140 60V196M282 60V196" stroke-dasharray="3 6" opacity=".5"/>`;
+ h += man(48,205,1,"p1") + `<path class="ln" d="M62 178L104 196L118 205M86 188L92 205"/>`;
+ h += lie(151,205,"p2") + table(222,205) + man(264,205,1,"p1",1);
+ h += lie(296,205,"p1") + table(380,205);
+ h += `<text class="b" x="70" y="238" text-anchor="middle">first</text><text x="70" y="257" text-anchor="middle">the field</text><text class="b" x="211" y="238" text-anchor="middle">then</text><text x="211" y="257" text-anchor="middle">his master's supper</text><text class="b" x="350" y="238" text-anchor="middle">afterward</text><text x="350" y="257" text-anchor="middle">his own</text></g>`;
+ // 6. the table turned
+ h += `<g class="sc"><text class="hd" x="210" y="26" text-anchor="middle">The table turned (12:37)</text><rect class="land" x="0" y="205" width="420" height="8"/>`;
+ h += lie(24,205,"p1") + lie(98,205,"p1") + table(206,205) + man(262,205,1.35,"p2",1) + lie(316,205,"p1");
+ h += `<text x="262" y="112" text-anchor="middle" class="b">the master, wearing the belt</text><text x="210" y="244" text-anchor="middle">“He will … make them recline,</text><text x="210" y="264" text-anchor="middle">and will come and serve them.”</text></g>`;
+ $("pic").innerHTML = h;
+}
+const SC = [...document.querySelectorAll("#pic .sc")], MARKS = [...document.querySelectorAll("#pic .ct")];
+let n = 1;
+function count() {
+ MARKS.forEach((m, i) => m.classList.toggle("on", i < n));
+ $("lim").style.opacity = n > 3 ? .25 : 1;
+ $("tally").textContent = n > 7 ? "Stop counting." : `Forgiven: ${n}`;
+ $("again").textContent = n > 7 ? "Start the day over" : "“I repent.” Forgive him again";
+ $("cap").textContent = n < 3 ? "The same brother, the same day. Press the button each time he comes back." : n === 3 ? "Three: the rabbis' settled rule says you may stop here." : n < 7 ? "Past the limit, and he is back again." : n === 7 ? "Seven in one day, as Jesus said. And if he comes back once more?" : "The number was never a limit: “Unlimited forgiveness is prescribed” (Plummer).";
+}
+$("again").addEventListener("click", () => { n = n > 7 ? 1 : n + 1; count(); });
+const CAPS = [
+ "A heavy stone propped on a baited stick: touch the bait and it falls. (The trap's shape is my drawing; the sources give only the bait-stick.)",
+ "Tied to a millstone and thrown into the sea: better that, Jesus says, than to trip one little one.",
+ "",
+ "The tree lifts out by the roots and is planted where nothing can grow.",
+ "Plow or sheep all day, then cook, tie on the belt and serve. His own supper comes last.",
+ "The same belt and the same table, but now the master is serving."
+];
+Scene.stepper("steps", [
+ {t:"Verse 1", h:"Don't be the trap", p:"Stumbling will come, “but woe to him through whom they come!” The word is <i>skandalon</i>, the “bait-stick” in a trap. Certain to happen is not the same as excused.", s:c("Plummer","plummer",30598,"bait-stick") + " · " + c("Robertson","rwp",9804,"For skandalon (a trap)") + " · " + c("Farrar","farrar",16459,"No moral necessity")},
+ {t:"Verse 2", h:"A millstone would be better", p:"Edersheim, citing Jerome: the Romans had drowned rebel leaders in Galilee. Calvin: we see “how dear and precious” to God are the people the world despises.", s:c("Edersheim","elt",42698,"according to St. Jerome") + " · " + c("Calvin","calvin2",13626,"dear and precious")},
+ {t:"Verses 3–4", h:"Rebuke him; forgive him; again", p:"First tell him: “The tenderness is not to be weakness.” Then, when he repents, forgive him. The rabbis' rule stopped at three. Jesus says seven times in one day, and means no limit at all.", s:c("Plummer","plummer",30678,"tenderness is not to be weakness") + " · " + c("Edersheim","elt",42870,"settled rule") + " · " + c("Plummer","plummer",30685,"Unlimited forgive")},
+ {t:"Verses 5–6", h:"“Increase our faith”", p:"The apostles ask for more. Jesus points to a tree: the smallest real faith could send it into the sea. “It is not a question of additional faith. Is there genuine faith to any extent?”", s:c("Plummer","plummer",30719,"not a question of additional faith") + " · " + c("Bruce","bruce",19406,"not rooting it") + " · " + c("Edersheim","elt",52302,"even the smallest faith")},
+ {t:"Verses 7–10", h:"No bill for God", p:"The servant has done what he owed, no more. So we say, “We have done our duty.” “Unworthy” here means unprofitable: the master “has got no more than his due.”", s:c("Plummer","plummer",30813,"no more than his") + " · " + c("Farrar","farrar",16560,"none of the harshness")},
+ {t:"12:37 and 22:27", h:"But this Master serves", p:"That is what the servant says. Here is what the Master does: he ties on the belt himself. “I am among you as one who serves.”", s:c("Luke 12:37","web",640,"") + " · " + c("Luke 22:27","web",1065,"") + " · " + c("Godet","godet2",5163,"apparent contradiction")}
+], i => {
+ SC.forEach((g, j) => g.classList.toggle("on", j === i));
+ $("again").classList.toggle("show", i === 2);
+ if (i === 2) { n = 1; count(); } else $("cap").textContent = CAPS[i];
+}, {unit:"Picture", next:"Next", prev:"Previous"});
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["1", "“It is impossible”", "<i>anendekton estin</i>", "“Inadmissible, unallowable,” “only here in the N.T.” In the world as it is, some will fall and some will trip them. " + c("Robertson","rwp",9794,"only here in the N.T.") + " · " + c("Farrar","farrar",16435,"morally impossible")],
+ ["1", "“occasions of stumbling”", "<i>skandala</i>", "“A trap”; the “bait-stick.” Also “anything over which a person falls.” The verb is in verse 2 and at 7:23. " + c("Robertson","rwp",9804,"For skandalon (a trap)") + " · " + c("Plummer","plummer",30598,"bait-stick") + " · " + c("Farrar","farrar",8981,"skandalon")],
+ ["2", "“It would be better for him”", "<i>lysitelei</i>", "Literally “it pays the taxes.” Only here in the New Testament; Hobart notes it was common in the medical writers. " + c("Robertson","rwp",9810,"it pays the taxes") + " · " + c("Hobart","hobart",10025,"only passage in the N. T.")],
+ ["2", "“one of these little ones”", "<i>tōn mikrōn toutōn hena</i>", "In Greek “one” comes last, “with emphasis. To lead even one astray is an awful responsibility.” " + c("Plummer","plummer",30645,"comes last with emphasis")],
+ ["3", "“rebuke him … forgive him”", "<i>epitimēson … aphes</i>", "Two commands. “Holiness begins with rebuking; then, when the rebuke has once been taken, love pardons.” " + c("Godet","godet2",8975,"holiness begins")],
+ ["5", "“Increase our faith”", "<i>prosthes hēmin pistin</i>", "“Add to us faith.” “The only instance in which a spiritual operation upon their souls was solicited of Christ by the Twelve.” " + c("Farrar","farrar",16520,"Add to us faith") + " · " + c("JFB","jfb",1952,"only instance in which")],
+ ["6", "“this sycamore tree”", "<i>sykaminos</i>", "The KJV keeps the Greek word, “sycamine.” Probably a mulberry. " + c("Robertson","rwp",9857,"Sycamine tree")],
+ ["7", "“Come immediately”", "<i>eutheōs</i>", "The KJV's “by and by” once meant “immediately,” and it belongs with “come,” not “say.” " + c("Plummer","plummer",30769,"original meaning of") + " · " + c("Farrar","farrar",16557,"old English phrase")],
+ ["8", "“clothe yourself properly”", "<i>perizōsamenos</i>", "“Gird thyself”: tie up the long robe to work. The master does it in 12:37. " + c("Robertson","rwp",9882,"perizosamenos")],
+ ["10", "“unworthy”", "<i>achreioi</i>", "“Unprofitable”: not worthless, but having brought the master nothing extra. " + c("Robertson","rwp",9897,"Unprofitable") + " · " + c("Plummer","plummer",30812,"because nothing has been")]
+]);
+
+// ---------- Connections ----------
+Scene.cards("conn", [
+ ["Four separate sayings", "Plummer: they “appear to be without connexion one with another.” Godet calls the proposed links “more or less ingenious,” but artificial. " + c("Plummer","plummer",30576,"four sayings appear to be with") + " · " + c("Godet","godet2",8885,"more or less ingenious")],
+ ["Joined by how hard it is", "Barnes, Clarke, JFB and Farrar: forgiving like this is so hard that the apostles beg for faith. Theophylact and JFB add: and faith like that could make you proud, so the servant parable follows. " + c("Barnes","barnes",5837,"Increase our faith") + " · " + c("Clarke","clarke",4214,"pardoning every offense") + " · " + c("JFB","jfb",1960,"be not puffed up") + " · " + c("Catena","catena",6307,"fall into the sin of pride")],
+ ["One talk, four aims", "Edersheim: “to be careful to give no offence; to be careful to take no offence; to be simple and earnest in their faith,” and not “elated.” “Holiness, love, faith, and service of self-surrender and humility.” " + c("Edersheim","elt",52288,"careful to give no offence") + " · " + c("Edersheim","elt",52295,"holiness, love, faith")]
+]);
+
+// ---------- Little ones ----------
+Scene.rows("little", [
+ ["“Beginners in the faith”", "Godet " + c("source","godet2",8937,"beginners in")],
+ ["Not mainly children, but “publicans and weak believers”", "Farrar " + c("source","farrar",16477,"not to children")],
+ ["The less important disciples, those “young in the faith, or possibly children”", "Plummer " + c("source","plummer",30644,"young in the faith")],
+ ["People “mean and despised in the eyes of the world”", "Calvin, on Matthew 18 " + c("source","calvin2",13626,"dear and precious")],
+ ["Anyone who can be made to fall", "Bede " + c("source","catena",6261,"rightly called a little one")]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Mount Hermon", lon:35.857, lat:33.416, r:"In Matthew 17:20 the saying has “this mountain,” and Farrar thinks Jesus was pointing to Hermon. Here it is a tree. " + c("Farrar","farrar",16533,"Mount Hermon"), o:[-10,4,"end"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' “own city,” on the lake. Edersheim puts the first telling of the millstone saying among “the disciples in Galilee”; Josephus has men drowned in the lake. " + c("Easton","easton",3047,"own city") + " · " + c("Edersheim","elt",52281,"disciples in Galilee") + " · " + c("Josephus","jos",2393,"Galileans revolted"), o:[-10,4,"end"]},
+ {n:"Pella", lon:35.617, lat:32.450, r:"Northern end of Peraea, which Josephus says stretched “from Pella … to Machaerus.” " + c("Smith","smith",23510,"Peraea was properly identical"), o:[10,4,"start"]},
+ {n:"Machaerus", lon:35.627, lat:31.565, r:"Southern end of Peraea. Edersheim hears these sayings as “Christ's parting admonitions to His Peræan followers.” " + c("Edersheim","elt",52285,"parting admonitions"), o:[-10,4,"end"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"Where the journey is going (" + c("Luke 17:11","web",821,"") + ").", o:[-10,4,"end"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God takes the side of the weak.", "The worst death the hearers could picture is better than tripping one “little one.” Calvin: we see “how dear and precious those persons are in the sight of God, who are mean and despised in the eyes of the world.” " + c("Calvin","calvin2",13626,"dear and precious")],
+ ["Certain to happen, still our fault.", "“No moral necessity, no predestined certainty, removes the responsibility for individual guilt.” Theophylact compares a doctor who sees a bad diet and says sickness is bound to come. " + c("Farrar","farrar",16459,"No moral necessity") + " · " + c("Catena","catena",6259,"as if a physician")],
+ ["Truth and mercy together.", "Rebuke without forgiveness is harsh; forgiveness without rebuke leaves the person in the wrong. Calvin: “a middle course.” Ambrose: neither “hard-wrung pardon, nor a too easy forgiveness.” " + c("Calvin","calvin2",14311,"middle course") + " · " + c("Catena","catena",6273,"hard-wrung pardon")],
+ ["Two kinds of forgiving.", "Calvin: the first is “laying aside the desire of revenge” and still loving the person, and we must not wait for that. The second, receiving him back “into favor,” follows repentance. And Christ “does not deprive believers of the exercise of judgment.” " + c("Calvin","calvin2",14825,"two ways in which") + " · " + c("Calvin","calvin2",14836,"second kind of forgiving") + " · " + c("Calvin","calvin2",14857,"does not deprive believers")],
+ ["Real faith, not big faith.", "Edersheim: Jesus spoke “for their comfort, of the absolute power of even the smallest faith.” It is not a blank check: believers ask “only that which the Lord promises to give.” " + c("Edersheim","elt",52302,"even the smallest faith") + " · " + c("Calvin","calvin2",13223,"which the Lord promises")],
+ ["No one can put God in debt.", "The elder brother of chapter 15 kept a bill: “these many years I have served you.” Farrar sets him against the “unprofitable servants” of this parable. " + c("Farrar","farrar",15854,"unprofitable") + " · " + c("Luke 15:29","web",770,"")]
+]);
+Scene.cards("merit", [
+ ["Shared ground", "The church fathers in Aquinas' <i>Catena</i> read it as a cure for pride. Cyril: “if you pay, you do nothing thank-worthy”; yet God “promises reward to them that work,” and his kindness “far exceeds the labors of His servants.” " + c("Catena","catena",6319,"disease of pride cut away") + " · " + c("Catena","catena",6321,"promises reward")],
+ ["Protestant", "Calvin: a reward is promised “not as a debt, but from the mere good pleasure of God.” Henry: “there is no work of supererogation,” no good deed beyond what we already owe. Farrar says the verse “cuts at the root of” the Roman Catholic teaching on such works. " + c("Calvin","calvin2",7910,"A reward") + " · " + c("Henry","henry",2364,"no work of supererogation") + " · " + c("Farrar","farrar",16604,"cuts at the root")],
+ ["Catholic", "<span class='flag'>Not from the archive</span> The Council of Trent also says no one can earn God's first grace, and that the good works God rewards are themselves his gifts. It still speaks of “merit” because God has freely promised the reward."]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["What is an “offence” or “occasion of stumbling”?", "Anything that trips someone into sin or out of faith. The Greek word is the bait-stick of a trap.", c("Plummer","plummer",30598,"bait-stick") + " · " + c("Farrar","farrar",8981,"skandalon")],
+ ["If it's bound to happen, why blame the person?", "Knowing that harm will come doesn't force anyone to do it.", c("Farrar","farrar",16459,"No moral necessity") + " · " + c("Catena","catena",6259,"as if a physician")],
+ ["Were people really drowned with millstones?", "Drowning was a real punishment. Jerome, as Edersheim reports him, says the Romans used it in Galilee on rebels. How common it was is not known.", c("Edersheim","elt",42698,"according to St. Jerome") + " · " + c("Josephus","jos",2393,"Galileans revolted")],
+ ["Do I have to let someone hurt me seven times a day?", "The passage says to name the wrong as well as forgive it, and Calvin says forgiving leaves room for good judgment. Forgiving is not the same as staying in harm's way. <span class='flag'>Last sentence: my application</span>", c("Plummer","plummer",30678,"tenderness is not to be weakness") + " · " + c("Calvin","calvin2",14857,"does not deprive believers")],
+ ["What if he isn't sorry?", "Drop the revenge and keep loving him now; full friendship waits for repentance.", c("Calvin","calvin2",14825,"two ways in which") + " · " + c("Henry","henry",2358,"bear malice to him")],
+ ["Seven times, or seventy times seven?", "Both mean: stop counting.", c("Bruce","bruce",19290,"seven times a day") + " · " + c("Calvin","calvin2",14810,"forgive seven times")],
+ ["Did Jesus say no to the apostles?", "Not quite. He turned them from how much faith they had to what real faith can do.", c("Plummer","plummer",30719,"not a question of additional faith") + " · " + c("Edersheim","elt",52302,"even the smallest faith")],
+ ["Has anyone moved a tree by faith?", "Chrysostom says the apostles never did, “because there was no need.” It is a picture of the impossible, in the rabbis' own style of speech.", c("Catena","catena",6295,"did not transplant") + " · " + c("Edersheim","elt",42283,"apparently impossible things")],
+ ["Is Jesus approving of slavery?", "He uses an everyday scene to make a point about attitude. Farrar even hears some irony about masters who never say thanks.", c("Farrar","farrar",16593,"touch of irony")],
+ ["Does God think we're worthless?", "No. “Unprofitable” means God gains nothing he wasn't owed. It is what we say, not what he says: he serves his servants at table. Bruce: such workers “are not unprofitable servants in God's sight.”", c("Plummer","plummer",30812,"because nothing has been") + " · " + c("Luke 12:37","web",640,"") + " · " + c("Bruce","bruce",19458,"not unprofitable")]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["17:3", "Leviticus 19:17<br><span class='src'>" + c("Leviticus","lev",1018,"Leviticus 19:17-18") + "</span>", "Rebuke your brother rather than hate him in silence. " + c("Plummer","plummer",30678,"tenderness is not to be weakness") + " · " + c("Barnes","barnes",5827,"Lev 19:17") + " · " + c("TSK","tsk",1559,"Le 19:17"), "Law"],
+ ["17:1–2", "Leviticus 19:14<br><span class='src'>" + c("KJV in Henry's note","lev",1042,"stumbling block before the blind") + "</span>", "“Nor put a stumbling block before the blind.” Henry applies it to anything “which may occasion our weak brother to fall.” " + c("Henry","lev",1052,"stumbling-block before") + " <span class='flag'>My suggestion: no source links it here</span>", "Law; not yet in the index"],
+ ["17:10", "Job 22:2–3; Psalm 16:2", "No one can be of profit to God. " + c("Barnes","barnes",5907,"Job 22:2") + " · " + c("Henry","henry",2364,"Job xxii. 2") + ". Plummer: that God doesn't need our service “is not the point” " + c("Plummer","plummer",30815,"That God does not need"), "Theme; not yet in the index"],
+ ["17:10", "1 Chronicles 29:14–16", "David: all we give God came from his own hand. " + c("TSK","tsk",1573,"1Ch 29:14-16"), "Theme; not yet in the index"],
+ ["17:3–4", "Genesis 50:15–21", "Joseph forgives the brothers who sold him. <span class='flag'>My suggestion: no source links it here</span>", "Story parallel only"],
+ ["17:4", "Proverbs 24:16", "The righteous man falls seven times and gets up. It shares only the number; it is not about being forgiven.", "Questioned; not added"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Four pictures on one road", "The trap, the returning brother, the tree and the servant's evening as four short stops, each with one thing to do."],
+ ["Clear the path", "Spot and remove trap-sticks before a group of “little ones” comes along."],
+ ["The counter that breaks", "Someone comes back saying “I repent.” The player counts: three, seven, and then the counter itself falls away."],
+ ["Say it, then forgive it", "A two-step choice: name the wrong, then forgive. Skipping either step has a cost."],
+ ["Seed and tree", "The faith meter can be no bigger than a seed, and the tree still moves."],
+ ["Table turned", "Play the servant's evening from field to table; later, at 22:27, the same room with the Master serving. Link to Scene 48."],
+ ["Leviticus 19 card", "One chapter behind three lessons: love your neighbor (Scene 41), rebuke your neighbor, and no stumbling block before the blind."]
+]);
+
+Scene.sources("srcs", {
+ web:"The text; 12:37, 22:27 and other links within Luke", kjv:"The text", grc:"The donkey-turned millstone",
+ rwp:"Greek words; the two trees; the belt in 12:37", plummer:"Four unconnected sayings; bait-stick; no limit; “unprofitable” (exegesis only)",
+ godet2:"No connection; rebuke and pardon; the two feelings (exegesis only)", farrar:"Guilt; little ones; uprooter of mountains; the servant; merit (exegesis only)",
+ bruce:"Planting in the sea; not unprofitable in God's sight", calvin2:"Slaves; reward; two kinds of forgiving; what faith may ask",
+ henry:"Who sets the traps; no work of supererogation; Job 22", jfb:"The apostles' request; mulberry; not puffed up", clarke:"The apostles' request; sycamore", barnes:"Thomson on the tree's roots; Leviticus 19; Job 22",
+ catena:"Theophylact, Bede, Ambrose, Cyril, Chrysostom", tsk:"Cross-references", elt:"Setting; drowning; three times; uprooted mountains", esocial:"“A millstone round the neck”",
+ jos:"Drownings in the lake", easton:"Sycamine; Capernaum", hobart:"Medical words; two trees", smith:"Basalt millstones; Peraea", lev:"The law of rebuke, with Henry's notes"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
