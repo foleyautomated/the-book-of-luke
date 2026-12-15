@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 4 breakdown: Mary visits Elizabeth; the Magnificat</title>
+<meta name="description" content="Luke 1:39–56: Mary visits Elizabeth and sings the Magnificat. Open each line of the song to see the Old Testament words it is built from.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the song, one line at a time, each opening onto its Old Testament echo. */
+.song{display:grid;gap:4px}
+.song .st{font:700 12.5px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--k);margin:12px 0 2px}
+.song .st:first-child{margin-top:0}
+.sl{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;align-items:baseline;width:100%;text-align:left;font:19px/1.35 "EB Garamond",serif;color:inherit;background:transparent;border:0;border-left:4px solid var(--k);border-radius:0 6px 6px 0;padding:8px 10px;min-height:44px;cursor:pointer;transition:opacity .15s}
+.sl:hover{background:color-mix(in srgb,var(--k) 10%,transparent)}
+.sl[aria-expanded=true]{background:color-mix(in srgb,var(--k) 20%,transparent);font-weight:600}
+.sl:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.sl .vn{font:700 12.5px Inter,sans-serif;color:var(--k)}
+.sl .bk{font:600 12px Inter,sans-serif;opacity:.75;white-space:nowrap}
+.sl.dim{opacity:.38}
+.echo{background:var(--bg);color:var(--ink);border-left:4px solid var(--k);border-radius:0 6px 6px 0;padding:12px 14px;margin:0 0 6px}
+.echo .er{font:700 13px Inter,sans-serif;color:var(--red);text-transform:uppercase;letter-spacing:.05em}
+.echo q{display:block;font:20px/1.4 "EB Garamond",serif;margin:4px 0 8px;quotes:none}
+.echo p{margin:0 0 4px;font-size:15px}
+.echo .src{font-size:13.5px}
+.stage .hint{font-size:14px;margin:0 0 10px;opacity:.85}
+#count{margin-left:auto;font-size:13.5px;text-align:right}
+@media(max-width:430px){.sl{grid-template-columns:1.7em minmax(0,1fr);font-size:18px}.sl .bk{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.sl{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 4 of 94</p>
+   <h1>A song made of Scripture: God lifts the lowly and keeps his word to Abraham</h1>
+   <p class="lede">Mary hurries south to her relative Elizabeth. At her greeting the unborn John leaps, Elizabeth calls her “the mother of my Lord,” and Mary answers with the Magnificat: ten verses in which almost every phrase comes from the Old Testament.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 1:39–56</dd>
+    <dt>Setting</dt><dd>The road from Nazareth; the house of Zechariah in an unnamed town in the hill country of Judah</dd>
+    <dt>People</dt><dd>Mary, Elizabeth, the unborn John and the unborn Jesus; Zechariah, silent, in the house</dd>
+    <dt>When</dt><dd>Elizabeth’s sixth month, soon after Gabriel’s visit to Mary; about 6–5 BC. Mary stays about three months.</dd>
+    <dt>Fulfills</dt><dd>The promise to Abraham (Genesis 22:17–18)</dd>
+    <dt>Echoes</dt><dd>Hannah’s song (1 Samuel 2), the Psalms, Job, Isaiah, Micah, Habakkuk</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The Magnificat, line by line, with the Old Testament passage each line echoes">
+    <p class="hint"><b>The Magnificat, line by line.</b> Open a line to see the Old Testament words behind it. Pick a book to see which lines draw on it.</p>
+    <div class="chips" id="books" role="group" aria-label="Highlight lines by Old Testament book"></div>
+    <div class="song" id="song"></div>
+    <div class="gnav"><button class="nb" type="button" id="prev">Previous line</button><button class="nb" type="button" id="next">Next line</button><span id="count" aria-live="polite"></span></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#structure">The song’s shape</a><a href="#hannah">Hannah and Mary</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Elizabeth speaks in “a loud voice”; Luke introduces Mary’s song with a plain “Mary said.” The commentators hear excitement in the first speech and calm in the second (<a class="cite" data-src="godet1" data-line="4940" data-k="full of excitement">Godet</a>; <a class="cite" data-src="rwp" data-line="1103" data-k="composed rapture">Robertson</a>). The song is called the <i>Magnificat</i>, “magnifies,” from its first word in the Latin Bible (<a class="cite" data-src="bruce" data-line="1239" data-k="magnificat">Bruce</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>39</b>Mary arose in those days and went into the hill country with haste, into a city of Judah, <b>40</b>and entered into the house of Zacharias and greeted Elizabeth. <b>41</b>When Elizabeth heard Mary’s greeting, the baby leaped in her womb; and Elizabeth was filled with the Holy Spirit. <b>42</b>She called out with a loud voice and said, “Blessed are you among women, and blessed is the fruit of your womb! <b>43</b>Why am I so favored, that the mother of my Lord should come to me? <b>44</b>For behold, when the voice of your greeting came into my ears, the baby leaped in my womb for joy! <b>45</b>Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!” <b>46</b>Mary said, “My soul magnifies the Lord. <b>47</b>My spirit has rejoiced in God my Savior, <b>48</b>for he has looked at the humble state of his servant. For behold, from now on, all generations will call me blessed. <b>49</b>For he who is mighty has done great things for me. Holy is his name. <b>50</b>His mercy is for generations and generations on those who fear him. <b>51</b>He has shown strength with his arm. He has scattered the proud in the imagination of their hearts. <b>52</b>He has put down princes from their thrones, and has exalted the lowly. <b>53</b>He has filled the hungry with good things. He has sent the rich away empty. <b>54</b>He has given help to Israel, his servant, that he might remember mercy, <b>55</b>as he spoke to our fathers, to Abraham and his offspring forever.” <b>56</b>Mary stayed with her about three months, and then returned to her house.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="43-L60">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>39</b>And Mary arose in those days, and went into the hill country with haste, into a city of Juda; <b>40</b>And entered into the house of Zacharias, and saluted Elisabeth. <b>41</b>And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost: <b>42</b>And she spake out with a loud voice, and said, Blessed art thou among women, and blessed is the fruit of thy womb. <b>43</b>And whence is this to me, that the mother of my Lord should come to me? <b>44</b>For, lo, as soon as the voice of thy salutation sounded in mine ears, the babe leaped in my womb for joy. <b>45</b>And blessed is she that believed: for there shall be a performance of those things which were told her from the Lord. <b>46</b>And Mary said, My soul doth magnify the Lord, <b>47</b>And my spirit hath rejoiced in God my Saviour. <b>48</b>For he hath regarded the low estate of his handmaiden: for, behold, from henceforth all generations shall call me blessed. <b>49</b>For he that is mighty hath done to me great things; and holy is his name. <b>50</b>And his mercy is on them that fear him from generation to generation. <b>51</b>He hath shewed strength with his arm; he hath scattered the proud in the imagination of their hearts. <b>52</b>He hath put down the mighty from their seats, and exalted them of low degree. <b>53</b>He hath filled the hungry with good things; and the rich he hath sent empty away. <b>54</b>He hath holpen his servant Israel, in remembrance of his mercy; <b>55</b>As he spake to our fathers, to Abraham, and to his seed for ever. <b>56</b>And Mary abode with her about three months, and returned to her own house.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="43-L60">Source text</a> · <a class="cite" data-src="grc" data-line="43-L60">Greek (Majority Text)</a></p></div>
+ </div>
+ <p>Only Luke has this scene. Matthew tells the same months from Joseph’s side (Matthew 1:18–25).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))" id="movesgrid"></div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A village girl sings that the powerful have already fallen, while Herod is still king</h2>
+ <div class="two" id="hist"></div>
+ <h3>A thousand years and more of Scripture in one song (dates approximate)</h3>
+ <div class="tl" id="tl"></div><div class="axis"><span></span><div class="ticks" id="tl-ticks"></div></div>
+ <p class="src">Dates for David, Isaiah and Micah follow the project’s dating page. The dates for Abraham and Hannah are round conservative figures. <span class="flag">Not from the archive</span></p>
+</div></section>
+
+<section id="structure" class="band"><div class="wrap">
+ <h2>The song moves from “me” to “them” to “Israel” to “Abraham”</h2>
+ <p id="structintro"></p>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))" id="strophes"></div>
+ <p id="structnote"></p>
+</div></section>
+
+<section id="hannah" class="band"><div class="wrap">
+ <h2>Hannah sang it first: the same song a thousand years apart</h2>
+ <p id="hannahintro"></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Hannah (1 Samuel 2:1–10)</th><th>Mary (Luke 1:46–55)</th></tr></thead>
+  <tbody id="hannahrows"></tbody>
+ </table></div>
+ <p id="hannahnote"></p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>She could sing Scripture because she had sung it all her life</h2>
+ <div class="cards" id="cult"></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Several days south into the hills, to a town Luke leaves unnamed</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Jerusalem and three proposed sites for Zechariah's town, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn, and no route, because Luke gives none. Coordinates are modern map figures. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p id="geonote"></p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The song ends where the promise began: with Abraham</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Genesis 22:18 · God to Abraham</span><q>“All the nations of the earth will be blessed by your offspring.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Mary says the child she carries is God remembering this promise</div>
+  <div class="end"><span class="r">Luke 1:54–55 · about 6–5 BC</span><q>“He has given help to Israel, his servant, that he might remember mercy, as he spoke to our fathers, to Abraham and his offspring forever.”</q></div>
+ </div>
+ <p id="ledgernote"></p>
+ <h3>Every callback in the scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Is Mary pictured as a new ark of the covenant? A possible echo, not confirmed by the sources</h3>
+ <div class="then" id="ark"></div>
+ <p id="arknote"></p>
+ <h3>Predictions made in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Given</th><th>Speaker</th><th>Prediction</th><th>Fulfilled</th></tr></thead>
+  <tbody id="preds"></tbody>
+ </table></div>
+ <p id="prednote"></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Mary went at once to the one person who could understand, and found Gabriel’s sign true.</li>
+  <li>John’s first act as forerunner comes before he is born: he leaps for joy, and his mother, filled with the Spirit, names Mary “the mother of my Lord.”</li>
+  <li>Mary is called blessed because she believed, the opposite of Zechariah in Scene 2.</li>
+  <li>The Magnificat is woven from the Old Testament: Hannah’s song above all, then the Psalms, Job, Isaiah, Micah and Habakkuk.</li>
+  <li>Its message is reversal: God brings down the proud, the powerful and the rich, and lifts the lowly and the hungry. Luke’s Gospel keeps returning to this.</li>
+  <li>The song ends with Abraham: the child is God keeping a promise about two thousand years old.</li>
+  <li>Mary credits God for everything and calls him her Savior. Christians honor her in different ways, but all call her blessed.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 1:39–56, especially the ark of the covenant parallel with 2 Samuel 6 and who first drew it; the tense of the verbs in verses 51–53; where Zechariah’s town was; travel customs for a betrothed girl; and whether Mary stayed for John’s birth.</li>
+  <li><b>From my own knowledge, not the archive:</b> the map coordinates; the timeline dates for Abraham and Hannah; the contrast between Jacob and Esau struggling and John leaping for joy; and the list of later Luke passages that carry the reversal theme (the sources name the Beatitudes and Luke 18:14; the rest is my list).</li>
+  <li><b>Looked for and not found:</b> a “Luke the physician” note. Hobart has no entry on the word for “leaped”; Plummer reports that Grotius called it a medical word “but he gives no instances” (<a class="cite" data-src="plummer" data-line="7995" data-k="medical word">Plummer</a>).</li>
+  <li><b>A correction to Scene 2’s notes:</b> they say the Ain Karim tradition is not in the archive. Farrar and Plummer both mention it.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="04-mary-visits-elizabeth.md">Scene 4 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 4. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite, $ = Scene.$;
+const fill = (id, html) => { $(id).innerHTML = html; };
+
+// ---------- Centerpiece: the song and its echoes ----------
+const STROPHES = [
+ {k:"var(--c1)", t:"Verses 46–48 · What God has done for me"},
+ {k:"var(--c2)", t:"Verses 49–50 · Who God is: mighty, holy, merciful"},
+ {k:"var(--c3)", t:"Verses 51–53 · The great reversal"},
+ {k:"var(--c4)", t:"Verses 54–55 · The promise kept"},
+];
+const BOOKS = {sam1:"1 Samuel", ps:"Psalms", job:"Job", gen:"Genesis", isa:"Isaiah", mic:"Micah", hab:"Habakkuk", deut:"Deuteronomy"};
+const LINES = [
+ {s:0, v:46, b:["sam1"], t:"<mark class='ot'>My soul magnifies the Lord</mark>.",
+  r:"1 Samuel 2:1 · Hannah’s song, first line",
+  q:"“<mark class='ot'>My heart exults in Yahweh</mark>! My horn is exalted in Yahweh.”",
+  n:"Mary opens the way Hannah did, with her whole inner self praising God for a child. To “magnify” God is to declare him great: nothing can be added to him, so he is magnified when his acts are celebrated.",
+  x:c("1 Samuel 2:1–10","sam1",167,"1 Samuel 2:1-10") + " · " + c("Henry","henry",195,"My heart rejoiceth in the Lord") + " · " + c("Barnes","barnes",371,"1Sam 2:1") + " · " + c("Clarke","clarke",376,"celebrate with words")},
+ {s:0, v:47, b:["hab"], t:"My spirit has <mark class='ot'>rejoiced in God my Savior</mark>,",
+  r:"Habakkuk 3:18 · Greek Old Testament",
+  q:"“Yet I will exult in the Lord, <mark class='ot'>I will joy in God my Saviour</mark>.”",
+  n:"Habakkuk said this with the fig tree bare and the fields empty. Mary calls God <i>her</i> Savior: Henry notes that even the mother of the Lord needed one. The word for “rejoiced” is the joy promised at 1:14 and the baby’s joy at 1:44.",
+  x:c("Habakkuk 3:18","hab",77,"Habakkuk 3:18") + " · " + c("Barnes","barnes",377,"Hab 3:18") + " · " + c("Henry","henry",199,"had need of an interest in him") + " · " + c("Robertson","rwp",1099,"Hath rejoiced")},
+ {s:0, v:48, b:["sam1"], t:"for he has <mark class='ot'>looked at the humble state of his servant</mark>.",
+  r:"1 Samuel 1:11 · Hannah’s prayer, Greek Old Testament",
+  q:"“If thou wilt indeed <mark class='ot'>look upon the humiliation of thine handmaid</mark>, and remember me…”",
+  n:"Hannah asked God to look; Mary says he has looked. “Humble state” means her low position, not the virtue of humility: “the bride of a carpenter and yet to be the mother of the Messiah.”",
+  x:c("1 Samuel 1:11","sam1",18,"1 Samuel 1:11") + " · " + c("Plummer","plummer",8284,"prayer for a child") + " · " + c("Farrar","farrar",3046,"Hannah") + " · " + c("Robertson","rwp",1119,"low estate") + " · " + c("Calvin","calvin1",2792,"mean and despicable condition")},
+ {s:0, v:48, b:["gen"], t:"For behold, from now on, all generations will <mark class='ot'>call me blessed</mark>.",
+  r:"Genesis 30:13 · Leah",
+  q:"“Leah said, The daughters will <mark class='ot'>call me blessed</mark>.”",
+  n:"Leah spoke of the women around her; Mary says “all generations.” Plummer points out the wide difference in scope. This line is also a prediction, and Elizabeth has just begun to fulfil it. Genesis 30:13 is quoted here as Farrar gives it; the verse is not in the archive’s Genesis file.",
+  x:c("Plummer","plummer",8296,"statement of fact") + " · " + c("Farrar","farrar",3052,"Leah") + " · " + c("Treasury","tsk",101,"Ge 30:13")},
+ {s:1, v:49, b:["deut"], t:"For <mark class='ot'>he who is mighty has done great things</mark> for me.",
+  r:"Deuteronomy 10:21 · Moses to Israel",
+  q:"God as the one who has done great things for his people",
+  n:"Plummer’s table sets this line beside Deuteronomy 10:21; Barnes and Farrar add Psalms 71 and 126. “He who is mighty” also echoes Gabriel’s “power of the Most High” (1:35). <span class='flag'>These verses are not in the archive’s Old Testament files, so none is quoted</span>",
+  x:c("Plummer’s list","plummer",8146,"Deut. x. 21") + " · " + c("Barnes","barnes",399,"126:2,3") + " · " + c("Farrar","farrar",3060,"great things") + " · " + c("Godet","godet1",5085,"Almighty")},
+ {s:1, v:49, b:["ps"], t:"<mark class='ot'>Holy is his name</mark>.",
+  r:"Psalm 111:9",
+  q:"“He has sent redemption to his people. He has ordained his covenant forever. <mark class='ot'>His name is holy</mark> and awesome!”",
+  n:"The psalm verse joins redemption, covenant and God’s holy name, the same three ideas that run through Mary’s song.",
+  x:c("Psalm 111:9","ps",3802,"Psalm 111:9") + " · " + c("Greek OT","ps",3824,"110:9") + " · " + c("Barnes","barnes",399,"Ps 111:9") + " · " + c("Farrar","farrar",3062,"cxi. 9")},
+ {s:1, v:50, b:["ps"], t:"<mark class='ot'>His mercy is for generations and generations on those who fear him</mark>.",
+  r:"Psalm 103:17 · Greek Old Testament",
+  q:"“But <mark class='ot'>the mercy of the Lord is from generation to generation upon them that fear him</mark>, and his righteousness to children’s children.”",
+  n:"The closest match in the song. Plummer: “Nearly the whole verse” comes from this psalm. “Fear” here is reverence, not dread.",
+  x:c("Psalm 103:17","ps",2929,"Psalm 103:17") + " · " + c("Greek OT","ps",2959,"102:17") + " · " + c("Plummer","plummer",8320,"Nearly the whole verse") + " · " + c("Robertson","rwp",1133,"reverential fear")},
+ {s:2, v:51, b:["ps"], t:"He has shown <mark class='ot'>strength with his arm</mark>.",
+  r:"Psalm 89:10",
+  q:"“You have broken Rahab in pieces, like one of the slain. You have scattered your enemies <mark class='ot'>with your mighty arm</mark>.”",
+  n:"“Shown strength” is literally “made might,” a Hebrew way of speaking. God’s arm is the Old Testament picture of his power in action, above all at the Red Sea.",
+  x:c("Psalm 89:9–10","ps",2402,"Psalm 89:9-10") + " · " + c("Robertson","rwp",1139,"Made might") + " · " + c("Plummer","plummer",8346,"Hebraisms") + " · " + c("Clarke","clarke",412,"Grotius")},
+ {s:2, v:51, b:["ps"], t:"He has <mark class='ot'>scattered the proud</mark> in the imagination of their hearts.",
+  r:"Psalm 89:10 · Greek Old Testament (numbered 88:11)",
+  q:"“Thou hast brought down <mark class='ot'>the proud</mark> as one that is slain; and with the arm of thy power thou hast <mark class='ot'>scattered</mark> thine enemies.”",
+  n:"The Greek version of the same psalm verse has both of Mary’s words. Clarke pictures the proud scattered in the middle of their own plans, as a whirlwind scatters dust.",
+  x:c("Greek OT","ps",2549,"88:11") + " · " + c("Plummer’s list","plummer",8252,"Ixxxix") + " · " + c("Treasury","tsk",107,"Ps 89:10") + " · " + c("Clarke","clarke",414,"whirlwind")},
+ {s:2, v:52, b:["job"], t:"He has <mark class='ot'>put down princes</mark> from their thrones,",
+  r:"Job 12:19",
+  q:"“He leads priests away stripped, and <mark class='ot'>overthrows the mighty</mark>.”",
+  n:"“Princes” is the word our “dynasty” comes from. Clarke and Barnes think Mary, a daughter of David’s house, has Saul’s fall and David’s rise in mind.",
+  x:c("Job 12:19","job",255,"Job 12:19") + " · " + c("Plummer’s list","plummer",8252,"Job xii. 19") + " · " + c("Robertson","rwp",1146,"dynasty") + " · " + c("Clarke","clarke",424,"removal of Saul") + " · " + c("Barnes","barnes",431,"ancestor David")},
+ {s:2, v:52, b:["job","sam1"], t:"and has <mark class='ot'>exalted the lowly</mark>.",
+  r:"Job 5:11 (Greek) and 1 Samuel 2:7–8 · Hannah",
+  q:"“…who <mark class='ot'>exalts the lowly</mark>, and raises up them that are lost.” Hannah: “He brings low, he also <mark class='ot'>lifts up</mark>. He raises up the poor out of the dust.”",
+  n:"Hannah’s song has the poor lifted “to make them sit with princes.” Mary pairs the two movements in one verse: princes down, the lowly up.",
+  x:c("Job 5:11","job",193,"Job 5:11") + " · " + c("1 Samuel 2:1–10","sam1",167,"1 Samuel 2:1-10") + " · " + c("Barnes","barnes",433,"Job 5:11") + " · " + c("Treasury","tsk",109,"Job 5:11-13")},
+ {s:2, v:53, b:["ps","sam1"], t:"He has <mark class='ot'>filled the hungry with good things</mark>. He has sent the rich away empty.",
+  r:"Psalm 107:9 (Greek) and 1 Samuel 2:5 · Hannah",
+  q:"“For he satisfies the empty soul, and <mark class='ot'>fills the hungry soul with good things</mark>.” Hannah: “Those who were full have hired themselves out for bread. Those who were <mark class='ot'>hungry are satisfied</mark>.”",
+  n:"The psalm gives the words; Hannah gives the pairing of full and hungry. Plummer: both material and spiritual goods may be meant.",
+  x:c("Psalm 107:9–10","ps",3212,"Psalm 107:9-10") + " · " + c("Greek OT","ps",3236,"106:9") + " · " + c("Barnes","barnes",441,"1Sam 2:5") + " · " + c("Plummer","plummer",8375,"material and spiritual") + " · " + c("Clarke","clarke",430,"Hannah and Peninah")},
+ {s:3, v:54, b:["isa"], t:"He has <mark class='ot'>given help to Israel, his servant</mark>, that he might remember mercy,",
+  r:"Isaiah 41:8–9 · about 700 BC",
+  q:"“But you, <mark class='ot'>Israel, my servant</mark>, Jacob whom I have chosen, the offspring of Abraham my friend, you whom I have <mark class='ot'>taken hold of</mark> from the ends of the earth…”",
+  n:"“Given help” means to take hold of someone to hold him up; Farrar renders it “took by the hand.” Isaiah’s verse already has Israel, servant and Abraham together. Psalm 98:3 supplies “remembered his mercy.”",
+  x:c("Isaiah 41:8–9","isa",2850,"Isaiah 41:8-9") + " · " + c("Barnes","barnes",447,"Isa 41:8,9") + " · " + c("Farrar","farrar",3115,"took by the hand") + " · " + c("Plummer","plummer",8380,"lay hold of") + " · " + c("Barnes on Ps 98","barnes",451,"Ps 98:3")},
+ {s:3, v:55, b:["mic","gen"], t:"<mark class='ot'>as he spoke to our fathers, to Abraham</mark> and his offspring forever.",
+  r:"Micah 7:20 · about 700 BC, and Genesis 22:17–18",
+  q:"“You will give truth to Jacob, and <mark class='ot'>mercy to Abraham, as you have sworn to our fathers</mark> from the days of old.”",
+  n:"The last line of Micah’s book becomes the last line of Mary’s song. Behind both stands God’s oath to Abraham: “All the nations of the earth will be blessed by your offspring.” This is the one callback in the scene marked as fulfilled prophecy.",
+  x:c("Micah 7:20","mic",402,"Micah 7:20") + " · " + c("Genesis 22:16–18","gen",3289,"Genesis 22:16-18") + " · " + c("Farrar","farrar",3118,"Mic. vii. 20") + " · " + c("Clarke","clarke",438,"covenant which God made with Abraham") + " · " + c("Barnes","barnes",455,"Gen 22:17,18")},
+];
+{
+ const song = $("song"), chips = $("books"), count = $("count");
+ let h = "", last = -1;
+ LINES.forEach((l, i) => {
+  const st = STROPHES[l.s];
+  if (l.s !== last) { h += `<div class="st" style="--k:${st.k}">${st.t}</div>`; last = l.s; }
+  h += `<button type="button" class="sl" id="l${i}" style="--k:${st.k}" aria-expanded="false" aria-controls="e${i}"><span class="vn">${l.v}</span><span>${l.t}</span><span class="bk">${l.b.map(b => BOOKS[b]).join(" · ")}</span></button>`
+     + `<div class="echo" id="e${i}" style="--k:${st.k}" role="region" aria-label="Old Testament echo for line ${i + 1}" hidden><div class="er">${l.r}</div><q>${l.q}</q><p>${l.n}</p><p class="src">${l.x}</p></div>`;
+ });
+ song.innerHTML = h;
+ Scene.linkCites(song);
+ const btns = [...song.querySelectorAll(".sl")];
+ let cur = -1, book = "";
+ function status() {
+  const n = book ? LINES.filter(l => l.b.includes(book)).length : 0;
+  count.textContent = (cur >= 0 ? `Line ${cur + 1} of ${LINES.length}` : `${LINES.length} lines`) + (book ? ` · ${n} from ${BOOKS[book]}` : "");
+ }
+ function open(i, move) {
+  cur = (cur === i && !move) ? -1 : (i + LINES.length) % LINES.length;
+  btns.forEach((b, j) => { b.setAttribute("aria-expanded", j === cur); $("e" + j).hidden = j !== cur; });
+  if (move && cur >= 0) { btns[cur].focus({preventScroll:true}); btns[cur].scrollIntoView({block:"nearest"}); }
+  status();
+ }
+ btns.forEach((b, i) => {
+  b.addEventListener("click", () => open(i, false));
+  b.addEventListener("keydown", e => {
+   if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); btns[(i + (e.key === "ArrowDown" ? 1 : -1) + btns.length) % btns.length].focus(); }
+  });
+ });
+ $("prev").addEventListener("click", () => open((cur < 0 ? 0 : cur) - 1, true));
+ $("next").addEventListener("click", () => open(cur + 1, true));
+ const keys = ["", ...Object.keys(BOOKS)];
+ chips.innerHTML = keys.map(k => `<button type="button" data-b="${k}" aria-pressed="${k === ""}"${k === "" ? ' class="on"' : ""}>${k ? BOOKS[k] : "All lines"}</button>`).join("");
+ chips.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  book = t.dataset.b;
+  for (const ch of chips.children) { const on = ch === t; ch.classList.toggle("on", on); ch.setAttribute("aria-pressed", on); }
+  btns.forEach((b, j) => b.classList.toggle("dim", !!book && !LINES[j].b.includes(book)));
+  status();
+ });
+ open(0, false);
+}
+
+// ---------- The scene in moves ----------
+fill("movesgrid", [
+ ["var(--c1)", "Verses 39–40", "The journey", "Mary sets out “with haste” for the hill country of Judah, enters Zechariah’s house and greets Elizabeth. Her first glance shows that Gabriel’s sign is true. " + c("Robertson","rwp",1055,"first glance") + " · " + c("Bruce","bruce",1112,"no time lost")],
+ ["var(--c2)", "Verses 41–45", "The leap and the blessing", "At the greeting the baby leaps, Elizabeth is filled with the Holy Spirit and cries out: Mary is blessed, her child is blessed, she is “the mother of my Lord,” and she is blessed because she believed. " + c("Robertson","rwp",1068,"mother of my Lord") + " · " + c("JFB","jfb",205,"superiority to envy")],
+ ["var(--c3)", "Verses 46–55", "The song", "Mary answers calmly, in four short stanzas made of Old Testament words: what God has done for her, who he is, how he overturns the proud, and how he has kept his word to Abraham. " + c("Plummer","plummer",8215,"four strophes") + " · " + c("Robertson","rwp",1089,"Every idea here occurs")],
+ ["var(--c4)", "Verse 56", "Three months", "Mary stays about three months, which brings Elizabeth to her full time, and goes home. Whether she was still there for John’s birth, Luke does not say. " + c("Plummer","plummer",8438,"waited until the birth") + " · " + c("Edersheim","elt",9313,"Three months had passed")],
+].map(m => `<div class="step" style="--k:${m[0]}"><div class="v">${m[1]}</div><h3>${m[2]}</h3><p>${m[3]}</p></div>`).join(""));
+
+// ---------- History ----------
+fill("hist",
+ "<div><h3>When, and under whom</h3><p>Gabriel told Mary that Elizabeth was in her sixth month (1:36), and Mary left “in those days,” soon after the angel’s visit (" + c("Plummer","plummer",7944,"soon after the Annunciation") + "). That puts the visit about 6–5 BC, with Herod the Great still on the throne.</p>"
+ + "<p>Calvin describes the nation then as fallen past ordinary hope: “the great body of the people were torn like wild beasts by the Romans and Herod” (" + c("Calvin","calvin1",3094,"Romans and Herod") + "). Godet reads the song’s “proud,” “mighty” and “rich” as “Herod and his court, the Pharisees and the Sadducees, as well as the foreign oppressors” (" + c("Godet","godet1",5152,"Herod and his court") + ").</p>"
+ + "<h3>Had Mary told Joseph?</h3><p>Luke doesn’t say. Edersheim holds that she went to Elizabeth “before she would speak to her betrothed” and told Joseph on her return (" + c("Edersheim","elt",9275,"before she would speak to her betrothed") + "). Farrar holds the opposite: Joseph learned first, the dream of Matthew 1:20 cleared her, and then she hurried south (" + c("Farrar","farrar",2913,"betrothed virgin") + "). Chrysostom thought she kept it to herself because no one would have believed her (" + c("Catena","catena",409,"kept to herself") + ").</p></div>"
+ + "<div><h3>Is the song Mary’s?</h3><p>A few Latin manuscripts read “Elizabeth said” at verse 46 (" + c("Clarke","clarke",372,"Itala") + "; " + c("Godet","godet1",5005,"Latin authorities") + "). Robertson’s verdict: “Mary is correct” (" + c("Robertson","rwp",1094,"Mary is correct") + "). Godet adds that the calm of the song, so unlike Elizabeth’s cry, settles it.</p>"
+ + "<h3>Sung ever since</h3><p>The Magnificat has been part of Christian worship for well over a thousand years. Farrar and Plummer trace it to the morning service of the church in Gaul in AD 507 (" + c("Farrar","farrar",2989,"Lauds") + "; " + c("Plummer","plummer",8261,"Gallican Church") + ").</p>"
+ + "<h3>The first hymns of the New Testament</h3><p>Elizabeth’s blessing, Mary’s song and Zechariah’s song in the next scene are, Robertson says, “the first New Testament hymns,” all three spoken under the power of the Holy Spirit (" + c("Robertson","rwp",1079,"real poetry") + ").</p></div>");
+Scene.timeline("tl", [
+ {l:"Promise to Abraham", a:-2050, b:-2000},
+ {l:"Hannah’s song", a:-1100, b:-1100},
+ {l:"David and the Psalms", a:-1010, b:-970},
+ {l:"Isaiah", a:-740, b:-680},
+ {l:"Micah", a:-735, b:-700},
+ {l:"Mary’s song", a:-6, b:-5, k:"key"},
+], -2150, 50, [-2000, -1500, -1000, -500, 1]);
+
+// ---------- Structure ----------
+fill("structintro", "Plummer and Bruce divide the song into four stanzas (" + c("Plummer","plummer",8215,"four strophes") + "; " + c("Bruce","bruce",1257,"four strophes") + "). Godet describes how the voice rises and falls through them (" + c("Godet","godet1",4944,"Mary describes first") + ").");
+fill("strophes", [
+ ["var(--c1)", "Verses 46–48", "Me", "Her own joy and its cause: God looked at her low position. Godet: “a sweet and calm solemnity.”"],
+ ["var(--c2)", "Verses 49–50", "God", "Three things about him: he is mighty, his name is holy, his mercy lasts. Plummer calls it a triplet of power, holiness and mercy."],
+ ["var(--c3)", "Verses 51–53", "Them", "Three reversals: proud and humble, rulers and lowly, rich and hungry. Here the song reaches “its full height and energy.”"],
+ ["var(--c4)", "Verses 54–55", "Israel and Abraham", "God has taken his servant by the hand, as he promised. Godet: the song “returns to its nest”; this stanza is its amen."],
+].map(m => `<div class="step" style="--k:${m[0]}"><div class="v">${m[1]}</div><h3>${m[2]}</h3><p>${m[3]}</p></div>`).join(""));
+fill("structnote", "Others count three parts: for herself, against the oppressors, for Israel (" + c("Calvin","calvin1",2751,"three clauses") + "; " + c("Clarke","clarke",440,"three parts") + "; " + c("Edersheim","elt",9662,"1st stanza") + "). Either way the movement is the same. The lines come in pairs that repeat or oppose each other, the pattern of Old Testament poetry (" + c("Clarke","clarke",374,"hemistich") + "; " + c("Bruce","bruce",1208,"poetic parallelism") + "). Plummer on the triplets: " + c("Plummer","plummer",8343,"triplet") + ".");
+
+// ---------- Hannah and Mary ----------
+fill("hannahintro", "Hannah, long childless, was given a son, Samuel, and sang at the sanctuary in Shiloh (" + c("1 Samuel 2:1–10","sam1",167,"1 Samuel 2:1-10") + "). Clarke calls the Magnificat “a counterpart of the song of Hannah” (" + c("Clarke","clarke",372,"counterpart") + "); JFB says Hannah’s strain is “caught up, and just slightly modified” (" + c("JFB","jfb",215,"caught up") + "). Her name means “favour, grace” (" + c("Easton","easton",7834,"Favour, grace") + ").");
+Scene.rows("hannahrows", [
+ ["<b>Occasion</b>", "A barren woman is given a son", "A virgin is to bear a son"],
+ ["<b>Opening</b>", "“My heart exults in Yahweh”", "“My soul magnifies the Lord”"],
+ ["<b>God’s holiness</b>", "“There is no one as holy as Yahweh”", "“Holy is his name”"],
+ ["<b>The reversal</b>", "The full go hungry and the hungry are satisfied; the poor are lifted “to make them sit with princes”", "The hungry are filled and the rich sent away; princes come down and the lowly go up"],
+ ["<b>Tone</b>", "Begins with triumph over her enemies", "Calm; no enemy of her own is named"],
+ ["<b>Ending</b>", "“He will give strength to his king, and exalt the horn of his anointed”", "“to Abraham and his offspring forever”"],
+]);
+fill("hannahnote", "Both songs end on the Messiah. Easton notes that Hannah’s last line “contains the first designation of the Messiah under that name,” the anointed one (" + c("Easton","easton",7862,"designation of the Messiah") + "); JFB: “in both songs the strain dies away on Christ” (" + c("JFB","jfb",215,"strain dies away on Christ") + "). On the difference in tone, Godet says Hannah “surrenders herself completely to the feeling of personal triumph,” while Mary sings “with deep humility and holy restraint” (" + c("Godet","godet1",4962,"song of triumph") + "; " + c("Plummer","plummer",8094,"Song of Hannah") + "). Henry adds a second model some have seen: the song of Mary’s namesake Miriam at the Red Sea (" + c("Henry","henry",195,"Miriam") + ").");
+
+// ---------- Culture ----------
+Scene.cards("cult", [
+ ["Songs known by heart", "Godet: “every young Israelite knew by heart from childhood the songs of Hannah, Deborah, and David,” sang them on the road up to the feasts, and heard psalms at the daily sacrifices (" + c("Godet","godet1",4973,"knew by heart") + "). Plummer compares the poor of his own day who knew no book but the Bible and fell into its language in joy or grief (" + c("Plummer","plummer",8096,"From childhood") + ")."],
+ ["A betrothed girl on the road", "The journey took several days, so it needed arranging and an escort (" + c("Plummer","plummer",7950,"several days") + "). Farrar says only Mary’s unusual situation could have allowed “the violation of Jewish custom involved in the journey of a betrothed virgin” (" + c("Farrar","farrar",2921,"violation of Jewish custom") + "). Theophylact praises her that neither modesty nor “the rugged mountains” kept her from a pregnant relative (" + c("Catena","catena",405,"rugged mountains") + ")."],
+ ["The younger goes to the elder", "Mary was the younger, so she made the journey and gave the first greeting, though her child was the greater (" + c("Henry","henry",169,"fittest that Mary should take the journey") + "; " + c("Ambrose","catena",407,"the higher went to the lower") + "). Elizabeth, a priest’s wife and far older, honors the girl without envy (" + c("JFB","jfb",205,"superiority to envy") + ")."],
+ ["How they were related", "Mary was of David’s line; Elizabeth was a daughter of Aaron. Edersheim thinks they were related by blood through Mary’s mother, and that Mary’s family had lately held higher rank (" + c("Edersheim","elt",9169,"kinship with the Priesthood") + "). Easton says only that Mary was “connected by marriage with Elisabeth” (" + c("Easton","easton",11567,"connected by marriage") + ")."],
+ ["“Blessed among women”", "A Hebrew way of saying “most blessed of women” (" + c("Robertson","rwp",1065,"Hebraistic") + "; " + c("Farrar","farrar",2962,"preeminently blessed") + "). The same was said of Jael in Judges 5:24 (" + c("Barnes","barnes",329,"Jud 5:24") + "). Elizabeth’s loud cry was not because a wall stood between them, Henry says, but from “a transport” of joy (" + c("Henry","henry",185,"transport") + ")."],
+ ["Babies who answer before birth", "Edersheim notes a Jewish tradition that unborn infants in the womb answered “Amen” to the song of praise at the Red Sea, so a sign like John’s leap was “not quite strange to Jewish expectancy” (" + c("Edersheim","elt",9650,"Jewish tradition") + ")."],
+ ["The silent man in the house", "Zechariah is at home but cannot speak. Henry supposes he “kept his chamber” and saw no company, which is why Mary greets Elizabeth (" + c("Henry","henry",175,"kept his chamber") + ")."],
+ ["Names", "<i>Mary</i> is the Hebrew <i>Miriam</i> (" + c("Easton","easton",11562,"Hebrew Miriam") + "). <i>Elizabeth</i> means “God her oath” (" + c("Easton","easton",5749,"God her oath") + "), and the song ends on God keeping what he swore. “Servant” in verse 48 is the word for a female servant, a handmaid (" + c("Easton","easton",7827,"Servant") + ")."],
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Mary’s home in Galilee (1:26), where the journey starts. The sources put Elizabeth’s home from “upwards of seventy” miles away (" + c("Clarke","clarke",340,"upwards of seventy") + ") to “about 100 miles” (" + c("Easton","easton",11576,"about 100 miles") + "), depending on the town.", o:[10,4,"start"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"Not named in the scene; shown for scale. Calvin notes that the town was farther from Nazareth than Jerusalem was (" + c("Calvin","calvin1",2598,"name the city") + ").", o:[10,-6,"start"]},
+ {n:"Ain Karim?", lon:35.16, lat:31.77, r:"“Tradition names Ain Karim” (" + c("Farrar","farrar",2936,"Ain Karim") + "), a tradition older than the Crusades (" + c("Plummer","plummer",7984,"earlier than") + ").", o:[-10,14,"end"]},
+ {n:"Hebron?", lon:35.10, lat:31.53, r:"The chief priestly city of the hill country. Favored by Clarke, JFB, the Treasury and Godet (" + c("JFB","jfb",193,"probably Hebron") + "; " + c("Treasury","tsk",83,"most probably Hebron") + "; " + c("Godet","godet1",4809,"priestly city") + "). Farrar objects that Luke would have named so famous a place (" + c("Farrar","farrar",2929,"Hebron") + ").", o:[10,2,"start"]},
+ {n:"Juttah?", lon:35.09, lat:31.45, r:"A priestly town about 5½ miles south of Hebron (" + c("Easton","easton",10470,"Levitical city") + "). This reads “Judah” as the town’s name. Easton thinks it probable (" + c("Easton","easton",11574,"probably at Juttah") + "); Plummer calls it “precarious” (" + c("Plummer","plummer",7984,"precarious") + "); Godet notes that no manuscript supports it (" + c("Godet","godet1",4804,"corruption of Jutha") + ").", o:[-10,16,"end"]},
+], {}, "places");
+fill("geonote", "<b>The hill country</b> is the high ridge down the middle of the land, the watershed between the Mediterranean and the Dead Sea (" + c("Easton","easton",8358,"watershed") + "; " + c("JFB","jfb",189,"mountainous tract") + "; " + c("Farrar","farrar",2902,"Hill country") + "). Luke’s word for it appears only here and at 1:65 in the New Testament (" + c("Robertson","rwp",1048,"hill country") + "). <b>The town is unknown.</b> Barnes: “all is conjecture” (" + c("Barnes","barnes",315,"all is conjecture") + "). Plummer: “it is best to regard the place as an unknown town of Judah” (" + c("Plummer","plummer",7988,"unknown town of Judah") + "). The game should leave it unnamed, as Luke does.");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God turns things upside down.", "The center of the song is three reversals. JFB: this is “no capricious movement, but a great law of the kingdom of God” (" + c("JFB","jfb",215,"great law of the kingdom") + "). Godet: “a complete reversal of the human notions of greatness and meanness” (" + c("Godet","godet1",5144,"complete reversal") + "). Calvin: the world is not turned by the wheel of Fortune but by God’s providence (" + c("Calvin","calvin1",3064,"casteth down nobles") + "). Farrar sees here “more than one anticipation of the Beatitudes” (" + c("Farrar","farrar",3048,"anticipation") + "). Luke comes back to it in the blessings and woes (6:20–26), the rich fool (12:16–21), the rich man and Lazarus (16:19–31) and the Pharisee and the tax collector (18:14). <span class='flag'>The list of later passages is my observation</span>"],
+ ["It is all grace.", "Mary’s reason for joy is that God looked at her low position. Calvin: “by calling herself low she disclaims all merit” (" + c("Calvin","calvin1",2788,"disclaims all merit") + "). She calls God “my Savior”; Henry: “even the mother of our Lord had need of an interest in him as her Saviour” (" + c("Henry","henry",199,"had need of an interest in him") + "). Theophylact, in the Catholic tradition, says the same: she shows “that not for her own virtue is she to be pronounced blessed” (" + c("Catena","catena",497,"not for her own virtue") + ")."],
+ ["Faith is what is blessed.", "Elizabeth’s last word is “Blessed is she who believed,” which Robertson calls “the first beatitude in the New Testament” (" + c("Robertson","rwp",1075,"first beatitude") + "). JFB hears a “delicate contrast” with her own husband (" + c("JFB","jfb",209,"delicate contrast") + "); Farrar wonders if she had his silence in mind (" + c("Farrar","farrar",2977,"husband's doubt") + "). Ambrose: “Mary doubted not but believed” (" + c("Catena","catena",439,"doubted not but believed") + "). Jesus later says the same of his mother (11:27–28)."],
+ ["An unborn child is called “my Lord.”", "Olshausen, quoted by JFB: this only makes sense if Elizabeth was “enlightened to perceive the Messiah’s Divine nature” (" + c("JFB","jfb",205,"Olshausen") + "). Calvin reads it as one person in two natures (" + c("Calvin","calvin1",2649,"unity of person") + "). Barnes is more cautious: the word shows “great dignity and honour,” and how much more she understood cannot be known (" + c("Barnes","barnes",335,"great dignity and honour") + "). Robertson and Plummer point to David’s “my Lord” in Psalm 110:1 (" + c("Plummer","plummer",8031,"Ps. cx. 1") + ")."],
+ ["How to honor Mary: two readings of one verse.", "The Fathers in the Catena say Mary is “to be reverenced both by men and angels” (" + c("Theophylact","catena",421,"reverenced both by men and angels") + ") and call her “the Mother of the Word” and “the mother of God” (" + c("Athanasius","catena",485,"Mother of the Word") + "; " + c("Theophylact","catena",569,"mother of God") + "). The Protestant commentators answer that she is rightly called blessed, but that the text gives no ground for prayer to her or for titles such as “Queen of Heaven” (" + c("Calvin","calvin1",2811,"Papists") + "; " + c("Clarke","clarke",390,"Queen of Heaven") + "; " + c("Barnes","barnes",387,"does not warrant") + "; " + c("Robertson","rwp",1124,"very different thing") + "). Plummer and Farrar note that the phrase “Mother of God” is not in Scripture (" + c("Farrar","farrar",2972,"unknown to Scripture") + "). What the passage itself says is common ground: she is blessed, she is the mother of the Lord, and she gives all the credit to God. Calvin calls Elizabeth’s balance “the happy medium” (" + c("Calvin","calvin1",2632,"happy medium") + ")."],
+ ["Prophecy has started again.", "Elizabeth, then Mary, then Zechariah speak by the Spirit. Barnes: “the spirit of prophecy had not entirely ceased among the Jews” (" + c("Barnes","barnes",345,"had not entirely ceased") + "). Gregory notes that Elizabeth’s few words cover past, present and future (" + c("Catena","catena",447,"past, present, and future") + "). Clarke and Henry see Gabriel’s word about John, “filled with the Holy Spirit, even from his mother’s womb” (1:15), beginning to come true (" + c("Clarke","clarke",348,"accomplishment of the promise") + ")."],
+ ["God remembers.", "Calvin: “God has now granted the salvation which he had formerly promised to the holy fathers” (" + c("Calvin","calvin1",3084,"formerly") + "). Edersheim: the words of the song are “all of the old dispensation, but their music of the new,” and its favor runs “in golden line from the calling of Abraham” to the future now opening (" + c("Edersheim","elt",9292,"old dispensation") + ")."],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Did Mary make the song up, or was she quoting?", "Both. Almost every phrase comes from the Old Testament, yet no line is a straight quotation and the whole is new. She knew these songs by heart, as Jewish children did. Godet: she gives the old words “an entirely new meaning and a higher application,” as the prophets often did with earlier prophets. Robertson: “Every idea here occurs in the Old Testament, showing that Mary’s mind was full of the spiritual message of God’s word.”", c("Godet","godet1",4967,"borrowed biblical phrases") + "; " + c("Plummer","plummer",8096,"From childhood") + "; " + c("Robertson","rwp",1089,"Every idea here occurs") + "; " + c("Farrar","farrar",2991,"mosaic")],
+ ["Why does she say God “has scattered” and “has put down” when nothing had happened yet?", "Three explanations are offered. (1) She looks back at what God did in Israel’s past, for example against Egypt, Assyria and Babylon (Barnes). (2) She speaks as the prophets do, of the future as already done, because in the child she carries the reversal has begun (Plummer and Godet prefer this). (3) The verbs describe what God always does (Farrar and Bruce).", c("Barnes","barnes",417,"proud Assyrian") + "; " + c("Plummer","plummer",8332,"already accomplished") + "; " + c("Godet","godet1",5157,"already consummated") + "; " + c("Farrar","farrar",3075,"gnomic") + "; " + c("Bruce","bruce",1261,"gnomic")],
+ ["How did Elizabeth know?", "Luke says she was filled with the Holy Spirit. Zechariah could have told her in writing about their own son, and so that the Messiah was near, but not who his mother would be. Robertson: “Only by the help of the Holy Spirit could Elisabeth know that Mary was to be the mother of the Messiah.”", c("Robertson","rwp",1068,"mother of my Lord") + "; " + c("Henry","henry",177,"by a revelation") + "; " + c("Edersheim","elt",9280,"Virgin-Mother")],
+ ["Did the unborn John really recognize Jesus?", "The text says the baby leaped “for joy” and that Elizabeth understood it by the Spirit. Ambrose and Origen say John himself perceived his Lord. Calvin and Augustine are more careful: it is enough that the movement was the Spirit’s work, and Luke does not say the feeling was the child’s. Bruce would pass over the question “in respectful silence.” The Greek word is the one used of Jacob and Esau in Rebekah’s womb.", c("Ambrose","catena",413,"John first experienced the grace") + "; " + c("Origen","catena",417,"filled because of her son") + "; " + c("Calvin","calvin1",2605,"extraordinary occurrence") + "; " + c("Augustine","catena",435,"leaped for joy") + "; " + c("Bruce","bruce",1128,"commentators discuss") + "; " + c("JFB","jfb",201,"sympathetic emotion") + "; " + c("Henry","henry",179,"same word that is used by the LXX")],
+ ["Is this a song about politics or about the soul?", "The commentators say both, with different weight. Plummer: Mary “probably included the notion of external and political deliverance, but not to the exclusion of spiritual salvation,” and “the lowly” means first the oppressed poor. Henry and the Fathers read the proud Pharisees, the self-satisfied and the evil spirits brought down, and the spiritually hungry filled.", c("Plummer","plummer",8276,"political deliverance") + "; " + c("Plummer on v. 52","plummer",8366,"oppressed poor") + "; " + c("Henry","henry",211,"proud Pharisees") + "; " + c("Cyril","catena",545,"Scribes and Pharisees") + "; " + c("Basil","catena",555,"spiritually")],
+ ["Did Mary stay for John’s birth?", "Luke doesn’t say. Six months plus “about three” makes nine, so Origen, Ambrose, Bede, Calvin and Plummer think she stayed, and that Luke mentions her return first only to finish one story before starting the next. Edersheim thinks she left just before, to avoid the gathering of neighbors. Clarke and Henry report both views.", c("Plummer","plummer",8438,"waited until the birth") + "; " + c("Ambrose","catena",579,"until she had accomplished") + "; " + c("Calvin","calvin1",3220,"till the birth of the child") + "; " + c("Edersheim","elt",9318,"publicity") + "; " + c("Clarke","clarke",452,"a few days before the birth") + "; " + c("Henry","henry",221,"Lastly, Mary's return") + "; " + c("Farrar","farrar",3123,"nine months")],
+ ["Why did Mary go, and in such a hurry?", "Not from doubt. Gabriel had pointed her to Elizabeth as a sign, and Elizabeth was the one person who would understand. Calvin: to strengthen her faith and to celebrate God’s grace together. Edersheim: “the sign was at the same time a direction.” Ambrose: she went “rejoicing in the fulfillment of her wish.”", c("Calvin","calvin1",2583,"strengthen her faith") + "; " + c("Edersheim","elt",9269,"sign was at the same time a direction") + "; " + c("Henry","henry",173,"confirming of her faith") + "; " + c("Ambrose","catena",399,"gladly went forth") + "; " + c("Clarke","clarke",342,"earnestness")],
+ ["Are “soul” and “spirit” two different things here?", "Most say no: they are two words for the inner self in parallel lines, as Hebrew poetry does. JFB: “all that is within me.” Godet and Farrar do draw a distinction (soul as the seat of personal feeling, spirit as the point of contact with God), and Calvin a different one. Robertson doubts it should be pressed.", c("Bruce","bruce",1254,"synonyms") + "; " + c("Robertson","rwp",1106,"synonyms") + "; " + c("JFB","jfb",217,"all that is within me") + "; " + c("Godet","godet1",5035,"spirit") + "; " + c("Basil","catena",465,"soul and spirit")],
+]);
+
+// ---------- Prophecy ----------
+fill("ledgernote", "Clarke: by “mercy” Mary means “the covenant which God made with Abraham” (" + c("Clarke","clarke",438,"covenant which God made with Abraham") + "). Barnes cites Genesis 22:17–18 (" + c("Barnes","barnes",455,"Gen 22:17,18") + "); Theophylact quotes it (" + c("Catena","catena",569,"all the nations of the earth be blessed") + "); Henry adds the earlier promises back to Eden (" + c("Henry","henry",219,"tents of Shem") + "). Zechariah takes up the same oath in the next scene (1:73).");
+const ot = (name, key, line, kw) => "<br><span class='src'>" + c(name, key, line, kw) + "</span>";
+Scene.rows("callbacks", [
+ ["1:54–55", "Genesis 22:17–18" + ot("Genesis","gen",3289,"Genesis 22:16-18"), "The promise to Abraham and his offspring, now being kept", "Fulfillment"],
+ ["1:46–55", "1 Samuel 2:1–10" + ot("1 Samuel","sam1",167,"1 Samuel 2:1-10"), "Hannah’s song, the model for the whole", "Pattern"],
+ ["1:41, 44", "Genesis 25:22" + ot("Genesis","gen",3361,"Genesis 25:22"), "Greek Old Testament: “the babes leaped within her.” The same verb as John’s leap (" + c("Robertson","rwp",1059,"Leaped") + "; " + c("Farrar","farrar",2939,"unborn babes") + "). There the two struggle; here one greets the other with joy. <span class='flag'>The contrast is my observation</span>", "Allusion"],
+ ["1:47", "Habakkuk 3:18" + ot("Habakkuk","hab",77,"Habakkuk 3:18"), "“I will joy in God my Saviour”", "Allusion"],
+ ["1:48", "1 Samuel 1:11" + ot("1 Samuel","sam1",18,"1 Samuel 1:11"), "“Look upon the humiliation of thine handmaid”", "Allusion"],
+ ["1:49", "Psalm 111:9" + ot("Psalms","ps",3802,"Psalm 111:9"), "“His name is holy”", "Allusion"],
+ ["1:50", "Psalm 103:17" + ot("Psalms","ps",2929,"Psalm 103:17"), "Mercy from generation to generation on those who fear him", "Allusion"],
+ ["1:51", "Psalm 89:10" + ot("Psalms","ps",2402,"Psalm 89:9-10"), "Scattering enemies with a mighty arm", "Allusion"],
+ ["1:52", "Job 12:19" + ot("Job","job",255,"Job 12:19"), "Overthrowing the mighty. The index’s check file shows no support, but Plummer’s table has it (" + c("Plummer","plummer",8252,"Job xii. 19") + ").", "Allusion"],
+ ["1:52", "Job 5:11" + ot("Job","job",193,"Job 5:11"), "Exalting the lowly", "Allusion"],
+ ["1:53", "Psalm 107:9" + ot("Psalms","ps",3212,"Psalm 107:9-10"), "Filling the hungry with good things", "Allusion"],
+ ["1:54", "Isaiah 41:8–9" + ot("Isaiah","isa",2850,"Isaiah 41:8-9"), "Israel, God’s servant, taken hold of", "Allusion"],
+ ["1:55", "Micah 7:20" + ot("Micah","mic",402,"Micah 7:20"), "Mercy to Abraham, as sworn to the fathers", "Allusion"],
+ ["1:43", "2 Samuel 6:9" + ot("2 Samuel","sam2",48,"2 Samuel 6:9"), "“How could Yahweh’s ark come to me?” <span class='flag'>Questioned: see below</span>", "Pattern (index)"],
+ ["1:56", "2 Samuel 6:11" + ot("2 Samuel","sam2",89,"2 Samuel 6:11"), "The ark stays three months in a house. <span class='flag'>Questioned: see below</span>", "Pattern (index)"],
+ ["1:43", "Psalm 110:1" + ot("Psalms","ps",3529,"Psalm 110:1-4"), "“My Lord,” David’s title for the Messiah (" + c("Robertson","rwp",1068,"mother of my Lord") + "; " + c("Treasury","tsk",91,"Ps 110:1") + "; " + c("Henry","henry",187,"David in spirit") + ")", "Not yet in the index"],
+ ["1:48", "Genesis 30:13", "Leah: “the daughters will call me blessed” (" + c("Plummer","plummer",8296,"statement of fact") + "; " + c("Farrar","farrar",3052,"Leah") + ")", "Not yet in the index"],
+ ["1:42", "Judges 5:24", "“Blessed among women,” said of Jael (" + c("Barnes","barnes",329,"Jud 5:24") + "; " + c("Farrar","farrar",2964,"Jael") + "; " + c("Treasury","tsk",89,"Jud 5:24") + ")", "Not yet in the index"],
+ ["1:46, 49, 54", "Psalm 34:2–3; Deuteronomy 10:21; Psalm 98:3", "Further sources in the commentators’ lists (" + c("Barnes","barnes",369,"Ps 34:3") + "; " + c("Plummer","plummer",8146,"Deut. x. 21") + "; " + c("Plummer","plummer",8256,"xcviii. 3") + ")", "Not yet in the index"],
+]);
+fill("ark",
+ "<div><div class='lbl'>2 Samuel 6:9, 11 · David and the ark</div><div class='s'>“How could Yahweh’s ark <mark class='ot'>come to me</mark>?” … “Yahweh’s ark remained in Obed-Edom the Gittite’s house <mark class='ot'>three months</mark>; and Yahweh blessed Obed-Edom and all his house.”</div><p class='src'>" + c("2 Samuel 6:9","sam2",48,"2 Samuel 6:9") + " · " + c("2 Samuel 6:11","sam2",89,"2 Samuel 6:11") + "</p></div>"
+ + "<div><div class='lbl'>Luke 1:43, 56 · Elizabeth and Mary</div><div class='s'>“Why am I so favored, that the mother of my Lord should <mark class='ot'>come to me</mark>?” … “Mary stayed with her about <mark class='ot'>three months</mark>, and then returned to her house.”</div><p class='src'>" + c("Luke 1:43, 56","web",47) + "</p></div>");
+fill("arknote", "The project’s callback index links these verses, and the scene list calls it an early church reading: the ark carried God’s presence, and Mary carries the Lord. The wording is close on two points. But the index’s own check file lists no commentary support, and none of the ten commentaries on Luke in the archive mentions the ark at this passage, including the Church Fathers gathered in the Catena. Two details in the planning notes also lack support: the archive’s 2 Samuel file does not include David’s dancing before the ark, and Easton places Obed-Edom’s house “in Gath-rimmon,” not in the hill country (" + c("Easton","easton",1517,"Obed-edom") + "; " + c("JFB on 2 Samuel 6:11","sam2",113,"Gath-rimmon") + "). The game can offer it as an echo some readers notice. <span class='flag'>Not confirmed by the archive’s commentators</span>");
+Scene.rows("preds", [
+ ["1:45", "Elizabeth", "What the Lord told Mary will be fulfilled", "Luke 2:6–7, the birth. Plummer: only a small part of 1:31–33 had yet come about (" + c("Plummer","plummer",8080,"small portion") + ")."],
+ ["1:48", "Mary", "All generations will call her blessed", "It begins with Elizabeth (1:42, 45) and the woman in the crowd (11:27), and continues through church history. Farrar marvels at “the vast faith of the despised and persecuted Virgin of Nazareth” (" + c("Farrar","farrar",3053,"vast faith") + "). Theophylact: “not only Elisabeth, but also every nation that believed” (" + c("Catena","catena",491,"every nation that believed") + ")."],
+]);
+fill("prednote", "<b>Earlier predictions fulfilled here:</b> John “filled with the Holy Spirit, even from his mother’s womb” (1:15; " + c("Clarke","clarke",348,"accomplishment of the promise") + "), and the sign Gabriel gave Mary, Elizabeth’s pregnancy (1:36; " + c("Godet","godet1",4824,"first glance") + ").");
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The road south", "A short travel sequence from Nazareth into the Judean hills, several days long, to teach the shape of the land before later journeys. The town at the end stays unnamed."],
+ ["The greeting", "One line of greeting sets off everything: the leap, the Spirit, the loud cry. Played from Elizabeth’s side, the player learns who has arrived without being told."],
+ ["The song as a weaving", "Each line of the Magnificat is assembled from Old Testament threads the player has collected, Hannah’s song first. Finishing a line shows where its words came from."],
+ ["Hannah’s echo", "A flashback or side panel in Shiloh: Hannah praying, then singing. The two songs can be played against each other."],
+ ["The reversal ledger", "The three reversals of verses 51–53 open a list the player fills in through the Gospel: the blessings and woes, the rich fool, Lazarus, the Pharisee and the tax collector."],
+ ["Three quiet months", "Two women and a silent priest in one house. A place for conversation that teaches what each has been told, ending as John’s birth approaches."],
+ ["The ark, optional", "A discoverable note that sets 2 Samuel 6 beside this scene, labeled as an echo some readers see."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words, the first beatitude, “Mary is correct,” every idea from the Old Testament",
+ plummer:"The table of Old Testament sources, four stanzas, the tenses, the town, the three months",
+ godet1:"Tone of the two speeches, songs known by heart, Hannah compared, Hebron",
+ farrar:"Hill country, Juttah and Ain Karim, use in worship, cross-references",
+ bruce:"Stanzas, parallelism, the name Magnificat",
+ calvin1:"Why Mary went, grace and merit, providence, honoring Mary",
+ elt:"Mary and Joseph, the family tie, the Red Sea tradition, old words and new music",
+ easton:"Mary, Elisabeth, Hannah, Juttah, Hill, Ark, Handmaid",
+ henry:"The visit, Miriam and Hannah, “my Savior”",
+ jfb:"Hebron, Elizabeth’s lack of envy, the law of the kingdom",
+ clarke:"Hebron, poetry, three parts, Saul and David, the covenant with Abraham",
+ barnes:"Cross-references, “my Lord,” prophecy not ceased",
+ catena:"Ambrose, Origen, Theophylact, Chrysostom, Augustine, Athanasius, Gregory, Cyril, Basil",
+ tsk:"Cross-references for each verse",
+ sam1:"Hannah’s prayer and song", sam2:"David and the ark", gen:"The promise to Abraham; Jacob and Esau", ps:"Psalms 89, 103, 107, 110, 111",
+ job:"Job 5:11; 12:19", isa:"Israel my servant", mic:"Mercy to Abraham", hab:"God my Savior",
+ web:"The passage", kjv:"The passage", grc:"The passage in Greek",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

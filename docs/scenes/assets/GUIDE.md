@@ -20,6 +20,7 @@ The purpose: a game that teaches the whole Book of Luke, with its cultural, hist
 7. **Differing views:** give the main views fairly with who holds each, then say which the evidence favors. Catholic and Protestant readings both appear in the sources (Catena Aurea vs. Calvin, Henry); attribute them and don't take sides beyond what the text says.
 8. **Plain, concrete writing.** Short sentences. No hype. Spell out "Old Testament" in headings and prose (the table column "OT" is fine). Translate every Greek or Hebrew word. Write for a curious adult who has never studied the Bible.
 9. **Only touch your own two files.** Never edit shared files (`assets/`, `scenes.md`, the archive, tools), run git, or build the site.
+10. **Work alone and quietly.** Other writers are working on other scenes at the same time. Prefix every scratch file with your scene number (`s14_notes.py`). Do not use the Browser pane, start web servers, or run any git command (not even `git status`): the page is previewed and published centrally after you finish. Earlier scene files are finished work: read them for continuity, never edit them.
 
 ## 2. Where to find things
 

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 3 breakdown: The Annunciation to Mary</title>
+<meta name="description" content="Luke 1:26–38: Gabriel tells Mary she will bear the Son of the Most High. Step through the two announcements, to Zechariah and to Mary, side by side, and trace Gabriel's words back to God's promise to David.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: two announcements on parallel tracks. */
+#pic{--zc:var(--c1);--mc:var(--c3)}
+#pic .z{fill:var(--zc)}
+#pic .m{fill:var(--mc)}
+#pic .hd{font-weight:700;font-size:12.5px}
+#pic .say{font-size:12.5px}
+#pic .leg{font-size:11px;opacity:.8}
+#pic .trk{stroke-width:3;stroke-linecap:round;fill:none}
+#pic .trk.z{stroke:var(--zc)}
+#pic .trk.m{stroke:var(--mc)}
+#pic .tie{stroke:currentColor;stroke-width:1.5;opacity:.45}
+#pic .st{stroke-width:2.5;fill:light-dark(#f3ecdc,#221c14)}
+#pic .st.z{stroke:var(--zc)}
+#pic .st.m{stroke:var(--mc)}
+#pic .num{font-size:12px;font-weight:700;text-anchor:middle}
+#pic .sym{font-size:13px;font-weight:700;text-anchor:middle}
+#pic .symbg{fill:light-dark(#f3ecdc,#221c14)}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{fill-opacity:.14;stroke-opacity:1}
+#pic .pick.on .st.z{fill:var(--zc)}
+#pic .pick.on .st.m{fill:var(--mc)}
+#pic .pick.on .num{fill:light-dark(#fff,#1a150f)}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:2px 0 10px}
+.duo>span{display:block;border-top:4px solid var(--k);padding-top:6px;font-family:"EB Garamond",serif;font-size:17.5px;line-height:1.3}
+.duo b{display:block;font:700 11.5px Inter,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+.rel{display:inline-block;font:700 12px Inter,sans-serif;padding:1px 8px;border-radius:20px;border:1px solid var(--red);color:var(--red);margin-right:6px}
+.match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 18px;margin-top:14px}
+.match>div{padding:10px 0;border-top:1px solid var(--rule);font-family:"EB Garamond",serif;font-size:19px;line-height:1.35}
+.match .h{font:700 13px Inter,sans-serif;color:var(--mute);border-top:0}
+.match small{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 3 of 94</p>
+   <h1>The throne promised to David is offered in a village no prophet ever named</h1>
+   <p class="lede">Six months after he stood in the Temple, Gabriel is sent to Nazareth, to a young woman engaged to a carpenter. Her son will be the Son of the Most High and will reign forever. She asks how, hears the answer, and says yes.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 1:26–38</dd>
+    <dt>Setting</dt><dd>A house in Nazareth, in the hills of Lower Galilee</dd>
+    <dt>People</dt><dd>Mary, betrothed to Joseph; the angel Gabriel</dd>
+    <dt>When</dt><dd>The sixth month of Elizabeth's pregnancy, about 6–5 BC, under Herod the Great</dd>
+    <dt>Fulfills</dt><dd>2 Samuel 7:12–16 and Isaiah 9:6–7 (David's throne); Isaiah 7:14 (the virgin conceives)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The two announcements, to Zechariah and to Mary, compared beat by beat">
+    <svg id="pic" viewBox="0 0 360 206" role="group" aria-label="Two parallel tracks with eight stops each. The top track is Gabriel's announcement to Zechariah, the bottom track his announcement to Mary. Select a stop to compare the two."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#word">One word, two readings</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Luke builds this scene on the pattern of the last one: the same angel, fear, "Don't be afraid," a son, a name, a question, an answer. The pattern is there so that the differences stand out. One note on the wording: "Blessed are you among women" (v. 28) follows the majority of manuscripts; the oldest copies have it only at v. 42, where Elizabeth says it (<a class="cite" data-src="rwp" data-line="970" data-k="oldest MSS">Robertson</a>; <a class="cite" data-src="plummer" data-line="7581" data-k="interpolation">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>26</b>Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee named Nazareth, <b>27</b>to a virgin pledged to be married to a man whose name was Joseph, of David’s house. The virgin’s name was Mary. <b>28</b>Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!” <b>29</b>But when she saw him, she was greatly troubled at the saying, and considered what kind of salutation this might be. <b>30</b>The angel said to her, “Don’t be afraid, Mary, for you have found favor with God. <b>31</b>Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’ <b>32</b>He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, <b>33</b>and he will reign over the house of Jacob forever. There will be no end to his Kingdom.” <b>34</b>Mary said to the angel, “How can this be, seeing I am a virgin?” <b>35</b>The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God. <b>36</b>Behold, Elizabeth your relative also has conceived a son in her old age; and this is the sixth month with her who was called barren. <b>37</b>For nothing spoken by God is impossible.” <b>38</b>Mary said, “Behold, the servant of the Lord; let it be done to me according to your word.” Then the angel departed from her.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="30-L42">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>26</b>And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth, <b>27</b>To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin’s name was Mary. <b>28</b>And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women. <b>29</b>And when she saw him, she was troubled at his saying, and cast in her mind what manner of salutation this should be. <b>30</b>And the angel said unto her, Fear not, Mary: for thou hast found favour with God. <b>31</b>And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. <b>32</b>He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: <b>33</b>And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end. <b>34</b>Then said Mary unto the angel, How shall this be, seeing I know not a man? <b>35</b>And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God. <b>36</b>And, behold, thy cousin Elisabeth, she hath also conceived a son in her old age: and this is the sixth month with her, who was called barren. <b>37</b>For with God nothing shall be impossible. <b>38</b>And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="30-L42">Source text</a> · <a class="cite" data-src="grc" data-line="30-L42">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 26–27</div><h3>Sent</h3><p>God sends Gabriel to Nazareth, to a virgin betrothed to Joseph, a descendant of David. Luke gives her name last: Mary.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 28–33</div><h3>Greeted and told</h3><p>"Rejoice, you highly favored one!" She is troubled. Then the message: a son named Jesus, Son of the Most High, on David's throne forever.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 34–37</div><h3>Asked and answered</h3><p>"How can this be?" The Holy Spirit will come on her. As a sign, her relative Elizabeth is six months pregnant. Nothing God says is impossible.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 38</div><h3>Yes</h3><p>"Behold, the servant of the Lord; let it be done to me according to your word." The angel leaves.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>David's throne had been empty for centuries when Gabriel promised it</h2>
+ <div class="two">
+  <div><h3>A promise with nothing to show for it</h3>
+   <p>God promised David a son whose throne would last forever, about 1000 BC. By Mary's day no descendant of David had reigned for centuries, and the kingdom belonged to Herod (<a class="cite" data-src="catena" data-line="327" data-k="transferred to Herod">Basil in the Catena</a>). Calvin says Mary "might instantly have objected, where was that throne of David?" (<a class="cite" data-src="calvin1" data-line="2311" data-k="where was that throne">Calvin</a>). <span class="flag">Not from the archive</span> The last king of David's line lost the throne in 586 BC.</p>
+   <p>The royal family itself had sunk. Joseph and Mary were both "of the royal lineage of David," and "extremely poor": at the Temple they brought the offering of the poor, two birds (<a class="cite" data-src="elt" data-line="9167" data-k="royal">Edersheim</a>; <a class="cite" data-src="elt" data-line="9174" data-k="extremely">Edersheim</a>; <a class="cite" data-src="web" data-line="111">Luke 2:24</a>).</p></div>
+  <div><h3>Expected, but not like this</h3>
+   <p>A devout Jew would have found "nothing strange" in the hope itself (<a class="cite" data-src="elt" data-line="9224" data-k="nothing strange">Edersheim</a>). Even a name given before birth had precedent: the rabbis counted six, "Isaac, Ishmael, Moses, Solomon, Josiah, and the Name of the Messiah" (<a class="cite" data-src="elt" data-line="9236" data-k="six">Edersheim</a>).</p>
+   <p>The surprise was the address. A Messiah who was "the offspring of a Virgin in Galilee betrothed to a humble workman... could never have been conceived by contemporary Judaism" (<a class="cite" data-src="elt" data-line="9021" data-k="betrothed to a humble workman">Edersheim</a>).</p>
+   <p><b>When.</b> Luke dates the scene by Elizabeth's pregnancy (<a class="cite" data-src="jfb" data-line="139" data-k="sixth month">JFB</a>). That puts it about 6–5 BC. Edersheim's attempt at an exact date comes with his own warning that "absolute reliance cannot be placed on such calculations" (<a class="cite" data-src="elt" data-line="72806" data-k="absolute reliance">Edersheim</a>).</p></div>
+ </div>
+ <h3>Timeline (dates approximate)</h3>
+ <div class="tl" id="tl"></div><div class="axis"><span></span><div class="ticks" id="tl-ticks"></div></div>
+ <p class="src">Old Testament dates follow the project's conservative dating framework. <span class="flag">Not from the archive</span> The end of David's line on the throne (586 BC).</p>
+ <div class="two">
+  <div><h3>Only Mary could have told it</h3>
+   <p>No one else was in the room. Edersheim concludes the account "must have been derived from the personal recollections of the Virgin-Mother" (<a class="cite" data-src="elt" data-line="9635" data-k="personal recollections">Edersheim</a>); Luke twice says she kept these things in her heart (<a class="cite" data-src="web" data-line="106">2:19</a>; <a class="cite" data-src="web" data-line="138">2:51</a>). Farrar contrasts Luke's "noble simplicity" with the later apocryphal gospels, which fill the room with light and make Mary used to angels (<a class="cite" data-src="farrar" data-line="2860" data-k="noble">Farrar</a>).</p></div>
+  <div><h3>What only Luke has</h3>
+   <p>Matthew tells the event from Joseph's side: an angel in a dream, the same name, and Isaiah 7:14 quoted outright (Matt 1:18–25) (<a class="cite" data-src="barnes" data-line="251" data-k="angel to Joseph">Barnes</a>; <a class="cite" data-src="plummer" data-line="7646" data-k="revealed independently">Plummer</a>). Mary's side, and her home in Nazareth before the birth, are "narrated by St Luke alone" (<a class="cite" data-src="farrar" data-line="2742" data-k="narrated by St Luke alone">Farrar</a>). <span class="flag">Not from the archive</span> Mark and John have no birth story.</p></div>
+ </div>
+</div></section>
+
+<section id="word" class="band"><div class="wrap">
+ <h2>"Highly favored" or "full of grace"? One Greek word, two readings</h2>
+ <p>The angel calls Mary <i>kecharitōmenē</i>. It is a passive form of the verb "to show grace": "one who has been shown grace" (<a class="cite" data-src="rwp" data-line="964" data-k="Highly favoured">Robertson</a>). With the greeting <i>chaire</i> ("rejoice") it makes a play on words (<a class="cite" data-src="plummer" data-line="7556" data-k="Note the alliteration">Plummer</a>). The verb appears in only one other place in the New Testament, Ephesians 1:6, where Paul uses it of all believers (<a class="cite" data-src="bruce" data-line="852" data-k="Hellenistic">Bruce</a>). The Latin Bible translated it <i>gratia plena</i>, "full of grace," and Christians have read that phrase in two ways.</p>
+ <div class="pair">
+  <div style="--k:var(--c1)"><div class="lbl">The Catholic reading · the Fathers in Aquinas' <i>Catena Aurea</i></div>
+   <div class="s">"To others, grace comes in part; into Mary at once the fullness of grace wholly infused itself."</div>
+   <p>So Jerome (<a class="cite" data-src="catena" data-line="273" data-k="fullness of grace">Catena</a>). On this reading the word describes Mary herself as filled with grace. The prayer "Hail Mary" begins with Gabriel's words here and Elizabeth's in v. 42; its closing request, "pray for us sinners," was added in the fifteenth century and authorized in 1568 (<a class="cite" data-src="plummer" data-line="7559" data-k="liturgical address">Plummer</a>; <a class="cite" data-src="plummer" data-line="7623" data-k="added in the fifteenth">Plummer</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">The Protestant reading · Calvin, Henry, JFB</div>
+   <div class="s">The participle "denotes the undeserved favor of God."</div>
+   <p>So Calvin (<a class="cite" data-src="calvin1" data-line="2039" data-k="undeserved favor">Calvin</a>). Henry: it means "the singular favour done her," given "not for personal merit, but purely for the sake of free grace" (<a class="cite" data-src="henry" data-line="128" data-k="free grace">Henry</a>). JFB calls "full of grace" a mistranslation (<a class="cite" data-src="jfb" data-line="145" data-k="only once used elsewhere">JFB</a>). Calvin and Henry also object to turning a greeting into a prayer addressed to Mary (<a class="cite" data-src="calvin1" data-line="2060" data-k="changed this salutation">Calvin</a>; <a class="cite" data-src="henry" data-line="134" data-k="ten times repeated">Henry</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Where they meet</h3>
+   <p>Plummer, quoted by Robertson: "full of grace" is "right, if it means 'full of grace which thou hast received'; wrong, if it means 'full of grace which thou hast to bestow'" (<a class="cite" data-src="rwp" data-line="967" data-k="gratiae plena">Robertson</a>; <a class="cite" data-src="plummer" data-line="7568" data-k="too indefinite">Plummer</a>). Bengel's summary is repeated by four of our sources: "Not a mother of grace, but a daughter" (<a class="cite" data-src="farrar" data-line="2751" data-k="daughter">Farrar</a>; <a class="cite" data-src="elt" data-line="9601" data-k="Bengel aptly">Edersheim</a>).</p></div>
+  <div><h3>What the text itself says</h3>
+   <p>The form is passive: grace was given to her. Verse 30 explains it: "you have found favor with God," a phrase used of one to whom favor "has been freely offered" (<a class="cite" data-src="plummer" data-line="7574" data-k="It is because the Lord">Plummer</a>; <a class="cite" data-src="calvin1" data-line="2096" data-k="freely offered">Calvin</a>). Both traditions agree Mary received this grace from God and is rightly called blessed (<a class="cite" data-src="web" data-line="52">1:48</a>). They differ on what follows from it, and this verse does not settle that.</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Betrothal was binding, so Mary's "yes" put everything at risk</h2>
+ <div class="two">
+  <div><h3>More than an engagement</h3>
+   <p>A betrothal was made before witnesses, by a spoken formula with the gift of "a piece of money, however small," or by a written document (<a class="cite" data-src="elt" data-line="9179" data-k="two modes of betrothal">Edersheim</a>; <a class="cite" data-src="esocial" data-line="4118" data-k="piece of money">Edersheim, <i>Sketches</i></a>). "From that moment Mary was the betrothed wife of Joseph; their relationship as sacred, as if they had already been wedded." Only divorce could end it, and unfaithfulness "would be treated as adultery" (<a class="cite" data-src="elt" data-line="9193" data-k="treated as adultery">Edersheim</a>; <a class="cite" data-src="esocial" data-line="4050" data-k="treated as if she were actually">Edersheim, <i>Sketches</i></a>).</p>
+   <p>The bride stayed in her parents' home in the meantime, commonly for a year (<a class="cite" data-src="plummer" data-line="7530" data-k="betrothal and marriage was commonly">Plummer</a>; <a class="cite" data-src="rwp" data-line="961" data-k="Betrothal usually">Robertson</a>; <a class="cite" data-src="calvin1" data-line="2022" data-k="keep their daughters">Calvin</a>). The law's penalty for a betrothed woman's unfaithfulness was death (Deut 22:23–24) (<a class="cite" data-src="plummer" data-line="7532" data-k="unfaithfulness on her part">Plummer</a>).</p></div>
+  <div><h3>What she stood to lose</h3>
+   <p>"Mary must have known how her social position and her relations with Joseph would be affected by her being with child before her marriage" (<a class="cite" data-src="plummer" data-line="7844" data-k="her social position">Plummer</a>). Henry: "She objects not the danger of spoiling her marriage, and blemishing her reputation, but leaves the issue with God" (<a class="cite" data-src="henry" data-line="158" data-k="blemishing her reputation">Henry</a>). Edersheim calls it accepting "what her heart would feel hardest to bear" (<a class="cite" data-src="elt" data-line="9632" data-k="incurring suspicion">Edersheim</a>).</p>
+   <p><b>"Servant of the Lord."</b> The Greek <i>doulē</i> means a female slave. "In an age in which almost all servants were slaves," our softer word hardly existed (<a class="cite" data-src="plummer" data-line="7834" data-k="bondmaid">Plummer</a>). Ambrose: "She calls herself His handmaid, who is chosen to be His mother" (<a class="cite" data-src="catena" data-line="385" data-k="chosen to be His mother">Catena</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Galilee was looked down on</h3>
+   <p>Judea's religious leaders spoke of Galilee with "unmitigated contempt"; even its accent was a joke (<a class="cite" data-src="elt" data-line="9012" data-k="unmitigated contempt">Edersheim</a>). Henry calls it "a remote corner of the country, and in no reputation for religion or learning" (<a class="cite" data-src="henry" data-line="124" data-k="remote corner">Henry</a>). Yet Galilean home life was simpler than Judea's, and "the purity of betrothal in Galilee was less likely to be sullied" (<a class="cite" data-src="elt" data-line="9151" data-k="purity of betrothal">Edersheim</a>).</p></div>
+  <div><h3>Why betrothed, and not simply unmarried?</h3>
+   <p>Luke gives no reason; the commentators offer several. Ambrose: to shield her from shame and make Joseph a witness to her purity (<a class="cite" data-src="catena" data-line="253" data-k="espoused, as well as a virgin">Catena</a>). Origen: to hide the birth from the devil (<a class="cite" data-src="catena" data-line="255" data-k="It was right that the conception">Catena</a>). Calvin rejects Origen and calls the marriage "a veil held out before the eyes of the world" until the right time (<a class="cite" data-src="calvin1" data-line="2004" data-k="veil held out">Calvin</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Nazareth was obscure, but the world's roads ran past its door</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Mount Tabor, the Sea of Galilee, Acco, Jerusalem and the Judean hill country, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The line is the caravan road Edersheim describes from Acco through Nazareth toward the lake. <span class="flag">Not from the archive</span> The coordinates.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">0</div><p>mentions of Nazareth in the Old Testament or in Josephus (<a class="cite" data-src="plummer" data-line="7477" data-k="mentioned neither in O.T.">Plummer</a>; <a class="cite" data-src="easton" data-line="12698" data-k="not mentioned in the Old Testament">Easton</a>)</p></div>
+  <div style="--k:var(--c2)"><div class="big">15</div><p>hilltops ringing the town "as in an amphitheatre" (<a class="cite" data-src="elt" data-line="9052" data-k="fifteen hill-tops">Edersheim</a>)</p></div>
+  <div style="--k:var(--c3)"><div class="big">30 miles</div><p>the view in three directions from the rim: "a map of Old Testament history" (<a class="cite" data-src="smith" data-line="19084" data-k="thirty miles">Smith</a>)</p></div>
+  <div style="--k:var(--c4)"><div class="big">3 days</div><p>the journey north from Jerusalem (<a class="cite" data-src="godet1" data-line="4413" data-k="three days">Godet</a>)</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Gabriel's five lines repeat God's promise to David almost phrase by phrase</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Samuel 7:13–14, 16 · c. 1000 BC</span><q>I will establish the throne of his kingdom forever. I will be his father, and he will be my son... Your throne will be established forever.</q></div>
+  <div class="mid"><div class="arrow">→</div>About a thousand years, most of them with no king of David's line</div>
+  <div class="end"><span class="r">Luke 1:32–33</span><q>He will be called the Son of the Most High. The Lord God will give him the throne of his father David... There will be no end to his Kingdom.</q></div>
+ </div>
+ <p>"The language of II Sam. 7:14 and Isa. 9:7 is combined here" (<a class="cite" data-src="rwp" data-line="1005" data-k="II Sam. 7:14">Robertson</a>). Line by line, with the shared words marked:</p>
+ <div class="match">
+  <div class="h">Gabriel to Mary (Luke 1:32–33)</div><div class="h">The Old Testament promise</div>
+  <div>"He will be called <mark class="ot">the Son</mark> of the Most High"</div><div>"I will be his father, and he will be <mark class="ot">my son</mark>" <small>2 Samuel 7:14</small></div>
+  <div>"The Lord God will give him <mark class="ot">the throne</mark> of his father <mark class="ot">David</mark>"</div><div>"on <mark class="ot">David’s throne</mark>, and on his kingdom, to establish it" <small>Isaiah 9:7</small></div>
+  <div>"He will reign over <mark class="ot">the house</mark> of Jacob <mark class="ot">forever</mark>"</div><div>"Your <mark class="ot">house</mark> and your kingdom will be made sure <mark class="ot">forever</mark>" <small>2 Samuel 7:16</small></div>
+  <div>"There will be <mark class="ot">no end</mark> to his Kingdom"</div><div>"Of the increase of his government and of peace there shall be <mark class="ot">no end</mark>" <small>Isaiah 9:7</small></div>
+  <div>"You will <mark class="ot">conceive</mark> in your womb and give birth to <mark class="ot">a son</mark>, and shall name him" (v. 31)</div><div>"The virgin will <mark class="ot">conceive</mark>, and bear <mark class="ot">a son</mark>, and shall call his name Immanuel" <small>Isaiah 7:14</small></div>
+  <div>"Nothing spoken by God is <mark class="ot">impossible</mark>" (v. 37)</div><div>"Shall anything be <mark class="ot">impossible</mark> with the Lord?" <small>Genesis 18:14, Greek Old Testament</small></div>
+ </div>
+ <p class="src">Old Testament text: <a class="cite" data-src="sam2" data-line="129" data-k="2 Samuel 7:12-16">2 Samuel 7:12–16</a> · <a class="cite" data-src="isa" data-line="914" data-k="Isaiah 9:6-7">Isaiah 9:6–7</a> · <a class="cite" data-src="isa" data-line="715" data-k="Isaiah 7:14">Isaiah 7:14</a> · <a class="cite" data-src="gen" data-line="2699" data-k="Genesis 18:14">Genesis 18:14</a></p>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Isaiah 7:14: two conservative readings</h3>
+   <p>Henry takes it as a direct prediction: the Messiah "shall be born of a virgin" (<a class="cite" data-src="isa" data-line="747" data-k="born of a virgin">Henry on Isaiah</a>). JFB sees a nearer, partial fulfillment in a child of Isaiah's day, with words chosen so that they find their "fullest, most appropriate, and exhaustive accomplishment" in Christ (<a class="cite" data-src="isa" data-line="761" data-k="exhaustive accomplishment">JFB on Isaiah</a>). Both hold that Isaiah, about 700 years earlier, foretold the virgin birth. Luke does not quote the verse by name; Matthew does.</p></div>
+  <div><h3>The barren women were the rehearsal</h3>
+   <p>Lightfoot, reported by Henry: all the Old Testament stories of barren women bearing children "were designed to prepare the world for the belief of a virgin's bearing a son" (<a class="cite" data-src="henry" data-line="156" data-k="Dr. Lightfoot thinks">Henry</a>). Scene 2 was the last of those stories. This scene is what they pointed to.</p></div>
+ </div>
+ <h3>All the callbacks</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Predictions made in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Given</th><th>Prediction</th><th>Fulfilled</th></tr></thead>
+  <tbody id="preds"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Six months after announcing John, Gabriel is sent to Mary, a betrothed young woman in Nazareth, a town the Old Testament never mentions.</li>
+  <li>Her son will be given the throne God promised to David about a thousand years earlier, and his kingdom will never end.</li>
+  <li>He will be conceived by the Holy Spirit without a human father, and so will be called the Son of God. Isaiah had spoken of a virgin who would conceive.</li>
+  <li>The two announcements run in parallel so the contrasts show: Temple and village, old priest and young woman, a great prophet and the Son of the Most High, doubt and trust.</li>
+  <li>Betrothal was legally binding. Mary's "yes" put her marriage and her name at risk, and she gave it anyway.</li>
+  <li>"Highly favored" means she received grace. Catholics and Protestants read the word differently; the player should know both readings and what the Greek says.</li>
+  <li>"Nothing spoken by God is impossible" is the line God spoke about Sarah, now said about a greater birth.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 1:26–38, especially the age and legal standing of a betrothed girl in first-century Galilee, the size of Nazareth, the sense of <i>kecharitōmenē</i>, how Isaiah 7:14 is fulfilled (direct or double), and whether "overshadow" alludes to Exodus 40. Evidence Unseen's pages on Isaiah 7:14 and the virgin birth should be read and linked; they have not been fetched.</li>
+  <li><b>From my own knowledge, not the archive:</b> the date 586 BC for the end of David's line on the throne; that Mark and John have no birth story; that the vow reading of v. 34 is widely held in Catholic tradition; the map coordinates; the fit of Judges 13:5 with 1:31; and adding 1:35 to the predictions.</li>
+  <li><b>Dating:</b> Plummer, Godet and Farrar are used for exegesis only. Their remarks on when Luke was written are left out.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="03-annunciation-to-mary.md">Scene 3 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 3. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece: two announcements, beat by beat ----------
+const Z = "--k:var(--c1)", M = "--k:var(--c3)";
+const duo = (zr, zt, mr, mt) => `<span class="duo"><span style="${Z}"><b>Zechariah · ${zr}</b>${zt}</span><span style="${M}"><b>Mary · ${mr}</b>${mt}</span></span>`;
+const REL = { same: ["=", "Same pattern"], diff: ["≠", "Different"], more: ["▲", "Greater"] };
+const beats = [
+ {t:"The place", r:"diff", z:"In the Holy Place, at the altar of incense", m:"Indoors, in a village in Galilee",
+  h:"From the Temple to a village house",
+  p: duo("1:9–11", "A priest on duty in “the temple of the Lord,” beside the altar of incense, with a crowd praying outside.", "1:26–27", "“A city of Galilee named Nazareth.” A betrothed girl at home. No crowd.") + `Calvin notes that God made the herald's announcement more public than his own Son's.`,
+  s: c("Edersheim","elt",8991,"FROM the Temple to Nazareth") + " · " + c("Calvin","calvin1",1979,"more illustrious") + " · " + c("Godet","godet1",4354,"seclusion of private")},
+ {t:"The greeting", r:"diff", z:"The angel appears and says nothing", m:"“Rejoice, you highly favored one!”",
+  h:"Only Mary is greeted",
+  p: duo("1:11", "“An angel of the Lord appeared to him, standing on the right side of the altar.” No greeting.", "1:28", "“Rejoice, you highly favored one! The Lord is with you.”") + `Ambrose calls it a “new form of blessing, unheard of before.” “The Lord is with you” is what the angel said to Gideon.`,
+  s: c("Ambrose in the Catena","catena",283,"new form of blessing") + " · " + c("Henry","henry",130,"raised the faith of Gideon") + " · " + c("Luke 1:11","web",15)},
+ {t:"Fear", r:"same", z:"Troubled; “fear fell upon him”", m:"“Greatly troubled at the saying”",
+  h:"Both are shaken",
+  p: duo("1:12", "“Zacharias was troubled when he saw him, and fear fell upon him.”", "1:29", "“She was greatly troubled at the saying, and considered what kind of salutation this might be.”") + `Luke's word for Mary is the stronger one. It was the words more than the sight that startled her, and she kept thinking them through.`,
+  s: c("Plummer","plummer",7591,"stronger than") + " · " + c("Edersheim","elt",9208,"startled the maiden") + " · " + c("Robertson","rwp",975,"upset and puzzled") + " · " + c("Luke 1:12","web",16)},
+ {t:"“Don't be afraid”", r:"same", z:"“Your request has been heard” · John", m:"“You have found favor” · Jesus",
+  h:"The same comfort, and a name for each son",
+  p: duo("1:13", "“Don’t be afraid, Zacharias, because your request has been heard... you shall call his name John.”", "1:30–31", "“Don’t be afraid, Mary, for you have found favor with God... and shall name him ‘Jesus.’”") + `Zechariah had prayed for a son. Mary had asked for nothing: to “find favor” is said of one to whom it is freely offered. Jesus is the Greek form of Joshua, “the LORD saves.”`,
+  s: c("Calvin","calvin1",2096,"freely offered") + " · " + c("Easton","easton",9523,"Greek form of the Hebrew name Joshua") + " · " + c("Luke 1:13","web",17)},
+ {t:"The child", r:"more", z:"“Great in the sight of the Lord”", m:"“Great... the Son of the Most High”",
+  h:"A great prophet, and a king without end",
+  p: duo("1:15–17", "“He will be great in the sight of the Lord... He will go before him in the spirit and power of Elijah.”", "1:32–33", "“He will be great and will be called the Son of the Most High... There will be no end to his Kingdom.”") + `Ambrose: John is great “as of a great man,” Christ “as of the great God.” John goes before; Jesus is the one he goes before.`,
+  s: c("Ambrose in the Catena","catena",317,"great man") + " · " + c("Calvin","calvin1",2147,"Baptist is great in his own class") + " · " + c("Plummer","plummer",7653,"very different from the") + " · " + c("Luke 1:15–17","web","19-L21")},
+ {t:"The question", r:"diff", z:"“How can I be sure of this?”", m:"“How can this be?”",
+  h:"One asks for proof, the other asks how",
+  p: duo("1:18", "“How can I be sure of this? For I am an old man, and my wife is well advanced in years.”", "1:34", "“How can this be, seeing I am a virgin?”") + `Most of the sources see doubt in the first and faith in the second. Calvin is less sure Mary was free of fault, but grants she “readily embraced the promise.”`,
+  s: c("JFB","jfb",157,"not the unbelief of Zacharias") + " · " + c("Plummer","plummer",7695,"She does not ask for proof") + " · " + c("Farrar","farrar",2811,"village maiden") + " · " + c("Calvin","calvin1",2296,"narrow limits") + " · " + c("Luke 1:18","web",22)},
+ {t:"The sign", r:"diff", z:"Struck silent until the birth", m:"Elizabeth, six months pregnant",
+  h:"A sign that rebukes, and a sign that helps",
+  p: duo("1:19–20", "“I am Gabriel... you will be silent and not able to speak... because you didn’t believe my words.”", "1:35–37", "“The Holy Spirit will come on you... Elizabeth your relative also has conceived a son in her old age.”") + `“Mary, who did not ask for one, receives a more gracious sign than Zacharias, who demanded it.”`,
+  s: c("Plummer","plummer",7780,"more gracious sign") + " · " + c("JFB","jfb",175,"unsought sign") + " · " + c("Chrysostom in the Catena","catena",375,"recent event") + " · " + c("Luke 1:20","web",24)},
+ {t:"The ending", r:"diff", z:"Comes out unable to speak", m:"“Let it be done to me”",
+  h:"Silence, and a spoken yes",
+  p: duo("1:22–23", "“When he came out, he could not speak to them... He continued making signs to them, and remained mute.”", "1:38", "“Behold, the servant of the Lord; let it be done to me according to your word.”") + `A Greek writer in the Catena praises her for “equally avoiding both the heedlessness of Eve and the disobedience of Zacharias.” Elizabeth will soon say, “Blessed is she who believed.”`,
+  s: c("Catena","catena",387,"heedlessness of Eve") + " · " + c("Plummer","plummer",7842,"expression of submission") + " · " + c("Luke 1:22","web",26) + " · " + c("Luke 1:45","web",49)},
+];
+
+const pic = Scene.$("pic"), X = i => 24 + i * 44.5, ZY = 58, MY = 128;
+pic.innerHTML =
+ `<text class="hd z" x="6" y="13">Zechariah · the Temple, Jerusalem</text><text class="say" id="zsay" x="6" y="30"></text>` +
+ `<path class="trk z" d="M${X(0)},${ZY} H${X(7)}"/><path class="trk m" d="M${X(0)},${MY} H${X(7)}"/>` +
+ beats.map((b, i) => `<g class="pick" data-i="${i}" tabindex="0" role="button" aria-label="Beat ${i + 1} of 8: ${b.t}. ${REL[b.r][1]}."><rect class="hl" x="${X(i) - 20}" y="${ZY - 20}" width="40" height="${MY - ZY + 40}" rx="9"/><line class="tie" x1="${X(i)}" y1="${ZY + 13}" x2="${X(i)}" y2="${MY - 13}"/><circle class="symbg" cx="${X(i)}" cy="${(ZY + MY) / 2}" r="9"/><text class="sym" x="${X(i)}" y="${(ZY + MY) / 2 + 4.5}">${REL[b.r][0]}</text><circle class="st z" cx="${X(i)}" cy="${ZY}" r="12"/><text class="num" x="${X(i)}" y="${ZY + 4.5}">${i + 1}</text><circle class="st m" cx="${X(i)}" cy="${MY}" r="12"/><text class="num" x="${X(i)}" y="${MY + 4.5}">${i + 1}</text></g>`).join("") +
+ `<text class="say" id="msay" x="6" y="164"></text><text class="hd m" x="6" y="181">Mary · a house in Nazareth</text>` +
+ `<text class="leg" x="6" y="201">= same pattern · ≠ different · ▲ greater</text>`;
+const picks = [...pic.querySelectorAll(".pick")];
+
+const steps = Scene.stepper("steps", beats.map(b => ({t: b.t, h: b.h, p: `<span class="rel">${REL[b.r][0]} ${REL[b.r][1]}</span>` + b.p, s: b.s})), (i) => {
+ picks.forEach((g, j) => { g.classList.toggle("on", j === i); g.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+ Scene.$("zsay").textContent = beats[i].z;
+ Scene.$("msay").textContent = beats[i].m;
+}, {unit:"Beat", next:"Next"});
+picks.forEach((g, j) => {
+ g.addEventListener("click", () => steps.show(j));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(j); } });
+});
+
+// ---------- Timeline ----------
+Scene.timeline("tl", [
+ {l:"David reigns", a:-1010, b:-970, k:""},
+ {l:"Promise to David", a:-1000, b:-990, k:"key"},
+ {l:"David's line reigns", a:-970, b:-586, k:""},
+ {l:"Isaiah prophesies", a:-740, b:-680, k:"key"},
+ {l:"Daniel's visions", a:-605, b:-530, k:"key"},
+ {l:"No king of David's line", a:-586, b:-6, k:""},
+ {l:"Herod the Great", a:-40, b:-4, k:""},
+ {l:"Gabriel sent to Mary", a:-6, b:5, k:"key"},
+], -1050, 50, [-1000, -750, -500, -250]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, o:[-10,4,"end"], r:`Mary's home. A small town in a basin on the southernmost hills of Lower Galilee, just above the plain of Esdraelon. The town cannot see out, but its rim looks over half the country (${c("Smith","smith",19040,"position of Nazareth")}; ${c("Smith","smith",19071,"basin among hills")}). Usually pictured as secluded; Smith and Edersheim correct that (${c("Smith","smith",19026,"secluded")}; ${c("Edersheim","elt",9116,"not a stagnant pool")}). It was also a gathering point for priests going up to serve in the Temple (${c("Edersheim","elt",9126,"Priest-centres")}).`},
+ {n:"Mount Tabor", lon:35.39, lat:32.69, o:[10,14,"start"], r:`About 6 miles east of Nazareth. The caravan road wound round it (${c("Easton","easton",12711,"about 14 miles")}; ${c("Edersheim","elt",9110,"Via")}).`},
+ {n:"Sea of Galilee", lon:35.55, lat:32.80, o:[10,4,"start"], r:`About 14 miles from Nazareth; the setting of much of Jesus' later ministry (${c("Easton","easton",12711,"about 14 miles")}). Plotted at the west shore.`},
+ {n:"Acco", lon:35.07, lat:32.93, o:[10,-8,"start"], r:`The port on the coast. A branch of the great caravan road from Acco to Damascus “led through Nazareth,” so men of all nations passed through its streets (${c("Edersheim","elt",9107,"great caravan-route")}).`},
+ {n:"Jerusalem", lon:35.23, lat:31.78, o:[10,4,"start"], r:`Where Scene 2 took place, about three days' journey south (${c("Godet","godet1",4413,"three days")}). Gabriel goes from the Temple to a village.`},
+ {n:"Hill country of Judea", lon:35.10, lat:31.53, o:[10,4,"start"], r:`Elizabeth's home, “about 100 miles” from Nazareth; Mary goes there in Scene 4 (${c("Easton","easton",11576,"about 100 miles")}). The town is not named; plotted at Hebron, one suggestion. <span class="flag">Site uncertain</span>`},
+], {route:["Acco","Nazareth","Mount Tabor","Sea of Galilee"]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The promise to David comes due.", `God told David, “I will establish the throne of his kingdom forever. I will be his father, and he will be my son” (${c("2 Samuel 7:12–16","sam2",129,"2 Samuel 7:12-16")}). Gabriel repeats it to Mary, with Isaiah's “no end” added (${c("Isaiah 9:6–7","isa",914,"Isaiah 9:6-7")}). “The expressions are borrowed from the prophetic descriptions” (${c("Godet","godet1",4541,"borrowed")}).`],
+ ["Born of a virgin, by the Holy Spirit.", `Mary's question and the angel's answer state it plainly. “The Miraculous Conception or Virgin Birth of Jesus is thus plainly set forth in Luke as in Matthew. The fact that Luke was a physician gives added interest to his report” (${c("Robertson","rwp",1032,"Virgin Birth")}). The angel “does not explain the manner, so as to satisfy curiosity” (${c("Calvin","calvin1",2360,"satisfy curiosity")}).`],
+ ["Truly human, truly holy.", `He is conceived “in your womb,” a real child of our own nature: “Mary is our sister” (${c("Athanasius in the Catena","catena",365,"Mary is our sister")}). He is also “the holy one,” free from sin from the start (${c("Plummer","plummer",7762,"free from all taint")}). Plummer and Godet compare the first creation: the new Adam is not made from nothing but “born of a woman” (${c("Plummer","plummer",7454,"parallel to the birth of Isaac")}; ${c("Godet","godet1",4617,"first creation is repeated")}).`],
+ ["The cloud of God's presence.", `“Overshadow” is the word the Greek Old Testament uses when the cloud covered the tabernacle and God's glory filled it (${c("Exodus 40:34–35","exod",3896,"Exodus 40:34-35")}). Luke uses it again of the cloud at the Transfiguration (${c("9:34","web",470)}). “The cloud of glory represents the presence and power of God” (${c("Robertson","rwp",1019,"Shekinah glory")}; ${c("Plummer","plummer",7727,"idea of the Shechinah")}). Calvin takes the picture more simply, as protection and secrecy (${c("Calvin","calvin1",2369,"elegant metaphor")}).`],
+ ["Grace comes first.", `The angel begins with favor, not a demand. Chrysostom ties Mary's favor to her humility: “God gives grace to the humble” (${c("Chrysostom in the Catena","catena",295,"grace to the humble")}). Calvin stresses that it was unearned (${c("Calvin","calvin1",2039,"undeserved favor")}). Both say it came from God.`],
+ ["Faith asks “how” and then says yes.", `Mary takes the promise as true and asks only how it will happen (${c("JFB","jfb",157,"not the unbelief of Zacharias")}; ${c("Henry","henry",148,"just enquiry")}). Then she stops arguing: Calvin says she “gives and devotes herself unreservedly to God” (${c("Calvin","calvin1",2503,"devotes herself unreservedly")}).`],
+ ["God's word carries its own power.", `“No word from God will be impossible” (v. 37); “according to your word” (v. 38). The Greek uses the same noun both times (${c("Robertson","rwp",1043,"No word")}). Henry: “No word of God must be incredible to us, as long as no work of God is impossible to him” (${c("Henry","henry",156,"age of wonders")}).`],
+ ["God chooses the low place.", `The angel is sent “not to the palaces of the great, but to a poor maid” (${c("Quesnel, quoted by Clarke","clarke",254,"palaces of the great")}). Godet: “Her chamber is a sanctuary; such, henceforth, will be the true temple” (${c("Godet","godet1",4356,"true temple")}). Mary's song in the next scene makes this its theme.`],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why wasn't Mary rebuked for asking “How?” when Zechariah was?", `Zechariah asked for proof: “How can I be sure?” Mary took the promise as true and asked how it would happen, since she was not yet married. Calvin thinks she too fell short for a moment, and that we need not “acquit her of all blame.” The text favors the majority view: the angel answers her without rebuke, and Elizabeth says “Blessed is she who believed.”`, c("JFB","jfb",157,"not the unbelief of Zacharias") + "; " + c("Plummer","plummer",7695,"She does not ask for proof") + "; " + c("Ambrose in the Catena","catena",341,"words of the Priest") + "; " + c("Calvin","calvin1",2300,"acquit her") + "; " + c("Luke 1:45","web",49)],
+ ["Does “I am a virgin” mean Mary had vowed never to marry?", `The Greek is literally “I do not know a man.” Gregory of Nyssa read it as a settled purpose of virginity. Calvin and Plummer reject that: she was betrothed and about to marry, and the words say only that she is not yet living with a husband. Luke mentions no vow. <span class="flag">Not from the archive</span> The vow reading is widely held in Catholic tradition.`, c("Gregory of Nyssa in the Catena","catena",347,"pondering in the secrets") + "; " + c("Calvin","calvin1",2334,"vow of perpetual") + "; " + c("Plummer","plummer",7708,"vow of perpetual") + "; " + c("Clarke","clarke",300,"only contracted to Joseph")],
+ ["Was Mary descended from David, or only Joseph?", `“Of David's house” in v. 27 most likely describes Joseph. But Gabriel calls David the child's father while telling Mary she will conceive as a virgin, so most of the sources conclude Mary was of David's line too. Plummer calls the inference “not quite certain.” Jesus was in any case Joseph's legal heir.`, c("Edersheim","elt",9558,"seems implied in the Gospel") + "; " + c("Godet","godet1",4445,"no sense unless") + "; " + c("Henry","henry",120,"royal family") + "; " + c("Plummer","plummer",7543,"royal descent both by")],
+ ["How could Mary be related to Elizabeth, a daughter of Aaron?", `The tribes could intermarry, so a woman of Judah could have relatives in Levi, probably through her mother. The word means “relative,” not specifically “cousin.”`, c("Clarke","clarke",316,"mother's side") + "; " + c("Farrar","farrar",2848,"free intermarriage") + "; " + c("Robertson","rwp",1041,"simply relative") + "; " + c("JFB","jfb",173,"how near the word says not")],
+ ["Jesus never sat on a throne in Jerusalem. How is the promise fulfilled?", `Three answers appear in the sources. Henry, Barnes and Calvin: his kingdom is spiritual, over all who believe, and he reigns now from heaven. Godet: the words mean the real kingdom of Israel, and that part is “still postponed to the future.” Robertson: Luke reports the promise in its Jewish form and knew its wider meaning. The project's prediction list holds both together: enthroned at the ascension (Acts 2:30–36), with the full reign still to come.`, c("Henry","henry",144,"spiritual kingdom") + "; " + c("Barnes","barnes",273,"his own church") + "; " + c("Calvin","calvin1",2234,"spiritual house of Jacob") + "; " + c("Godet","godet1",4546,"theocratic") + "; " + c("Robertson","rwp",1008,"perpetuity of this Davidic")],
+ ["What does “Son of God” mean here?", `In v. 35 the angel ties the title to the way the child is conceived: “therefore” he will be called Son of God. Henry, JFB and Easton hold that he is the eternal Son and that his birth displays it. Clarke, unusually, limits the title to his human nature. It was also a known title for the Messiah, and it is what the Father calls Jesus at his baptism and Transfiguration.`, c("Henry","henry",154,"eternal generation") + "; " + c("JFB","jfb",169,"efflorescing") + "; " + c("Easton","easton",16618,"distinctive title") + "; " + c("Clarke","clarke",308,"Two natures") + "; " + c("Robertson","rwp",1025,"recognized designation")],
+ ["Did Mary know Isaiah's prophecy of the virgin?", `Ambrose and Henry think so: she “had read, Behold, she shall conceive.” Calvin thinks the prophecy “was then very imperfectly understood.” Luke doesn't say.`, c("Ambrose in the Catena","catena",341,"words of the Priest") + "; " + c("Henry","henry",148,"just enquiry") + "; " + c("Calvin","calvin1",2326,"imperfectly")],
+ ["When exactly did she conceive?", `Luke doesn't say. Clarke supposes it was at the moment of her “yes.” Henry: Scripture is “decently silent,” and we should be too.`, c("Clarke","clarke",332,"at the instant") + "; " + c("Henry","henry",160,"decently silent")],
+ ["Why does the angel mention Elizabeth?", `As a sign Mary had not asked for, close to home and easy to check: a relative, old and barren, already six months along. Calvin notes that by the sixth month a pregnancy is past doubt. It also tells Mary where to go next.`, c("JFB","jfb",175,"unsought sign") + "; " + c("Calvin","calvin1",2426,"fifth month") + "; " + c("Edersheim","elt",9266,"unasked sign")],
+ ["Is Luke's medical training visible?", `Hobart counts Luke's words for pregnancy and barrenness as “almost as large” a set as Hippocrates uses; “conceive in the womb” (v. 31) and the word for “old age” (v. 36) are among those only Luke has in the New Testament.`, c("Hobart","hobart",6944,"almost as large") + "; " + c("Hobart","hobart",7096,"peculiar to St. Luke") + "; " + c("Robertson","rwp",1033,"was a physician")],
+]);
+
+// ---------- Callbacks ----------
+const ot = (label, key, line, kw) => `<span class='src'>${c(label, key, line, kw)}</span>`;
+Scene.rows("callbacks", [
+ ["1:32–33", "2 Samuel 7:12–16<br>" + ot("2 Samuel","sam2",129,"2 Samuel 7:12-16"), `God's covenant with David: a son, a throne, forever. Henry on 2 Samuel: “To him God gave the throne of his father David (Luke i. 32)” (${c("Henry","sam2",173,"relate to Christ")}).`, "Fulfilled prophecy"],
+ ["1:32–33", "Isaiah 9:6–7<br>" + ot("Isaiah","isa",914,"Isaiah 9:6-7"), `“No end, on David's throne.” Gabriel's words are “but an echo of the sublime prediction” (${c("JFB","jfb",153,"echo of the sublime")}; ${c("Barnes","barnes",259,"undoubted reference")}).`, "Fulfilled prophecy"],
+ ["1:27, 31", "Isaiah 7:14<br>" + ot("Isaiah","isa",715,"Isaiah 7:14"), `The virgin conceives and bears a son. “The angel purposely conforms his language to Isaiah's famous prophecy” (${c("JFB","jfb",149,"purposely conforms")}; ${c("Calvin","calvin1",2100,"Isaiah's prophecy")}; ${c("Robertson","rwp",991,"Isa. 7:14")}).`, "Fulfilled prophecy"],
+ ["1:37", "Genesis 18:14<br>" + ot("Genesis","gen",2699,"Genesis 18:14"), `God's answer when Sarah laughed, in the wording of the Greek Old Testament (${c("Clarke on Genesis","gen",2725,"Septuagint translate")}; ${c("JFB","jfb",179,"angel to Abraham")}; ${c("Plummer","plummer",7825,"no word shall be impossible")}).`, "Quotation"],
+ ["1:35", "Exodus 40:34–35<br>" + ot("Exodus","exod",3896,"Exodus 40:34-35"), `The cloud “overshadowed” the tabernacle and God's glory filled it (${c("Farrar","farrar",2815,"Shechinah and Cloud")}; ${c("Godet","godet1",4597,"cloud which covered the camp")}; ${c("Henry","henry",152,"cloud covered the tabernacle")}).`, "Allusion"],
+ ["1:33", "Daniel 7:13–14<br>" + ot("Daniel","dan",502,"Daniel 7:13-14"), `“His kingdom one that will not be destroyed” (${c("Clarke","clarke",288,"Dan 7:14")}; ${c("Barnes","barnes",275,"end of time")}).`, "Allusion"],
+ ["1:33", "Psalm 89:35–37<br>" + ot("Psalms","ps",2523,"Psalm 89:35-37"), `“I will not lie to David. His offspring will endure forever.” The psalm sings the 2 Samuel 7 promise (${c("cross-references","sam2",227,"Ps 89:4")}). No Luke commentary in the archive cites it at this verse.`, "Allusion"],
+ ["1:31", "Genesis 16:11; 17:19<br>" + ot("Genesis 16","gen",2405,"Genesis 16:11") + " · " + ot("Genesis 17","gen",2498,"Genesis 17:19"), `The Old Testament birth-announcement formula: “you will bear a son; you shall call his name...” (${c("Plummer","plummer",7641,"of Ishmael")}).`, "Pattern"],
+ ["1:33", "Daniel 2:44<br>" + ot("Daniel","dan",173,"Daniel 2:44-45"), `“A kingdom which will never be destroyed” (${c("Clarke","clarke",288,"Dan 2:44")}; ${c("Farrar","farrar",2800,"Dan. ii. 44")}).`, "Allusion · <span class='flag'>not yet in the index</span>"],
+ ["1:32", "Jeremiah 23:5<br>" + ot("Jeremiah","jer",624,"Jeremiah 23:5"), `“I will raise to David a righteous Branch; and he will reign as king” (${c("Clarke","clarke",288,"Jer 23:5")}).`, "Allusion · <span class='flag'>not yet in the index</span>"],
+ ["1:37", "Jeremiah 32:17<br>" + ot("Jeremiah","jer",1062,"Jeremiah 32:17"), `“There is nothing too hard for you” (${c("Farrar","farrar",2851,"no word.")}).`, "Allusion · <span class='flag'>not yet in the index</span>"],
+ ["1:26", "Isaiah 9:1–2<br>" + ot("Isaiah","isa",857,"Isaiah 9:2"), `Light dawns in Galilee. With the angel sent there, “thus began to be fulfilled the prophecy” (${c("Farrar","farrar",2713,"began to be fulfilled")}). The archive section covers only 9:2.`, "Fulfilled prophecy · <span class='flag'>not yet in the index</span>"],
+ ["1:27, 35", "Genesis 3:15<br>" + ot("Genesis","gen",320,"Genesis 3:15"), `The offspring of the woman. Henry calls Christ “the seed of the woman” here (${c("Henry","henry",128,"seed of the woman")}); the Fathers set Gabriel and Mary against the serpent and Eve (${c("Theophylact in the Catena","catena",247,"serpent to deceive a woman")}). A commentators' link, not Luke's.`, "Pattern · <span class='flag'>not yet in the index</span>"],
+ ["1:31", "Judges 13:4–5<br>" + ot("Judges","judg",10,"Judges 13:4-5"), `“You shall conceive and give birth to a son,” said to Samson's mother. The index has this at 1:15 for John. <span class='flag'>My observation</span>`, "Pattern · <span class='flag'>not yet in the index</span>"],
+ ["1:28", "Judges 6:12", `“The LORD is with you,” the angel's words to Gideon (${c("Henry","henry",130,"raised the faith of Gideon")}; ${c("Edersheim","elt",9211,"remembrance of the Angelic")}). Judges 6 is not in the archive's Old Testament files.`, "Echo · <span class='flag'>not yet in the index</span>"],
+]);
+
+Scene.rows("preds", [
+ ["1:31", "Mary will conceive and bear a son named Jesus", `${c("2:7","web",94)} and ${c("2:21","web",108)}: named “Jesus, which was given by the angel before he was conceived”`],
+ ["1:32–33", "He will receive David's throne and reign forever", "Enthroned at the ascension (Luke 24:51; Acts 2:30–36); the reign in full is still future"],
+ ["1:35", "He will be called the Son of God", `By the Father at ${c("3:22","web",164)} and ${c("9:35","web",471)}; before the council at ${c("22:70","web",1108)}. <span class='flag'>My addition</span> Not in the predictions file.`],
+ ["1:36", "Elizabeth will bear a son (repeats 1:13)", `${c("1:57","web",61)}`],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["From the Temple to the village", "Cut from the gold and incense of Scene 2 to a plain house in Nazareth. The player should feel the contrast before a word is spoken."],
+ ["The echo", "Let the player notice the repeated beats (fear, “Don't be afraid,” a name, a question) and then spot what has changed. The side-by-side above could become a mechanic."],
+ ["The promise ledger", "Gabriel's lines in vv. 32–33 each match a line in 2 Samuel 7 or Isaiah 9. Matching them opens the largest entry in the prophecy ledger, the Son of David, which pays off at 18:38 and in Acts 2."],
+ ["The weight of “yes”", "Before Mary answers, show what she stands to lose: Joseph, her standing in the town, the law of Deuteronomy 22. Then her answer in one line."],
+ ["Two questions", "Put “How can I be sure of this?” beside “How can this be?” and let the player work out why one is met with silence and the other with an explanation."],
+ ["A word with two readings", "A short, fair explainer on <i>kecharitōmenē</i>: the Greek, “full of grace,” “highly favored,” and who reads it which way."],
+ ["The view from the hill", "Smith's rim above Nazareth, “a map of Old Testament history,” as a quiet place to explore that teaches the land before the ministry begins."],
+ ["The sign that sends her", "The angel's last piece of news points Mary to Elizabeth, which sets up Scene 4."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek words; “highly favored”; overshadow; Son of God; the virgin birth",
+ plummer:"Exegesis only: betrothal, kecharitōmenē and the Hail Mary, Mary's question, the sign, “bondmaid”",
+ godet1:"Exegesis only: Nazareth, the throne of David, the parallel with creation",
+ farrar:"Exegesis only: the contrast with Zechariah, cross-references, the apocryphal gospels",
+ bruce:"The verb in v. 28",
+ calvin1:"The Protestant reading of v. 28; Mary's question; betrothal; overshadow",
+ catena:"The Fathers: Jerome, Ambrose, Chrysostom, Gregory of Nyssa, Origen, Athanasius, Theophylact",
+ henry:"Free grace; Gideon; Lightfoot on barren women; the cost of consent",
+ jfb:"Mary's question; Isaiah 7:14 and 9:6–7; Genesis 18:14",
+ clarke:"Old Testament references for v. 33; Elizabeth's kinship; Quesnel",
+ barnes:"The throne of David; the parallel in Matthew",
+ elt:"Nazareth, Galilee, betrothal, the family's poverty, Jewish expectation, Luke's source",
+ esocial:"Betrothal law",
+ easton:"Nazareth, Mary, the name Jesus, Son of God, distances",
+ smith:"Nazareth's position and the view from its hills",
+ hobart:"Luke's medical vocabulary",
+ sam2:"The covenant with David", isa:"Isaiah 7:14; 9:2; 9:6–7", gen:"Genesis 3:15; 16:11; 17:19; 18:14",
+ exod:"The cloud over the tabernacle", dan:"Daniel 2:44; 7:13–14", ps:"Psalm 89:35–37", jer:"Jeremiah 23:5; 32:17", judg:"Samson's birth announcement",
+ web:"Text of the passage and cross-references within Luke", kjv:"Text of the passage", grc:"Greek text of the passage",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 6 breakdown: The birth of Jesus</title>
+<meta name="description" content="Luke 2:1–7: a decree of Caesar Augustus sends Joseph and Mary from Nazareth to Bethlehem, where Jesus is born and laid in a manger. Follow the decree and the road step by step, and weigh the evidence for the census under Quirinius.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the decree's chain of command, the road, and the lodging place. */
+#pic .sm{font-size:11px}
+#pic .b{font-weight:700}
+#pic .mut{opacity:.72}
+#pic .box rect{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .box.lit rect{stroke:var(--red);stroke-width:2.5}
+#pic .box.on rect{fill:light-dark(#c2361c,#8f2a17);stroke:light-dark(#c2361c,#ff7f62)}
+#pic .box.on text{fill:#fff}
+#pic .link{stroke:currentColor;stroke-width:2;opacity:.35}
+#pic .link.lit{stroke:var(--red);opacity:1}
+#pic .water{fill:light-dark(#b9d6e6,#23485c);stroke:light-dark(#3d7ea6,#7db7d8);stroke-width:1.5}
+#pic .river{fill:none;stroke:light-dark(#3d7ea6,#7db7d8);stroke-width:3;stroke-linecap:round}
+#pic .rt{fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:5 5;opacity:.45}
+#pic .rt.on{stroke:var(--red);stroke-width:3.5;stroke-dasharray:none;opacity:1}
+#pic .dot circle{fill:currentColor}
+#pic .dot.on circle{fill:var(--red);stroke:light-dark(#fff,#221c14);stroke-width:2}
+#pic .dot.on text{font-weight:700}
+#pic .fort{fill:none;stroke:currentColor;stroke-width:1.5}
+#pic .trav{fill:var(--c4);stroke:light-dark(#3b2e17,#fff);stroke-width:2}
+#pic .wall{fill:light-dark(#ebe0c7,#1a150f);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:3}
+#pic .court{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .cell{fill:light-dark(#d9c9a3,#3a3022);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1}
+#pic .stable{fill:light-dark(#f3ecdc,#221c14);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5;stroke-dasharray:4 3}
+#pic .gate{fill:light-dark(#f3ecdc,#221c14)}
+#pic .manger{fill:var(--red);stroke:light-dark(#fff,#221c14);stroke-width:2}
+#pic .ppl circle{fill:light-dark(#8a7a5a,#a8946a)}
+@media(prefers-reduced-motion:no-preference){#pic .trav{transition:transform .7s ease}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 6 of 94</p>
+   <h1>An order from Rome puts the Son of David in David's town</h1>
+   <p class="lede">Caesar Augustus orders his world to be counted. A carpenter and his pregnant wife walk about 75 miles to register. In Bethlehem, where the prophet Micah said the ruler would come from, Mary gives birth and lays her son in a feeding trough.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 2:1–7</dd>
+    <dt>Setting</dt><dd>The road from Nazareth in Galilee to Bethlehem in Judea; a crowded lodging place</dd>
+    <dt>People</dt><dd>Joseph, Mary, the newborn Jesus. Off stage: Caesar Augustus, Quirinius, King Herod</dd>
+    <dt>When</dt><dd>About 6–4 BC, in the last years of Herod the Great</dd>
+    <dt>Fulfills</dt><dd>Micah 5:2, the ruler from Bethlehem (Luke implies it; Matthew quotes it)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The decree's path from Rome to Nazareth, the road to Bethlehem, and the lodging place">
+    <div class="chips" id="routes" role="group" aria-label="Choose the road">
+     <button type="button" data-r="jordan" class="on">Jordan valley road</button>
+     <button type="button" data-r="ridge">Ridge road through Samaria</button>
+    </div>
+    <svg id="pic" viewBox="0 0 420 400" role="img" aria-label="Top: Rome, Syria, Herod's kingdom and Nazareth as a chain of command. Below: a schematic map of the two roads from Nazareth to Bethlehem. The last step shows the plan of a lodging place with a manger."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#census">The census</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Five verses of government, two verses of birth</h2>
+ <p>Luke spends most of the scene on an emperor, a governor, a census and a journey. The birth takes one sentence. Edersheim says Scripture "draws a veil" over it (<a class="cite" data-src="elt" data-line="11292" data-k="draws">Edersheim</a>), and that legends never show such restraint (<a class="cite" data-src="elt" data-line="11304" data-k="born in a stable">Edersheim</a>). The King James "taxed" is better translated "enrolled": "It was a census, not a taxing" (<a class="cite" data-src="rwp" data-line="1318" data-k="census, not a taxing">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled. <b>2</b>This was the first enrollment made when Quirinius was governor of Syria. <b>3</b>All went to enroll themselves, everyone to his own city. <b>4</b>Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David, <b>5</b>to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant. <b>6</b>While they were there, the day had come for her to give birth. <b>7</b>She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="88-L94">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And it came to pass in those days, that there went out a decree from Cæsar Augustus, that all the world should be taxed. <b>2</b>( And this taxing was first made when Cyrenius was governor of Syria.) <b>3</b>And all went to be taxed, every one into his own city. <b>4</b>And Joseph also went up from Galilee, out of the city of Nazareth, into Judæa, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:) <b>5</b>To be taxed with Mary his espoused wife, being great with child. <b>6</b>And so it was, that, while they were there, the days were accomplished that she should be delivered. <b>7</b>And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="88-L94">Source text</a> · <a class="cite" data-src="grc" data-line="88-L94">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 1–2</div><h3>The decree</h3><p>Augustus orders the Roman world enrolled. Luke dates it: the first enrollment, when Quirinius held command in Syria.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 3–5</div><h3>The journey</h3><p>Everyone goes to his own town. Joseph, of David's family, goes up from Nazareth to Bethlehem with Mary, who is pregnant.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 6</div><h3>The day comes</h3><p>"While they were there." No rush to a door at midnight: Luke only says the time arrived during their stay.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 7</div><h3>The birth</h3><p>A firstborn son, wrapped in bands of cloth by his mother, laid in a manger because the lodging place was full.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Luke pins the birth to the reign of Augustus and the last years of Herod</h2>
+ <div class="two">
+  <div><h3>Augustus: the man who counted his world</h3>
+   <p>Octavian, heir of Julius Caesar, became sole ruler of the Roman world after the battle of Actium in 31 BC (<a class="cite" data-src="ramsayb" data-line="5139" data-k="battle of Actium">Ramsay</a>). The Senate named him Augustus, "majesty," in 27 BC; he died in AD 14 (<a class="cite" data-src="easton" data-line="1685" data-k="majesty">Easton</a>). His empire was largely at peace, which Henry and Theophylact thought a fitting time for the Prince of Peace (<a class="cite" data-src="henry" data-line="316" data-k="temple of Janus">Henry</a>; <a class="cite" data-src="catena" data-line="783" data-k="most peaceful time">Catena</a>). He governed by records: a published balance sheet of the empire and a handbook of its provinces and kingdoms (<a class="cite" data-src="ramsayb" data-line="2826" data-k="rationes imperii">Ramsay</a>; <a class="cite" data-src="plummer" data-line="9351" data-k="balance-sheet">Plummer</a>).</p>
+   <p>Luke wrote for readers in that world and set his story inside its history (<a class="cite" data-src="ramsayb" data-line="2414" data-k="civilized Graeco-Roman">Ramsay</a>). Ambrose: he names the governor "to mark the course of time" (<a class="cite" data-src="catena" data-line="789" data-k="mark the course of time">Catena</a>).</p></div>
+  <div><h3>Herod: a king who took orders</h3>
+   <p>Luke has already placed these events "in the days of Herod" (1:5). Herod's kingdom was a "dependent state" inside the Roman world (<a class="cite" data-src="ramsayb" data-line="2173" data-k="dependent state">Ramsay</a>). Late in his reign he angered Augustus, who wrote that he had treated Herod as a friend and would now treat him as a subject (<a class="cite" data-src="jos" data-line="6993" data-k="as his subject">Josephus, <i>Antiquities</i> 16.9.3</a>). About then the whole nation had to swear loyalty to Caesar, and more than six thousand Pharisees refused (<a class="cite" data-src="jos" data-line="7918" data-k="six thousand">Josephus, <i>Antiquities</i> 17.2.4</a>; <a class="cite" data-src="ramsayb" data-line="3672" data-k="oath of fidelity">Ramsay</a>). Calvin: Herod "held nothing more than a borrowed power" (<a class="cite" data-src="calvin1" data-line="5102" data-k="borrowed power">Calvin</a>). An order to count Herod's subjects fits exactly here.</p></div>
+ </div>
+ <h3>Timeline (dates approximate; governors' dates as Ramsay gives them)</h3>
+ <div class="tl" id="tl"></div><div class="axis"><span></span><div class="ticks" id="tl-ticks"></div></div>
+ <p class="src">Sources: <a class="cite" data-src="ramsayb" data-line="4957" data-k="dated coins">Saturninus and Varus</a>; <a class="cite" data-src="ramsayb" data-line="3572" data-k="8-7 BC">first enrollment in Syria</a>; <a class="cite" data-src="ramsayb" data-line="5083" data-k="autumn of BC. 6">Herod's enrollment</a>; <a class="cite" data-src="ramsayb" data-line="2250" data-k="Herod died in 4 BC">Herod's death</a>; <a class="cite" data-src="jos" data-line="9958" data-k="Roman senator">the census of AD 6–7</a>.</p>
+</div></section>
+
+<section id="census" class="band"><div class="wrap">
+ <h2>Verse 2 has been called Luke's worst mistake. The evidence found since says otherwise.</h2>
+ <div class="two">
+  <div><h3>The difficulty, stated plainly</h3>
+   <ol>
+    <li>Jesus was born while Herod the Great lived, and Herod died in 4 BC.</li>
+    <li>The census of Quirinius that Josephus describes was in AD 6–7, when Judea became part of the province of Syria. It set off the revolt of Judas the Galilean (<a class="cite" data-src="jos" data-line="9974" data-k="introduction to slavery">Josephus, <i>Antiquities</i> 18.1.1</a>; Acts 5:37).</li>
+    <li>The governors of Syria in Herod's last years were Saturninus and then Varus (<a class="cite" data-src="jos" data-line="8193" data-k="Quintilius Varus">Josephus</a>; <a class="cite" data-src="clarke" data-line="654" data-k="Quintilius Varus">Clarke</a>).</li>
+    <li>No Roman historian records a decree to enroll the empire (<a class="cite" data-src="plummer" data-line="9343" data-k="no direct evidence">Plummer</a>).</li>
+   </ol>
+   <p>JFB calls it "a very perplexing verse" (<a class="cite" data-src="jfb" data-line="283" data-k="perplexing">JFB</a>). Ramsay picked it for study because it was "the most doubtful passage, from the historian's view, in the New Testament" (<a class="cite" data-src="ramsayb" data-line="32" data-k="most doubtful passage">Ramsay</a>).</p></div>
+  <div><h3>What Luke shows he knew</h3>
+   <p>Luke himself mentions the AD 6 census and Judas's revolt (Acts 5:37). He did not mix the two up. He calls this one "the first" to keep them apart (<a class="cite" data-src="ramsayb" data-line="2600" data-k="the great census">Ramsay</a>; <a class="cite" data-src="plummer" data-line="9477" data-k="is not credible">Plummer</a>; <a class="cite" data-src="bruce" data-line="1922" data-k="Because, reply many">Bruce</a>; <a class="cite" data-src="elt" data-line="11164" data-k="ten years later">Edersheim</a>).</p>
+   <p>He also knew Galilee and Judea had separate rulers after Herod (23:6–9). A Galilean registering in Judea belongs to Herod's undivided kingdom (<a class="cite" data-src="godet1" data-line="6244" data-k="registration of a Galilean">Godet</a>). And no careful writer adds an unneeded date he is unsure of (<a class="cite" data-src="elt" data-line="11173" data-k="easily ascertainable">Edersheim</a>).</p></div>
+ </div>
+
+ <h3>Ramsay's evidence in four numbers</h3>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">14 years</div><p>Census papers from Egypt show an "enrollment by household" every fourteen years, using Luke's own word, <i>apographē</i> (<a class="cite" data-src="ramsayb" data-line="2705" data-k="Apographai">Ramsay</a>; <a class="cite" data-src="ramsayb" data-line="2970" data-k="oikian">household</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">23 BC</div><p>The cycle is counted from the official start of Augustus's reign, the empire's reckoning and not Egypt's. So the system came from Augustus (<a class="cite" data-src="ramsayb" data-line="2883" data-k="not devised in Egypt">Ramsay</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">117,000</div><p>An officer's inscription records counting the citizens of Apamea in Syria for Quirinius. It was called a forgery until the stone turned up in Venice (<a class="cite" data-src="ramsayb" data-line="3110" data-k="Aemilius Secundus">Ramsay</a>; <a class="cite" data-src="ramsayb" data-line="3434" data-k="house in Venice">the stone</a>).</p></div>
+  <div style="--k:var(--c4)"><div class="big">Twice</div><p>An inscription found near Tivoli in 1764 honors an official of Augustus who "twice governed Syria." Mommsen and others identify him as Quirinius (<a class="cite" data-src="ramsayb" data-line="4763" data-k="Tibur">Ramsay</a>; <a class="cite" data-src="ramsayb" data-line="4776" data-k="Mommsen, Borghesi">who</a>).</p></div>
+ </div>
+
+ <h3>The fourteen-year cycle</h3>
+ <p>Each enrollment was taken in the year after its cycle year (<a class="cite" data-src="ramsayb" data-line="2754" data-k="periodic years, then">Ramsay</a>). Three of the first four can be traced in Syria by evidence that has nothing to do with Luke (<a class="cite" data-src="ramsayb" data-line="3422" data-k="first, second and fourth">Ramsay</a>).</p>
+ <div class="divs" id="cycle"></div>
+
+ <h3>Five objections, five answers</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Objection</th><th>Answer</th></tr></thead>
+  <tbody id="objections"></tbody>
+ </table></div>
+
+ <h3>Where was Quirinius? The readings of verse 2</h3>
+ <div class="cards views" id="views"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> Reading A in Ramsay's form, with "first" meaning the first of a series. It takes Luke's Greek at face value, explains the journey, fits the papyri, the inscriptions and Josephus's picture of Herod's last years, and gives a date, 6 BC, that suits Herod's death in 4 BC. Reading B remains a fair second option. Ramsay himself says each step is "only probable," as most ancient history is (<a class="cite" data-src="ramsayb" data-line="2266" data-k="only probable">Ramsay</a>). Robertson, thirty years later and with more papyri known: "papyri and inscriptions have confirmed Luke on every point in these crucial verses" (<a class="cite" data-src="rwp" data-line="1310" data-k="confirmed Luke on every point">Robertson</a>). The modern summary at <a href="https://evidenceunseen.com/new-testament/luke/difficulties/is-this-passage-about-quirinius-a-historical-contradiction" target="_blank" rel="noopener">Evidence Unseen</a> <span class="flag">Not from the archive</span> reaches the same verdict: several workable answers exist and the charge of error is unproved.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A Jewish-style count, an ordinary baby's wrapping, and a lodging place with no innkeeper</h2>
+ <div class="two">
+  <div><h3>"Everyone to his own city"</h3>
+   <p>A purely Roman census counted people where they lived. This one sent Jews to their family towns, which is how Israel had always been counted (<a class="cite" data-src="plummer" data-line="9580" data-k="purely Roman census">Plummer</a>; <a class="cite" data-src="barnes" data-line="671" data-k="families were kept distinct">Barnes</a>; <a class="cite" data-src="easton" data-line="3158" data-k="five instances">Easton</a>). Jews kept their family records, so each knew his town (<a class="cite" data-src="ramsayb" data-line="3834" data-k="family records and pedigrees">Ramsay</a>). Farrar calls the method "a concession to Jewish prejudices" and a sign that Luke is describing a real enrollment (<a class="cite" data-src="farrar" data-line="3674" data-k="concession to Jewish">Farrar</a>). The land is small: most faced a journey of one to four days (<a class="cite" data-src="ramsayb" data-line="3981" data-k="four days">Ramsay</a>).</p>
+   <p>A census ordered by a heathen emperor and run by Herod was hateful to Jewish feeling. Nobody inventing a birth story for the Messiah would have chosen it (<a class="cite" data-src="elt" data-line="11143" data-k="most repugnant">Edersheim</a>).</p></div>
+  <div><h3>Why Mary went too</h3>
+   <p>The sources give four reasons, and they can all be true. Going in person marked true Hebrew descent in Herod's tribal count (<a class="cite" data-src="ramsayb" data-line="3877" data-k="why Mary as well as Joseph">Ramsay</a>). She was of David's house herself and had to register (<a class="cite" data-src="rwp" data-line="1359" data-k="family register">Robertson</a>; <a class="cite" data-src="jfb" data-line="291" data-k="heiress">JFB</a>). She was not required to go but would not be parted from Joseph so near the birth (<a class="cite" data-src="plummer" data-line="9660" data-k="not to be separated">Plummer</a>; <a class="cite" data-src="elt" data-line="11218" data-k="answered in the negative">Edersheim</a>). And God so ordered it (<a class="cite" data-src="clarke" data-line="680" data-k="no necessity">Clarke</a>).</p>
+   <p>Luke still calls her "betrothed," but she was by now Joseph's wife in law (Matt 1:24), or they could not have travelled together (<a class="cite" data-src="rwp" data-line="1368" data-k="espoused">Robertson</a>; <a class="cite" data-src="plummer" data-line="9669" data-k="travelling together">Plummer</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>A carpenter of royal blood</h3>
+   <p>Could a village craftsman prove descent from David? Plummer: it "is not improbable"; two grandsons of Jude, questioned by the emperor Domitian as David's descendants, were laborers (<a class="cite" data-src="plummer" data-line="9634" data-k="village carpenter">Plummer</a>). The great rabbi Hillel claimed the same descent and began as a porter (<a class="cite" data-src="farrar" data-line="3698" data-k="Hillel">Farrar</a>). Justin Martyr later told the Romans they could check the birth in the census registers (<a class="cite" data-src="ramsayb" data-line="3490" data-k="Justin Martyr">Ramsay</a>; <a class="cite" data-src="henry" data-line="326" data-k="Justin Martyr">Henry</a>).</p></div>
+  <div><h3>Swaddling: what every mother did</h3>
+   <p>A newborn was washed, rubbed with salt and wound in bands of cloth. "There was nothing peculiar" in it (<a class="cite" data-src="barnes" data-line="685" data-k="rubbed in salt">Barnes</a>; <a class="cite" data-src="farrar" data-line="3741" data-k="round and round">Farrar</a>). Luke says Mary did it herself, so it seems no one was there to help (<a class="cite" data-src="elt" data-line="11592" data-k="as I gather">Edersheim</a>; <a class="cite" data-src="catena" data-line="831" data-k="mother and midwife">Jerome</a>). Luke the physician uses the medical writers' word for it, found nowhere else in the New Testament (<a class="cite" data-src="hobart" data-line="7317" data-k="swaddling">Hobart</a>; <a class="cite" data-src="rwp" data-line="1394" data-k="medical works">Robertson</a>).</p></div>
+ </div>
+
+ <h3>"No room in the <i>katalyma</i>": a khan or a guest room?</h3>
+ <p>The Greek word means a place to unload and rest (<a class="cite" data-src="easton" data-line="8725" data-k="loosing">Easton</a>). It is loose: in the Greek Old Testament it translates five different Hebrew words (<a class="cite" data-src="plummer" data-line="9727" data-k="elastic">Plummer</a>; <a class="cite" data-src="elt" data-line="11483" data-k="five Hebrew words">Edersheim</a>).</p>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Reading 1 · Robertson, Farrar, Edersheim, Barnes, JFB, Bruce</div><div class="s">A khan: the town's public lodging place</div>
+   <p>Not a hotel. A walled square with a courtyard for the animals and bare rooms or raised recesses around it. Lodging was free, there was often no host, and travellers brought their own food and bedding (<a class="cite" data-src="esocial" data-line="1373" data-k="regular khans">Edersheim, <i>Social Life</i></a>; <a class="cite" data-src="farrar" data-line="3763" data-k="no host">Farrar</a>; <a class="cite" data-src="rwp" data-line="1408" data-k="food and">Robertson</a>; <a class="cite" data-src="barnes" data-line="687" data-k="caravanserai">Barnes</a>). When it was full, latecomers made do in the courtyard among the animals or in the stable (<a class="cite" data-src="farrar" data-line="3765" data-k="courtyard">Farrar</a>). Edersheim argues against the guest-room view: private hosts would not have left Mary in a stable (<a class="cite" data-src="elt" data-line="11479" data-k="guest-chamber">Edersheim</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Reading 2 · Plummer (as possible); Geikie</div><div class="s">A guest room in a private house</div>
+   <p>Plummer finds "in the inn" "a little doubtful." Luke has another word, <i>pandocheion</i>, for the inn with a host in the Good Samaritan (10:34), and at 22:11 <i>katalyma</i> is the guest room of a house. Joseph may have counted on a friend whose guest room was already full (<a class="cite" data-src="plummer" data-line="9721" data-k="a little doubtful">Plummer</a>; <a class="cite" data-src="plummer" data-line="9724" data-k="hospitality of some friend">friend</a>; <a class="cite" data-src="easton" data-line="8726" data-k="guest-chamber">Easton</a>; <a class="cite" data-src="farrar" data-line="3760" data-k="with a host">Farrar</a>).</p>
+   <p>Recent writers add that village houses kept the animals at one end of the family room, with mangers there. <span class="flag">Not from the archive</span> Check against IVP.</p></div>
+ </div>
+ <p><b>What both readings agree on.</b> Luke mentions no innkeeper, and "no inhospitality is implied" (<a class="cite" data-src="plummer" data-line="9720" data-k="No inhospitality">Plummer</a>). The town was full because of the enrollment. Bruce: the place may simply have been "too crowded for a birth" (<a class="cite" data-src="bruce" data-line="2071" data-k="too crowded for a birth">Bruce</a>). The archive's majority favors the khan; Luke's own use of the word elsewhere leans toward "guest room." The text does not settle it.</p>
+
+ <div class="two">
+  <div><h3>The manger, and no animals in the text</h3>
+   <p>A feeding trough (<a class="cite" data-src="easton" data-line="11438" data-k="phatne">Easton</a>). Plummer and Godet insist the word means "manger," not "stable" (<a class="cite" data-src="plummer" data-line="9701" data-k="out at">Plummer</a>; <a class="cite" data-src="godet1" data-line="6311" data-k="unexampled">Godet</a>); Clarke thought it could mean the whole stable (<a class="cite" data-src="clarke" data-line="686" data-k="whole stable">Clarke</a>). Mangers "are to this day sometimes used as cradles in the East" (<a class="cite" data-src="farrar" data-line="3750" data-k="cradles">Farrar</a>). The ox and ass of the pictures come from a later apocryphal gospel, suggested by Isaiah 1:3 (<a class="cite" data-src="farrar" data-line="3752" data-k="apocryphal Gospel">Farrar</a>).</p></div>
+  <div><h3>Stable or cave?</h3>
+   <p>Luke names neither. Justin Martyr, about AD 150, says a cave near the village; in Origen's time the cave and manger were shown to visitors (<a class="cite" data-src="plummer" data-line="9708" data-k="in a cave">Plummer</a>; <a class="cite" data-src="godet1" data-line="6317" data-k="grotto">Godet</a>). Stables in that limestone country were often caves (<a class="cite" data-src="farrar" data-line="3767" data-k="limestone cave">Farrar</a>). Constantine built the Church of the Nativity over it about AD 330 (<a class="cite" data-src="easton" data-line="2268" data-k="Constantine">Easton</a>). Edersheim thinks the site "seems likely" (<a class="cite" data-src="elt" data-line="11283" data-k="seems likely">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>About 75 miles, at least three days, and uphill at the end</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Nazareth, Shechem, the Jordan valley, Jericho, Jerusalem, Bethlehem and the Herodium, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The two dashed lines join the stops of each road with straight segments; they are not the roads' real course. Coordinates are modern map values. <span class="flag">Not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">3 days</div><p>"At the very least, three days' journey, whatever route had been taken" (<a class="cite" data-src="elt" data-line="11231" data-k="three days">Edersheim</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">About 75 miles</div><p>Barnes gives about 70 miles from Nazareth to Jerusalem (<a class="cite" data-src="barnes" data-line="1017" data-k="70 miles">Barnes</a>); Bethlehem is 5 or 6 further (<a class="cite" data-src="easton" data-line="2264" data-k="5 miles">Easton</a>). The sum, and "roughly 90 miles" for the Jordan road, are mine. <span class="flag">My observation</span></p></div>
+  <div style="--k:var(--c3)"><div class="big">"Went up"</div><p>Nazareth sits about 1,000 feet above the sea and Jerusalem 2,300 (<a class="cite" data-src="smith" data-line="18412" data-k="Jerusalem is 2300 feet">Smith</a>). Bethlehem is higher still: 2,550 feet (<a class="cite" data-src="easton" data-line="2265" data-k="2,550">Easton</a>) or 2,704 (<a class="cite" data-src="elt" data-line="11241" data-k="2,704">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Only in Luke</h3>
+ <p>Matthew also places the birth in Bethlehem under Herod and quotes Micah (Matt 2:1–6), but has no census, journey or manger. Mark and John have no birth story, though John 7:42 shows the crowds expected the Messiah from Bethlehem (<a class="cite" data-src="ramsayb" data-line="1968" data-k="NEITHER Mark nor John">Ramsay</a>; <a class="cite" data-src="ramsayb" data-line="2036" data-k="Matthew and Luke agree">agreement</a>). Ramsay thinks Luke 1–2 is told from Mary's point of view (<a class="cite" data-src="ramsayb" data-line="3905" data-k="Mary herself">Ramsay</a>).</p>
+ <h3>Threads to other scenes</h3>
+ <div class="cards" id="threads"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Micah named the town seven centuries earlier</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Micah 5:2 · about 735–700 BC</span><q>"But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times."</q></div>
+  <div class="mid"><div class="arrow">→</div>An emperor's census, not anyone's plan, brings the mother to the town</div>
+  <div class="end"><span class="r">Luke 2:4, 6–7</span><q>"...to David's city, which is called Bethlehem, because he was of the house and family of David... She gave birth to her firstborn son."</q></div>
+ </div>
+ <p>Luke does not quote Micah; Plummer notes that "Lk. does not connect Christ's birth at Bethlehem with prophecy" (<a class="cite" data-src="plummer" data-line="9606" data-k="does not connect">Plummer</a>). Matthew does (Matt 2:5–6). But Luke's wording points the same way, and nearly every commentator names Micah here (<a class="cite" data-src="clarke" data-line="680" data-k="prophecy of Micah">Clarke</a>; <a class="cite" data-src="henry" data-line="318" data-k="Mic. v. 2">Henry</a>; <a class="cite" data-src="farrar" data-line="3681" data-k="Mic. v. 2">Farrar</a>; <a class="cite" data-src="calvin1" data-line="5032" data-k="Micah 5:2">Calvin</a>; <a class="cite" data-src="easton" data-line="1682" data-k="divinely">Easton</a>).</p>
+ <div class="cards" id="micah"></div>
+ <h3>All the Old Testament connections</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">Predictions: none are made in this scene. Two are fulfilled: Gabriel's "you will give birth to a son" (1:31) and Elizabeth's "there will be a fulfillment" (1:45).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus was born at a real time and place: under Augustus, in Herod's last years (about 6–4 BC), in Bethlehem of Judea.</li>
+  <li>A government census is what brought Mary from Nazareth to Bethlehem. Nobody in the story was trying to fulfil a prophecy.</li>
+  <li>Micah had named Bethlehem about 700 years earlier. It was David's home town, and Joseph was of David's family.</li>
+  <li>Luke's mention of Quirinius has been attacked for centuries. Papyri and inscriptions found since support him: censuses came in a regular cycle, this was the first, and Quirinius served in Syria more than once.</li>
+  <li>The journey was about 75 miles and at least three days, ending in a climb to a crowded hill town.</li>
+  <li>The baby was wrapped like any other baby and laid in a feeding trough because the lodging place was full. There is no innkeeper in the text.</li>
+  <li>Luke tells it in two plain verses. The King arrives with no announcement at all, until the next scene.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <p>Outside the archive (fetched and read): Evidence Unseen, <a href="https://evidenceunseen.com/new-testament/luke/difficulties/is-this-passage-about-quirinius-a-historical-contradiction" target="_blank" rel="noopener">"Is this passage about Quirinius a historical contradiction?"</a> and <a href="https://evidenceunseen.com/new-testament/luke/difficulties/why-would-mary-have-to-travel-to-josephs-place-of-birth" target="_blank" rel="noopener">"Why would Mary have to travel to Joseph's place of birth?"</a></p>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 2:1–7, especially the current state of the Quirinius question (the Tivoli inscription, and Evidence Unseen's report of coins naming a Quirinius); <i>katalyma</i> as the guest room of a village house with the manger inside the family room; the route and distance from Nazareth; the season of the birth.</li>
+  <li><b>From my own knowledge, not the archive:</b> that Octavian was Caesar's great-nephew and heir; the map coordinates; the sum of about 75 miles and the rough 90 miles for the Jordan road; the picture of a peasant house with a manger indoors; the "wrapped and laid" echo at 23:53.</li>
+  <li><b>Not verified:</b> the index says the Greek Old Testament of Isaiah 1:3 uses Luke's word <i>phatnē</i>. The archive has that text only in English.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="06-birth-of-jesus.md">Scene 6 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 6. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece ----------
+// Map projection for the schematic: x = 120 + (lon - 35.0) * 212, y = 385 - (lat - 31.6) * 250
+const PT = {naz:[184,110], she:[179,232], jer:[169,340], bet:[162,360], jco:[218,317], jv:[252,205]};
+const ROUTES = {
+ ridge: {d:"M184,110 L179,232 L169,340 L162,360", mid:PT.she},
+ jordan:{d:"M184,110 L236,150 L252,205 L250,285 L218,317 L162,360", mid:PT.jv}
+};
+const BOXES = [
+ ["Rome","Caesar Augustus","orders a count"],
+ ["Syria","Quirinius","holds command"],
+ ["Herod","sends each man","to his own town"],
+ ["Nazareth","Joseph and Mary","set out"]
+];
+const box = (b, i) => {
+ const x = 3 + i * 104;
+ return `<g class="pick box" data-s="${i}" tabindex="0" role="button" aria-label="Step ${i + 1}: ${b[0]}"><rect x="${x}" y="8" width="102" height="62" rx="5"/><text class="b" x="${x + 51}" y="26" text-anchor="middle">${b[0]}</text><text class="sm" x="${x + 51}" y="43" text-anchor="middle">${b[1]}</text><text class="sm" x="${x + 51}" y="58" text-anchor="middle">${b[2]}</text></g>` +
+  (i < 3 ? `<line class="link" data-l="${i}" x1="${x + 102}" y1="39" x2="${x + 104}" y2="39"/>` : "");
+};
+const dot = (k, name, s, dx, dy, anchor, extra) =>
+ `<g class="dot${s === null ? "" : " pick"}" data-p="${k}"${s === null ? "" : ` data-s="${s}" tabindex="0" role="button" aria-label="${name}"`}><circle cx="${PT[k][0]}" cy="${PT[k][1]}" r="6"/><text x="${PT[k][0] + dx}" y="${PT[k][1] + dy}" text-anchor="${anchor}">${name}</text>${extra || ""}</g>`;
+const cells = (() => {
+ let h = "";
+ for (let i = 0; i < 5; i++) h += `<rect class="cell" x="${72 + i * 56}" y="150" width="52" height="32"/>`;
+ for (let i = 0; i < 3; i++) h += `<rect class="cell" x="72" y="${190 + i * 38}" width="50" height="34"/><rect class="cell" x="298" y="${190 + i * 38}" width="50" height="34"/>`;
+ h += `<rect class="cell" x="72" y="308" width="100" height="34"/><rect class="cell" x="248" y="308" width="100" height="34"/>`;
+ let p = "";
+ for (const [x, y] of [[90,166],[106,166],[146,166],[200,166],[214,166],[258,166],[312,166],[328,166],[90,207],[104,207],[97,245],[90,283],[106,283],[316,207],[330,207],[322,245],[316,283],[100,325],[120,325],[140,325],[270,325],[290,325],[318,325]]) p += `<circle cx="${x}" cy="${y}" r="4"/>`;
+ return h + `<g class="ppl">${p}</g>`;
+})();
+$("pic").innerHTML =
+ BOXES.map(box).join("") +
+ `<g id="gmap">
+  <ellipse class="water" cx="245" cy="98" rx="9" ry="12"/><text class="sm mut" x="258" y="96">Sea of Galilee</text>
+  <path class="river" d="M245,110 Q250,200 236,347"/>
+  <ellipse class="water" cx="228" cy="385" rx="14" ry="38"/><text class="sm mut" x="248" y="384">Dead Sea</text>
+  <text class="sm mut" x="262" y="250">Jordan</text>
+  <path class="rt" id="rt-ridge" d="${ROUTES.ridge.d}"/><path class="rt" id="rt-jordan" d="${ROUTES.jordan.d}"/>
+  ${dot("she", "Samaria", null, -10, 4, "end")}
+  ${dot("jco", "Jericho", null, 40, 8, "start")}
+  ${dot("jer", "Jerusalem", null, -10, 2, "end")}
+  ${dot("naz", "Nazareth", 3, -10, 4, "end")}
+  ${dot("bet", "Bethlehem", 5, -10, 8, "end")}
+  <path class="fort" d="M171,374 l6,-10 l6,10 z"/><text class="sm mut" x="160" y="392" text-anchor="end">Herod's fortress</text>
+  <text class="sm b" x="270" y="130">Heights above the sea</text>
+  <text class="sm" x="270" y="146">Nazareth: about 1,000 ft</text>
+  <text class="sm" x="270" y="161">Jerusalem: 2,300 ft</text>
+  <text class="sm" x="270" y="176">Bethlehem: 2,550–2,704 ft</text>
+  <text class="sm b" x="290" y="272">At least three days</text>
+  <text class="sm" x="290" y="287">on foot</text>
+  <circle class="trav" id="trav" cx="184" cy="110" r="7"/>
+ </g>
+ <g id="gstay" style="display:none">
+  <rect class="wall" x="60" y="100" width="300" height="254"/>
+  <rect class="stable" x="72" y="108" width="276" height="36"/>
+  <text class="sm" x="80" y="124">Where the animals were kept</text><text class="sm mut" x="80" y="138">(early tradition: a cave)</text>
+  <g class="pick" data-s="6" tabindex="0" role="button" aria-label="The manger"><rect class="manger" x="250" y="116" width="34" height="16" rx="3"/><text class="b" x="290" y="129">manger</text></g>
+  ${cells}
+  <rect class="court" x="130" y="190" width="160" height="110"/>
+  <text class="b" x="210" y="236" text-anchor="middle">open court</text><text class="sm" x="210" y="252" text-anchor="middle">animals and baggage</text>
+  <rect class="gate" x="180" y="342" width="60" height="16"/><text class="sm" x="210" y="354" text-anchor="middle">gate</text>
+  <text class="sm b" x="60" y="370">Rooms and recesses round the court: full</text>
+  <text class="sm mut" x="60" y="384">A khan as Farrar, Barnes and Edersheim describe one.</text>
+  <text class="sm mut" x="60" y="397">Luke gives no plan.</text>
+ </g>`;
+
+let route = "jordan";
+const steps = Scene.stepper("steps", [
+ {t:"Rome", h:"Caesar Augustus orders his world counted", p:"“A decree went out from Caesar Augustus that all the world should be enrolled.” “All the world” is the Roman world. Ramsay reads Luke's present tense as the founding of a system of regular enrollments, not a single count. No Roman historian mentions the order; census papers dug up in Egypt show the system at work.", s:c("Robertson","rwp",1316,"Roman world") + " · " + c("Ramsay","ramsayb",2544,"present tense") + " · " + c("Easton","easton",1685,"majesty")},
+ {t:"Syria", h:"“The first enrollment,” while Quirinius held command", p:"Rome watched Herod's kingdom from the province of Syria. Luke dates the count by Quirinius. The famous census of Quirinius came later, in AD 6–7, and Luke knows that one too (Acts 5:37). This is “the first.” An inscription shows Quirinius served in Syria twice; Ramsay places him there about 7–5 BC as commander of the armies beside the governor Varus.", s:c("Ramsay","ramsayb",5073,"special officer") + " · " + c("Plummer","plummer",9428,"as a first enrolment") + " · " + c("Robertson","rwp",1346,"twice in Syria")},
+ {t:"Herod's kingdom", h:"Herod runs the count the Jewish way", p:"A Roman census counted people where they lived. Herod, afraid of a revolt, made it tribal: every Jew registered in the town of his family. Syria was counted in 8–7 BC; Herod's kingdom, after delay, about 6 BC. Because it was done by family and without a property tax it raised no rebellion, so Josephus had no cause to record it.", s:c("Ramsay","ramsayb",3796,"tribal character") + " · " + c("Ramsay","ramsayb",2231,"no rebellion") + " · " + c("Edersheim","elt",11184,"Jewish than the Roman")},
+ {t:"Nazareth", h:"Joseph, of David's house, must go to David's town", p:"The order reaches a hill village in Galilee. News from Rome travelled fast there; Smith pictures talk in Nazareth of “Caesar's last order concerning the tribute.” Joseph belongs to the family of David, so his town is Bethlehem. Mary goes with him, now his wife in law and near her time.", s:c("Smith","smith",19122,"order concerning the") + " · " + c("Robertson","rwp",1367,"Betrothed") + " · " + c("Plummer","plummer",9660,"not to be separated")},
+ {t:"The road", h:"Two roads south, at least three days", p:"The ridge road through Samaria was shorter, but Jewish travellers avoided it when they could. The usual way ran down the east bank of the Jordan, across the fords near Jericho and up through the wilderness; from Jericho one road forks south-west straight to Bethlehem. Edersheim thinks they took the Jordan road. Use the two buttons above to compare. Either way the last day is a climb of several thousand feet.", s:c("Edersheim","elt",11233,"fords") + " · " + c("Edersheim, <i>Social Life</i>","esocial",1220,"eschewed") + " · " + c("Smith","smith",12057,"south-west to Bethlehem")},
+ {t:"Bethlehem", h:"David's town, full of people come to register", p:"“House of bread,” five or six miles south of Jerusalem: where Ruth gleaned, where Samuel anointed David, and where Micah said Israel's ruler would come from. On the highest hill to the south-east stood the fortress Herod had named after himself. The little town was crowded with families of David's line.", s:c("Easton","easton",2242,"House of bread") + " · " + c("Edersheim","elt",11251,"called after his own name") + " · " + c("Micah 5:2","mic",155,"Micah 5:2")},
+ {t:"The manger", h:"No room in the lodging place", p:"“While they were there” the day came. Mary wrapped her son in bands of cloth, as every mother did, and laid him in a feeding trough, because the <i>katalyma</i> was full. Most of the older writers picture a khan like this plan: free, bare rooms round a court, often with no host. Others think of a full guest room in a house. Luke mentions no innkeeper and no animals.", s:c("Farrar","farrar",3763,"no host") + " · " + c("Plummer","plummer",9720,"No inhospitality") + " · " + c("Edersheim","elt",11268,"very inn was filled")}
+], (i) => {
+ document.querySelectorAll("#pic .box").forEach((b, j) => { b.classList.toggle("lit", j < i && i < 7); b.classList.toggle("on", j === Math.min(i, 3) && i <= 3); });
+ document.querySelectorAll("#pic .link").forEach((l, j) => l.classList.toggle("lit", j < i));
+ $("gmap").style.display = i === 6 ? "none" : "";
+ $("gstay").style.display = i === 6 ? "" : "none";
+ for (const k of ["ridge", "jordan"]) $("rt-" + k).classList.toggle("on", i >= 4 && k === route);
+ const at = i < 4 ? PT.naz : i === 4 ? ROUTES[route].mid : PT.bet;
+ $("trav").style.transform = `translate(${at[0] - PT.naz[0]}px,${at[1] - PT.naz[1]}px)`;
+ document.querySelector("#pic [data-p=naz]").classList.toggle("on", i === 3);
+ document.querySelector("#pic [data-p=bet]").classList.toggle("on", i === 5);
+}, {unit:"Step", next:"Next step"});
+
+for (const g of document.querySelectorAll("#pic .pick")) {
+ const go = () => steps.show(+g.dataset.s);
+ g.addEventListener("click", go);
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+}
+for (const b of document.querySelectorAll("#routes button")) {
+ b.addEventListener("click", () => {
+  route = b.dataset.r;
+  document.querySelectorAll("#routes button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+  steps.show(4);
+ });
+ b.setAttribute("aria-pressed", b.classList.contains("on"));
+}
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["1", "“a decree”", "<i>dogma</i>", "A public order; in the New Testament always an official decree. " + c("Robertson","rwp",1305,"Decree from Caesar") + "; " + c("Plummer","plummer",9308,"public decree")],
+ ["1", "“all the world”", "<i>pasan tēn oikoumenēn</i>", "“The inhabited land”: the world Rome ruled. Clarke and Barnes limited it to Judea; Plummer and Easton reject that. " + c("Robertson","rwp",1314,"inhabited") + "; " + c("Ramsay","ramsayb",2435,"must be understood as the") + "; " + c("Clarke","clarke",642,"land of Judea") + "; " + c("Plummer","plummer",9332,"exclude the limitation") + "; " + c("Easton","easton",17041,"whole Roman world")],
+ ["2", "“the first enrollment”", "<i>apographē prōtē</i>", "The first of a series; the second is “the census” of Acts 5:37. " + c("Robertson","rwp",1324,"series of censuses")],
+ ["2", "“was governor”", "<i>hēgemoneuontos</i>", "A general word for holding authority. Luke uses it of the procurator Pilate at 3:1. It does not fix Quirinius's exact office. " + c("Plummer","plummer",9549,"verb is generic") + "; " + c("Ramsay","ramsayb",4794,"hegemoneuontos")],
+ ["3", "“to his own city”", "<i>eis tēn heautou polin</i>", "Where the family register was kept. Egyptian census papers are headed “enrollment by household.” " + c("Robertson","rwp",1351,"enrolment by")],
+ ["4", "“David's city”", "<i>polin Dauid</i>", "In the Old Testament this title always means Zion in Jerusalem. Luke gives it to David's birthplace. " + c("Plummer","plummer",9603,"always means the fortress")],
+ ["4", "“house and family”", "<i>oikou kai patrias</i>", "Widening circles of kinship; “house” here is all of David's kin. " + c("Bruce","bruce",1983,"widening circles") + "; " + c("Godet","godet1",6291,"wider meaning")],
+ ["5", "“being pregnant”", "<i>enkyō</i>", "Only here in the New Testament. " + c("Robertson","rwp",1370,"Great with child")],
+ ["7", "“firstborn”", "<i>prōtotokon</i>", "No child came before him. Firstborn sons had special rights and duties in Israel, which Scene 8 takes up. " + c("Robertson","rwp",1378,"firstborn") + "; " + c("Easton","easton",6581,"special privileges")],
+ ["7", "“wrapped him in bands of cloth”", "<i>esparganōsen</i>", "From <i>sparganon</i>, a swathing band. Only Luke uses it; it is common in medical writers. " + c("Robertson","rwp",1392,"swathing band") + "; " + c("Hobart","hobart",7317,"swaddling")],
+ ["7", "“feeding trough”", "<i>phatnē</i>", "A manger, a crib for animal feed. " + c("Robertson","rwp",1395,"crib in a stall")],
+ ["7", "“the inn”", "<i>katalyma</i>", "A lodging place. “Guest room” at 22:11; a different word is used for the inn of 10:34. " + c("Robertson","rwp",1399,"lodging-house or khan") + "; " + c("Robertson","rwp",1402,"guest-room")]
+]);
+
+// ---------- History ----------
+Scene.timeline("tl", [
+ {l:"Augustus rules", a:-12, b:10, k:""},
+ {l:"Saturninus in Syria", a:-9, b:-7, k:""},
+ {l:"Varus in Syria", a:-7, b:-4, k:""},
+ {l:"Syria enrolled", a:-8, b:-7, k:""},
+ {l:"Herod's enrollment; Jesus born", a:-6.5, b:-5.5, k:"key"},
+ {l:"Herod dies", a:-4.3, b:-3.7, k:"after"},
+ {l:"Quirinius's later census", a:6, b:7.5, k:"after"}
+], -12, 10, [-9, -4, 1, 6]);
+
+$("cycle").innerHTML = [
+ ["23 BC", "Cycle year 1: Augustus's official reign begins", ""],
+ ["9 BC", "First enrollment: Syria 8–7 BC, Herod's kingdom about 6 BC. Luke 2:2", "me"],
+ ["AD 6", "Second: “the census” under Quirinius, AD 6–7. Acts 5:37", ""],
+ ["AD 20", "Third: a household paper found in Egypt", ""],
+ ["AD 34", "Fourth: a census revolt in Cilicia, under Syria", ""],
+ ["AD 48", "Claudius counts Roman citizens", ""],
+ ["AD 62", "A paper found in Egypt", ""],
+ ["AD 76–230", "Egyptian papers for cycle after cycle", ""]
+].map(d => `<div${d[2] ? ' class="me"' : ""}><b>${d[0]}</b>${d[1]}</div>`).join("");
+$("cycle").insertAdjacentHTML("afterend", "<p class='src'>Sources: " + [c("AD 20","ramsayb",90,"household-enrollment paper"), c("AD 34","ramsayb",3323,"King Archelaos"), c("AD 48","ramsayb",3343,"Claudius held a census"), c("AD 62","ramsayb",2791,"Nero"), c("AD 76 to 230","ramsayb",2768,"76 to 230"), c("the delay in Herod's kingdom","ramsayb",3709,"servitude")].join(" · ") + "</p>");
+
+Scene.rows("objections", [
+ ["Augustus never ordered a general enrollment.", "Roman writers recorded only counts of Roman citizens; Augustus's own list of his deeds leaves out his whole reorganization of the provinces. The papyri show the system existed. " + c("Ramsay","ramsayb",2118,"demonstrated fact") + "; " + c("Ramsay","ramsayb",3394,"Monumentum Ancyranum, mentions only")],
+ ["Rome could not hold a census in Herod's independent kingdom.", "Herod's kingdom was not independent, and Luke does not say Roman officials ran the count. He names Quirinius only to date it. Herod carried it out himself. " + c("Ramsay","ramsayb",2147,"would not have extended") + "; " + c("Ramsay","ramsayb",2159,"purposes of dating")],
+ ["A Roman census would not send Joseph to Bethlehem.", "True of a Roman census. Luke describes one done by family and tribe, a method that hid its foreign origin. " + c("Ramsay","ramsayb",2179,"no necessity for Joseph") + "; " + c("Ramsay","ramsayb",2206,"disguised")],
+ ["Josephus says the census of AD 6–7 was new and unheard of.", "It was: the first Roman valuation of property in Judea, and it caused a revolt. Herod's count was a head count by families. It “roused little indignation and no rebellion.” " + c("Ramsay","ramsayb",2212,"novel and unheard of") + "; " + c("Ramsay","ramsayb",2231,"no rebellion")],
+ ["Quirinius did not govern Syria while Herod lived.", "He held command in Syria twice. The first time, during his war against the Homonadenses, most probably fell before Herod's death, alongside the civil governor. " + c("Ramsay","ramsayb",2249,"never governed Syria during") + "; " + c("Ramsay","ramsayb",4829,"Homonadenses") + "; " + c("Ramsay","ramsayb",4967,"no outlet")]
+]);
+
+$("views").innerHTML = [
+ ["var(--c3)", "yes", "A · Best supported", "Quirinius held an earlier post in Syria", "As commander of Syria's armies beside the governor Varus, about 7–5 BC, the way Vespasian later commanded in Judea while Mucianus governed Syria (Ramsay). Others: a special census commissioner (Lardner, Clarke, Barnes); a financial officer (Godet); governor of neighboring Cilicia (Easton); governor soon after Herod (Zumpt, Farrar), which comes too late. Luke's verb allows any of these.", c("Ramsay","ramsayb",5073,"special officer") + " · " + c("Ramsay","ramsayb",4995,"Mucianus") + " · " + c("Clarke","clarke",658,"Lardner translates") + " · " + c("Godet","godet1",6166,"Gerlach") + " · " + c("Easton","easton",4251,"Cilicia") + " · " + c("Farrar","farrar",3568,"no error is")],
+ ["var(--c1)", "yes", "B · Possible", "“This census was before Quirinius governed”", "“First” is read as “earlier than,” as in John 1:15. Clarke prefers it and JFB reports it; Evidence Unseen lists it. Plummer and Bruce doubt the Greek can bear it.", c("Clarke","clarke",660,"second solution") + " · " + c("JFB","jfb",283,"superior scholars") + " · " + c("Plummer","plummer",9504,"fatal") + " · " + c("Bruce","bruce",1916,"very improbable")],
+ ["var(--c4)", "no", "C · Older view", "Ordered under Herod, carried out under Quirinius", "The registration began at the birth; the tax “first took effect” ten years later. Calvin, JFB and Edersheim. Plummer objects that Joseph really did enroll then.", c("Calvin","calvin1",5089,"by way of correction") + " · " + c("Edersheim","elt",11186,"[really]") + " · " + c("Plummer","plummer",9511,"makes nonsense")],
+ ["var(--c4)", "no", "D · Godet", "“The census called ‘the first’ was under Quirinius”", "Verse 2 is a side note that separates this enrollment from the famous later one. It needs a change in how the Greek is accented.", c("Godet","godet1",6262,"census itself called") + " · " + c("Plummer","plummer",9525,"very forced")],
+ ["var(--c2)", "yes", "E · Caution", "Leave the office open and trust Luke", "We lack the records to say exactly what Quirinius's office was. Luke's accuracy elsewhere is the reason to wait for evidence. His Lysanias (3:1) was once called a mistake, until inscriptions confirmed it (Evidence Unseen).", c("Plummer","plummer",9481,"accuracy of Lk")]
+].map(v => `<div class="card" style="--k:${v[0]}"><span class="tag ${v[1]}">${v[2]}</span><h3>${v[3]}</h3><p>${v[4]}</p><p class="src">${v[5]}</p></div>`).join("");
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"Home of Joseph and Mary. A town in a basin among the hills of lower Galilee, never named in the Old Testament, but close to the great roads and their news. " + c("Easton","easton",12711,"14 miles") + "; " + c("Smith","smith",19071,"basin among hills"), o:[10,4,"start"]},
+ {n:"Shechem", lon:35.28, lat:32.21, r:"On the ridge road through Samaria: the short way, which Jewish travellers avoided when they could, though Galileans often used it. " + c("Edersheim, <i>Social Life</i>","esocial",1218,"Sichem") + "; " + c("Edersheim","elt",21842,"shorter road"), o:[-10,4,"end"]},
+ {n:"Jordan valley", lon:35.58, lat:32.25, r:"The usual Jewish road: down the east bank and over the fords near Jericho. The dot only marks the valley; it is not a named stop. " + c("Edersheim","elt",11233,"fords"), o:[10,4,"start"]},
+ {n:"Jericho", lon:35.46, lat:31.87, r:"From here one road climbs to the Kidron and forks: north-west to Jerusalem, south-west to Bethlehem. Smith thinks Naomi brought Ruth this way. " + c("Smith","smith",12057,"south-west to Bethlehem") + "; " + c("Smith","smith",12064,"Naomi"), o:[10,-6,"start"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"Five or six miles north of Bethlehem, hidden from it by hills. " + c("Edersheim","elt",11259,"separated Bethlehem from Jerusalem") + "; " + c("Plummer","plummer",9606,"six miles"), o:[-10,0,"end"]},
+ {n:"Bethlehem", lon:35.20, lat:31.70, r:"“House of bread,” also Ephrathah: Rachel's grave, Ruth's fields, David's birthplace. Always small. The hills of Moab can be seen from it. " + c("Easton","easton",2242,"House of bread") + "; " + c("JFB on Micah","mic",206,"insignificant in size") + "; " + c("Smith","smith",12068,"visible from Bethlehem"), o:[-10,10,"end"]},
+ {n:"Herodium", lon:35.24, lat:31.67, r:"Herod's fortress-palace on the highest hill south-east of Bethlehem, named after himself and in plain view of the town. " + c("Edersheim","elt",11251,"called after his own name"), o:[10,12,"start"]}
+], {routes:[["Nazareth","Shechem","Jerusalem","Bethlehem"],["Nazareth","Jordan valley","Jericho","Bethlehem"]]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God rules the rulers.", "Augustus meant to count his subjects; God meant to bring Mary to Bethlehem. Calvin: God uses “the mandate of a tyrant,” and the official is “unknown to himself, God's herald” (" + c("Calvin","calvin1",5008,"mandate of a tyrant") + "; " + c("Calvin","calvin1",5026,"God's herald") + "). Henry: “see how man purposes and God disposes” (" + c("Henry","henry",324,"man purposes") + "). Chrysostom: “It was the Lord who directed Augustus” (" + c("Catena","catena",793,"directed Augustus") + ")."],
+ ["Nobody arranged it.", "Joseph and Mary did not travel to fulfil Micah. They obeyed an edict, “led like blind persons, by the hand of God” (" + c("Calvin","calvin1",4994,"blind persons") + "). A little longer in Nazareth “and the prophecy would have failed” (" + c("JFB","jfb",295,"wrong place") + ")."],
+ ["The Son of David arrives.", "Gabriel promised “the throne of his father David” (1:32). The child is born in David's town, of David's house. An early Greek writer says Luke adds “city of David” to show God's promise to David being kept (" + c("Catena","catena",795,"promise made by God to David") + "; " + c("2 Samuel 7:12–16","sam2",129,"2 Samuel 7:12-16") + ")."],
+ ["He comes low.", "No palace, no cradle. Chrysostom: he came “to trample upon human pride from its very birth” (" + c("Catena","catena",837,"trample upon human pride") + "). JFB points to 2 Corinthians 8:9: though rich, he became poor for our sakes (" + c("JFB","jfb",301,"2Co 8:9") + "). Edersheim: “utmost earthly humility,” and fitting for who he is (" + c("Edersheim","elt",11294,"utmost earthly humility") + ")."],
+ ["He is counted among us.", "Henry: he “became a subject of the Roman empire as soon as he was born” (" + c("Henry","henry",328,"made under the law") + "). Origen: he was written into the census of the whole world to sanctify all (" + c("Catena","catena",807,"put down in the registration") + "). This is the Fathers' reflection, not Luke's statement."],
+ ["It happened in checkable history.", "A named emperor, a named official, a named town. Ramsay's test is whether Luke, where he can be checked, meets the standard asked of any historian (" + c("Ramsay","ramsayb",2323,"standard of accuracy") + ")."],
+ ["“No room” as a picture.", "JFB sees a foretaste of John 1:11, “his own received him not” (" + c("JFB","jfb",305,"Joh 1:11") + "). Theophylact: he found no room so that he might prepare many rooms for us (" + c("Catena","catena",843,"many mansions") + "). These are applications; Luke's own words blame the crowding."],
+ ["Bread in the house of bread.", "Gregory and Henry note that the one who called himself the bread of life was born in Bethlehem, “house of bread,” and laid where food is put (" + c("Gregory in the Catena","catena",823,"by interpretation") + "; " + c("Henry","henry",318,"house of bread") + "). A devotional reading that Luke does not draw."]
+]);
+
+Scene.cards("threads", [
+ ["Back to Scene 3", "Gabriel's words to Mary: Joseph “of the house of David” (1:27), a son (1:31), David's throne (1:32). The first two are now fact."],
+ ["On to Scene 7", "The bands of cloth and the manger become the sign given to the shepherds (2:12)."],
+ ["On to Scene 8", "“Firstborn” leads to the law of the firstborn and the offering of the poor (2:22–24). Clarke and Barnes warn that the manger shows crowding, not poverty; the offering settles the question. " + c("Clarke","clarke",690,"destitute of money") + "; " + c("Barnes","barnes",739,"no proof of poverty")],
+ ["The other <i>katalyma</i>", "The word returns once in Luke, for the guest room of the Last Supper (22:11). Edersheim: he who was born in a <i>katalyma</i> “was content to ask for His last Meal in a <i>Katalyma</i>.” " + c("Edersheim","elt",61222,"hostelry")],
+ ["Wrapped and laid, twice", "At the end Joseph of Arimathea “wrapped” the body in linen and “laid” it in a tomb (23:53). At both ends of his life Jesus is wrapped and laid in a borrowed place. <span class='flag'>My observation</span>"],
+ ["The second census", "Acts 5:37: “the census” of AD 6–7 and the revolt of Judas the Galilean, which Josephus describes. " + c("Josephus","jos",9958,"Roman senator")]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Did Luke get the census wrong?", "No. The census Josephus describes (AD 6–7) is a later one, and Luke knows it (Acts 5:37). He calls this one “the first.” Papyri show a fourteen-year census cycle going back to Augustus, and an inscription shows Quirinius served in Syria twice. Ramsay: “There was a system of periodic enrollment in the Province Syria.”", c("Ramsay","ramsayb",3467,"rational and scholarly") + "; " + c("Robertson","rwp",1310,"confirmed Luke on every point") + "; " + c("Plummer","plummer",9477,"is not credible")],
+ ["Why does no Roman historian mention the decree?", "Roman writers thought a count of subject peoples beneath notice. We know of the Syrian enrollments only by accidents: a remark of Tertullian, a stone found in Venice, a revolt that reached Tacitus's pages.", c("Ramsay","ramsayb",3394,"Monumentum Ancyranum, mentions only") + "; " + c("Ramsay","ramsayb",3446,"mere accident")],
+ ["How far did they travel, and did Mary ride a donkey?", "About 75 miles by the ridge road, more by the Jordan valley, and at least three days. Luke mentions no donkey. The writer Barnes quotes says only “if they had one, as they perhaps had.”", c("Edersheim","elt",11231,"three days") + "; " + c("Barnes","barnes",1017,"70 miles") + "; " + c("Barnes","barnes",734,"ass or mule")],
+ ["Was there an innkeeper who turned them away?", "Luke mentions none. The <i>katalyma</i> was either a public khan, which often had no host at all, or a guest room. It was full. “No inhospitality is implied.”", c("Plummer","plummer",9720,"No inhospitality") + "; " + c("Farrar","farrar",3763,"no host")],
+ ["Was Jesus born in a stable?", "Luke says only that he was laid in a manger, so it was a place where animals were fed. Tradition from about AD 150 says it was a cave.", c("Plummer","plummer",9708,"in a cave") + "; " + c("Robertson","rwp",1395,"Justin Martyr")],
+ ["Does “firstborn” mean Mary had other children later?", "The word itself says only that none came before. Robertson, Barnes and Plummer think Luke's choice of it, rather than “only son” (which he uses elsewhere), points to later children, the “brothers” of Jesus. Jerome, Farrar and Lightfoot answer that every only child is also a firstborn, and that the law used the word without regard to later births. Catholic and Protestant readers have divided over this since the fourth century.", c("Robertson","rwp",1379,"other children") + "; " + c("Barnes","barnes",683,"obvious meaning") + "; " + c("Plummer","plummer",9685,"possibility of subsequent") + "; " + c("Jerome in the Catena","catena",827,"Helvidius") + "; " + c("Farrar","farrar",3735,"necessarily imply") + "; " + c("JFB","jfb",299,"Lightfoot")],
+ ["Were Joseph and Mary poor?", "The manger by itself proves crowding, not poverty: “there was no room” is the reason Luke gives. Henry and Calvin still see real poverty, and Luke confirms it in the next chapter, when the family brings the offering of the poor (2:24).", c("Clarke","clarke",690,"destitute of money") + "; " + c("Henry","henry",338,"poverty of his parents") + "; " + c("Calvin","calvin1",5107,"great poverty")],
+ ["Was Jesus born on December 25?", "Luke gives no date. The December date cannot be traced before the fourth century. Ramsay argues a census needing travel would be set between August and October, after harvest and before winter. Edersheim pictures a winter's day. The game should not commit to a month.", c("Farrar","farrar",3721,"fourth century") + "; " + c("Ramsay","ramsayb",3936,"August to October") + "; " + c("Edersheim","elt",11220,"short winter") ],
+ ["What year was it?", "About 6–4 BC, before Herod died. Ramsay and Robertson say 6 BC; Farrar says 4 BC.", c("Ramsay","ramsayb",4001,"6 BC. was the year") + "; " + c("Robertson","rwp",1331,"delayed a couple") + "; " + c("Farrar","farrar",3715,"reasonable certainty")]
+]);
+
+// ---------- Prophecy ----------
+Scene.cards("micah", [
+ ["Known in advance", "When Herod asked, the scribes answered at once, and the crowds knew it too (John 7:42). " + c("Henry on Micah","mic",190,"universally known among the Jews") + "; " + c("Edersheim","elt",11135,"Rabbinic teaching")],
+ ["Small on purpose", "Bethlehem was too small to appear in the lists of Judah's towns. God chooses little things. " + c("JFB on Micah","mic",206,"insignificant in size")],
+ ["Older than Bethlehem", "“Whose goings out are from of old”: the one born there did not begin there. Henry and JFB read it of the Son's existence from eternity. " + c("Henry on Micah","mic",186,"existence from eternity") + "; " + c("JFB on Micah","mic",214,"from everlasting")],
+ ["The narrowing line", "Prophecy narrows step by step: a descendant of Abraham, of Judah, of David, and at last “the very town of His birth.” " + c("JFB on Micah","mic",214,"very town")]
+]);
+Scene.rows("callbacks", [
+ ["2:4–7", "Micah 5:2<br><span class='src'>" + c("Micah","mic",155,"Micah 5:2") + "</span>", "The ruler of Israel comes out of little Bethlehem. Luke implies it; Matthew 2:5–6 quotes it.", "Fulfillment"],
+ ["2:4", "1 Samuel 16:1<br><span class='src'>" + c("1 Samuel","sam1",528,"1 Samuel 16:1") + "</span>", "God sends Samuel to “Jesse the Bethlehemite” to anoint a king. Bethlehem is where God found David.", "Figure"],
+ ["2:4", "1 Samuel 17:12<br><span class='src'>" + c("1 Samuel","sam1",677,"1 Samuel 17:12") + "</span>", "“David was the son of that Ephrathite of Bethlehem Judah.” Farrar cites it for “the city of David.” " + c("Farrar","farrar",3678,"Ephrathite"), "Figure"],
+ ["2:4", "Ruth 4:11, 18–22<br><span class='src'>" + c("Ruth 4:11","ruth",98,"Ruth 4:11") + " · " + c("Ruth 4:18–22","ruth",159,"Ruth 4:18-22") + "</span>", "The elders bless Boaz: “be famous in Bethlehem.” His great-grandson is David.", "Figure"],
+ ["2:4", "2 Samuel 7:12–16<br><span class='src'>" + c("2 Samuel","sam2",129,"2 Samuel 7:12-16") + "</span>", "The lasting throne promised to David's house. Indexed at 1:32–33; the Catena applies it here.", "Promise (indexed at 1:32)"],
+ ["2:7", "Isaiah 1:3<br><span class='src'>" + c("Isaiah","isa",67,"Isaiah 1:3") + "</span>", "“The ox knows his owner, and the donkey his master's crib.” No commentary in the archive says Luke alludes to it. Farrar names it only as the source of the ox and ass in later pictures. " + c("Farrar","farrar",3752,"apocryphal Gospel"), "Questioned: a later echo"],
+ ["2:1–2", "Genesis 49:10", "“Until Shiloh comes”: Judea is now counted as Rome's subject, so the time is ripe. A commentators' link. " + c("Henry","henry",314,"Shiloh") + "; " + c("Catena","catena",785,"42nd year"), "Not in the index"],
+ ["2:1", "Daniel 2:44<br><span class='src'>" + c("Daniel","dan",173,"Daniel 2:44-45") + "</span>", "God's kingdom set up in the days of the fourth empire. A commentators' link. " + c("Henry","henry",312,"fourth monarchy"), "Not in the index"],
+ ["2:7", "Job 38:9", "“I made thick darkness a swaddling band for it.” The Creator who swaddled the sea is swaddled. " + c("Plummer","plummer",9697,"swaddling") + "; " + c("Henry","henry",332,"swaddling band for the sea"), "Not in the index"]
+]);
+
+// ---------- Game ----------
+Scene.cards("ideas", [
+ ["The decree travels", "Open far from Bethlehem: an order written in Rome, carried to Syria, passed to Herod's officials, read aloud in a Galilean village. The player sees how large the machinery is and how small the two people it moves."],
+ ["Choosing the road", "The ridge through Samaria (short) or the Jordan valley and the climb from Jericho (longer, the usual Jewish choice). Either way a three-day journey that teaches the shape of the land before Jesus walks it as an adult."],
+ ["Bethlehem remembers", "On arrival the town carries the callbacks: Rachel's tomb by the road, the fields of Boaz, the place Samuel anointed David, Herod's fortress on the skyline. Each can open a ledger entry."],
+ ["Full house", "Looking for a place to stay in a town crowded with people who have come to register. No villain. The only space left is where the animals feed."],
+ ["The registration", "A clerk's table: name, family, town. “Of the house and family of David.” The player answers for Joseph, and the royal line goes into Caesar's records."],
+ ["The historian's desk", "A side puzzle outside the story: fit together a broken inscription from Tivoli, a census paper from Egypt, a line of Tertullian and a paragraph of Josephus to answer “Was there a census?”"],
+ ["Quiet birth", "Luke gives one sentence. The game could match it: a simple action (wrap, lay down), then the night sky that leads into Scene 7."],
+ ["A word that comes back", "The <i>katalyma</i> that had no room returns at 22:11, when Jesus asks for a <i>katalyma</i> for his last meal. A first-and-last pairing to mark."]
+]);
+
+Scene.sources("srcs", {
+ ramsayb:"The census system, Herod's enrollment, Quirinius's career, the date",
+ rwp:"Greek words; summary of the census evidence",
+ plummer:"Each phrase; the readings of verse 2; katalyma",
+ godet1:"Readings of verse 2; house and family; manger",
+ farrar:"Bethlehem, the khan, the cave, firstborn, December 25",
+ bruce:"The objections; katalyma",
+ calvin1:"Providence; his reading of verse 2",
+ elt:"Jewish feeling about a census, the journey, Bethlehem, the khan, the cave",
+ esocial:"Roads and khans",
+ jos:"The census of AD 6–7; Herod and Augustus; the oath; Varus",
+ easton:"Augustus, Bethlehem, Cyrenius, Inn, Manger, Nazareth, First-born",
+ smith:"Roads, heights, Nazareth, Bethlehem and Moab",
+ hobart:"The medical word for swaddling",
+ henry:"Providence; the humiliation of the birth",
+ jfb:"The older solutions; the manger; John 1:11",
+ clarke:"The older solutions; why Mary went",
+ barnes:"Customs: swaddling, the khan; distance",
+ catena:"Ambrose, Chrysostom, Origen, Jerome, Gregory, Theophylact",
+ mic:"Micah 5:2 and its commentary",
+ sam1:"Bethlehem as David's town",
+ ruth:"Boaz and Ruth at Bethlehem",
+ sam2:"The promise to David",
+ isa:"Isaiah 1:3 (questioned)",
+ dan:"Daniel 2:44 (commentators' link)"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -75,6 +75,8 @@ def page_for(repo_path):
     """Site path for a repo file, or None to link to GitHub."""
     if repo_path in ("docs/scenes.md", "docs/scenes"):
         return "index.html"
+    if repo_path in ("docs/scenes/assets/scene.css", "docs/scenes/assets/scene.js"):
+        return "scenes/assets/" + repo_path.split("/")[-1]
     if repo_path == "docs/dating.md":
         return "dating.html"
     m = re.match(r"docs/scenes/(\d\d)-[^/]+\.(md|html)$", repo_path)
