@@ -2,13 +2,19 @@
 
     python tools/site/build.py [out_dir]      (default: _site)
 
+Every page uses the design of the scene breakdowns: the base styles are read from the
+<style> block of docs/scenes/01-prologue.html, so the breakdowns stay the single source
+of the look.
+
 Pages:
-  index.html            Home: the index of arcs (from docs/scenes.md)
-  arc-N.html            One tab per arc: its scenes, linking to finished studies
-  scenes/NN-*.html      Each scene study (docs/scenes/NN-*.md), plus any NN-*.html breakdown
-  dating.html           docs/dating.md
-  source/<path>.html    Line-numbered copies of archive/data files the studies link to,
-                        so links like archive/...txt#L531 land on the cited line.
+  index.html               Home: the index of arcs (from docs/scenes.md)
+  arc-N.html               One tab per arc: its scenes, linking to finished scenes
+  scenes/NN-slug.html      The scene's interactive breakdown (docs/scenes/NN-slug.html),
+                           or its research notes if no breakdown exists yet
+  scenes/NN-slug-notes.html  The research notes (docs/scenes/NN-slug.md)
+  dating.html              docs/dating.md
+  source/<path>.html       Line-numbered copies of the archive files that pages cite,
+                           so links like archive/...txt#L531 land on the cited line
 Needs the `markdown` package.
 """
 import html, posixpath, re, shutil, sys
@@ -19,37 +25,41 @@ import markdown
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site"
 REPO_URL = "https://github.com/foleyautomated/the-book-of-luke"
-
 SHORT = {1: "Birth", 2: "Preparation", 3: "Galilee", 4: "Journey", 5: "Jerusalem", 6: "Passion", 7: "Resurrection"}
+ARC_COLOR = {1: "--c1", 2: "--c2", 3: "--c3", 4: "--c4", 5: "--c1", 6: "--red", 7: "--c3"}
 
-# ---------- parse docs/scenes.md ----------
+# ---------- data ----------
 
 def parse_scenes():
     text = (ROOT / "docs/scenes.md").read_text(encoding="utf-8")
-    intro = text.split("\n## ", 1)[0]
     arcs, patterns = [], ""
     for block in text.split("\n## ")[1:]:
         head, _, body = block.partition("\n")
         m = re.match(r"Arc (\d+): (.+?) \((.+)\)", head)
         if not m:
             if head.startswith("Patterns"):
-                patterns = body.strip().strip("-").strip()
+                patterns = [l[2:].strip() for l in body.strip().splitlines() if l.startswith("- ")]
             continue
-        desc = body.strip().split("\n\n")[0] if not body.strip().startswith("|") else ""
+        first = body.strip().split("\n\n")[0]
+        desc = "" if first.startswith("|") else first
         scenes = []
         for line in body.splitlines():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) == 6 and cells[0].isdigit():
                 scenes.append(dict(n=int(cells[0]), verses=cells[1], title=cells[2], setting=cells[3], ot=cells[4], hooks=cells[5]))
         arcs.append(dict(n=int(m[1]), name=m[2], range=m[3], desc=desc, scenes=scenes))
-    intro_p = intro.split("\n\n")[1]
-    return intro_p, arcs, patterns
+    intro = text.split("\n\n")[1]
+    return intro, arcs, patterns
 
 
-def studies():
+def find_studies():
+    """scene number -> dict(stem, notes: Path|None, breakdown: Path|None)"""
     found = {}
-    for p in sorted((ROOT / "docs/scenes").glob("[0-9][0-9]-*.md")):
-        found[int(p.name[:2])] = p
+    for p in sorted((ROOT / "docs/scenes").glob("[0-9][0-9]-*")):
+        if p.suffix not in (".md", ".html"):
+            continue
+        d = found.setdefault(int(p.name[:2]), dict(stem=p.stem, notes=None, breakdown=None))
+        d["notes" if p.suffix == ".md" else "breakdown"] = p
     return found
 
 # ---------- markdown + links ----------
@@ -57,20 +67,20 @@ def studies():
 MD = lambda: markdown.Markdown(extensions=["tables", "sane_lists", "attr_list"])
 
 def inline(s):
-    out = MD().convert(s)
-    return re.sub(r"^<p>(.*)</p>$", r"\1", out, flags=re.S)
+    return re.sub(r"^<p>(.*)</p>$", r"\1", MD().convert(s), flags=re.S)
 
-SOURCES = {}   # repo path -> True, collected while rewriting links
+SOURCES = {}
 
 def page_for(repo_path):
     """Site path for a repo file, or None to link to GitHub."""
-    if repo_path == "docs/scenes.md" or repo_path.rstrip("/") == "docs/scenes":
+    if repo_path in ("docs/scenes.md", "docs/scenes"):
         return "index.html"
     if repo_path == "docs/dating.md":
         return "dating.html"
-    m = re.match(r"docs/scenes/(\d\d-[^/]+)\.(md|html)$", repo_path)
-    if m:
-        return f"scenes/{m[1]}.html" if m[2] == "md" else f"scenes/{m[1]}-breakdown.html"
+    m = re.match(r"docs/scenes/(\d\d)-[^/]+\.(md|html)$", repo_path)
+    if m and int(m[1]) in STUDIES:
+        st = STUDIES[int(m[1])]
+        return f"scenes/{st['stem']}.html" if (m[2] == "html" or not st["breakdown"]) else f"scenes/{st['stem']}-notes.html"
     if (ROOT / repo_path).is_file() and repo_path.split("/")[0] in ("archive", "data", "docs"):
         SOURCES[repo_path] = True
         return f"source/{repo_path}.html"
@@ -78,7 +88,6 @@ def page_for(repo_path):
 
 
 def rewrite_links(html_text, src_dir, out_dir):
-    """Rewrite relative href="..." written for the repo (from src_dir) into site links (from out_dir)."""
     def fix(m):
         href = html.unescape(m[1])
         if re.match(r"[a-z]+:|#|mailto:", href) or "${" in href:
@@ -86,77 +95,97 @@ def rewrite_links(html_text, src_dir, out_dir):
         path, _, frag = href.partition("#")
         repo_path = posixpath.normpath(posixpath.join(src_dir, path))
         target = page_for(repo_path)
-        if target is None:
-            new = f"{REPO_URL}/blob/main/{repo_path}" + (f"#{frag}" if frag else "")
-        else:
-            new = posixpath.relpath(target, out_dir) + (f"#{frag}" if frag else "")
+        new = (f"{REPO_URL}/blob/main/{repo_path}" if target is None else posixpath.relpath(target, out_dir)) + (f"#{frag}" if frag else "")
         return f'href="{html.escape(new)}"'
     return re.sub(r'href="([^"]+)"', fix, html_text)
 
-# ---------- layout ----------
+# ---------- design ----------
 
-CSS = """
-:root{--ink:#1f1a24;--mute:#6b6475;--line:#e6e1ea;--bg:#fbfaf8;--card:#fff;--plum:#4b1d4f;--red:#c2410c;--soft:#f4eef5}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif}
-a{color:var(--plum)} a:hover{color:var(--red)}
-header.top{background:var(--plum);color:#fff}
-header.top .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;padding-top:14px;padding-bottom:0}
-.brand{font-size:22px;font-weight:600;color:#fff;text-decoration:none;margin-right:auto}
-nav.tabs{display:flex;gap:2px;flex-wrap:wrap;font:500 14px/1 Inter,system-ui,sans-serif;width:100%;margin-top:10px}
-nav.tabs a{color:#e9dcea;text-decoration:none;padding:10px 12px;border-radius:8px 8px 0 0}
-nav.tabs a:hover{background:rgba(255,255,255,.1);color:#fff}
-nav.tabs a.on{background:var(--bg);color:var(--plum)}
-.wrap{max-width:1040px;margin:0 auto;padding:24px 20px}
-h1{font-size:40px;line-height:1.15;margin:.2em 0 .3em;color:var(--plum)}
-h2{font-size:28px;margin:1.6em 0 .4em;color:var(--plum)} h3{font-size:21px;margin:1.3em 0 .3em}
-.lede{font-size:19px;color:#3d3546;max-width:760px}
-.meta,.crumb{font:14px/1.4 Inter,system-ui,sans-serif;color:var(--mute)}
-.crumb a{color:var(--mute)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:18px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
-a.card:hover{border-color:var(--plum);transform:translateY(-2px);color:inherit}
-.card .k{font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
-.card h3{margin:.35em 0 .2em;color:var(--plum)} .card p{margin:.3em 0}
-.bar{height:6px;background:var(--soft);border-radius:3px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
-table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--card)}
-th,td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;text-align:left}
-th{background:var(--soft);font:600 13px/1.3 Inter,system-ui,sans-serif;color:#4a4252}
-.scroll{overflow-x:auto}
-.done{display:inline-block;font:600 11px/1 Inter,system-ui,sans-serif;background:var(--plum);color:#fff;border-radius:99px;padding:4px 8px;margin-left:6px;vertical-align:2px}
-.study blockquote{margin:1em 0;padding:.4em 1.1em;border-left:4px solid var(--plum);background:var(--soft);border-radius:0 8px 8px 0}
-.study hr{border:0;border-top:1px solid var(--line);margin:2em 0}
-.study code{font-size:.85em;background:var(--soft);padding:1px 4px;border-radius:4px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin:40px 0 10px;font:15px Inter,system-ui,sans-serif}
-.note{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 14px;font:15px/1.5 Inter,system-ui,sans-serif}
-footer{border-top:1px solid var(--line);margin-top:40px}
-footer .wrap{font:13px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
-/* source viewer */
-.src{font:13px/1.55 ui-monospace,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 0;white-space:pre-wrap;word-break:break-word}
-.src div{padding:0 12px 0 70px;text-indent:-58px;min-height:1.55em}
-.src div a{display:inline-block;width:50px;text-indent:0;text-align:right;margin-right:8px;color:#b3abbb;text-decoration:none;user-select:none}
-.src div.hl,.src div:target{background:#fff1c2}
-@media (max-width:640px){h1{font-size:30px}.wrap{padding:18px 14px}}
+def base_css():
+    page = (ROOT / "docs/scenes/01-prologue.html").read_text(encoding="utf-8")
+    return re.search(r"<style>(.*?)</style>", page, re.S)[1]
+
+TOPBAR_CSS = """
+.topbar{background:light-dark(#2e1231,#0d0a0f);color:#f4ecf5;font:500 14px/1 Inter,system-ui,sans-serif;display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap;padding:0 max(5vw,16px)}
+.topbar .brand{font:600 19px/1 "EB Garamond",Georgia,serif;color:#fff;text-decoration:none;padding:13px 0;margin-right:auto}
+.topbar nav{display:flex;gap:2px;overflow-x:auto;max-width:100%}
+.topbar nav a{flex:none;color:#d7c4da;text-decoration:none;padding:14px 10px;border-bottom:3px solid transparent}
+.topbar nav a:hover{color:#fff}
+.topbar nav a.on{color:#fff;border-bottom-color:light-dark(#ff8f73,#ff7f62)}
+.topbar .sub{color:#ffb7a4;text-decoration:none;padding:14px 0}
 """
 
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">'
+SITE_CSS = """
+.hero .kicker a{color:var(--onpm)}
+.strip{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.strip a,.strip span{width:20px;height:20px;border-radius:3px;background:#ffffff1f;display:block}
+.strip .d{background:var(--k)}
+.strip a:hover,.strip span:hover{outline:2px solid #fff}
+.strips{display:grid;gap:12px;background:#00000026;border-radius:8px;padding:18px}
+.strips .row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;align-items:start}
+.strips .lbl{font-size:13.5px;color:var(--onpm);line-height:1.3}.strips .lbl b{color:var(--onp);font-weight:600;display:block}
+.strips .key{font-size:13px;color:var(--onpm);display:flex;gap:14px;flex-wrap:wrap;margin-top:4px}
+.strips .key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+a.card{display:block;color:inherit;text-decoration:none;border-top:6px solid var(--k);transition:transform .15s}
+a.card:hover{transform:translateY(-3px)}a.card:hover h3{color:var(--red)}
+.card .meta{font-size:13.5px;color:var(--mute);margin:0}
+.card p{font-size:15.5px}
+.prog{height:6px;background:var(--bg);border-radius:3px;margin-top:10px;overflow:hidden}.prog i{display:block;height:100%;background:var(--k)}
+.scene{border-top:6px solid var(--rule)}.scene.ready{border-top-color:var(--red)}
+.scene .n{font:700 13px Inter,sans-serif;color:var(--mute)}
+.scene h3 a{color:var(--ink);text-decoration:none}.scene h3 a:hover{color:var(--red)}
+.scene dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px;margin:8px 0 0}
+.scene dt{color:var(--mute)}.scene dd{margin:0}
+.tag.ready{color:#fff;background:var(--red)}
+table.scenes td:first-child{font-weight:700;color:var(--mute)}table.scenes td:nth-child(2){white-space:nowrap}
+table.scenes td:nth-child(3){min-width:11em;font-family:"EB Garamond",serif;font-size:18px;line-height:1.3}
+table.scenes td:nth-child(3) a{color:var(--ink)}table.scenes td:nth-child(3) a:hover{color:var(--red)}
+table.scenes .tag{font:600 11px Inter,sans-serif;margin:0 0 0 4px;padding:2px 7px;vertical-align:2px}
+table.scenes td:nth-child(5),table.scenes td:nth-child(6){font-size:14px}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.doc{max-width:900px}
+.doc table{margin:1em 0 1.5em}.doc blockquote{margin:1em 0;padding:14px 20px;border-left:4px solid var(--purple);background:var(--panel);border-radius:0 6px 6px 0;font-family:"EB Garamond",serif;font-size:19px}
+.doc h2{margin-top:1.4em}.doc hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+.doc code{font-size:.88em;background:var(--panel);padding:1px 5px;border-radius:4px}
+.doc ul,.doc ol{padding-left:1.3em}.doc li{margin:.3em 0;max-width:70ch}
+.callout{background:var(--panel);border-left:4px solid var(--red);border-radius:0 6px 6px 0;padding:14px 18px;margin:0 0 22px}
+.viewer{font:13px/1.55 ui-monospace,Consolas,monospace;background:var(--panel);border-radius:6px;padding:10px 0;white-space:pre-wrap;word-break:break-word}
+.viewer div{padding:0 14px 0 72px;text-indent:-58px;min-height:1.55em}
+.viewer div a{display:inline-block;width:50px;text-indent:0;text-align:right;margin-right:8px;color:var(--mute);opacity:.6;text-decoration:none;user-select:none}
+.viewer div.hl{background:light-dark(#fff1c2,#4a3d12)}
+"""
+
+# Labels stacked table cells with their column heading on narrow screens (same as the breakdowns).
+STACK_JS = "<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"
+
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">')
 
 
-def layout(title, body, out_path, active=None):
-    up = posixpath.relpath(".", posixpath.dirname(out_path) or ".")
-    pre = "" if up == "." else up + "/"
+def topbar(out_path, active=None, extra=""):
+    pre = "../" * out_path.count("/")
     tabs = [f'<a href="{pre}index.html"{" class=on" if active == "home" else ""}>Home</a>']
     for a in ARCS:
         on = " class=on" if active == a["n"] else ""
-        tabs.append(f'<a href="{pre}arc-{a["n"]}.html"{on} title="Arc {a["n"]}: {html.escape(a["name"])}">Arc {a["n"]} · {SHORT.get(a["n"], "")}</a>')
+        tabs.append(f'<a href="{pre}arc-{a["n"]}.html"{on} title="Arc {a["n"]}: {html.escape(a["name"])}">Arc {a["n"]} · {SHORT[a["n"]]}</a>')
+    return f'<div class="topbar"><a class="brand" href="{pre}index.html">The Book of Luke</a><nav aria-label="Arcs">{"".join(tabs)}</nav>{extra}</div>'
+
+
+def layout(title, hero, body, out_path, active=None, desc=""):
+    pre = "../" * out_path.count("/")
     return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)} · The Book of Luke</title>{FONTS}<link rel="stylesheet" href="{pre}site.css"></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="{pre}index.html">The Book of Luke</a><span class="meta" style="color:#d9c6db">A scene-by-scene study</span>
-<nav class="tabs" aria-label="Arcs">{''.join(tabs)}</nav></div></header>
-<main class="wrap">{body}</main>
-<footer><div class="wrap">Bible text: World English Bible and King James Version (public domain). Commentary quotations come from public-domain works in the project archive. Built from <a href="{REPO_URL}">the project repository</a>.</div></footer>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} · The Book of Luke</title>{f'<meta name="description" content="{html.escape(desc)}">' if desc else ''}
+{FONTS}<link rel="stylesheet" href="{pre}site.css">{STACK_JS}</head>
+<body>{topbar(out_path, active)}
+<header class="band hero"><div class="wrap">{hero}</div></header>
+<main>{body}</main>
+<footer class="band"><div class="wrap">The Book of Luke: a scene-by-scene study for a Bible-teaching game. Bible text: World English Bible and King James Version (public domain). Commentary comes from public-domain works in the <a href="{REPO_URL}">project archive</a>, linked to the line.</div></footer>
 </body></html>"""
+
+
+def band(inner, id_=""):
+    return f'<section class="band"{f" id={id_}" if id_ else ""}><div class="wrap">{inner}</div></section>'
 
 
 def write(rel, text):
@@ -164,88 +193,130 @@ def write(rel, text):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
 
+
+def scene_href(n, pre=""):
+    return f"{pre}scenes/{STUDIES[n]['stem']}.html" if n in STUDIES else None
+
+
+def strips(arcs, pre=""):
+    rows = []
+    for a in arcs:
+        cells = []
+        for s in a["scenes"]:
+            t = html.escape(f"Scene {s['n']}: {s['title']} ({s['verses']})")
+            h = scene_href(s["n"], pre)
+            cells.append(f'<a class="d" href="{h}" title="{t}"></a>' if h else f'<span title="{t}"></span>')
+        rows.append(f'<div class="row" style="--k:var({ARC_COLOR[a["n"]]})"><a class="lbl" href="{pre}arc-{a["n"]}.html" style="text-decoration:none"><b>Arc {a["n"]}</b>{html.escape(SHORT[a["n"]])}</a><div class="strip">{"".join(cells)}</div></div>')
+    key = '<div class="key"><span><i style="background:#ffffff1f"></i>Planned scene</span><span><i style="background:var(--c4)"></i>Studied: click to open</span></div>'
+    return f'<div class="strips">{"".join(rows)}{key}</div>'
+
 # ---------- pages ----------
-
-def scene_link(s, pre=""):
-    st = STUDIES.get(s["n"])
-    if st:
-        return f'<a href="{pre}scenes/{st.stem}.html">{html.escape(s["title"])}</a><span class="done">Study</span>'
-    return html.escape(s["title"])
-
 
 def build_home(intro, patterns):
     total = sum(len(a["scenes"]) for a in ARCS)
+    hero = f"""<div class="hgrid"><div>
+<p class="kicker">A scene-by-scene study for a Bible-teaching game</p>
+<h1>The Gospel of Luke, scene by scene</h1>
+<p class="lede">{inline(intro)}</p>
+<dl class="facts"><dt>Scenes</dt><dd>{total} in {len(ARCS)} arcs</dd><dt>Studied</dt><dd>{len(STUDIES)} so far</dd>
+<dt>Sources</dt><dd>Public-domain commentaries, each citation linked to the exact line</dd><dt>Dating</dt><dd><a href="dating.html">A conservative framework</a>: Luke written c. AD 57–62</dd></dl>
+</div><div>{strips(ARCS)}</div></div>"""
     cards = []
     for a in ARCS:
         n = len(a["scenes"]); d = sum(1 for s in a["scenes"] if s["n"] in STUDIES)
-        first, last = a["scenes"][0]["n"], a["scenes"][-1]["n"]
-        cards.append(f"""<a class="card" href="arc-{a['n']}.html"><span class="k">Arc {a['n']} · Luke {html.escape(a['range'])}</span>
-<h3>{html.escape(a['name'])}</h3><p>{inline(a['desc']) if a['desc'] else ''}</p>
-<p class="meta">Scenes {first}–{last} · {n} scenes · {d} studied</p><div class="bar"><i style="width:{100*d/n:.0f}%"></i></div></a>""")
-    done = [f'<li><a href="scenes/{p.stem}.html">Scene {n}: {html.escape(next(s["title"] for a in ARCS for s in a["scenes"] if s["n"] == n))}</a></li>' for n, p in STUDIES.items()]
-    body = f"""<h1>The Gospel of Luke, scene by scene</h1>
-<p class="lede">{inline(intro)}</p>
-<p class="meta">{total} scenes in {len(ARCS)} arcs · {len(STUDIES)} scene studies written so far · <a href="dating.html">Dating framework</a></p>
-<h2>The arcs</h2><div class="cards">{''.join(cards)}</div>
-<h2>Scene studies</h2><ul>{''.join(done)}</ul>
-<h2>Patterns worth building on</h2><div class="study">{rewrite_links(MD().convert('- ' + patterns), 'docs', '.')}</div>"""
-    write("index.html", layout("Home", body, "index.html", "home"))
+        cards.append(f"""<a class="card" href="arc-{a['n']}.html" style="--k:var({ARC_COLOR[a['n']]})"><p class="meta">Arc {a['n']} · Luke {html.escape(a['range'])}</p>
+<h3>{html.escape(a['name'])}</h3>{'<p>' + inline(a['desc']) + '</p>' if a['desc'] else ''}
+<p class="meta">Scenes {a['scenes'][0]['n']}–{a['scenes'][-1]['n']} · {d} of {n} studied</p><div class="prog"><i style="width:{100*d/n:.0f}%"></i></div></a>""")
+    done = []
+    for n, st in STUDIES.items():
+        s, a = SCENE[n]
+        done.append(f"""<a class="card" href="{scene_href(n)}" style="--k:var(--red)"><p class="meta">Scene {n} · Luke {html.escape(s['verses'])} · Arc {a['n']}</p>
+<h3>{html.escape(s['title'])}</h3><p>{inline(s['setting'])}</p><p class="meta">{'Interactive breakdown + research notes' if st['breakdown'] else 'Research notes'}</p></a>""")
+    pats = "".join(f"<li>{rewrite_links(inline(p), 'docs', '.')}</li>" for p in patterns)
+    body = (band(f'<h2>The seven arcs</h2><p>Luke tells one connected story. These arcs follow its movement from the Temple in Jerusalem, through Galilee and the long journey south, back to the Temple.</p><div class="cards">{"".join(cards)}</div>', "arcs")
+            + band(f'<h2>Scenes studied so far</h2><div class="cards">{"".join(done)}</div>', "studies")
+            + band(f'<h2>Patterns worth building on</h2><ol class="big">{pats}</ol>', "patterns"))
+    write("index.html", layout("Home", hero, body, "index.html", "home", "A scene-by-scene study of the Gospel of Luke."))
 
 
 def build_arc(a):
-    rows = "".join(f"<tr><td>{s['n']}</td><td>{html.escape(s['verses'])}</td><td>{scene_link(s)}</td><td>{inline(s['setting'])}</td><td>{inline(s['ot'])}</td><td>{inline(s['hooks'])}</td></tr>" for s in a["scenes"])
-    i = [x["n"] for x in ARCS].index(a["n"])
+    i = ARCS.index(a)
+    d = sum(1 for s in a["scenes"] if s["n"] in STUDIES)
+    hero = f"""<div class="hgrid"><div>
+<p class="kicker"><a href="index.html">The Book of Luke</a> · Arc {a['n']} of {len(ARCS)}</p>
+<h1>{html.escape(a['name'])}</h1>
+{'<p class="lede">' + inline(a['desc']) + '</p>' if a['desc'] else f'<p class="lede">Luke {html.escape(a["range"])}</p>'}
+<dl class="facts"><dt>Passage</dt><dd>Luke {html.escape(a['range'])}</dd><dt>Scenes</dt><dd>{a['scenes'][0]['n']}–{a['scenes'][-1]['n']} ({len(a['scenes'])} scenes)</dd><dt>Studied</dt><dd>{d} of {len(a['scenes'])}</dd></dl>
+</div><div>{strips([a])}</div></div>"""
+    cards = []
+    for s in a["scenes"]:
+        h = scene_href(s["n"])
+        title = f'<a href="{h}">{html.escape(s["title"])}</a>' if h else html.escape(s["title"])
+        tag = '<span class="tag ready">Study ready</span>' if h else ""
+        ot = f"<dt>OT</dt><dd>{inline(s['ot'])}</dd>" if s["ot"] not in ("—", "") else ""
+        cards.append(f"""<div class="card scene{' ready' if h else ''}"><p class="n">Scene {s['n']} · Luke {html.escape(s['verses'])}</p>{tag}
+<h3>{title}</h3><dl><dt>Where</dt><dd>{inline(s['setting'])}</dd>{ot}<dt>Context</dt><dd>{inline(s['hooks'])}</dd></dl></div>""")
     prev = f'<a href="arc-{ARCS[i-1]["n"]}.html">← Arc {ARCS[i-1]["n"]}: {html.escape(ARCS[i-1]["name"])}</a>' if i else "<span></span>"
     nxt = f'<a href="arc-{ARCS[i+1]["n"]}.html">Arc {ARCS[i+1]["n"]}: {html.escape(ARCS[i+1]["name"])} →</a>' if i + 1 < len(ARCS) else "<span></span>"
-    body = f"""<p class="crumb"><a href="index.html">Home</a> › Arc {a['n']}</p>
-<h1>Arc {a['n']}: {html.escape(a['name'])}</h1><p class="meta">Luke {html.escape(a['range'])} · {len(a['scenes'])} scenes</p>
-{'<p class="lede">' + inline(a['desc']) + '</p>' if a['desc'] else ''}
-<p class="meta"><b>Bold</b> Old Testament callbacks are direct quotations or stated fulfillments; plain ones are strong allusions. Scenes marked <span class="done">Study</span> have a full write-up.</p>
-<div class="scroll"><table><thead><tr><th>#</th><th>Verses</th><th>Scene</th><th>Setting</th><th>OT callbacks</th><th>Context hooks</th></tr></thead><tbody>{rows}</tbody></table></div>
-<div class="pager">{prev}{nxt}</div>"""
-    write(f"arc-{a['n']}.html", layout(f"Arc {a['n']}: {a['name']}", body, f"arc-{a['n']}.html", a["n"]))
+    rows = []
+    for s in a["scenes"]:
+        h = scene_href(s["n"])
+        title = f'<a href="{h}">{html.escape(s["title"])}</a> <span class="tag ready">Study</span>' if h else html.escape(s["title"])
+        rows.append(f"<tr><td>{s['n']}</td><td>{html.escape(s['verses'])}</td><td>{title}</td><td>{inline(s['setting'])}</td><td>{inline(s['ot'])}</td><td>{inline(s['hooks'])}</td></tr>")
+    table = f'<div class="scrollx"><table class="stack scenes"><thead><tr><th>#</th><th>Verses</th><th>Scene</th><th>Setting</th><th>OT callbacks</th><th>Context hooks</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+    ready = [c for c, s in zip(cards, a["scenes"]) if s["n"] in STUDIES]
+    body = ((band(f'<h2>Ready to explore</h2><div class="cards">{"".join(ready)}</div>') if ready else "")
+            + band(f'<h2>Every scene in this arc</h2><p class="src"><b>Bold</b> Old Testament callbacks are quotations or stated fulfillments; plain ones are strong allusions.</p>{table}', "scenes")
+            + band(f'<div class="pager">{prev}{nxt}</div>'))
+    write(f"arc-{a['n']}.html", layout(f"Arc {a['n']}: {a['name']}", hero, body, f"arc-{a['n']}.html", a["n"]))
 
 
-def build_study(n, path):
-    arc = next(a for a in ARCS if any(s["n"] == n for s in a["scenes"]))
-    out = f"scenes/{path.stem}.html"
-    md = path.read_text(encoding="utf-8")
+def notes_page(n, st, out):
+    s, a = SCENE[n]
+    md = st["notes"].read_text(encoding="utf-8")
     title = md.splitlines()[0].lstrip("# ").strip()
+    md = "\n".join(md.splitlines()[1:])
     content = rewrite_links(MD().convert(md), "docs/scenes", "scenes")
-    extra = ""
-    breakdown = path.with_suffix(".html")
-    if breakdown.exists():
-        # The breakdown links to archive files when opened from the repo (file:) and to public copies
-        # online otherwise. On the site, send it to our own line-numbered source pages instead.
-        page = breakdown.read_text(encoding="utf-8")
-        page = page.replace('const LOCAL = location.protocol === "file:";', "const LOCAL = true;")
-        page = page.replace("`../../${s.f}`", "`../source/${s.f}.html`").replace('"../../" + s.f', '"../source/" + s.f + ".html"')
-        bar = (f'<div style="background:#2e1231;font:500 14px/1 Inter,system-ui,sans-serif;padding:10px 16px;display:flex;gap:16px">'
-               f'<a style="color:#fff;text-decoration:none" href="../index.html">← Home</a>'
-               f'<a style="color:#e9dcea;text-decoration:none" href="../arc-{arc["n"]}.html">Arc {arc["n"]}: {html.escape(arc["name"])}</a>'
-               f'<a style="color:#e9dcea;text-decoration:none" href="{path.stem}.html">Scene {n} study</a></div>')
-        page = page.replace("<body>", "<body>" + bar, 1)
-        for f in re.findall(r'f:"((?:archive|data)/[^"]+)"', page):
-            SOURCES[f] = True
-        write(f"scenes/{path.stem}-breakdown.html", rewrite_links(page, "docs/scenes", "scenes"))
-        extra = f'<p class="note">This scene also has an <a href="{path.stem}-breakdown.html">interactive breakdown</a> with the Greek text, a timeline and a map.</p>'
-    nums = sorted(STUDIES)
-    k = nums.index(n)
-    prev = f'<a href="{STUDIES[nums[k-1]].stem}.html">← Scene {nums[k-1]}</a>' if k else "<span></span>"
-    nxt = f'<a href="{STUDIES[nums[k+1]].stem}.html">Scene {nums[k+1]} →</a>' if k + 1 < len(nums) else "<span></span>"
-    body = f"""<p class="crumb"><a href="../index.html">Home</a> › <a href="../arc-{arc['n']}.html">Arc {arc['n']}: {html.escape(arc['name'])}</a> › Scene {n}</p>
-{extra}<article class="study">{content}</article><div class="pager">{prev}{nxt}</div>"""
-    write(out, layout(title, body, out, arc["n"]))
+    other = f'<p class="callout">These are the full research notes for Scene {n}. The <a href="{st["stem"]}.html">interactive breakdown</a> presents the same material visually.</p>' if st["breakdown"] else ""
+    hero = f"""<p class="kicker"><a href="../index.html">The Book of Luke</a> · <a href="../arc-{a['n']}.html">Arc {a['n']}</a> · Scene {n} of 94 · Research notes</p>
+<h1>{html.escape(s['title'])}</h1><p class="lede">Luke {html.escape(s['verses'])}: every claim with its source, linked to the line in the archive.</p>"""
+    body = band(f'{other}<article class="doc">{content}</article>') + band(pager(n))
+    write(out, layout(title, hero, body, out, a["n"]))
 
 
-def build_doc(md_rel, out_rel, title):
+def pager(n):
+    nums = sorted(STUDIES); k = nums.index(n)
+    prev = f'<a href="{STUDIES[nums[k-1]]["stem"]}.html">← Scene {nums[k-1]}: {html.escape(SCENE[nums[k-1]][0]["title"])}</a>' if k else "<span></span>"
+    nxt = f'<a href="{STUDIES[nums[k+1]]["stem"]}.html">Scene {nums[k+1]}: {html.escape(SCENE[nums[k+1]][0]["title"])} →</a>' if k + 1 < len(nums) else "<span></span>"
+    return f'<div class="pager">{prev}{nxt}</div>'
+
+
+def breakdown_page(n, st):
+    """Copy a breakdown, add the site bar, and point its citations at the site's source pages."""
+    s, a = SCENE[n]
+    out = f"scenes/{st['stem']}.html"
+    page = st["breakdown"].read_text(encoding="utf-8")
+    page = page.replace('const LOCAL = location.protocol === "file:";', "const LOCAL = true;")
+    page = page.replace("`../../${s.f}`", "`../source/${s.f}.html`").replace('"../../" + s.f', '"../source/" + s.f + ".html"')
+    for f in re.findall(r'f:"((?:archive|data)/[^"]+)"', page):
+        SOURCES[f] = True
+    extra = f'<a class="sub" href="{st["stem"]}-notes.html">Research notes →</a>' if st["notes"] else ""
+    page = page.replace("</head>", f"<style>{TOPBAR_CSS}</style></head>", 1)
+    page = page.replace("<body>", "<body>" + topbar(out, a["n"], extra), 1)
+    page = page.replace("</footer>", f'<div class="wrap" style="margin-top:14px">{pager(n)}</div></footer>', 1)
+    write(out, rewrite_links(page, "docs/scenes", "scenes"))
+
+
+def build_doc(md_rel, out_rel, title, lede):
     md = (ROOT / md_rel).read_text(encoding="utf-8")
+    md = "\n".join(md.splitlines()[1:]) if md.startswith("# ") else md
     content = rewrite_links(MD().convert(md), posixpath.dirname(md_rel), posixpath.dirname(out_rel) or ".")
-    write(out_rel, layout(title, f'<p class="crumb"><a href="index.html">Home</a> › {html.escape(title)}</p><article class="study">{content}</article>', out_rel))
+    hero = f'<p class="kicker"><a href="index.html">The Book of Luke</a></p><h1>{html.escape(title)}</h1><p class="lede">{lede}</p>'
+    write(out_rel, layout(title, hero, band(f'<article class="doc">{content}</article>'), out_rel))
 
 
 VIEWER_JS = """<script>
-function hl(){document.querySelectorAll('.src .hl').forEach(e=>e.classList.remove('hl'));
+function hl(){document.querySelectorAll('.viewer .hl').forEach(e=>e.classList.remove('hl'));
 const m=location.hash.match(/^#L(\\d+)(?:-L(\\d+))?$/);if(!m)return;const a=+m[1],b=+(m[2]||m[1]);
 for(let i=a;i<=b;i++){const e=document.getElementById('L'+i);if(e)e.classList.add('hl')}
 const t=document.getElementById('L'+a);if(t)t.scrollIntoView({block:'center'})}
@@ -254,35 +325,40 @@ addEventListener('hashchange',hl);hl();
 
 def build_source(repo_path):
     out = f"source/{repo_path}.html"
+    pre = "../" * out.count("/")
     lines = (ROOT / repo_path).read_text(encoding="utf-8").split("\n")
     rows = "".join(f'<div id="L{i}"><a href="#L{i}">{i}</a>{html.escape(t)}</div>' for i, t in enumerate(lines, 1))
-    body = f"""<p class="crumb"><a href="{posixpath.relpath('index.html', posixpath.dirname(out))}">Home</a> › Source text</p>
-<h1 style="font-size:26px">{html.escape(repo_path.split('/')[-1])}</h1>
-<p class="meta">{html.escape(repo_path)} · {len(lines):,} lines · a copy of the project archive, shown with line numbers so citations can point to the exact line.</p>
-<div class="src">{rows}</div>{VIEWER_JS}"""
-    write(out, layout(repo_path.split("/")[-1], body, out))
+    name = repo_path.split("/")[-1]
+    hero = f'<p class="kicker"><a href="{pre}index.html">The Book of Luke</a> · Source text</p><h1 style="font-size:clamp(26px,3.4vw,38px)">{html.escape(name)}</h1><p class="lede" style="max-width:70ch">{html.escape(repo_path)} · {len(lines):,} lines. A copy of the project archive with line numbers, so every citation can point to its exact line. Highlighted lines are the ones cited.</p>'
+    write(out, layout(name, hero, band(f'<div class="viewer">{rows}</div>') + VIEWER_JS, out))
 
 
 def main():
-    global ARCS, STUDIES
+    global ARCS, STUDIES, SCENE
     intro, ARCS, patterns = parse_scenes()
-    STUDIES = studies()
+    STUDIES = find_studies()
+    SCENE = {s["n"]: (s, a) for a in ARCS for s in a["scenes"]}
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
-    write("site.css", CSS)
+    write("site.css", base_css() + TOPBAR_CSS + SITE_CSS)
     write(".nojekyll", "")
     build_home(intro, patterns)
     for a in ARCS:
         build_arc(a)
-    for n, p in STUDIES.items():
-        build_study(n, p)
-    build_doc("docs/dating.md", "dating.html", "Dating framework")
+    for n, st in STUDIES.items():
+        if st["breakdown"]:
+            breakdown_page(n, st)
+            if st["notes"]:
+                notes_page(n, st, f"scenes/{st['stem']}-notes.html")
+        else:
+            notes_page(n, st, f"scenes/{st['stem']}.html")
+    build_doc("docs/dating.md", "dating.html", "Dating framework", "How the study dates Luke, the events it records, and the Old Testament books it calls back to.")
     done = set()
-    while set(SOURCES) - done:          # rendering a doc can add more sources
+    while set(SOURCES) - done:
         for rp in sorted(set(SOURCES) - done):
             build_source(rp); done.add(rp)
-    print(f"built {OUT}: {len(ARCS)} arcs, {len(STUDIES)} studies, {len(done)} source pages")
+    print(f"built {OUT}: {len(ARCS)} arcs, {len(STUDIES)} scenes, {len(done)} source pages")
 
 
 if __name__ == "__main__":

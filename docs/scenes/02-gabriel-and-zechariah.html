@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 2 breakdown</title>
+<meta name="description" content="Scene 2 of a Bible-teaching game on Luke: Gabriel appears to the priest Zechariah in the Temple (Luke 1:5-25). Step through the incense service on a plan of the Holy Place, then explore Herod, the 24 priestly divisions, the names, the birth stories it echoes, Malachi's promise of Elijah, and Gabriel's return from Daniel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141017);--ink:light-dark(#1d1820,#eee8f0);--mute:light-dark(#5d5563,#b5aabb);
+--rule:light-dark(#e4dde6,#3a3140);--panel:light-dark(#f6f2f7,#1e1823);
+--purple:light-dark(#4b1d4f,#2b1130);--onp:#f4ecf5;--onpm:#d7c4da;
+--red:light-dark(#c2361c,#ff7f62);
+--c1:light-dark(#7a2f80,#d58bdb);--c2:light-dark(#b0461f,#ff9b78);--c3:light-dark(#0e6b6b,#5fd0cc);--c4:light-dark(#8a5d00,#e8b64a);
+--papyrus:light-dark(#efe3c6,#2a241a);--pink:light-dark(#3b2e17,#efe2c2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"EB Garamond",Georgia,serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:600}
+h3{font-size:22px;font-weight:600;margin-top:1.2em}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--red)}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--purple);color:var(--onp)}
+.hero a{color:#ffb7a4}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.kicker{color:var(--onpm);margin:0 0 .6em;font-size:15px}
+.lede{font-size:19px;color:var(--onp);max-width:44ch}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid #ffffff33;font-size:15px}
+.facts dt{color:var(--onpm)}.facts dd{margin:0}
+.scroll-sheet{background:var(--papyrus);color:var(--pink);border-radius:6px;padding:clamp(18px,3vw,30px);box-shadow:0 14px 0 -6px #00000033;position:relative}
+.scroll-sheet::before,.scroll-sheet::after{content:"";position:absolute;left:-8px;right:-8px;height:14px;border-radius:7px;background:light-dark(#c9b68a,#4a3f2c)}
+.scroll-sheet::before{top:-7px}.scroll-sheet::after{bottom:-7px}
+.greek{font-family:"EB Garamond",Georgia,serif;font-size:clamp(20px,2.3vw,25px);line-height:1.75;margin:4px 0 14px}
+.cl{border-bottom:3px solid;padding-bottom:1px}
+.cl1{border-color:var(--c1)}.cl2{border-color:var(--c2)}.cl3{border-color:var(--c3)}.cl4{border-color:var(--c4)}
+.vn{font-family:Inter,sans-serif;font-size:13px;vertical-align:super;color:var(--mute);margin-right:2px}
+.w{font:inherit;color:inherit;background:none;border:0;padding:0 1px;cursor:pointer;border-radius:3px;text-decoration:underline dotted 1.5px;text-underline-offset:5px}
+.w:hover{background:light-dark(#00000012,#ffffff18)}
+.w:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.w.on{background:var(--red);color:#fff;text-decoration:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;margin:0 0 14px}
+.legend span::before{content:"";display:inline-block;width:14px;height:3px;margin-right:6px;vertical-align:middle;background:var(--k)}
+.gloss{background:var(--bg);color:var(--ink);border-radius:6px;padding:16px 18px;margin-top:6px}
+.gloss .gk{font-family:"EB Garamond",serif;font-size:26px;font-weight:600}
+.gloss .tr{color:var(--mute);font-style:italic;margin-left:8px}
+.gloss .en{font-weight:700;margin:2px 0 6px}
+.gloss p{margin:0;font-size:15.5px}
+.gnav{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px;color:var(--mute)}
+button.nb{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+button.nb:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.nav{position:static;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:4px 18px;overflow-x:auto;padding:12px max(5vw,16px);font-size:14.5px;white-space:nowrap}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--red)}
+section{border-bottom:1px solid var(--rule)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(18px,3vw,36px)}
+.quote{font-family:"EB Garamond",serif;font-size:20px;line-height:1.55;margin:0;padding:0}
+.quote b{font-family:Inter,sans-serif;font-size:12.5px;color:var(--red);vertical-align:super;margin:0 3px 0 6px}
+.src{font-size:14px;color:var(--mute);margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:18px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:18px 18px 20px;border-top:6px solid var(--k);background:var(--panel)}
+.step+.step{border-left:1px solid var(--bg)}
+.step .v{font-size:13.5px;color:var(--mute)}
+.step h3{margin:.2em 0 .3em;font-size:24px}
+.step p{font-size:15.5px;margin:0}
+.tl{margin:22px 0 6px;position:relative}
+.tlrow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.track{position:relative;height:22px;background:var(--panel);border-radius:3px}
+.bar{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--c3)}
+.bar.key{background:var(--red)}.bar.after{background:var(--mute)}
+.axis{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:12px;font-size:13px;color:var(--mute)}
+.ticks{position:relative;height:18px}.ticks span{position:absolute;transform:translateX(-50%)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:14px}
+.card{background:var(--panel);border-radius:6px;padding:18px}
+.card h3{margin-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:20px;background:var(--bg);margin-bottom:8px}
+.tag.yes{color:var(--c3)}.tag.no{color:var(--mute)}.tag.fun{color:var(--c4)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+.tick{color:var(--c3);font-weight:700}.cross{color:var(--mute)}
+.map{width:100%;height:auto;display:block;background:var(--panel);border-radius:6px}
+.map text{font:13px Inter,sans-serif;fill:var(--ink)}
+.map .sub{fill:var(--mute);font-size:12px}
+.map .grid{stroke:var(--rule);stroke-width:1}
+.map .route{stroke:var(--c3);stroke-width:2.5;fill:none;stroke-dasharray:6 5}
+ol.big{padding-left:1.3em;margin:0}ol.big li{margin:0 0 .7em;max-width:66ch}
+ol.big li::marker{font-family:"EB Garamond",serif;font-weight:700;color:var(--red)}
+details{border-bottom:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;font-size:17px}
+summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+details p{margin:0 0 .6em}
+.who{font-size:14px;color:var(--mute)}
+.ledger{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;margin:16px 0}
+@media(max-width:640px){.ledger{grid-template-columns:minmax(0,1fr)}.ledger .arrow{transform:rotate(90deg);justify-self:center}}
+.ledger .end{background:var(--purple);color:var(--onp);border-radius:6px;padding:16px 18px}
+.ledger .end .r{font-size:13.5px;color:var(--onpm)}
+.ledger .end q{font-family:"EB Garamond",serif;font-size:21px;display:block;margin-top:4px}
+.ledger .mid{font-size:14px;color:var(--mute);text-align:center;max-width:16em}
+.arrow{font-size:26px;color:var(--red)}
+.style{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:14px}
+.style div{border-radius:6px;padding:16px 18px;background:var(--panel)}
+.style .lbl{font-size:13.5px;color:var(--mute)}
+.style .s{font-family:"EB Garamond",serif;font-size:19px;margin-top:6px}
+.flag{font-size:12.5px;font-weight:600;color:var(--c4);white-space:nowrap}
+.scrollx{overflow-x:auto}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+a.cite{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-underline-offset:2px}
+a.cite:hover{color:var(--red)}
+.textlinks{font-size:14px;color:var(--mute);margin-top:4px}
+/* Scene 2 additions */
+.plan-sheet{background:light-dark(#f3ecdc,#221c14);color:light-dark(#3b2e17,#efe2c2);border-radius:6px;padding:clamp(14px,2.4vw,22px);box-shadow:0 14px 0 -6px #00000033}
+.plan{width:100%;height:auto;display:block}
+.plan text{font:12.5px Inter,sans-serif;fill:currentColor}
+.plan .lbl{font-size:11.5px;opacity:.75}
+.plan .room{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:2}
+.plan .holy{fill:light-dark(#3b2e17,#0c0907)}
+.plan .court{fill:light-dark(#ebe0c7,#1a150f);stroke:light-dark(#cdbb92,#4a3f2c);stroke-width:1.5}
+.plan .veil{stroke:light-dark(#7a2f80,#d58bdb);stroke-width:6}
+.plan .hs{cursor:pointer}
+.plan .hs .shape{fill:light-dark(#c9a24a,#b58f3a);stroke:light-dark(#6b5420,#f0d48a);stroke-width:1.5;transition:fill .2s}
+.plan .hs:hover .shape,.plan .hs:focus-visible .shape{fill:light-dark(#e2b84f,#e2b84f)}
+.plan .hs:focus-visible{outline:none}
+.plan .hs.lit .shape{fill:var(--red);stroke:#fff}
+.plan .hs.lit text{font-weight:700}
+.plan .fig{transition:transform .6s ease,opacity .5s}
+.plan .person{fill:light-dark(#4b1d4f,#d58bdb)}
+.plan .angel{fill:#fff;stroke:light-dark(#c2361c,#ff7f62);stroke-width:2.5}
+.plan .crowd circle{fill:light-dark(#8a7a5a,#a8946a)}
+.plan .smoke{fill:none;stroke:light-dark(#9d8fb0,#bba9d0);stroke-width:2;stroke-linecap:round;opacity:0;transition:opacity .6s}
+.plan .smoke.on{opacity:.9}
+.moment{background:var(--bg);color:var(--ink);border-radius:6px;padding:14px 16px;margin-top:12px;min-height:9.5em}
+.moment .mt{font:700 13px Inter,sans-serif;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+.moment h3{margin:.15em 0 .3em;font-size:23px}
+.moment p{margin:0;font-size:15.5px}
+.moment .src{font-size:13.5px}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots button{width:12px;height:12px;border-radius:50%;border:0;padding:0;background:var(--rule);cursor:pointer}
+.dots button.on{background:var(--red)}
+.divs{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px;margin-top:14px}
+.divs div{background:var(--panel);border-radius:5px;padding:8px 10px;font-size:14px;line-height:1.25}
+.divs div b{display:block;font:700 12px Inter,sans-serif;color:var(--mute)}
+.divs div.me{background:var(--purple);color:var(--onp)}
+.divs div.me b{color:var(--onpm)}
+.odds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:18px}
+.odds div{border-top:6px solid var(--k);background:var(--panel);padding:14px 16px}
+.odds .big{font:700 34px/1 "EB Garamond",serif;color:var(--k)}
+.odds p{margin:.4em 0 0;font-size:15px}
+.names{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto minmax(0,1.3fr);gap:12px;align-items:stretch;margin-top:16px}
+@media(max-width:900px){.names{grid-template-columns:minmax(0,1fr)}.names .eq{justify-self:center}}
+.names .nm{background:var(--panel);border-radius:6px;padding:14px 16px;border-top:6px solid var(--k)}
+.names .nm .h{font:600 26px/1.1 "EB Garamond",serif}
+.names .nm .heb{color:var(--mute);font-style:italic;font-size:14.5px}
+.names .nm .m{font-weight:700;margin-top:6px}
+.names .eq{align-self:center;font-size:30px;color:var(--red)}
+.names .sum{background:var(--purple);color:var(--onp);border-radius:6px;padding:16px 18px}
+.names .sum q{font-family:"EB Garamond",serif;font-size:23px;display:block;margin-top:4px}
+.names .sum .r{font-size:13.5px;color:var(--onpm)}
+.then{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:14px}
+.then>div{border-radius:6px;padding:16px 18px;background:var(--panel)}
+.then .lbl{font-size:13.5px;color:var(--mute)}
+.then .s{font-family:"EB Garamond",serif;font-size:19px;margin-top:6px}
+.then ul{margin:10px 0 0;padding-left:1.1em;font-size:15px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 1 · Scene 2 of 94</p>
+   <h1>Silence breaks in the Temple</h1>
+   <p class="lede">After four hundred years without a prophet, an old priest gets the one great honor of his life: to burn the incense in the Holy Place. There, beside the altar, the angel Gabriel tells him that the Elijah Malachi promised is about to be born, as his son.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 1:5–25</dd>
+    <dt>Setting</dt><dd>The Holy Place of the Temple, Jerusalem; then the hill country of Judea</dd>
+    <dt>People</dt><dd>Zechariah, a priest; Elizabeth, his wife; the angel Gabriel; the crowd at prayer</dd>
+    <dt>When</dt><dd>Under Herod the Great, about 7–6 BC (Edersheim: October 6 BC)</dd>
+    <dt>Fulfills</dt><dd>Malachi 4:5–6 and 3:1: the messenger in the spirit of Elijah</dd>
+    <dt>Echoes</dt><dd>Abraham and Sarah, Hannah, Samson's parents, Daniel 9</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="plan-sheet" aria-label="Plan of the Holy Place and the inner court">
+    <svg class="plan" id="plan" viewBox="0 0 620 360" role="img" aria-labelledby="planTitle">
+     <title id="planTitle">Plan of the Holy Place, with the Most Holy Place to the west and the inner court to the east. North is at the top.</title>
+     <rect class="court" x="352" y="20" width="262" height="320" rx="4"/>
+     <text class="lbl" x="483" y="38" text-anchor="middle">Court of the Priests</text>
+     <rect class="court" x="560" y="20" width="54" height="320" rx="4" style="opacity:.8"/>
+     <text class="lbl" x="587" y="332" text-anchor="middle">Court of Israel</text>
+     <rect class="holy" x="16" y="70" width="70" height="220" rx="2"/>
+     <text x="51" y="182" text-anchor="middle" style="fill:#efe2c2;font-size:11px">Most</text><text x="51" y="196" text-anchor="middle" style="fill:#efe2c2;font-size:11px">Holy</text>
+     <rect class="room" x="86" y="70" width="230" height="220" rx="2"/>
+     <text class="lbl" x="200" y="62" text-anchor="middle">The Holy Place</text>
+     <line class="veil" x1="88" y1="70" x2="88" y2="290"/>
+     <rect class="room" x="316" y="110" width="36" height="140"/>
+     <text class="lbl" x="334" y="104" text-anchor="middle">Porch</text>
+     <text class="lbl" x="22" y="34">North ↑</text>
+     <path class="smoke" id="smoke" d="M128 162 q-10 -14 0 -26 q10 -12 0 -26 M140 160 q8 -14 -2 -28 q-8 -12 2 -24"/>
+     <g class="hs" data-k="veil" tabindex="0" role="button" aria-label="The veil"><rect class="shape" x="80" y="230" width="16" height="44" rx="3"/><text x="104" y="282">Veil</text></g>
+     <g class="hs" data-k="table" tabindex="0" role="button" aria-label="Table of showbread"><rect class="shape" x="160" y="86" width="64" height="26" rx="3"/><text x="192" y="128" text-anchor="middle">Table</text></g>
+     <g class="hs" data-k="lamp" tabindex="0" role="button" aria-label="Golden lampstand"><path class="shape" d="M266 276 v-26 M248 254 q18 18 36 0 M254 254 v-14 M278 254 v-14 M266 250 v-12"/><circle class="shape" cx="266" cy="279" r="7"/><text x="266" y="230" text-anchor="middle">Lampstand</text></g>
+     <g class="hs" data-k="altar" tabindex="0" role="button" aria-label="Golden altar of incense"><rect class="shape" x="120" y="164" width="30" height="30" rx="3"/><text x="135" y="212" text-anchor="middle">Altar of</text><text x="135" y="225" text-anchor="middle">incense</text></g>
+     <g class="hs" data-k="burnt" tabindex="0" role="button" aria-label="Altar of burnt offering"><rect class="shape" x="420" y="140" width="80" height="80" rx="4"/><text x="460" y="236" text-anchor="middle">Altar of</text><text x="460" y="249" text-anchor="middle">burnt offering</text></g>
+     <g class="hs" data-k="steps" tabindex="0" role="button" aria-label="Steps of the porch"><rect class="shape" x="356" y="150" width="22" height="60" rx="2"/><text x="366" y="276" text-anchor="middle">Steps</text></g>
+     <g class="hs" data-k="crowd" tabindex="0" role="button" aria-label="The people praying"><g class="crowd" id="crowdDots"></g><rect x="562" y="60" width="50" height="240" fill="transparent" class="shape" style="fill:transparent;stroke:none"/><text x="587" y="54" text-anchor="middle">People</text></g>
+     <g class="fig" id="zech"><circle class="person" cx="0" cy="-12" r="7"/><path class="person" d="M-8 10 q8 -24 16 0 z"/><text x="0" y="26" text-anchor="middle" style="font-weight:600">Zechariah</text></g>
+     <g class="fig" id="gabe" style="opacity:0"><circle class="angel" cx="0" cy="0" r="12"/><path class="angel" d="M-12 0 q-14 -16 -4 -26 M12 0 q14 -16 4 -26" style="fill:none"/><text x="0" y="30" text-anchor="middle" style="font-weight:700">Gabriel</text></g>
+    </svg>
+    <div class="moment" id="moment" aria-live="polite"></div>
+    <div class="gnav">
+     <button class="nb" id="prev" type="button">Previous</button>
+     <button class="nb" id="next" type="button">Next moment</button>
+     <div class="dots" id="dots"></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">Five moves</a><a href="#history">History</a><a href="#priests">Priests</a><a href="#names">Names</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>At verse 5 Luke's Greek changes completely. The polished preface gives way to the most Hebrew-flavored Greek in his writings, and it stays that way to the end of chapter 2 (<a class='cite' data-src='rwp' data-line='716' data-q='Hebraistic'>Robertson</a>). "There was in the days of Herod, the king..." sounds like the opening of an Old Testament story (compare Judges 13:2; 1 Samuel 1:1).</p>
+ <div class="two">
+  <div>
+   <h3>World English Bible</h3>
+   <p class="quote"><b>5</b>There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the priestly division of Abijah. He had a wife of the daughters of Aaron, and her name was Elizabeth. <b>6</b>They were both righteous before God, walking blamelessly in all the commandments and ordinances of the Lord. <b>7</b>But they had no child, because Elizabeth was barren, and they both were well advanced in years. <b>8</b>Now while he executed the priest’s office before God in the order of his division <b>9</b>according to the custom of the priest’s office, his lot was to enter into the temple of the Lord and burn incense. <b>10</b>The whole multitude of the people were praying outside at the hour of incense. <b>11</b>An angel of the Lord appeared to him, standing on the right side of the altar of incense. <b>12</b>Zacharias was troubled when he saw him, and fear fell upon him. <b>13</b>But the angel said to him, “Don’t be afraid, Zacharias, because your request has been heard. Your wife, Elizabeth, will bear you a son, and you shall call his name John. <b>14</b>You will have joy and gladness, and many will rejoice at his birth. <b>15</b>For he will be great in the sight of the Lord, and he will drink no wine nor strong drink. He will be filled with the Holy Spirit, even from his mother’s womb. <b>16</b>He will turn many of the children of Israel to the Lord their God. <b>17</b>He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.” <b>18</b>Zacharias said to the angel, “How can I be sure of this? For I am an old man, and my wife is well advanced in years.” <b>19</b>The angel answered him, “I am Gabriel, who stands in the presence of God. I was sent to speak to you and to bring you this good news. <b>20</b>Behold, you will be silent and not able to speak until the day that these things will happen, because you didn’t believe my words, which will be fulfilled in their proper time.” <b>21</b>The people were waiting for Zacharias, and they marveled that he delayed in the temple. <b>22</b>When he came out, he could not speak to them. They perceived that he had seen a vision in the temple. He continued making signs to them, and remained mute. <b>23</b>When the days of his service were fulfilled, he departed to his house. <b>24</b>After these days Elizabeth his wife conceived, and she hid herself five months, saying, <b>25</b>“Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”</p>
+   <p class="textlinks"><a class='cite' data-src='web' data-line='9-L29'>Source text</a></p>
+  </div>
+  <div>
+   <h3>King James Version</h3>
+   <p class="quote"><b>5</b>There was in the days of Herod, the king of Judæa, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth. <b>6</b>And they were both righteous before God, walking in all the commandments and ordinances of the Lord blameless. <b>7</b>And they had no child, because that Elisabeth was barren, and they both were now well stricken in years. <b>8</b>And it came to pass, that while he executed the priest’s office before God in the order of his course, <b>9</b>According to the custom of the priest’s office, his lot was to burn incense when he went into the temple of the Lord. <b>10</b>And the whole multitude of the people were praying without at the time of incense. <b>11</b>And there appeared unto him an angel of the Lord standing on the right side of the altar of incense. <b>12</b>And when Zacharias saw him, he was troubled, and fear fell upon him. <b>13</b>But the angel said unto him, Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John. <b>14</b>And thou shalt have joy and gladness; and many shall rejoice at his birth. <b>15</b>For he shall be great in the sight of the Lord, and shall drink neither wine nor strong drink; and he shall be filled with the Holy Ghost, even from his mother’s womb. <b>16</b>And many of the children of Israel shall he turn to the Lord their God. <b>17</b>And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord. <b>18</b>And Zacharias said unto the angel, Whereby shall I know this? for I am an old man, and my wife well stricken in years. <b>19</b>And the angel answering said unto him, I am Gabriel, that stand in the presence of God; and am sent to speak unto thee, and to shew thee these glad tidings. <b>20</b>And, behold, thou shalt be dumb, and not able to speak, until the day that these things shall be performed, because thou believest not my words, which shall be fulfilled in their season. <b>21</b>And the people waited for Zacharias, and marvelled that he tarried so long in the temple. <b>22</b>And when he came out, he could not speak unto them: and they perceived that he had seen a vision in the temple: for he beckoned unto them, and remained speechless. <b>23</b>And it came to pass, that, as soon as the days of his ministration were accomplished, he departed to his own house. <b>24</b>And after those days his wife Elisabeth conceived, and hid herself five months, saying, <b>25</b>Thus hath the Lord dealt with me in the days wherein he looked on me, to take away my reproach among men.</p>
+   <p class="textlinks"><a class='cite' data-src='kjv' data-line='9-L29'>Source text</a> · <a class='cite' data-src='grc' data-line='9-L29'>Greek (Majority Text)</a></p>
+  </div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <p>The story turns on a promise, a question and a silence. Each move answers an Old Testament story the first readers would have known.</p>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 5–7</div><h3>A faithful couple</h3><p>Priestly on both sides, "righteous before God," and childless into old age, like Abraham and Sarah.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 8–10</div><h3>The lot falls</h3><p>Zechariah is chosen to burn the incense, a once-in-a-lifetime honor, while the people pray outside.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 11–17</div><h3>The promise</h3><p>Gabriel: a son named John, a Nazirite filled with the Spirit, who will come "in the spirit and power of Elijah."</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 18–20</div><h3>The question</h3><p>"How can I be sure?" The sign he gets is silence, until the promise comes true.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 21–25</div><h3>The silence</h3><p>He can't give the blessing. He finishes his week, goes home, and Elizabeth conceives: "the Lord... looked at me."</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Four hundred years, then a voice</h2>
+ <div class="two">
+  <div>
+   <h3>The long silence</h3>
+   <p>Malachi, the last prophet in our Old Testament, wrote around 430 BC. Clarke notes there had been "neither prophecy nor angelic ministry" for about 400 years (<a class='cite' data-src='clarke' data-line='114'>Clarke</a>). Henry adds that Zechariah the prophet was the last in the Old Testament to deal with angels, and Zechariah the priest is the first in the New (<a class='cite' data-src='henry' data-line='49'>Henry</a>).</p>
+   <p>Malachi's very last words promised Elijah "before the great and terrible day of the LORD." This scene is where that promise starts to be kept.</p>
+  </div>
+  <div>
+   <h3>Herod, "the king of Judea"</h3>
+   <p>Herod the Great was an Idumean (an Edomite), made king of Judea by the Roman Senate in 40 BC (<a class='cite' data-src='easton' data-line='8227'>Easton</a>; <a class='cite' data-src='rwp' data-line='741' data-q='Herod'>Robertson</a>). He rebuilt the Temple on a grand scale, the building this scene takes place in (<a class='cite' data-src='jos' data-line='4991'>Josephus</a>). Josephus calls him "a man of great barbarity towards all men equally" (<a class='cite' data-src='jos' data-line='8777'><i>Antiquities</i> 17.8.1</a>).</p>
+   <p>Henry and Theophylact saw a king who wasn't from Judah as a sign that Jacob's prophecy had come due: "the sceptre shall not depart from Judah... until Shiloh come" (Gen 49:10) (<a class='cite' data-src='henry' data-line='39'>Henry</a>; <a class='cite' data-src='catena' data-line='65' data-q='Shiloh'>Theophylact</a>). <span class="flag">A commentators' link, not Luke's</span></p>
+  </div>
+ </div>
+ <h3>Timeline (dates approximate)</h3>
+ <div class="tl" id="timeline"></div>
+ <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+ <p class="src">Herod died soon after an eclipse of the moon that Josephus records (<a class='cite' data-src='jos' data-line='8636'><i>Antiquities</i> 17.6.4</a>). Whiston dates it to March 13, 4 BC (<a class='cite' data-src='jos' data-line='9793'>note</a>), the usual date for Herod's death; some evangelical scholars argue for 1 BC (<a href="../dating.md">dating framework</a>). John was conceived about 15 months before Jesus was born. Edersheim places this scene in October 6 BC (<a class='cite' data-src='elt' data-line='8494'>Edersheim</a>).</p>
+</div></section>
+
+<section id="priests" class="band"><div class="wrap">
+ <h2>One priest among thousands, one moment in a lifetime</h2>
+ <p>David divided the priests into 24 divisions, and the order was set by lot (1 Chronicles 24:7–18). Only four returned from Babylon, so they were reorganized into 24 again under the old names (<a class='cite' data-src='etemple' data-line='2001'>Edersheim, <i>Temple</i></a>). Zechariah belonged to the eighth: <b>Abijah</b> (<a class='cite' data-src='chr1' data-line='172' data-q='1CH24'>1 Chr 24:10</a>).</p>
+ <div class="divs" id="divs"></div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">2 weeks</div><p>Each division served one week, Sabbath to Sabbath, twice a year, and all 24 served together at the Feast of Tabernacles (<a class='cite' data-src='rwp' data-line='750' data-q='24 such courses'>Robertson</a>).</p></div>
+  <div style="--k:var(--c2)"><div class="big">4 lots a day</div><p>Each morning the day's duties were assigned by lot: twice before the Temple gates opened and twice after (<a class='cite' data-src='elt' data-line='8464'>Edersheim</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">Once</div><p>No one who had burned the incense before could enter the lot for it. For Zechariah, now over sixty, this was "the first, and... the last time in life" (<a class='cite' data-src='etemple' data-line='4310'>Edersheim, <i>Temple</i></a>; <a class='cite' data-src='elt' data-line='8572'><i>Life and Times</i></a>).</p></div>
+  <div style="--k:var(--red)"><div class="big">No retirement</div><p>Unlike Levites, priests weren't retired for age, only for physical defects, so an old man could still serve (<a class='cite' data-src='elt' data-line='8515'>Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="names" class="band"><div class="wrap">
+ <h2>Three names that tell the story</h2>
+ <p>Hebrew names carry meanings, and these three read together like a sentence.</p>
+ <div class="names">
+  <div class="nm" style="--k:var(--c1)"><div class="h">Zechariah</div><div class="heb">Zekharyah</div><div class="m">"The LORD remembers"</div><p class="src"><a class='cite' data-src='easton' data-line='18607'>Easton</a></p></div>
+  <div class="nm" style="--k:var(--c2)"><div class="h">Elizabeth</div><div class="heb">Elisheba</div><div class="m">"My God is an oath"</div><p class="src">Also the name of Aaron's wife (Exod 6:23). <a class='cite' data-src='easton' data-line='5751'>Easton</a></p></div>
+  <div class="nm" style="--k:var(--c3)"><div class="h">John</div><div class="heb">Yohanan</div><div class="m">"The LORD is gracious"</div><p class="src"><a class='cite' data-src='jfb' data-line='85'>JFB</a></p></div>
+  <div class="eq">=</div>
+  <div class="sum"><span class="r">Read together</span><q>God remembers his oath, and is gracious.</q><span class="r">At John's birth Zechariah sings almost exactly this: God "remember[s] his holy covenant, the oath which he swore" (1:72–73).</span> <span class="flag" style="color:#e8b64a">My observation</span></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Inside the service, and outside it</h2>
+ <div class="two">
+  <div>
+   <h3>What the crowd was waiting for</h3>
+   <p>When the signal for incense was given, the people "fell down before the Lord, spreading their hands in silent prayer" (<a class='cite' data-src='etemple' data-line='4339'>Edersheim, <i>Temple</i></a>). The rising incense pictured their prayers going up to God (Ps 141:2; Rev 8:3–4; <a class='cite' data-src='clarke' data-line='108'>Clarke</a>).</p>
+   <p>Priests didn't linger in the Holy Place. A long delay could mean God had struck down the people's representative (<a class='cite' data-src='jfb' data-line='125'>JFB, citing Lightfoot</a>; <a class='cite' data-src='barnes' data-line='171'>Barnes</a>). Afterwards the priest normally led the priestly blessing from the steps (Num 6:24–26). Zechariah tried, and couldn't (<a class='cite' data-src='elt' data-line='8707'>Edersheim</a>).</p>
+  </div>
+  <div>
+   <h3>The shame of childlessness</h3>
+   <p>Children were seen as a sign of God's favor (Ps 127:3), so barrenness was a public "reproach" (<a class='cite' data-src='barnes' data-line='193'>Barnes</a>; <a class='cite' data-src='clarke' data-line='242'>Clarke</a>). Some rabbis treated it as grounds for divorce; others spoke strongly against leaving "the wife of youth." Zechariah stayed (<a class='cite' data-src='elt' data-line='8559'>Edersheim</a>).</p>
+   <p>It was not a punishment. Chrysostom points out that Sarah, Rebekah and Rachel were all barren, and all righteous (<a class='cite' data-src='catena' data-line='83' data-q='Rebecca, Rachel'>Catena Aurea</a>).</p>
+  </div>
+ </div>
+ <h3>A pattern the first readers knew</h3>
+ <p>"So with Abraham and Sarah, Isaac and Rebekah, Elkanah and Hannah, Manoah and his wife" (<a class='cite' data-src='jfb' data-line='65'>JFB</a>). Every one of those long-awaited children was a turning point for Israel. When a barren woman has a child by God's promise, pay attention.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Mother</th><th>Child</th><th>What the child began</th><th>Where</th></tr></thead>
+  <tbody id="mothers"></tbody>
+ </table></div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From the Temple to the hill country</h2>
+ <div class="two">
+  <div>
+   <svg class="map" id="map" viewBox="0 0 420 380" role="img" aria-label="Map of Jerusalem and the hill country of Judea, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn.</p>
+  </div>
+  <div>
+   <div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p class="src" style="margin-top:14px">Luke never names Zechariah's town. Edersheim describes it as "some small town in those uplands, south of Jerusalem" (<a class='cite' data-src='elt' data-line='8520'>Edersheim</a>). The game should keep it as vague as Luke does.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The first entry in the prophecy ledger</h2>
+ <p>Scene 1 opened a ledger with "the things fulfilled among us." Here is its first entry, and the Old Testament's last promise.</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Malachi 4:5–6 · c. 430 BC</span><q>"I will send you Elijah the prophet... He will turn the hearts of the fathers to the children."</q></div>
+  <div class="mid"><div class="arrow">→</div>About 400 years later, Gabriel quotes Malachi's own words</div>
+  <div class="end"><span class="r">Luke 1:17 · c. 6 BC</span><q>"He will go before him in the spirit and power of Elijah, 'to turn the hearts of the fathers to the children.'"</q></div>
+ </div>
+ <p class="src">Also <a class='cite' data-src='mal' data-line='251' data-q='MAL03'>Malachi 3:1</a>: "I send my messenger, and he will prepare the way before me." Fulfilled in stages: John's birth (1:57–66), his ministry (3:1–18), and Jesus naming him as the messenger (7:27). Sources: <a class='cite' data-src='mal' data-line='499' data-q='MAL04'>Malachi 4:5–6</a>; <a class='cite' data-src='rwp' data-line='872' data-q='spirit and power of Elijah'>Robertson</a>; <a class='cite' data-src='catena' data-line='169' data-q='foretold of Elias by Malachi'>Theophylact</a>.</p>
+
+ <h3>Gabriel, then and now</h3>
+ <div class="then">
+  <div><span class="lbl">Daniel 9:21 · Babylon, 6th century BC</span><div class="s">"While I was speaking in prayer, the man Gabriel... touched me about the time of the evening offering."</div>
+   <ul><li>Comes while Daniel prays, at the hour of offering</li><li>Brings the "seventy weeks": the countdown to the Messiah</li></ul>
+   <p class="src"><a class='cite' data-src='dan' data-line='788' data-q='DAN09'>Daniel 9:21–27</a>. Evidence Unseen uses this prophecy to date the crucifixion to AD 33, and <a href="https://evidenceunseen.com/old-testament/daniel/difficulties/authorship-of-daniel">defends a 6th-century date for Daniel</a>.</p></div>
+  <div><span class="lbl">Luke 1:19 · the Temple, c. 6 BC</span><div class="s">"I am Gabriel, who stands in the presence of God. I was sent to speak to you and to bring you this good news."</div>
+   <ul><li>Comes while the people pray, at the hour of incense</li><li>Announces the forerunner: the countdown is ending</li><li>"Bring good news" (<i>euangelisasthai</i>) is the first "gospel" word in Luke</li></ul>
+   <p class="src"><a class='cite' data-src='easton' data-line='6915'>Easton</a>; <a class='cite' data-src='jfb' data-line='109'>JFB</a>; <a class='cite' data-src='grc' data-line='23'>Greek text</a></p></div>
+ </div>
+
+ <h3>Other callbacks in this scene</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Luke's story picks up exactly where the Old Testament left off: Malachi's promise of Elijah.</li>
+  <li>Zechariah and Elizabeth were righteous, old and childless, like Abraham and Sarah.</li>
+  <li>Burning the incense was a once-in-a-lifetime honor, and that is when Gabriel came.</li>
+  <li>Gabriel, who gave Daniel the countdown to the Messiah, now says the countdown is ending.</li>
+  <li>Zechariah doubted and was silenced, but only until the promise came true.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file · online copy</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 1:5–25, especially whether this was the morning or evening service, the incense ritual, and Zechariah's home town.</li>
+  <li><b>Morning or evening?</b> Luke doesn't say. Edersheim pictures the morning; the parallel with Daniel 9:21 makes the evening attractive. The plan above doesn't commit.</li>
+  <li><b>From my own knowledge, not the archive:</b> the Ein Karem tradition, the three names read as one sentence, and the bookend with Jesus blessing the disciples in 24:50.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="02-gabriel-and-zechariah.md">Scene 2 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 2. The Bible text is the World English Bible and the King James Version, both public domain. Generated from <code>docs/scenes/02-gabriel-and-zechariah.md</code>.</div></footer>
+
+<script>
+{
+// Sources. Each citation is <a class="cite" data-src=KEY data-line=N data-q=...>.
+// From the repo (file:) a link opens the archive file at the line; elsewhere it opens a public copy.
+const AO = (id, q) => `https://archive.org/details/${id}/mode/2up` + (q ? `?q=${encodeURIComponent(q)}` : "");
+const EB = (code, q) => `https://ebible.org/eng-web/${q || code}.htm`;
+const SRC = {
+ rwp:     {n:"Robertson, Word Pictures (1930)", f:"archive/luke/commentary/robertson-word-pictures-luke.txt", web:q => AO("wordpicturesinne0002arch", q), u:"Greek words, the style change, Herod, priestly divisions, Hobart's medical vocabulary", line:716},
+ elt:     {n:"Edersheim, Life and Times of Jesus the Messiah", f:"archive/context/edersheim-life-and-times.txt", web:() => "https://ccel.org/ccel/edersheim/lifetimes", u:"The scene in the Temple, the date, Zechariah's home, the blessing", line:8494},
+ etemple: {n:"Edersheim, The Temple", f:"archive/context/edersheim-the-temple.txt", web:() => "https://ccel.org/ccel/edersheim/temple", u:"Priestly divisions; the incense service step by step", line:4091},
+ jos:     {n:"Josephus, Antiquities 15–17", f:"archive/context/josephus-antiquities-books-14-18-20.txt", web:() => "https://www.gutenberg.org/files/2848/2848-h/2848-h.htm", u:"Herod's Temple, death and character; Pompey", line:8777},
+ easton:  {n:"Easton's Bible Dictionary", f:"archive/context/eastons-bible-dictionary-luke.md", web:() => "https://ccel.org/ccel/easton/ebd2", u:"Herod, Gabriel, Zacharias, Elisabeth, Juttah"},
+ jfb:     {n:"Jamieson-Fausset-Brown", f:"archive/luke/commentary/jamieson-fausset-brown.md", web:() => "https://biblehub.com/commentaries/jfb/luke/1.htm", u:"Incense, the right side of the altar, Nazirite, Gabriel, the doubt", line:49},
+ henry:   {n:"Matthew Henry", f:"archive/luke/commentary/matthew-henry.md", web:() => "https://biblehub.com/commentaries/mhc/luke/1.htm", u:"Herod and Gen 49:10; the silenced priesthood; faithful duty", line:32},
+ clarke:  {n:"Adam Clarke", f:"archive/luke/commentary/adam-clarke.md", web:() => "https://biblehub.com/commentaries/clarke/luke/1.htm", u:"400 years of silence, Hebron, prayer, reproach", line:66},
+ barnes:  {n:"Albert Barnes", f:"archive/luke/commentary/albert-barnes.md", web:() => "https://biblehub.com/commentaries/barnes/luke/1.htm", u:"Wine and strong drink, Gabriel, the delay, reproach", line:103},
+ catena:  {n:"Aquinas, Catena Aurea", f:"archive/luke/commentary/catena-aurea-aquinas.md", web:q => AO("catenaaureacomme03thom", q), u:"Chrysostom, Ambrose, Origen and Theophylact on the scene", line:59},
+ web:     {n:"World English Bible", f:"archive/luke/text/web.md", web:() => "https://ebible.org/eng-web/LUK01.htm", u:"On-screen text", line:9},
+ kjv:     {n:"King James Version", f:"archive/luke/text/kjv.md", web:() => "https://ebible.org/kjv/LUK01.htm", u:"The wording the older commentaries quote", line:9},
+ grc:     {n:"Greek Majority Text", f:"archive/luke/text/greek-majority-text.md", web:() => "https://ebible.org/grcmt/LUK01.htm", u:"The Greek behind the word notes", line:9},
+ mal:     {n:"Malachi (WEB, LXX, commentary)", f:"archive/old-testament/39-malachi.md", web:q => EB("MAL04", q), u:"The promise of Elijah and the messenger", line:499},
+ dan:     {n:"Daniel (WEB, LXX, commentary)", f:"archive/old-testament/27-daniel.md", web:q => EB("DAN09", q), u:"Gabriel and the seventy weeks", line:788},
+ gen:     {n:"Genesis (WEB, LXX, commentary)", f:"archive/old-testament/01-genesis.md", web:q => EB("GEN18", q), u:"Abraham and Sarah; Rachel"},
+ num:     {n:"Numbers", f:"archive/old-testament/04-numbers.md", web:q => EB("NUM06", q), u:"The Nazirite law"},
+ judg:    {n:"Judges", f:"archive/old-testament/07-judges.md", web:q => EB("JDG13", q), u:"Samson's birth"},
+ sam1:    {n:"1 Samuel", f:"archive/old-testament/09-1-samuel.md", web:q => EB("1SA01", q), u:"Hannah and Samuel"},
+ chr1:    {n:"1 Chronicles", f:"archive/old-testament/13-1-chronicles.md", web:q => EB("1CH24", q), u:"The 24 priestly divisions"},
+ exod:    {n:"Exodus", f:"archive/old-testament/02-exodus.md", web:q => EB("EXO30", q), u:"The daily incense"}
+};
+const LOCAL = location.protocol === "file:";
+function href(k, line, q) {
+ const s = SRC[k];
+ return LOCAL && s.f ? `../../${s.f}` + (line ? `#L${line}` : "") : s.web(q);
+}
+function linkCites(root) {
+ for (const el of root.querySelectorAll("a.cite:not([href])")) {
+  const k = el.dataset.src, s = SRC[k], line = el.dataset.line || "";
+  el.href = href(k, line, el.dataset.q);
+  el.target = "_blank"; el.rel = "noopener";
+  el.title = s.f ? `${s.n}: ${s.f}${line ? ", line " + line.replace("-L", "–") : ""}` : s.n;
+ }
+}
+const c = (name, k, line, q) => `<a class='cite' data-src='${k}' data-line='${line}'${q ? ` data-q='${q}'` : ""}>${name}</a>`;
+
+// The Holy Place plan: moments of the service
+const POS = {
+ start:{z:[460,290],g:null}, coals:{z:[400,250],g:null}, alone:{z:[180,160],g:null},
+ gabe:{z:[180,160],g:[192,238]}, steps:{z:[366,128],g:null}
+};
+const M = [
+ {t:"The lot", h:"Zechariah is chosen", p:"In the morning the priests drew lots for the day's duties. The lot for the incense fell to Zechariah: no priest could do it twice, so this was the one time in his life.", lit:["burnt"], pos:"start", s:c("Edersheim","elt",8572)+"; "+c("Robertson","rwp",797,"once in a lifetime")},
+ {t:"Coals and incense", h:"Fire from the great altar", p:"With two helpers he carried a golden censer of incense and live coals from the altar of burnt offering. As they went in, a great instrument sounded, calling priests to worship and Levites to their places.", lit:["burnt","steps"], pos:"coals", s:c("Edersheim, Temple","etemple",4325)},
+ {t:"Alone", h:"In the Holy Place", p:"His helpers spread the coals on the golden altar, arranged the incense and withdrew. Zechariah stood alone before the altar, between the table and the lampstand, with only the veil between him and the Most Holy Place.", lit:["altar","table","lamp","veil"], pos:"alone", s:c("Edersheim, Temple","etemple",4336)},
+ {t:"The hour of incense", h:"Everyone prays", p:"At the signal the incense went up. Outside, the whole crowd fell down in silent prayer (v. 10). The smoke pictured their prayers rising to God.", lit:["altar","crowd"], pos:"alone", smoke:true, s:c("Edersheim, Temple","etemple",4339)+"; "+c("Clarke","clarke",108)},
+ {t:"Gabriel", h:"On the right side of the altar", p:"\"An angel of the Lord appeared to him, standing on the right side of the altar of incense\" (v. 11): the south side, between the altar and the lampstand. \"Don't be afraid, Zacharias, your request has been heard.\"", lit:["altar","lamp"], pos:"gabe", smoke:true, s:c("Edersheim","elt",8608)+"; "+c("JFB","jfb",79)},
+ {t:"The delay", h:"Why is he taking so long?", p:"Priests never stayed long inside. The people waited and wondered (v. 21): a long delay could mean God had struck down their representative.", lit:["crowd"], pos:"gabe", s:c("JFB","jfb",125)+"; "+c("Barnes","barnes",171)},
+ {t:"No blessing", h:"Silent on the steps", p:"He came out to lead the priestly blessing from the steps, and couldn't speak. He made signs, and the people understood he had seen a vision (v. 22).", lit:["steps","crowd"], pos:"steps", s:c("Edersheim","elt",8707)+"; "+c("Robertson","rwp",917,"Clearly knew")}
+];
+const plan = document.getElementById("plan"), zech = document.getElementById("zech"), gabe = document.getElementById("gabe"), smoke = document.getElementById("smoke");
+const dotsG = document.getElementById("crowdDots");
+let dots = ""; for (let r = 0; r < 12; r++) for (let k = 0; k < 3; k++) dots += `<circle cx="${574 + k*13 + (r%2)*6}" cy="${74 + r*19}" r="4.5"/>`;
+dotsG.innerHTML = dots;
+const INFO = {
+ veil:["The veil","A heavy curtain separated the Holy Place from the Most Holy Place, which only the high priest entered, once a year. At Jesus' death this veil is torn in two (23:45)."],
+ table:["Table of showbread","On the north side: twelve loaves, renewed every Sabbath, set before the LORD."],
+ lamp:["Golden lampstand","On the south side, the only light in the room. Gabriel stood between it and the altar."],
+ altar:["Golden altar of incense","Directly before the veil. Incense was burned here every morning and evening (Exod 30:7–8)."],
+ burnt:["Altar of burnt offering","The great altar in the court. The coals for the incense came from here."],
+ steps:["Steps of the porch","Where the priests stood to pronounce the blessing of Numbers 6:24–26 over the people."],
+ crowd:["The people","\"The whole multitude of the people were praying outside at the hour of incense\" (v. 10)."]
+};
+const mom = document.getElementById("moment"), dotsNav = document.getElementById("dots");
+dotsNav.innerHTML = M.map((m, i) => `<button type="button" aria-label="Moment ${i+1}: ${m.t}"></button>`).join("");
+let cur = 0;
+function place(el, xy) { el.style.transform = `translate(${xy[0]}px,${xy[1]}px)`; }
+function showMoment(i) {
+ cur = (i + M.length) % M.length;
+ const m = M[cur], p = POS[m.pos];
+ place(zech, p.z);
+ if (p.g) { place(gabe, p.g); gabe.style.opacity = 1; } else { gabe.style.opacity = 0; }
+ smoke.classList.toggle("on", !!m.smoke);
+ for (const g of plan.querySelectorAll(".hs")) g.classList.toggle("lit", m.lit.includes(g.dataset.k));
+ mom.innerHTML = `<div class="mt">Moment ${cur+1} of ${M.length} · ${m.t}</div><h3>${m.h}</h3><p>${m.p}</p><p class="src">${m.s}</p>`;
+ [...dotsNav.children].forEach((b, j) => b.classList.toggle("on", j === cur));
+ linkCites(mom);
+}
+function showThing(k) {
+ const [h, p] = INFO[k];
+ for (const g of plan.querySelectorAll(".hs")) g.classList.toggle("lit", g.dataset.k === k);
+ mom.innerHTML = `<div class="mt">In the Temple</div><h3>${h}</h3><p>${p}</p><p class="src">Use Next moment to continue the story.</p>`;
+}
+plan.addEventListener("click", e => { const g = e.target.closest(".hs"); if (g) showThing(g.dataset.k); });
+plan.addEventListener("keydown", e => { const g = e.target.closest(".hs"); if (g && (e.key === "Enter" || e.key === " ")) { showThing(g.dataset.k); e.preventDefault(); } });
+document.getElementById("prev").addEventListener("click", () => showMoment(cur - 1));
+document.getElementById("next").addEventListener("click", () => showMoment(cur + 1));
+dotsNav.addEventListener("click", e => { const i = [...dotsNav.children].indexOf(e.target); if (i >= 0) showMoment(i); });
+showMoment(0);
+
+// Timeline, 450 BC - AD 10 (negative = BC)
+const T0 = -450, T1 = 10, pct = y => ((y - T0) / (T1 - T0) * 100).toFixed(2);
+const TL = [
+ {l:"Malachi writes", a:-432, b:-428, k:"key"},
+ {l:"No prophet, no angel", a:-428, b:-7, k:"after"},
+ {l:"Rome takes Jerusalem", a:-64, b:-63, k:""},
+ {l:"Herod's reign", a:-40, b:-4, k:""},
+ {l:"Temple rebuilding begins", a:-20, b:-19, k:""},
+ {l:"Gabriel to Zechariah", a:-7, b:-6, k:"key"},
+ {l:"Herod dies", a:-4.3, b:-4, k:""}
+];
+document.getElementById("timeline").innerHTML = TL.map(r =>
+ `<div class="tlrow"><span>${r.l}</span><div class="track"><div class="bar ${r.k}" style="left:${pct(r.a)}%;width:${Math.max(0.9, pct(r.b) - pct(r.a))}%"></div></div></div>`).join("");
+document.getElementById("ticks").innerHTML = [-400,-300,-200,-100,1].map(y => `<span style="left:${pct(y)}%">${y < 0 ? -y + " BC" : "AD " + y}</span>`).join("");
+
+// The 24 divisions (1 Chronicles 24:7-18, WEB)
+const DIV = ["Jehoiarib","Jedaiah","Harim","Seorim","Malchijah","Mijamin","Hakkoz","Abijah","Jeshua","Shecaniah","Eliashib","Jakim","Huppah","Jeshebeab","Bilgah","Immer","Hezir","Happizzez","Pethahiah","Jehezkel","Jachin","Gamul","Delaiah","Maaziah"];
+document.getElementById("divs").innerHTML = DIV.map((d, i) => `<div${i === 7 ? ' class="me"' : ""}><b>${i+1}</b>${d}${i === 7 ? " · Zechariah's" : ""}</div>`).join("");
+
+// Barren mothers
+const MO = [
+ ["Sarah","Isaac","The promised line of Abraham","Gen 11:30; 18:11; 21:1–3"],
+ ["Rebekah","Jacob and Esau","The twelve tribes, through Jacob","Gen 25:21"],
+ ["Rachel","Joseph","Israel saved in Egypt; \"God has taken away my reproach\"","Gen 30:22–23"],
+ ["Manoah's wife","Samson","A Nazirite judge to begin saving Israel","Judg 13:2–5"],
+ ["Hannah","Samuel","The prophet who anointed David","1 Sam 1"],
+ ["<b>Elizabeth</b>","<b>John</b>","<b>The forerunner of the Messiah</b>","Luke 1:7, 24–25"]
+];
+document.getElementById("mothers").innerHTML = MO.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("");
+
+// Map: Jerusalem and the hill country, by lon/lat
+const PL = [
+ {n:"Jerusalem",lon:35.23,lat:31.78,r:"The Temple: Gabriel appears in the Holy Place (1:9–11).",o:[10,-8,"start"]},
+ {n:"Ein Karem",lon:35.16,lat:31.77,r:"The later traditional birthplace of John, just west of Jerusalem. <span class='flag'>Tradition not in the archive</span>",o:[-10,-8,"end"]},
+ {n:"Bethlehem",lon:35.20,lat:31.70,r:"Not in this scene, but in the same hills: Jesus will be born here (2:4).",o:[10,4,"start"]},
+ {n:"Hebron",lon:35.10,lat:31.53,r:"A priestly city. Edersheim and Clarke place Zechariah's home in this area.",o:[10,4,"start"]},
+ {n:"Juttah",lon:35.09,lat:31.45,r:"A Levitical town about 5½ miles south of Hebron, suggested as Zechariah's home (Easton).",o:[10,6,"start"]},
+ {n:"Jericho",lon:35.44,lat:31.86,r:"One of the two main priestly centers, with the Ophel quarter of Jerusalem. Zechariah did not live in either.",o:[-10,-8,"end"]}
+];
+const X = lon => 40 + (lon - 34.95) / 0.6 * 340, Y = lat => 30 + (31.95 - lat) / 0.6 * 340;
+let svg = "";
+for (let lon = 35.0; lon <= 35.5; lon += 0.1) svg += `<line class="grid" x1="${X(lon)}" y1="20" x2="${X(lon)}" y2="360"/><text class="sub" x="${X(lon)}" y="374" text-anchor="middle">${lon.toFixed(1)}°E</text>`;
+for (let lat = 31.4; lat <= 31.9; lat += 0.1) svg += `<line class="grid" x1="30" y1="${Y(lat)}" x2="400" y2="${Y(lat)}"/><text class="sub" x="2" y="${Y(lat) + 4}">${lat.toFixed(1)}°N</text>`;
+svg += `<path class="route" d="M${X(35.23)},${Y(31.78)} L${X(35.10)},${Y(31.53)}"/>`;
+for (const p of PL) svg += `<circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="6" fill="var(--red)"/><text x="${X(p.lon) + p.o[0]}" y="${Y(p.lat) + p.o[1]}" text-anchor="${p.o[2]}" font-weight="600">${p.n}</text>`;
+document.getElementById("map").innerHTML = svg;
+document.getElementById("places").innerHTML = PL.map(p => `<tr><td><b>${p.n}</b></td><td>${p.r}</td></tr>`).join("") +
+ `<tr><td colspan="2" class="src">${c("Edersheim","elt",8520)}; ${c("Edersheim, Temple","etemple",4091)}; ${c("Clarke","clarke",120)}; ${c("Easton","easton",10470)}</td></tr>`;
+
+// Theology
+const TH = [
+ ["God keeps his last promise.","The Old Testament (in our order) ends with Malachi's promise of Elijah. Luke's story begins with that promise being kept, in Malachi's own words."],
+ ["The forerunner goes before the LORD himself.","John goes \"before him\", before \"the Lord their God\" (vv. 16–17), as Malachi 3:1 promised a messenger \"before me.\" The one John precedes is Jesus, which "+c("Theophylact","catena",161,"Arians")+" took as plain testimony that Christ is the God of Israel."],
+ ["Prayer is heard, in God's time.","The answer came after hope had run out. Clarke: faithful prayers \"are registered in heaven, and shall be answered... in the best time\" ("+c("Clarke","clarke",142)+")."],
+ ["Unbelief has consequences, and grace limits them.","Zechariah asked for a sign and got silence, but only \"until the day that these things will happen.\" Chrysostom notes the mercy in that \"until\" ("+c("Catena","catena",199,"mercy of God")+"). Mary will believe what was \"far harder without a sign\" ("+c("JFB","jfb",105)+")."],
+ ["The old priesthood falls silent.","Henry: the priest who couldn't bless points to the Messiah, \"who can command the blessing\" ("+c("Henry","henry",103)+"). Luke ends with Jesus lifting his hands to bless his disciples (24:50–51). <span class='flag'>That bookend is my observation</span>"],
+ ["God meets people in ordinary faithfulness.","The angel came while Zechariah was doing his scheduled duty, and he finished his week of service though he couldn't speak ("+c("Henry","henry",51)+"; "+c("Clarke","clarke",230)+")."]
+];
+document.getElementById("theo").innerHTML = TH.map(t => `<li><b>${t[0]}</b> ${t[1]}</li>`).join("");
+
+// Questions
+const QA = [
+ ["Why was Zechariah punished when Abraham asked almost the same question?","The words were similar; the heart was different. Abraham \"wavered not through unbelief\" (Rom 4:20). Zechariah, standing before an angel in the Temple, didn't believe the message. Henry calls his question \"a peevish objection\" rather than a humble request.",c("JFB","jfb",105)+"; "+c("Henry","henry",91)+"; "+c("Clarke","clarke",196)],
+ ["Why was burning the incense such a big deal?","It was the most honored daily duty, and a priest could do it at most once in his life. The incense pictured the people's prayers rising to God.",c("Edersheim, Temple","etemple",4310)+"; "+c("Clarke","clarke",108)],
+ ["Is John actually Elijah come back?","No. John denied being Elijah in person (John 1:21), but Jesus said Elijah had come in him (Matt 17:12). He came \"in the spirit and power\" of Elijah.",c("Robertson","rwp",872,"spirit and power of Elijah")+"; "+c("Origen in the Catena","catena",165,"spirit and power")],
+ ["What does \"turn the hearts of the fathers to the children\" mean?","Malachi's picture of a nation's repentance. Robertson reads it as love restored in families; Clarke as the patriarchs reconciled to their descendants; Henry as Jews reconciled to Gentiles.",c("Robertson","rwp",876,"Hearts of fathers")+"; "+c("Clarke","clarke",188)+"; "+c("Henry","henry",85)],
+ ["Who is Gabriel?","One of only two angels named in the Bible (the other is Michael). He explained Daniel's visions, including the seventy weeks. Now he announces John, and next he will announce Jesus.",c("Easton","easton",6915)+"; "+c("Barnes","barnes",151)],
+ ["Why did Elizabeth hide for five months?","Probably until her pregnancy was obvious and no one could doubt it, and for quiet thanksgiving. Luke doesn't say exactly.",c("JFB","jfb",133)+"; "+c("Clarke","clarke",236)],
+ ["Was John a Nazirite?","He kept the Nazirite rule against wine and strong drink (Num 6:3), like Samson and Samuel, though Luke doesn't mention the vow or uncut hair.",c("Robertson","rwp",849,"sikera")+"; "+c("JFB","jfb",95)+"; "+c("Barnes","barnes",109)]
+];
+document.getElementById("qa").innerHTML = QA.map((q, i) => `<details${i === 0 ? " open" : ""}><summary>${q[0]}</summary><p>${q[1]}</p><p class="who">Sources: ${q[2]}</p></details>`).join("");
+
+// Other callbacks
+const CB = [
+ ["1:5","1 Chr 24:10","The division of Abijah, eighth of 24",c("1 Chronicles","chr1",172,"1CH24"),"Law"],
+ ["1:7, 18","Gen 18:11; 15:8","Old and barren; \"How shall I know?\"",c("Genesis","gen",2653,"GEN18"),"Pattern"],
+ ["1:9","Exod 30:7–8","The morning and evening incense",c("Exodus","exod",3452,"EXO30"),"Law"],
+ ["1:13","Gen 17:19; 1 Sam 1:17–20","A son promised and named; a prayer for a son heard",c("Genesis","gen",2498,"GEN17")+", "+c("1 Samuel","sam1",76,"1SA01"),"Pattern"],
+ ["1:15","Num 6:3; Judg 13:4–5; 1 Sam 1:11","Set apart from the womb; no wine",c("Numbers","num",154,"NUM06")+", "+c("Judges","judg",10,"JDG13")+", "+c("1 Samuel","sam1",18,"1SA01"),"Pattern"],
+ ["1:19","Dan 8:16; 9:21–23","Gabriel, who stands before God",c("Daniel","dan",735,"DAN08"),"Figure"],
+ ["1:25","Gen 30:23","\"God has taken away my reproach\" (Rachel)",c("Genesis","gen",3418,"GEN30"),"Allusion"]
+];
+document.getElementById("callbacks").innerHTML = CB.map(r => `<tr><td>${r[0]}</td><td>${r[1]}<br><span class="src">${r[3]}</span></td><td>${r[2]}</td><td>${r[4]}</td></tr>`).join("");
+
+// Game ideas
+const ID = [
+ ["The lot","The player, as a priest of Abijah, waits through the drawing of lots. It's a one-time honor, so it should feel like one. The plan at the top of this page is a first sketch."],
+ ["Two viewpoints","Cut between the quiet Holy Place and the crowd outside, growing uneasy as the priest takes too long."],
+ ["Silence as a mechanic","Zechariah can't speak until 1:64. If the player follows him, dialogue becomes gestures and a writing tablet, which pays off when his voice returns with a song in Scene 5."],
+ ["The Malachi bridge","Between the prologue and this scene: Malachi's last words, then four centuries of silence, then the incense rising. The first entry goes into the prophecy ledger."],
+ ["Name puzzle","Zechariah + Elizabeth + John = \"God remembers his oath and is gracious.\" Unlocks when the player reaches 1:72–73."],
+ ["The barren-mother thread","Collect the six stories in the table above. Each one marks a turning point; Elizabeth's leads straight to Mary's."]
+];
+document.getElementById("ideas").innerHTML = ID.map(d => `<div class="card"><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join("");
+
+// Sources table
+document.getElementById("srcs").innerHTML = Object.values(SRC).map(s =>
+ `<tr><td>${s.n}</td><td>${s.f ? `<a href="${LOCAL ? "../../" + s.f : s.web("")}" target="_blank" rel="noopener"><code>${s.f}</code></a> · ` : ""}<a href="${s.web("")}" target="_blank" rel="noopener">online copy</a></td><td>${s.u}</td></tr>`).join("");
+linkCites(document);
+}
+</script>
+</body>
+</html>
