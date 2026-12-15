@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 36 breakdown: The Transfiguration</title>
+<meta name="description" content="Luke 9:28–36: as Jesus prays on the mountain he shines with glory, Moses and Elijah speak of his exodus, a cloud covers them and the Father says, “Listen to him.” Step through the night on the mountain with the Old Testament echo of each moment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the mountain at night, step by step, with an Old Testament echo for each step. */
+#pic .mt{fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-opacity:.45;stroke-width:1.5}
+#pic .star{fill:currentColor;opacity:.45}
+#pic .fig{stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}
+#pic .hd{fill:currentColor}
+#pic .robe{fill:none;stroke:currentColor;stroke-width:1.4;transition:fill .5s}
+#pic.lit .jesus .robe,#pic .me .robe{fill:light-dark(#fffdf4,#fff6d8)}
+#pic .glow{fill:var(--c4);opacity:0;transition:opacity .6s}
+#pic.lit .glow{opacity:.35}
+#pic .me{opacity:0;transition:opacity .6s}
+#pic.two .me{opacity:1}
+#pic .tent{fill:none;stroke:var(--red);stroke-width:1.6;stroke-dasharray:4 3;opacity:0;transition:opacity .4s}
+#pic.tents .tent{opacity:1}
+#pic .cl{opacity:0;transition:opacity .7s}
+#pic.cloud .cl{opacity:.95}
+#pic .cl ellipse{fill:var(--panel);stroke:var(--c4);stroke-width:1.5}
+#pic .ex,#pic .voice,#pic .alone,#pic .path{opacity:0;transition:opacity .4s}
+#pic.exo .ex,#pic.vox .voice,#pic.solo .alone,#pic.climb .path{opacity:1}
+#pic .ex path{stroke:var(--red);stroke-width:1.8;fill:none}
+#pic .ex .dash{stroke-dasharray:5 4}
+#pic .path{stroke:currentColor;stroke-width:1.4;fill:none;stroke-dasharray:3 4}
+#pic .sleep,#pic .awake{transition:opacity .4s}
+#pic .sleep{opacity:0}
+#pic.asleep .sleep{opacity:1}
+#pic.asleep .awake{opacity:0}
+#pic .lab{font-size:11px;opacity:.8}
+#pic .voice text{font-weight:700;font-size:12.5px}
+#pic .echo{fill:var(--panel);stroke:var(--rule)}
+#pic .et{font-size:11px}
+#pic .eh{font-size:11px;font-weight:700}
+#pic .hl{fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-opacity:0;stroke-width:1.5}
+#pic .pick{cursor:pointer}
+#pic .pick:hover .hl{fill-opacity:.07}
+#pic .pick.on .hl{stroke-opacity:1}
+#pic .pick:focus-visible{outline:none}
+#pic .pick:focus-visible .hl{stroke-opacity:1;stroke-dasharray:4 3}
+@media (prefers-reduced-motion:reduce){#pic *{transition:none!important}}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:14px}
+.duo>div{border-radius:6px;padding:16px 18px;background:var(--panel);border-top:6px solid var(--k)}
+.duo .who{font:700 12px Inter,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:.05em}
+.duo h3{margin:.2em 0 .4em}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 36 of 94</p>
+   <h1>On the mountain the Law and the Prophets talk with him about his death, and the Father says, “Listen to him”</h1>
+   <p class="lede">A week after Jesus first spoke of the cross, he climbs a mountain at night to pray. As he prays, his face changes and his clothes flash like lightning. Moses and Elijah appear and speak of the “exodus” he will accomplish at Jerusalem. Peter wants to build three tents and stay; instead a cloud of God's presence covers them, the voice from heaven speaks a second time, and Jesus is left alone.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 9:28–36</dd>
+    <dt>Setting</dt><dd>“The mountain,” at night. Probably a height of Mount Hermon; by old tradition Mount Tabor</dd>
+    <dt>People</dt><dd>Jesus; Peter, John and James; Moses and Elijah “in glory”; the Father's voice</dd>
+    <dt>When</dt><dd>About eight days after Peter's confession; the last year of the ministry, about AD 32</dd>
+    <dt>Fulfills</dt><dd>Deuteronomy 18:15 (“you shall listen to him”); echoes Psalm 2:7 and Isaiah 42:1 (the voice); Moses on Sinai (Exodus 24, 34, 40); the Exodus; the Feast of Booths (Leviticus 23). Fulfills Luke 9:27</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The night on the mountain in nine steps, each with an Old Testament echo">
+    <svg id="pic" viewBox="0 0 360 300" role="group" aria-label="A schematic mountain at night. Jesus stands on the summit; three disciples rest on a ledge below. Moses and Elijah appear beside him, tents are proposed, a cloud covers the summit and a voice speaks. A strip at the bottom shows the Old Testament echo of each step. Select a part to read about it."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#three">Three accounts</a><a href="#two">Moses and Elijah</a><a href="#voices">Two voices</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Luke never uses the word “transfigured.” He says the appearance of his face “became different,” perhaps because the Greek word suggested the shape-changing gods of myth (<a class="cite" data-src="rwp" data-line="5846" data-k="Luke does not use the word">Robertson</a>; <a class="cite" data-src="plummer" data-line="21546" data-k="avoids the word">Plummer</a>). The KJV's “decease” translates <i>exodos</i>, “a going out.”</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>28</b>About eight days after these sayings, he took with him Peter, John, and James, and went up onto the mountain to pray. <b>29</b>As he was praying, the appearance of his face was altered, and his clothing became white and dazzling. <b>30</b>Behold, two men were talking with him, who were Moses and Elijah, <b>31</b>who appeared in glory and spoke of his departure, which he was about to accomplish at Jerusalem. <b>32</b>Now Peter and those who were with him were heavy with sleep, but when they were fully awake, they saw his glory, and the two men who stood with him. <b>33</b>As they were parting from him, Peter said to Jesus, “Master, it is good for us to be here. Let’s make three tents: one for you, one for Moses, and one for Elijah,” not knowing what he said. <b>34</b>While he said these things, a cloud came and overshadowed them, and they were afraid as they entered into the cloud. <b>35</b>A voice came out of the cloud, saying, “This is my beloved Son. Listen to him!” <b>36</b>When the voice came, Jesus was found alone. They were silent, and told no one in those days any of the things which they had seen.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="464-L472">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>28</b>And it came to pass about an eight days after these sayings, he took Peter and John and James, and went up into a mountain to pray. <b>29</b>And as he prayed, the fashion of his countenance was altered, and his raiment was white and glistering. <b>30</b>And, behold, there talked with him two men, which were Moses and Elias: <b>31</b>Who appeared in glory, and spake of his decease which he should accomplish at Jerusalem. <b>32</b>But Peter and they that were with him were heavy with sleep: and when they were awake, they saw his glory, and the two men that stood with him. <b>33</b>And it came to pass, as they departed from him, Peter said unto Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said. <b>34</b>While he thus spake, there came a cloud, and overshadowed them: and they feared as they entered into the cloud. <b>35</b>And there came a voice out of the cloud, saying, This is my beloved Son: hear him. <b>36</b>And when the voice was past, Jesus was found alone. And they kept it close, and told no man in those days any of those things which they had seen.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="464-L472">Source text</a> · <a class="cite" data-src="grc" data-line="464-L472">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>“Beloved Son” or “the Chosen One”?</h3>
+ <p>The WEB and KJV follow the later manuscripts, which read “my beloved Son,” as in Matthew and Mark. The oldest manuscripts read “my Son, the Chosen One” (<i>ho eklelegmenos</i>), and the sources prefer it: Robertson calls them “the best documents,” and Plummer and Bruce think “beloved” was brought in from the other Gospels (<a class="cite" data-src="rwp" data-line="5976" data-k="My son, my chosen">Robertson</a>; <a class="cite" data-src="plummer" data-line="21658" data-k="comes from Mt.">Plummer</a>; <a class="cite" data-src="bruce" data-line="10699" data-k="to be preferred">Bruce</a>; <a class="cite" data-src="godet1" data-line="20722" data-k="Alex, reading">Godet</a>; <a class="cite" data-src="farrar" data-line="11400" data-k="chosen Son">Farrar</a>; <a class="cite" data-src="elt" data-line="41858" data-k="Elect Son">Edersheim</a>). Clarke notes that the Ethiopic version keeps both (<a class="cite" data-src="clarke" data-line="2442" data-k="the chosen one">Clarke</a>). This page quotes the WEB, and uses “Chosen One” where the meaning turns on it.</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verse 28</div><h3>Up the mountain to pray</h3><p>About a week after the first prediction of the cross, with Peter, John and James. Only Luke says “to pray.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 29–31</div><h3>Glory, and a conversation</h3><p>His face changes; his clothes flash. Moses and Elijah talk with him about his “exodus” at Jerusalem.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 32–33</div><h3>The sleepers and the tents</h3><p>The disciples wake to see his glory. As the two leave, Peter offers to build three tents.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 34–35</div><h3>The cloud and the voice</h3><p>A cloud overshadows them. “This is my Son, the Chosen One. Listen to him!”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 36</div><h3>Jesus alone</h3><p>When the voice comes, only Jesus is there. They keep silent “in those days.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>One week after the hardest saying, at night, on a mountain</h2>
+ <div class="two">
+  <div><h3>The week before</h3>
+   <p>Peter had confessed Jesus as “the Christ of God,” and Jesus had at once said the Son of Man “must suffer many things ... and be killed, and the third day be raised up” (<a class="cite" data-src="web" data-line="456">9:20</a>; <a class="cite" data-src="web" data-line="458">9:22</a>). Edersheim: “Their highest faith had been followed by the most crushing disappointment” (<a class="cite" data-src="elt" data-line="41389" data-k="crushing disappointment">Edersheim</a>). Godet thinks “deep depression” had settled on the Twelve (<a class="cite" data-src="godet1" data-line="20461" data-k="deep depression">Godet</a>). Luke adds “after these sayings” on purpose, to tie the vision to them (<a class="cite" data-src="godet1" data-line="20454" data-k="not without design">Godet</a>).</p>
+   <p><b>When.</b> The last year of the ministry: about AD 32, counting back from the project's AD 33 for the crucifixion. Edersheim pictures “the summer air”; Robertson thinks the Feast of Tabernacles (September–October) was near (<a class="cite" data-src="elt" data-line="41489" data-k="summer air">Edersheim</a>; <a class="cite" data-src="rwp" data-line="5934" data-k="feast of the tabernacles">Robertson</a>). Luke gives no season. <span class="flag">Not from the archive</span> The year is a calculation from the project's dating.</p></div>
+  <div><h3>Six days or eight? The same week</h3>
+   <p>Matthew and Mark say “after six days”; Luke says “about eight days.” Luke counts the day of the sayings and the day of the vision; the others count the six whole days between (<a class="cite" data-src="calvin2" data-line="12512" data-k="six entire days">Calvin</a>; <a class="cite" data-src="jfb" data-line="1053" data-k="excluding these two days">JFB</a>; <a class="cite" data-src="farrar" data-line="11264" data-k="inclusive reckoning">Farrar</a>). Henry: “it was that day sevennight, six whole days intervening, and it was the eighth day” (<a class="cite" data-src="henry" data-line="1273" data-k="six whole days intervening">Henry</a>). Plummer: “after six days” “agrees with ‘about eight days’” (<a class="cite" data-src="plummer" data-line="21517" data-k="which agrees">Plummer</a>).</p>
+   <p><b>At night.</b> They were sleepy, Peter offered shelter, and they came down “on the next day” (<a class="cite" data-src="web" data-line="473">9:37</a>; <a class="cite" data-src="farrar" data-line="11293" data-k="at night">Farrar</a>; <a class="cite" data-src="bruce" data-line="10674" data-k="night scene">Bruce</a>; <a class="cite" data-src="rwp" data-line="6009" data-k="preceding">Robertson</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>An eyewitness remembered it</h3>
+   <p>Peter writes later that “we were eyewitnesses of his majesty” and heard “this voice ... in the holy mount” (2 Peter 1:16–18) (<a class="cite" data-src="jfb" data-line="1075" data-k="eye-witnesses of His majesty">JFB</a>; <a class="cite" data-src="jfb" data-line="1085" data-k="such a voice">JFB</a>). “Forty years after the event Peter distinctly makes mention of it” (<a class="cite" data-src="easton" data-line="17580" data-k="Forty years after">Easton</a>). In the same passage he calls his body a “tent” and his death his “exodus,” two words from this night (<a class="cite" data-src="farrar" data-line="11378" data-k="mind of the writer">Farrar</a>; <a class="cite" data-src="rwp" data-line="5875" data-k="word exodus">Robertson</a>).</p></div>
+  <div><h3>Why the sources hold it to be history</h3>
+   <p>Easton: “an absolute historical reality, and not a mere vision” (<a class="cite" data-src="easton" data-line="17577" data-k="absolute historical reality">Easton</a>). “In a legend, the witnesses of such an event would not have been represented as scarcely awake, and not knowing what they said” (<a class="cite" data-src="elt" data-line="41674" data-k="In a legend">Edersheim</a>). An invented vision would not come with an order to keep it secret (<a class="cite" data-src="plummer" data-line="21675" data-k="strong confirmation">Plummer</a>). And “there was absolutely no Jewish expectancy” of a Messiah discussing his death with Moses and Elijah (<a class="cite" data-src="elt" data-line="41708" data-k="no Jewish expectancy">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="three" class="band"><div class="wrap">
+ <h2>Three Gospels tell it; only Luke says why they went up and what was said</h2>
+ <p>Luke alone has the prayer, Moses and Elijah “in glory,” the subject of their talk, the sleep, and Peter speaking as the two were leaving. Godet calls these “inimitable touches” and takes them as a sign that Luke had his own sources (<a class="cite" data-src="godet1" data-line="20870" data-k="inimitable touches">Godet</a>). <span class="flag">Not from the archive</span> The wording of Matthew and Mark below is from those Gospels directly; the archive has them only as the commentators quote them.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 17:1–8</th><th>Mark 9:2–8</th><th>Luke 9:28–36</th></tr></thead>
+  <tbody id="threerows"></tbody>
+ </table></div>
+ <p class="src" id="threesrc"></p>
+</div></section>
+
+<section id="two" class="band"><div class="wrap">
+ <h2>Two men who met God on a mountain and left the earth in no ordinary way</h2>
+ <p>“Moses represented ‘the law,’ Elijah ‘the prophets,’ and both together the whole testimony of the Old Testament Scriptures ... to Christ; now not borne in a book, but by living men” (<a class="cite" data-src="jfb" data-line="1069" data-k="Moses represented">JFB</a>). Calvin: “Christ alone is the end of the Law and of the Prophets” (<a class="cite" data-src="calvin2" data-line="12565" data-k="end of the Law and of the Prophets">Calvin</a>).</p>
+ <div class="duo">
+  <div style="--k:var(--c1)"><div class="who">The Law</div><h3>Moses</h3>
+   <p><b>His mountain:</b> Sinai, where “the cloud covered the mountain” and he “entered into the middle of the cloud” (<a class="cite" data-src="exod" data-line="3304" data-k="Exodus 24:15-18">Exodus 24:15–18</a>). <b>His face:</b> it shone when he came down, and the people were afraid (<a class="cite" data-src="exod" data-line="3766" data-k="Exodus 34:28-35">Exodus 34:29–35</a>).</p>
+   <p><b>His end:</b> he died on Nebo and God buried him; “no man knows where his tomb is” (<a class="cite" data-src="deut" data-line="2263" data-k="Deuteronomy 34:1-6">Deuteronomy 34:5–6</a>). Henry: probably “raised to meet Elias, to grace the solemnity of Christ's transfiguration” (<a class="cite" data-src="deut" data-line="2314" data-k="grace the solemnity">Henry on Deuteronomy</a>).</p>
+   <p><b>His promise:</b> “a prophet ... like me. You shall listen to him” (<a class="cite" data-src="deut" data-line="644" data-k="Deuteronomy 18:15">Deuteronomy 18:15</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="who">The Prophets</div><h3>Elijah</h3>
+   <p><b>His mountain:</b> he went “forty days and forty nights to Horeb, God's Mountain,” which is Sinai (<a class="cite" data-src="kgs1" data-line="918" data-k="1 Kings 19:8">1 Kings 19:8</a>). Edersheim: “alone on Sinai's height did he commune with God; alone was Elijah at Horeb” (<a class="cite" data-src="elt" data-line="41452" data-k="Sinai's height">Edersheim</a>).</p>
+   <p><b>His end:</b> “a chariot of fire and horses of fire ... and Elijah went up by a whirlwind into heaven” (<a class="cite" data-src="kgs2" data-line="81" data-k="2 Kings 2:1-11">2 Kings 2:11</a>).</p>
+   <p><b>His promise:</b> “Behold, I will send you Elijah the prophet” (<a class="cite" data-src="mal" data-line="499" data-k="Malachi 4:5-6">Malachi 4:5</a>). Farrar: Moses “had prophesied of Christ”; of Elijah “it had been prophesied that he should be His forerunner” (<a class="cite" data-src="farrar" data-line="11331" data-k="prophesied of Christ">Farrar</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Named together at the end of the Old Testament</h3>
+   <p>The last lines of Malachi say: “Remember the law of Moses my servant, which I commanded him in Horeb ... Behold, I will send you Elijah the prophet.” Henry notes “the honourable mention that is made of Moses, the first writer of the Old Testament, in Malachi, the last writer” (<a class="cite" data-src="mal" data-line="531" data-k="first writer of the Old Testament">Henry on Malachi</a>; <a class="cite" data-src="mal" data-line="516" data-k="law of my servant Moses">Malachi 4:4, Greek</a>), and the Treasury links Malachi 4:5 to this verse (<a class="cite" data-src="mal" data-line="596" data-k="9:30">TSK</a>). <span class="flag">My observation</span> The Old Testament closes with Moses and Elijah; on the mountain they reappear beside the one they pointed to. This link is not yet in the callback index.</p></div>
+  <div><h3>Why these two?</h3>
+   <p>Godet: “both of them had a privileged end ... Their appearing upon the mountain is perhaps connected with the exceptional character of the end of their earthly life” (<a class="cite" data-src="godet1" data-line="20586" data-k="privileged end">Godet</a>). Robertson calls them “representatives of law and prophecy and with a peculiar death” (<a class="cite" data-src="rwp" data-line="5883" data-k="law and prophecy">Robertson</a>). Edersheim's picture: “the base in the Law; the shaft in that Prophetism of which Elijah was the great Representative ... and the apex in Christ Himself” (<a class="cite" data-src="elt" data-line="41585" data-k="column was now complete">Edersheim</a>).</p>
+   <p><b>How did the disciples know them?</b> “The power to recognize them was granted with the power to see them” (<a class="cite" data-src="plummer" data-line="21555" data-k="power to recognize">Plummer</a>). Calvin thinks it “more probable that they were actually brought to that place” (<a class="cite" data-src="calvin2" data-line="12551" data-k="actually brought">Calvin</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="voices" class="band"><div class="wrap">
+ <h2>The Father speaks twice in Luke: once to begin the ministry, once to send him toward the cross</h2>
+ <p>Both times Jesus is praying (<a class="cite" data-src="plummer" data-line="12499" data-k="afterwards at the Transfiguration">Plummer</a>). This is “the voice of the Father like that at the baptism of Jesus” (<a class="cite" data-src="rwp" data-line="5971" data-k="voice of the Father">Robertson</a>). Plummer at the baptism: there, as “at the Transfiguration, Christ is miraculously glorified before setting out to suffer” (<a class="cite" data-src="plummer" data-line="12456" data-k="miraculously glorified">Plummer</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>The baptism (3:21–22, Scene 11)</th><th>The mountain (9:28–36)</th></tr></thead>
+  <tbody id="voicerows"></tbody>
+ </table></div>
+ <p class="src"><a class="cite" data-src="web" data-line="164">Luke 3:22</a> · <a class="cite" data-src="web" data-line="471">Luke 9:35</a> · <a class="cite" data-src="plummer" data-line="12470" data-k="all three have">Plummer</a> · <a class="cite" data-src="catena" data-line="3675" data-k="mystery of the whole Trinity">Theophylact in the Catena</a>. <span class="flag">My observation</span> The last row is my summary from Luke's order of events.</p>
+ <p>Godet sees a pattern: “every act of voluntary humiliation on the part of the Son is met by a corresponding act of glorification ... on the part of the Father” (<a class="cite" data-src="godet1" data-line="20738" data-k="law which occurs">Godet</a>). And the new command, “Listen to him,” is “the repetition of that by which Moses, Deut. xviii. 15, charged Israel” (<a class="cite" data-src="godet1" data-line="20729" data-k="Deut. xviii. 15">Godet</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Peter offers booths, and the cloud answers him</h2>
+ <div class="two">
+  <div><h3>What “three tents” meant</h3>
+   <p>A <i>skēnē</i> is a tent or booth; the KJV says “tabernacles.” Farrar: “like the little wattled booths (succoth), which the Israelites made for themselves at the Feast of Tabernacles” (<a class="cite" data-src="farrar" data-line="11355" data-k="little wattled booths">Farrar</a>). For seven days Israel lived in shelters of branches, “that your generations may know that I made the children of Israel to dwell in temporary shelters” (<a class="cite" data-src="lev" data-line="1289" data-k="Leviticus 23:34-43">Leviticus 23:34–43</a>). In Jesus' day it had to be “a real booth, and constructed of boughs of living trees,” and the family lived in it all week (<a class="cite" data-src="etemple" data-line="7469" data-k="real booth">Edersheim, <i>The Temple</i></a>; <a class="cite" data-src="easton" data-line="16983" data-k="memorial of the wilderness">Easton</a>).</p>
+   <p>Robertson thinks the feast was near: Peter “proposes that they celebrate it up here instead of going to Jerusalem” (<a class="cite" data-src="rwp" data-line="5934" data-k="feast of the tabernacles">Robertson</a>). No other source says so.</p></div>
+  <div><h3>Why it was the wrong idea</h3>
+   <ul>
+    <li><b>He wanted to keep them.</b> Only Luke says Peter spoke “as they were parting.” “His first impulse is to prevent Moses and Elijah from going away. He wishes to make present glory and rapture permanent” (<a class="cite" data-src="plummer" data-line="21618" data-k="explains Peter">Plummer</a>; <a class="cite" data-src="godet1" data-line="20677" data-k="wishing to detain them">Godet</a>).</li>
+    <li><b>He put servants level with the Lord.</b> “He absurdly put the servants on a level with their Lord” (<a class="cite" data-src="calvin2" data-line="12605" data-k="on a level with their Lord">Calvin</a>). “The creature is not placed beside the Creator” (<a class="cite" data-src="catena" data-line="3649" data-k="creature is not placed beside the Creator">Titus of Bostra in the Catena</a>).</li>
+    <li><b>He wanted glory without the cross.</b> They had just been speaking of his death. “Where would have been the redemption of the whole world?” (<a class="cite" data-src="calvin2" data-line="12610" data-k="did not understand the design">Calvin</a>). “Seek not bliss before its time” (<a class="cite" data-src="catena" data-line="3639" data-k="Seek not bliss before its time">John of Damascus in the Catena</a>).</li>
+    <li><b>He was half awake and afraid.</b> “He was only half awake as Luke explains and he was sore afraid as Mark (Peter) explains” (<a class="cite" data-src="rwp" data-line="5946" data-k="only half awake">Robertson</a>).</li>
+   </ul>
+   <p>The answer: while he is still speaking, a cloud “overshadows” them. The Greek Old Testament uses that word of the cloud over the <i>skēnē</i>, the tabernacle (<a class="cite" data-src="exod" data-line="3910" data-k="overshadowed it">Exodus 40:35, Greek</a>; <a class="cite" data-src="plummer" data-line="21640" data-k="Exod. xl. 29">Plummer</a>). “While Peter spoke, our Lord builds a tabernacle not made with hands” (<a class="cite" data-src="catena" data-line="3657" data-k="tabernacle not made with hands">Theophylact in the Catena</a>).</p></div>
+ </div>
+ <p><b>Luke the physician.</b> Hobart has no note on these verses, and they contain no medical vocabulary. The words for the disciples' heavy sleep return in Gethsemane: “they fell asleep while their Master prayed, as at Gethsemane” (<a class="cite" data-src="bruce" data-line="10678" data-k="as at Geth-">Bruce</a>; <a class="cite" data-src="rwp" data-line="5903" data-k="Garden of Gethsemane">Robertson</a>; <a class="cite" data-src="web" data-line="1083">Luke 22:45</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>“The mountain”: probably a height of Hermon, by tradition Tabor</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Mount Hermon, Caesarea Philippi, Capernaum, Mount Tabor, Nazareth and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The line joins Caesarea Philippi to Hermon. <span class="flag">Not from the archive</span> The coordinates, which are approximate. Neither mountain is certain.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="scrollx" style="margin-top:18px"><table class="stack">
+  <thead><tr><th></th><th>A height of Mount Hermon</th><th>Mount Tabor</th></tr></thead>
+  <tbody id="mtrows"></tbody>
+ </table></div>
+ <div class="two" style="margin-top:18px">
+  <div><h3>Who holds which</h3>
+   <p><b>Hermon:</b> Robertson, Plummer, Farrar (“There can be little doubt”), Easton (“probably Mount Hermon ... and not Mount Tabor, as is commonly supposed”), Godet, and Edersheim, who chooses one of its lower slopes, not the summit (<a class="cite" data-src="easton" data-line="17586" data-k="probably Mount Hermon">Easton</a>; <a class="cite" data-src="farrar" data-line="11277" data-k="Mount Hermon">Farrar</a>; <a class="cite" data-src="godet1" data-line="20497" data-k="Hermon">Godet</a>; <a class="cite" data-src="elt" data-line="41474" data-k="most modern writers">Edersheim</a>). <b>Elsewhere:</b> JFB says “not Tabor,” but a mountain “near the lake”; Bruce, following Luke's order, “the mountain contiguous to the scene of the feeding” (<a class="cite" data-src="jfb" data-line="1057" data-k="not Tabor">JFB</a>; <a class="cite" data-src="bruce" data-line="10576" data-k="contiguous">Bruce</a>). <b>Tabor:</b> the tradition since the fourth century (<a class="cite" data-src="plummer" data-line="21537" data-k="first mentioned by Cyril">Plummer</a>).</p>
+   <p>The weight of the archive favors Hermon, for route and solitude. Luke does not say, and the game should show both.</p></div>
+  <div><h3>The mountain that fills the view</h3>
+   <p>G. A. Smith: “It is not Lebanon, however, but the opposite range of Hermon, which dominates the view ... that long, glistening ridge, that stands aloof, always brings the eye back to itself” (<a class="cite" data-src="smith" data-line="18341" data-k="dominates the">Smith</a>). The psalm pairs the two candidates: “Tabor and Hermon rejoice in thy name” (Psalm 89:12) (<a class="cite" data-src="smith" data-line="18350" data-k="Tabor and Hermon rejoice">Smith</a>).</p>
+   <p>Clouds can cap Hermon's top within minutes (<a class="cite" data-src="rwp" data-line="5959" data-k="Hermon as on many high mountains">Robertson</a>; <a class="cite" data-src="elt" data-line="41603" data-k="rapidity of the formation">Edersheim</a>), but this was “not an ordinary, but a luminous cloud” (<a class="cite" data-src="elt" data-line="41609" data-k="luminous cloud">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>His “exodus”: a word with a history</h3>
+ <div class="cards" id="exodus"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Moses promised a prophet to listen to; on the mountain, with Moses standing there, God points to him</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Deuteronomy 18:15 · Moses, c. 1400 BC</span><q>“Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The same command, from heaven, with Moses present</div>
+  <div class="end"><span class="r">Luke 9:35 · the voice from the cloud</span><q>“This is my Son, the Chosen One. Listen to him!”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="deut" data-line="644" data-k="Deuteronomy 18:15">Deuteronomy 18:15</a> · <a class="cite" data-src="web" data-line="471">Luke 9:35</a> · <a class="cite" data-src="elt" data-line="41745" data-k="Prophet to Whom Moses">Edersheim</a> · <a class="cite" data-src="deut" data-line="679" data-k="Moses and Elias then stood by">Henry on Deuteronomy</a>: God applied it “in the voice that came out of the excellent glory ... and Moses and Elias then stood by and assented to it.” · <a class="cite" data-src="barnes" data-line="2998" data-k="De 18:15">Barnes</a></p>
+ <p><b>An earlier prediction fulfilled.</b> “Some of those who stand here ... will in no way taste of death until they see God's Kingdom” (<a class="cite" data-src="web" data-line="463">9:27</a>). Its “primary reference” was to the three who saw this (<a class="cite" data-src="farrar" data-line="11249" data-k="primary reference">Farrar</a>; <a class="cite" data-src="catena" data-line="3621" data-k="type of the glory to come">Theophylact in the Catena</a>); Plummer calls it “a foretaste” (<a class="cite" data-src="plummer" data-line="21480" data-k="foretaste">Plummer</a>). <b>Made here:</b> Moses and Elijah speak of the departure he “was about to accomplish at Jerusalem,” fulfilled in his death and his being carried up (<a class="cite" data-src="web" data-line="1158">23:46</a>; <a class="cite" data-src="web" data-line="1222">24:51</a>). It is not yet in the predictions list.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Links the sources make that are not yet in the callback index</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Who makes the link</th></tr></thead>
+  <tbody id="extra"></tbody>
+ </table></div>
+ <p><b>Questioned.</b> Psalm 2:7, Isaiah 42:1 and Deuteronomy 18:15 are listed as quotations; Luke gives no “as it is written,” so “allusion, fulfilled” fits better (Deuteronomy 18:15 is the closest: “listen to him” is its wording). The Isaiah 42:1 link depends on the older reading “Chosen One.” For Deuteronomy 34, 2 Kings 2, Exodus 12–14, Leviticus 23 and Exodus 24 the check file lists no commentary support; the sources cited in the table supply it.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>About a week after Jesus first said he must die, he took Peter, John and James up a mountain to pray. While he prayed, his face changed and his clothes flashed white like lightning.</li>
+  <li>Moses and Elijah, the Law and the Prophets, talked with him about his “exodus,” the death he would accomplish at Jerusalem. The whole Old Testament stands beside him and speaks of the cross.</li>
+  <li>The disciples were heavy with sleep, as they would be again in Gethsemane. When they woke, they saw his glory.</li>
+  <li>Peter wanted to build three tents and keep everyone there. He put Moses and Elijah level with Jesus, and wanted the glory without the cross.</li>
+  <li>A cloud of God's presence, like the cloud on Sinai and over the tabernacle, covered them, and the Father said, “This is my Son, the Chosen One. Listen to him.” Moses had promised a prophet like himself: “You shall listen to him.”</li>
+  <li>Then Jesus was alone. Moses and Elijah point to him and step aside.</li>
+  <li>This is the second voice from heaven in Luke. At the baptism it began his ministry; here it sends him toward Jerusalem.</li>
+  <li>The mountain is not named. Tradition says Tabor; most of the sources say a height of Hermon.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 9:28–36, especially the reading “my Son, the Chosen One” and the weight of Isaiah 42:1; the site (Hermon, Tabor, or another such as Mount Meron, which no archive source mentions); whether “exodus” deliberately recalls the Exodus from Egypt; whether the Feast of Booths was near; Moses and Elijah as Law and Prophets; and the Malachi 4:4–6 frame. Evidence Unseen may have a page on the Transfiguration or on 2 Peter 1:16–18; none has been fetched, so none is linked.</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of Matthew 17 and Mark 9 in the comparison table; the wording of 2 Peter 1 beyond what the commentators quote; the year “about AD 32” (calculated from the project's dating); the Malachi frame as a deliberate design; the “six days” of Exodus 24:16 set beside Matthew and Mark; the summary row of the two-voices table; and the map coordinates.</li>
+  <li><b>Dating and criticism:</b> Plummer, Godet and Farrar are used for exegesis only. Their surveys of critical theories (myth, dream, natural event) are left out except where they argue for the event's reality, as is Godet's quotation from an apocryphal gospel about Tabor.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="36-transfiguration.md">Scene 36 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 36. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const stand = (x, y) => `<circle class="hd" cx="${x}" cy="${y}" r="4"/><path class="fig" d="M${x} ${y + 4} V${y + 22} M${x} ${y + 10} L${x - 6} ${y + 16} M${x} ${y + 10} L${x + 6} ${y + 16}"/>`;
+const lie = x => `<circle class="hd" cx="${x - 8}" cy="146" r="3.5"/><path class="fig" d="M${x - 4} 147 H${x + 8}"/>`;
+const robed = (x, cls) => `<g class="${cls}"><circle class="hd" cx="${x}" cy="70" r="6.5"/><path class="robe" d="M${x - 6} 78 L${x + 6} 78 L${x + 11} 104 L${x - 11} 104 Z"/><path class="fig" d="M${x} 84 L${x - 9} 74 M${x} 84 L${x + 9} 74"/></g>`;
+const pick = (i, x, y, w, h, label) => `<g class="pick" data-i="${i}" tabindex="0" role="button" aria-label="${label}"><rect class="hl" x="${x}" y="${y}" width="${w}" height="${h}" rx="5"/></g>`;
+pic.innerHTML =
+ [[30,30],[70,52],[112,22],[262,18],[302,34],[334,72],[20,110],[346,130]].map(p => `<circle class="star" cx="${p[0]}" cy="${p[1]}" r="1.4"/>`).join("") +
+ `<polygon class="mt" points="0,300 50,215 80,150 125,150 135,104 250,104 275,150 320,200 360,236 360,300"/>` +
+ `<path class="path" d="M20 290 C55 262 66 232 84 200 S112 160 130 122"/>` +
+ `<circle class="glow" cx="190" cy="84" r="40"/>` +
+ [150,190,230].map(x => `<path class="tent" d="M${x - 17} 104 L${x} 72 L${x + 17} 104 Z"/>`).join("") +
+ `<g class="me">${robed(148, "moses")}${robed(232, "elijah")}<text class="lab" x="148" y="118" text-anchor="middle">Moses</text><text class="lab" x="232" y="118" text-anchor="middle">Elijah</text></g>` +
+ robed(190, "jesus") +
+ `<g class="awake">${stand(92, 128)}${stand(106, 128)}${stand(120, 128)}</g>` +
+ `<g class="sleep">${lie(94)}${lie(108)}${lie(122)}<text class="lab" x="112" y="134">z z</text></g>` +
+ `<text class="lab" x="104" y="166" text-anchor="middle">Peter, James, John</text>` +
+ `<g class="ex"><path class="dash" d="M252 110 C285 148 318 190 338 232"/><path d="M331 228 L339 234 L342 224"/><text class="lab" x="286" y="146">to Jerusalem</text></g>` +
+ `<g class="cl"><ellipse cx="150" cy="72" rx="48" ry="26"/><ellipse cx="232" cy="74" rx="46" ry="24"/><ellipse cx="192" cy="62" rx="56" ry="30"/><ellipse cx="190" cy="96" rx="76" ry="16"/></g>` +
+ `<g class="voice"><text x="190" y="18" text-anchor="middle">“This is my Son, the Chosen One.</text><text x="190" y="33" text-anchor="middle">Listen to him!”</text></g>` +
+ `<g class="alone"><text class="lab" x="190" y="46" text-anchor="middle">Jesus alone</text></g>` +
+ `<text class="lab" x="8" y="254">Luke 9:28–36 · “the mountain” (Hermon? Tabor?)</text>` +
+ `<rect class="echo" x="2" y="262" width="356" height="35" rx="5"/><text class="eh" x="10" y="276">Echo</text><text class="et" id="echo" x="10" y="291"></text>` +
+ pick(0, 10, 196, 78, 60, "The climb to pray") +
+ pick(1, 176, 58, 28, 50, "Jesus, his face and clothes shining") +
+ pick(2, 134, 58, 28, 64, "Moses") + pick(2, 218, 58, 28, 64, "Elijah") +
+ pick(3, 258, 118, 92, 118, "His exodus at Jerusalem") +
+ pick(4, 76, 118, 56, 54, "The sleeping disciples") +
+ pick(7, 120, 2, 140, 40, "The voice from the cloud");
+
+const echoes = [
+ "Exodus 24:15 · “Moses went up on the mountain”",
+ "Exodus 34:29 · “the skin of his face shone”",
+ "Malachi 4:4–5 · the law of Moses … Elijah the prophet",
+ "Exodus 12–14 · Israel’s exodus out of Egypt",
+ "Luke 22:45 · asleep again, in Gethsemane",
+ "Leviticus 23:42 · “dwell in temporary shelters”",
+ "Exodus 40:35 · the cloud “overshadowed” the tent",
+ "Deuteronomy 18:15 · “You shall listen to him”",
+ "Luke 24:27 · “beginning from Moses and all the prophets”",
+];
+const moments = [
+ {t:"Verse 28", h:"Up the mountain, to pray",
+  p:"About eight days after he first spoke of the cross, Jesus takes Peter, John and James up “the mountain.” Only Luke says why: “to pray.” From Matthew and Mark we might think he went up in order to be transfigured; Luke shows that he went to pray with them. It is evening; the vision happens at night. <b>Echo:</b> Moses went up Sinai, and “the cloud covered the mountain.”",
+  s: c("Robertson","rwp",5839,"Peculiar to Luke") + " · " + c("Godet","godet1",20459,"simply") + " · " + c("Edersheim","elt",41444,"It was evening") + " · " + c("Exodus 24:15–18","exod",3304,"Exodus 24:15-18")},
+ {t:"Verse 29", h:"As he prays, his face changes and his clothes flash",
+  p:"“The appearance of his face became different,” and his clothes were “white, flashing like lightning” (<i>exastraptōn</i>). Godet: Luke makes “His prayer the cause.” JFB: the light “shone not upon Him from without, but out of Him from within.” <b>Echo:</b> Moses' face shone when he came down from Sinai. But Moses reflected a glory; Henry: Jesus' face “shone far beyond what Moses's did.”",
+  s: c("Robertson","rwp",5850,"white and dazzling") + " · " + c("Godet","godet1",20506,"connection between the prayer") + " · " + c("JFB","jfb",1065,"out of Him from within") + " · " + c("Exodus 34:29–35","exod",3766,"Exodus 34:28-35") + " · " + c("Henry","henry",1279,"far beyond what Moses")},
+ {t:"Verses 30–31", h:"Two men in glory: Moses and Elijah",
+  p:"Luke first says “two men,” the way the disciples first saw them, then names them: “no others than” Moses and Elijah. The Law and the Prophets. Both had met God on Sinai (Horeb); neither left an ordinary grave. <b>Echo:</b> the Old Testament ends by naming these two together: “Remember the law of Moses ... I will send you Elijah.”",
+  s: c("Godet","godet1",20571,"two men") + " · " + c("Plummer","plummer",21559,"no others than") + " · " + c("JFB","jfb",1069,"Moses represented") + " · " + c("Malachi 4:5–6","mal",499,"Malachi 4:5-6") + " · " + c("Henry on Malachi","mal",531,"first writer of the Old Testament")},
+ {t:"Verse 31", h:"They speak of his exodus at Jerusalem",
+  p:"Only Luke tells the subject: his <i>exodos</i>, his “going out,” which he “was about to accomplish at Jerusalem.” His death, and with it his resurrection and ascension. It is the very thing Peter had objected to. <b>Echo:</b> Robertson: “Moses had led the Exodus from Egypt. Jesus will accomplish the exodus of God's people into the Promised Land on high.”",
+  s: c("Robertson","rwp",5863,"Spake of his decease") + " · " + c("Robertson","rwp",5881,"Moses had led the Exodus") + " · " + c("Plummer","plummer",21566,"departure from this world") + " · " + c("Exodus 12–14","exod",369,"Exodus 12:1-14:31")},
+ {t:"Verse 32", h:"The disciples wake, and see his glory",
+  p:"They had been “heavy with sleep” (only Luke says so) and became “fully awake.” They had missed most of the conversation. The same word is used of these three disciples' eyes in Gethsemane, and Luke will find them sleeping there too. <b>Echo:</b> a callback inside Luke: Gethsemane.",
+  s: c("Robertson","rwp",5894,"Were heavy with sleep") + " · " + c("Robertson","rwp",5905,"fully awake") + " · " + c("Godet","godet1",20650,"asleep during the prayer") + " · " + c("Luke 22:45","web",1083)},
+ {t:"Verse 33", h:"Peter: “Let's make three tents”",
+  p:"As Moses and Elijah were leaving, Peter tried to keep them: “Master, it is good for us to be here.” He put the two servants beside the Lord, and wanted the glory without the cross; “not knowing what he said.” The dashed tents were never built. <b>Echo:</b> the booths of the Feast of Tabernacles, which recalled Israel's tents in the wilderness.",
+  s: c("Plummer","plummer",21618,"explains Peter") + " · " + c("Calvin","calvin2",12605,"on a level with their Lord") + " · " + c("Farrar","farrar",11355,"little wattled booths") + " · " + c("Leviticus 23:34–43","lev",1289,"Leviticus 23:34-43")},
+ {t:"Verse 34", h:"A cloud overshadows them",
+  p:"“While he said these things” a cloud came, and they were afraid as they entered it. Not a mountain mist: “If a mere mountain cloud had been intended, there would have been no reason for their fear.” The verb is the one Gabriel used to Mary (1:35). <b>Echo:</b> the cloud of glory on Sinai and over the tabernacle, which in the Greek Old Testament “overshadowed” the tent. Peter offered tents; God brings his own.",
+  s: c("Robertson","rwp",5951,"Overshadowed them") + " · " + c("Farrar","farrar",11391,"mere mountain cloud") + " · " + c("Exodus 40:34–35","exod",3910,"overshadowed it") + " · " + c("Plummer","plummer",21640,"Exod. xl. 29") + " · " + c("Luke 1:35","web",39)},
+ {t:"Verse 35", h:"“This is my Son, the Chosen One. Listen to him!”",
+  p:"The second voice from heaven in Luke. “Son” recalls Psalm 2:7; “Chosen” (the older reading) recalls Isaiah 42:1, “my chosen.” “Listen to him” repeats Moses' own command about the prophet to come, and Moses is standing there. In context it means: listen to what he said about the cross. <b>Echo:</b> Deuteronomy 18:15.",
+  s: c("Deuteronomy 18:15","deut",644,"Deuteronomy 18:15") + " · " + c("Godet","godet1",20729,"Deut. xviii. 15") + " · " + c("Robertson","rwp",5979,"pointed rebuke") + " · " + c("Psalm 2:7","ps",227,"Psalm 2:7") + " · " + c("Isaiah 42:1","isa",3021,"Isaiah 42:1")},
+ {t:"Verse 36", h:"Jesus alone; they keep silent",
+  p:"At the voice, Jesus “was found alone.” Calvin: “the Law and the Prophets had a temporary glory, that Christ alone might remain fully in view.” They told no one “in those days”; afterwards they did. <b>Echo:</b> after the resurrection Jesus will explain, “beginning from Moses and from all the prophets,” what they had said about him.",
+  s: c("Robertson","rwp",5989,"Alone") + " · " + c("Calvin","calvin2",12740,"temporary glory") + " · " + c("Bruce","bruce",10703,"in those days") + " · " + c("Luke 24:27","web",1198)},
+];
+const states = [["climb"],["lit","asleep"],["lit","two","asleep"],["lit","two","asleep","exo"],["lit","two"],["lit","two","tents"],["lit","two","cloud"],["lit","cloud","vox"],["solo"]];
+const all = ["climb","lit","two","asleep","exo","tents","cloud","vox","solo"];
+const picks = [...pic.querySelectorAll(".pick")];
+const echo = Scene.$("echo");
+const steps = Scene.stepper("steps", moments, i => {
+ all.forEach(k => pic.classList.toggle(k, states[i].includes(k)));
+ echo.textContent = echoes[i];
+ picks.forEach(g => g.classList.toggle("on", +g.dataset.i === i));
+}, {unit:"Step", next:"Next"});
+picks.forEach(g => {
+ g.addEventListener("click", () => steps.show(+g.dataset.i));
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); steps.show(+g.dataset.i); } });
+});
+
+// ---------- Three accounts ----------
+Scene.rows("threerows", [
+ ["<b>When</b>", "“After six days”", "“After six days”", "“About eight days after these sayings”"],
+ ["<b>Why they went up</b>", "—", "—", "<b>“To pray”</b>"],
+ ["<b>The change</b>", "“Transfigured”; his face shone like the sun", "“Transfigured”; clothes whiter than any launderer could make them", "His face “became different” (not “transfigured”); clothes flashing like lightning"],
+ ["<b>Moses and Elijah</b>", "Talking with him", "Talking with him", "<b>“In glory”</b>; speaking of <b>his departure at Jerusalem</b>"],
+ ["<b>The disciples</b>", "Fall on their faces at the voice", "“Sore afraid”", "<b>Heavy with sleep</b>, then fully awake"],
+ ["<b>Peter says</b>", "“Lord”", "“Rabbi”", "“Master,” <b>as the two were leaving</b>"],
+ ["<b>The voice</b>", "“My beloved Son, in whom I am well pleased; hear him”", "“My beloved Son; hear him”", "“My Son, <b>the Chosen One</b>; listen to him” (older manuscripts)"],
+ ["<b>Afterward</b>", "Jesus orders silence until he is raised", "The same", "They kept silent “in those days”"],
+]);
+Scene.$("threesrc").innerHTML = "Sources: " + [c("Robertson","rwp",5846,"Luke does not use the word"), c("Robertson","rwp",5932,"Epistata"), c("Robertson","rwp",5902,"Luke alone tells of their"), c("Barnes","barnes",2972,"more white than any fuller"), c("Farrar","farrar",11396,"fell prostrate"), c("Plummer","plummer",21617,"in Lk. only"), c("Plummer","plummer",21672,"kept silent"), c("Godet","godet1",20684,"Master")].join(" · ");
+
+// ---------- Two voices ----------
+Scene.rows("voicerows", [
+ ["<b>Where</b>", "The Jordan, among the crowds", "A mountain at night, with three disciples"],
+ ["<b>Jesus is</b>", "Praying, after his baptism", "Praying"],
+ ["<b>The sign</b>", "The Spirit “in a bodily form like a dove”", "His face and clothes shining; the bright cloud"],
+ ["<b>Spoken to</b>", "Jesus: “<b>You</b> are my beloved Son”", "The disciples: “<b>This</b> is my Son”"],
+ ["<b>Isaiah 42:1 heard in it</b>", "“In whom my soul delights”: “in you I am well pleased”", "“My chosen”: “the Chosen One”"],
+ ["<b>Added</b>", "—", "<b>“Listen to him”</b> (Deuteronomy 18:15)"],
+ ["<b>What follows</b>", "His public ministry", "His road to Jerusalem (9:51)"],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Mount Hermon?", lon:35.86, lat:33.42, r:"The great snowy range in the north; about 9,200–9,400 feet. Most of the sources place the scene on one of its heights; Edersheim on a lower slope, since the summit is “an Alpine ascent.” <b>Probable, not certain.</b> " + c("Plummer","plummer",21526,"9200 feet") + " · " + c("Edersheim","elt",41480,"Alpine ascent") + " · " + c("Robertson","rwp",5835,"Mount Hermon because"), o:[-10,-8,"end"]},
+ {n:"Caesarea Philippi", lon:35.69, lat:33.25, r:"Where Peter's confession took place (Mark 8:27; Luke does not name it). A mostly Gentile town at the springs of the Jordan, under Hermon. Edersheim: “here, close by, on one of the heights of snowy Hermon, was the scene.” " + c("Edersheim","elt",40662,"heights of snowy Hermon") + " · " + c("Smith","smith",20811,"Pan was worshipped"), o:[-10,14,"end"]},
+ {n:"Capernaum", lon:35.58, lat:32.88, r:"Jesus' base by the lake, for orientation. JFB and Bruce suggest a mountain nearer the lake. " + c("JFB","jfb",1057,"not Tabor") + " · " + c("Bruce","bruce",10576,"contiguous"), o:[10,4,"start"]},
+ {n:"Mount Tabor", lon:35.39, lat:32.69, r:"The traditional site since the fourth century. About 1,843 feet. A fortified town stood on top, which would rule out the solitude of the scene. <b>Traditional, doubtful.</b> " + c("Plummer","plummer",21537,"first mentioned by Cyril") + " · " + c("Smith","smith",17162,"always a fortress") + " · " + c("Smith","smith",18317,"Tabor 1843") + " · " + c("Farrar","farrar",11278,"persistent"), o:[10,4,"start"]},
+ {n:"Nazareth", lon:35.30, lat:32.70, r:"For orientation; Tabor is “two leagues” to the south-east, by Godet's measure. " + c("Godet","godet1",20478,"two leagues"), o:[-10,4,"end"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:"Where the “exodus” will be accomplished. Godet: “at Jerusalem, that city which has the monopoly of the murder of the prophets.” " + c("Godet","godet1",20637,"deep tragedy") + " · " + c("Luke 13:33","web",698), o:[10,4,"start"]},
+], {route:["Caesarea Philippi", "Mount Hermon?"]}, "places");
+
+Scene.rows("mtrows", [
+ ["<b>For</b>", "Jesus had just been near Caesarea Philippi, within easy reach. No Gospel mentions a journey back south first, and Mark puts the passage through Galilee after it. It is the “high mountain” of the land. " + c("Farrar","farrar",11280,"six days' reach") + " · " + c("Edersheim","elt",41765,"no notice of His departure") + " · " + c("Godet","godet1",20492,"would not Matthew and Mark") + " · " + c("Farrar","farrar",11281,"lofty mountain"), "The old tradition, “first mentioned by Cyril of Jerusalem,” followed by Jerome. The Greek Church calls the Feast of the Transfiguration (August 6) “the Thaborion.” " + c("Plummer","plummer",21537,"first mentioned by Cyril") + " · " + c("Godet","godet1",20477,"fourth century") + " · " + c("Plummer","plummer",21580,"Feast of the Transfiguration")],
+ ["<b>Against</b>", "The summit is a whole day's climb and too cold for a night; so Edersheim chooses a lower height, not “one of the highest peaks of Hermon, as most modern writers suppose.” " + c("Edersheim","elt",41474,"most modern writers") + " · " + c("Edersheim","elt",41480,"Alpine ascent"), "A fortified town stood on top, so the privacy the scene needs “would be impossible.” Farrar: a “persistent, but perfectly baseless” tradition. " + c("Plummer","plummer",21539,"Tabor") + " · " + c("Edersheim","elt",41768,"fortified city") + " · " + c("Godet","godet1",20494,"fortified town") + " · " + c("Farrar","farrar",11278,"persistent")],
+]);
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He prayed, and was changed.", "The fifth of Luke's notes that Jesus prayed. Edersheim: the Transfiguration “was God's answer to that prayer.” Henry: “When Christ humbled himself to pray, he was thus exalted.” " + c("Plummer","plummer",2614,"at the Transfiguration") + " · " + c("Edersheim","elt",41471,"God's answer to that prayer") + " · " + c("Henry","henry",1277,"humbled himself to pray") + " · " + c("Calvin","calvin2",12521,"prayed for what he now obtained")],
+ ["The Law and the Prophets speak with him about the cross.", "Of everything Moses and Elijah might have said, Luke reports one subject: his death at Jerusalem. Henry: they spoke of it “to intimate that the sufferings of Christ, and his entrance into his glory, were what Moses and the prophets had spoken of; see Luke xxiv. 26, 27.” " + c("Henry","henry",1283,"Moses and the prophets had spoken of") + " · " + c("Calvin","calvin2",12585,"same") + " · " + c("Luke 24:27","web",1198)],
+ ["Glory confirms the road to the cross.", "JFB: it showed “how glorious that death was in the view of Heaven.” Plummer: “to calm their minds, which had recently been disturbed by the prediction of Christ's sufferings.” Calvin: “he was not dragged unwillingly to death, but ... came forward of his own accord.” " + c("JFB","jfb",1053,"how glorious that death was") + " · " + c("Plummer","plummer",21571,"calm their minds") + " · " + c("Calvin","calvin2",12482,"dragged unwillingly") + " · " + c("Robertson","rwp",5886,"purpose of the Transfiguration")],
+ ["The cloud is God's own presence.", "JFB: “the Shekinah-cloud ... the pavilion of the manifested presence of God.” Henry: as the cloud took possession of the tabernacle, so that “Moses was not able to enter.” Calvin: the voice came with “neither a body nor a face,” so no one would make an image of God. " + c("JFB","jfb",1083,"Shekinah-cloud") + " · " + c("Henry","henry",1289,"took possession of the tabernacle") + " · " + c("Easton","easton",3640,"bright cloud") + " · " + c("Calvin","calvin2",12649,"neither a body nor a face")],
+ ["Listen to him, and to no rival.", "Calvin: “the disciples of God's own Son are here charged to seek no other teacher.” Cyril: “to obey Him more than Moses and Elias, for Christ is the end of the Law and the Prophets.” Godet: “Hear Him, whatever He may say to you: follow in His path, wherever He may lead you.” " + c("Calvin","calvin2",12669,"seek no other") + " · " + c("Cyril in the Catena","catena",3667,"more than Moses and Elias") + " · " + c("Godet","godet1",20732,"design of the whole scene")],
+ ["The Chosen One will suffer.", "Edersheim: on the mountain it was fitting to declare that “God's Elect must suffer.” Luke uses the title once more, as a taunt at the cross: “if this is the Christ of God, his chosen one!” " + c("Edersheim","elt",41439,"God's Elect must suffer") + " · " + c("Isaiah 42:1, Greek","isa",3034,"Israel is my chosen") + " · " + c("Luke 23:35","web",1147) + " · " + c("Godet","godet1",20727,"absolute sense")],
+ ["Moses and Elijah give way; Jesus remains.", "Calvin: “If we would properly avail ourselves of the aid of Moses, we must not stop with him, but must endeavor to be conducted by his hand to Christ.” Godet is cautious about pressing “alone” further: “To me it appears doubtful.” " + c("Calvin","calvin2",12740,"temporary glory") + " · " + c("Plummer","plummer",21666,"three tabernacles") + " · " + c("Godet","godet1",20755,"doubtful")],
+ ["A glimpse of glory still to come.", "Jesus had just spoken of coming “in his glory” (9:26); now they “saw his glory.” Henry: “a specimen of that glory of his in which he will come to judge the world.” Calvin: “a taste of his boundless glory, such as they were able to comprehend.” " + c("Luke 9:26","web",462) + " · " + c("Henry","henry",1271,"specimen of that glory") + " · " + c("Calvin","calvin2",12529,"taste of his boundless") + " · " + c("Edersheim","elt",41752,"pledge")],
+]);
+Scene.cards("exodus", [
+ ["A rare word for death", "<i>Exodos</i>, “a way out.” Used again by Peter of his own death (2 Peter 1:15), just before he recalls this night. KJV “decease” is from the Latin for “a going away.” " + c("Robertson","rwp",5875,"word exodus") + " · " + c("Farrar","farrar",11337,"exodos")],
+ ["Death, rising and going up", "Godet: Luke's word “contains, at the same time, the ideas both of death and ascension.” Bengel: “a very weighty word, involving His passion, cross, death, resurrection, and ascension.” Edersheim sets it against his “coming in” (<i>eisodos</i>, Acts 13:24). " + c("Godet","godet1",20620,"chosen") + " · " + c("Farrar","farrar",11341,"weighty word") + " · " + c("Edersheim","elt",41595,"incoming")],
+ ["A new Exodus", "Barnes: “there may be an allusion to the departure of the children of Israel from Egypt.” Henry: Israel's departure “was a departure in triumph, so was his.” Edersheim: fulfilling it, “and so completing Law and Prophecy, type and prediction.” " + c("Barnes","barnes",2978,"departure of the children of Israel") + " · " + c("Henry","henry",1283,"departure in triumph") + " · " + c("Edersheim","elt",41598,"completing Law and") + " · " + c("Exodus 12–14","exod",369,"Exodus 12:1-14:31")],
+ ["“Accomplish” at Jerusalem", "<i>Plēroun</i>, “to fulfil.” Plummer: “It is all ordained by God,” the fulfilment of “types and prophecies ... every detail of which must be gone through.” Godet: “In such a death there is a task to accomplish.” " + c("Plummer","plummer",21573,"all ordained") + " · " + c("Godet","godet1",20634,"task to accomplish")],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Luke says “about eight days,” Matthew and Mark “six days.” Which is right?", "Both. Luke counts the day of the sayings and the day of the vision as well as the six whole days between, and he says “about.” It is the same week.", c("Calvin","calvin2",12512,"six entire days") + " · " + c("JFB","jfb",1053,"excluding these two days") + " · " + c("Plummer","plummer",21517,"which agrees")],
+ ["Which mountain was it?", "Luke doesn't say. The tradition from the fourth century says Mount Tabor. Most of the sources favor a height of Mount Hermon near Caesarea Philippi, where Jesus had just been, because Tabor had a fortified town on top. See <a href='#geography'>Geography</a>.", c("Plummer","plummer",21537,"first mentioned by Cyril") + " · " + c("Easton","easton",17586,"probably Mount Hermon") + " · " + c("Edersheim","elt",41764,"old tradition")],
+ ["Why Moses and Elijah?", "They stand for the Law and the Prophets. Both met God on Sinai (Horeb). Neither had an ordinary end: God buried Moses, and Elijah was taken up. Moses promised the Prophet; Elijah was promised as the forerunner. See <a href='#two'>Moses and Elijah</a>.", c("JFB","jfb",1069,"Moses represented") + " · " + c("Godet","godet1",20586,"privileged end") + " · " + c("Farrar","farrar",11327,"great Lawgiver") + " · " + c("Calvin","calvin2",12563,"why did these two appear")],
+ ["Did Moses and Elijah come to teach Jesus about his death?", "Godet thinks not: Jesus had already told the Twelve. “It is rather the two heavenly messengers who are learning of Jesus.”", c("Godet","godet1",20606,"learning of Jesus")],
+ ["How could the disciples fall asleep at a moment like that?", "It was night, after a climb, in mountain air, and they had been there while he prayed. They would fall asleep again in Gethsemane. When they woke fully they saw his glory.", c("Barnes","barnes",2984,"in the night") + " · " + c("Edersheim","elt",41565,"afterwards at Gethsemane") + " · " + c("Henry","henry",1285,"when he was in his agony")],
+ ["What was wrong with Peter's offer?", "He wanted to keep Moses and Elijah from leaving; he put them level with Jesus; and he wanted the glory without the death they had been discussing. Ambrose is gentler: it was “premature devotion.”", c("Plummer","plummer",21618,"explains Peter") + " · " + c("Calvin","calvin2",12604,"his desire was foolish") + " · " + c("Ambrose in the Catena","catena",3651,"premature devotion")],
+ ["Why were they afraid of the cloud?", "God's presence was in it. Origen recalls what was said to Moses: “No man shall see my face, and live.” Calvin: “the majesty of God, as soon as we perceive him, must unavoidably cast us down.”", c("Origen in the Catena","catena",3663,"No man shall see my face") + " · " + c("Calvin","calvin2",12728,"majesty of God")],
+ ["My Bible says “beloved Son”; another says “Chosen One.” Why?", "Manuscripts differ. The oldest read “my Son, the Chosen One”; later ones read “beloved,” as in Matthew and Mark. The sources prefer “Chosen.” The WEB and KJV follow the later reading.", c("Robertson","rwp",5976,"My son, my chosen") + " · " + c("Plummer","plummer",21658,"comes from Mt.") + " · " + c("Clarke","clarke",2442,"the chosen one")],
+ ["Why did they keep it secret?", "Matthew and Mark say Jesus told them to, until he had risen. Godet: to prevent “carnal excitement” about a worldly king. Origen: people would have been offended to see crucified one who had been so glorified.", c("Godet","godet1",20756,"silence kept") + " · " + c("Origen in the Catena","catena",3677,"offended") + " · " + c("Henry","henry",1293,"time to keep silence")],
+ ["Did it really happen?", "The sources argue it did. Three Gospels and Peter's letter report it; an invented story would not show the witnesses asleep and confused, or order silence; and no Jewish hope of the time looked for a Messiah talking with Moses and Elijah about his death.", c("Easton","easton",17577,"absolute historical reality") + " · " + c("Edersheim","elt",41674,"In a legend") + " · " + c("Plummer","plummer",21675,"strong confirmation")],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["9:35", "Deuteronomy 18:15<br><span class='src'>" + c("Deuteronomy 18:15","deut",644,"Deuteronomy 18:15") + " · Moses, c. 1400 BC</span>", "“A prophet ... like me. You shall listen to him.” Henry on Deuteronomy: “the clearest promise of him that is in all the law of Moses.” " + c("Godet","godet1",20729,"Deut. xviii. 15") + " · " + c("Henry on Deuteronomy","deut",673,"clearest promise") + " · " + c("TSK","tsk",907,"De 18:18,19"), "Fulfilled (allusion)"],
+ ["9:35", "Psalm 2:7<br><span class='src'>" + c("Psalm 2:7","ps",227,"Psalm 2:7") + " · David, c. 1000 BC</span>", "“You are my son.” The royal Son, as at the baptism (Scene 11). The voice is “like that at the baptism.” " + c("Robertson","rwp",5971,"voice of the Father"), "Fulfilled (allusion)"],
+ ["9:35", "Isaiah 42:1<br><span class='src'>" + c("Isaiah 42:1","isa",3021,"Isaiah 42:1") + " · c. 700 BC</span>", "“My chosen” (Greek <i>eklektos</i>), with the older reading “the Chosen One.” JFB on Isaiah: “chosen by God before the foundation of the world for an atonement.” " + c("Farrar","farrar",11401,"Is. xlii") + " · " + c("JFB on Isaiah","isa",3066,"chosen by God before"), "Fulfilled (allusion)"],
+ ["9:29", "Exodus 34:29–35<br><span class='src'>" + c("Exodus 34:28–35","exod",3766,"Exodus 34:28-35") + "</span>", "Moses' face shone and the people were afraid. Clarke on Exodus: “Probably Moses appeared now as he did when, in our Lord's transfiguration, he was seen with Elijah.” Edersheim: Moses' face alone cannot explain the scene. " + c("JFB","jfb",1063,"Ex 34:29-35") + " · " + c("Clarke on Exodus","exod",3860,"our Lord's transfiguration") + " · " + c("Edersheim","elt",41714,"face of"), "Pattern"],
+ ["9:30", "Deuteronomy 34:5–6<br><span class='src'>" + c("Deuteronomy 34:1–6","deut",2263,"Deuteronomy 34:1-6") + "</span>", "Moses buried by God; his tomb unknown. " + c("Farrar","farrar",11328,"God buried the one") + " · " + c("Henry on Deuteronomy","deut",2314,"grace the solemnity"), "Figure"],
+ ["9:30", "2 Kings 2:11<br><span class='src'>" + c("2 Kings 2:1–11","kgs2",81,"2 Kings 2:1-11") + "</span>", "Elijah taken up in a whirlwind. Luke uses Elijah's “taken up” for Jesus at " + c("9:51","web",487) + " (Scene 38). " + c("Farrar","farrar",11329,"chariot of fire"), "Figure"],
+ ["9:31", "Exodus 12–14<br><span class='src'>" + c("Exodus 12:1–14:31","exod",369,"Exodus 12:1-14:31") + "</span>", "His <i>exodos</i> at Jerusalem, where he will die at Passover. " + c("Robertson","rwp",5881,"Moses had led the Exodus") + " · " + c("Barnes","barnes",2978,"departure of the children of Israel"), "Pattern"],
+ ["9:33", "Leviticus 23:34–43<br><span class='src'>" + c("Leviticus 23:34–43","lev",1289,"Leviticus 23:34-43") + "</span>", "Booths (Greek “tents”) for seven days, in memory of the wilderness. " + c("Leviticus 23:42, Greek","lev",1318,"dwell in tents") + " · " + c("Farrar","farrar",11355,"little wattled booths"), "Law or custom"],
+ ["9:34", "Exodus 24:15–18<br><span class='src'>" + c("Exodus 24:15–18","exod",3304,"Exodus 24:15-18") + "</span>", "The cloud on Sinai; Moses “entered into the middle of the cloud.” Chrysostom: Moses “entered into the cloud.” <span class='flag'>My observation</span> Exodus says the cloud covered Sinai “six days” before God called on the seventh; Matthew and Mark say “after six days.” No source makes this link. " + c("Chrysostom in the Catena","catena",3653,"entered into the cloud") + " · " + c("TSK on Exodus","exod",3380,"Mt 17:5"), "Pattern"],
+]);
+Scene.rows("extra", [
+ ["9:30", "Malachi 4:4–6<br><span class='src'>" + c("Malachi 4:5–6","mal",499,"Malachi 4:5-6") + "</span>", "Moses and Elijah named together in the last lines of the Old Testament. " + c("Henry on Malachi","mal",531,"first writer of the Old Testament") + " · " + c("TSK on Malachi","mal",596,"9:30")],
+ ["9:30", "1 Kings 19:8<br><span class='src'>" + c("1 Kings 19:8","kgs1",918,"1 Kings 19:8") + "</span>", "Elijah at Horeb, “God's Mountain.” " + c("Edersheim","elt",41452,"Sinai's height") + " · " + c("TSK on 1 Kings","kgs1",959,"Mal 4:4,5") + ". The archive does not include 19:9–13."],
+ ["9:34", "Exodus 40:34–35<br><span class='src'>" + c("Exodus 40:34–35","exod",3896,"Exodus 40:34-35") + "</span>", "The cloud covers the tent and glory fills it; in Greek, the cloud “overshadowed” it. The index has this only at 1:35. " + c("Henry","henry",1289,"took possession of the tabernacle") + " · " + c("Plummer","plummer",21640,"Exod. xl. 29") + " · " + c("TSK","tsk",905,"40:34-38")],
+ ["9:34", "Exodus 33:9, 20", "The cloud at the tent door; “no man shall see my face, and live.” Not in the archive's Exodus file. " + c("Plummer","plummer",21657,"Exod. xxxiii. 9") + " · " + c("Origen in the Catena","catena",3663,"No man shall see my face")],
+ ["9:28", "Deuteronomy 17:6", "Three witnesses: Calvin's reason for three disciples. A preacher's reason, not Luke's. " + c("Calvin","calvin2",12506,"three witnesses")],
+ ["9:28", "Psalm 89:12", "“Tabor and Hermon rejoice in thy name.” Geography only. " + c("Smith","smith",18350,"Tabor and Hermon rejoice")],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The climb at dusk", "Begin with the three disciples climbing behind Jesus. Their last conversation was about a cross. Let the mood be heavy, then let the player nod off."],
+ ["Waking into the light", "The player wakes partway through, as the disciples did, and catches only the end of the conversation: “... at Jerusalem.”"],
+ ["Who are the two men?", "Two figures first appear as “two men.” The player names them from clues: a shining face and stone tablets; a mountain cave and a chariot of fire; the last lines of Malachi."],
+ ["Peter's offer", "Give the player Peter's choice (“build three tents?”) and let the cloud answer it. The tent outlines fade as the cloud comes down."],
+ ["Echo cards", "Each element (the mountain, the shining face, the cloud, the tents, the voice) unlocks its Old Testament card: Sinai, Moses' face, the tabernacle cloud, the Feast of Booths, Deuteronomy 18:15."],
+ ["Two voices", "Put the baptism voice and the mountain voice side by side in the journal, with the one new command: “Listen to him.”"],
+ ["Two mountains on the map", "Show Tabor (tradition) and Hermon (probable) with the reasons for each, and let the player weigh them."],
+ ["The exodus thread", "Start a thread here that ends in Jerusalem: Passover, the cross, the empty tomb, the ascension. Moses and Elijah's subject becomes the road map for the rest of Luke."],
+ ["Silence", "The disciples say nothing “in those days.” A journal entry stays locked until after the resurrection."],
+]);
+
+Scene.sources("srcs", {
+ rwp:"Greek of every verse; what is peculiar to Luke; Hermon; exodos; the reading “my chosen”",
+ plummer:"Exegesis only: six and eight days; Hermon and Tabor; Peter's motive; the cloud and Exodus 40; the reading",
+ godet1:"Exegesis only: prayer as cause; Moses' and Elijah's ends; exodos; “the Elect”; Deuteronomy 18:15",
+ farrar:"Exegesis only: inclusive reckoning; reasons against Tabor; booths; exodos; Isaiah 42",
+ bruce:"A real change; night scene; Gethsemane; the reading",
+ calvin2:"Purpose; Moses and Elijah; Peter's error; the cloud; “hear him”; “Jesus only”",
+ catena:"The Fathers on 9:32–36 (the Catena's section on 9:28–31 is not in the archive)",
+ henry:"Six and eight days; prayer; exodus; sleep; Peter; the cloud",
+ jfb:"Six and eight days; not Tabor; Law and Prophets; Shekinah; 2 Peter 1",
+ barnes:"Exodus and Egypt; night; Deuteronomy 18:15",
+ clarke:"The readings at 9:35",
+ tsk:"Cross-references",
+ elt:"The week before; Hermon; the column of Law, Prophets and Christ; the cloud; Tabor; history",
+ etemple:"Booths at the Feast of Tabernacles",
+ easton:"Transfiguration; Feast of Tabernacles; Cloud",
+ smith:"Hermon and Tabor in the landscape; Psalm 89:12; Caesarea Philippi",
+ exod:"Exodus 12–14, 24, 34, 40", lev:"Leviticus 23", deut:"Deuteronomy 18, 34", kgs1:"1 Kings 19:8", kgs2:"2 Kings 2", ps:"Psalm 2:7", isa:"Isaiah 42:1", mal:"Malachi 4:4–6",
+ web:"Luke's text and cross-references within Luke",
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

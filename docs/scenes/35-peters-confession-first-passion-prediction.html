@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 35 breakdown: Peter's confession and the first passion prediction</title>
+<meta name="description" content="Luke 9:18–27: Peter confesses Jesus as “the Christ of God,” and Jesus says the Son of Man must suffer, be rejected, be killed and rise on the third day. Step through the prediction and watch each part come true in Luke 22–24.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the prediction of 9:22 wired to its fulfillment in Luke 22–24, under the "must" thread. */
+#pic text{font-size:11.5px}
+#pic .b{font-weight:700}
+#pic .q{font-size:10.5px}
+#pic .hd{font-size:10.5px;font-weight:700;opacity:.8;letter-spacing:.02em}
+#pic .mut{font-size:10px;opacity:.7}
+#pic .axis{stroke:currentColor;stroke-width:1.5;opacity:.35}
+#pic .tick{stroke:currentColor;stroke-width:1;opacity:.3}
+#pic .dm{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5;cursor:pointer}
+#pic .dm.on{fill:var(--red);stroke:light-dark(#8f2a17,#ff7f62)}
+#pic .dl{font-size:9px;opacity:0}
+#pic .dl.on{opacity:.9}
+#pic .bx rect{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .bx.seen rect{fill:light-dark(#f1e3c4,#3d3324)}
+#pic .bx.on rect{fill:light-dark(#c2361c,#8f2a17);stroke:light-dark(#8f2a17,#ff7f62);stroke-width:2.5}
+#pic .bx.on text{fill:#fff}
+#pic .bx.dim{opacity:.5}
+#pic .pick{cursor:pointer}
+#pic .pick:focus{outline:none}
+#pic .pick:focus rect,#pic .pick:focus .dm{stroke:var(--purple);stroke-width:3}
+#pic text.pick:focus{fill:var(--purple)}
+#pic .bx .b{font-size:11px}
+#pic .bx .q{font-size:10px}
+#pic .ln{fill:none;stroke:currentColor;stroke-width:1.3;opacity:.18}
+#pic .ln.on{stroke:var(--red);stroke-width:2.8;opacity:1}
+#pic .back{fill:none;stroke:var(--red);stroke-width:2;stroke-dasharray:5 4;opacity:0}
+#pic .back.on{opacity:1}
+#pic .conf{font-size:12px;opacity:.55}
+#pic .conf.on{opacity:1;fill:var(--red);font-weight:700}
+.views .card,.cards.who .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 3 · Scene 35 of 94</p>
+   <h1>Peter names him the Christ of God, and Jesus says the Christ must die</h1>
+   <p class="lede">After praying alone, Jesus asks his disciples who people say he is, and then who they say he is. Peter answers, “The Christ of God.” Jesus orders silence and tells them, for the first time in plain words, that he must suffer, be rejected, be killed, and rise on the third day. Then he tells everyone that following him means taking up a cross every day.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 9:18–27 (parallels Matthew 16:13–28; Mark 8:27–9:1)</dd>
+    <dt>Setting</dt><dd>A quiet place of prayer. Luke names no place; Matthew and Mark say the villages of Caesarea Philippi</dd>
+    <dt>People</dt><dd>Jesus; the Twelve, with Peter as spokesman; then the crowd (“all”)</dd>
+    <dt>When</dt><dd>Late in the Galilean ministry, after the feeding of the five thousand; about AD 32 <span class="flag">My estimate</span></dd>
+    <dt>Fulfills</dt><dd>Isaiah 53 (the Servant despised and rejected); Psalm 118:22 (the rejected stone); Hosea 6:2 (the third day); Daniel 7:13–14 (the Son of Man in glory); Psalm 2:2 (the LORD's Anointed)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Diagram: the prediction of Luke 9:22, clause by clause, linked to where each part comes true in Luke 22 to 24">
+    <svg id="pic" viewBox="0 0 400 462" role="img" aria-label="Top: a line through Luke's 24 chapters, with diamonds where Jesus says he must do something. Below, left: the four parts of the prediction spoken in Galilee. Right: where each comes true in Jerusalem. Bottom: the angels at the tomb telling the women to remember, and the risen Jesus explaining that the Christ had to suffer."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Why silence</a><a href="#cross">The cross</a><a href="#crowd">The crowd's guesses</a><a href="#gospels">Three Gospels</a><a href="#words">Words</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#kingdom">“Some standing here”</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>A prayer, two questions, an answer, and a command to keep quiet</h2>
+ <p>Only Luke says Jesus was praying when he asked. Plummer counts seven times Luke alone records Jesus praying, and “before the first prediction of the Passion” is one (<a class="cite" data-src="plummer" data-line="2611" data-k="seven occasions">Plummer</a>). Verse 22 opens with “saying”: the command to be silent and the prediction of his death are one sentence (<a class="cite" data-src="bruce" data-line="10458" data-k="incidental way">Bruce</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>18</b>As he was praying alone, the disciples were near him, and he asked them, “Who do the multitudes say that I am?” <b>19</b>They answered, “‘John the Baptizer,’ but others say, ‘Elijah,’ and others, that one of the old prophets has risen again.” <b>20</b>He said to them, “But who do you say that I am?” Peter answered, “The Christ of God.” <b>21</b>But he warned them and commanded them to tell this to no one, <b>22</b>saying, “The Son of Man must suffer many things, and be rejected by the elders, chief priests, and scribes, and be killed, and the third day be raised up.” <b>23</b>He said to all, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me. <b>24</b>For whoever desires to save his life will lose it, but whoever will lose his life for my sake will save it. <b>25</b>For what does it profit a man if he gains the whole world, and loses or forfeits his own self? <b>26</b>For whoever will be ashamed of me and of my words, of him will the Son of Man be ashamed when he comes in his glory, and the glory of the Father, and of the holy angels. <b>27</b>But I tell you the truth: There are some of those who stand here who will in no way taste of death until they see God’s Kingdom.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="454-L463">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>18</b>And it came to pass, as he was alone praying, his disciples were with him: and he asked them, saying, Whom say the people that I am? <b>19</b>They answering said, John the Baptist; but some say, Elias; and others say, that one of the old prophets is risen again. <b>20</b>He said unto them, But whom say ye that I am? Peter answering said, The Christ of God. <b>21</b>And he straitly charged them, and commanded them to tell no man that thing; <b>22</b>Saying, The Son of man must suffer many things, and be rejected of the elders and chief priests and scribes, and be slain, and be raised the third day. <b>23</b>And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me. <b>24</b>For whosoever will save his life shall lose it: but whosoever will lose his life for my sake, the same shall save it. <b>25</b>For what is a man advantaged, if he gain the whole world, and lose himself, or be cast away? <b>26</b>For whosoever shall be ashamed of me and of my words, of him shall the Son of man be ashamed, when he shall come in his own glory, and in his Father’s, and of the holy angels. <b>27</b>But I tell you of a truth, there be some standing here, which shall not taste of death, till they see the kingdom of God.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="454-L463">Source text</a> · <a class="cite" data-src="grc" data-line="454-L463">Greek (Majority Text)</a></p></div>
+ </div>
+ <p class="src">“Daily” (v. 23) is in the KJV but not the WEB, which follows the Majority Text (<a class="cite" data-src="grc" data-line="459">Greek</a>) <span class="flag">My observation</span>. Clarke: it is “omitted by many reputable MSS., versions, and fathers” (<a class="cite" data-src="clarke" data-line="2398" data-k="omitted by many reputable">Clarke</a>). Godet: its authenticity “cannot be doubted. Had it been a gloss, it would have been inserted in Matthew and Mark as well” (<a class="cite" data-src="godet1" data-line="20197" data-k="wanting in some MSS">Godet</a>). Most modern translations print it.</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 18–20</div><h3>The question</h3><p>Jesus has been praying. “Who do the crowds say I am?” John, Elijah, a prophet. “But who do <i>you</i> say?” Peter: “The Christ of God.” Plummer: “With great emphasis: ‘But ye—who do ye say that I am?’” (<a class="cite" data-src="plummer" data-line="21278" data-k="With great emphasis">Plummer</a>).</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 21–22</div><h3>The silence and the cross</h3><p>He sternly forbids them to tell anyone, and says the Son of Man must suffer, be rejected by the council, be killed, and rise on the third day. JFB: “Our Lord's First Explicit Announcement of His Approaching Death” (<a class="cite" data-src="jfb" data-line="1032" data-k="First Explicit Announcement">JFB</a>).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 23–25</div><h3>The road for everyone</h3><p>To all: deny yourself, take up your cross daily, follow. Lose your life to save it. What is the whole world worth if you lose yourself? “Three conditions of discipleship: self-denial, bearing one's cross, and obedience” (<a class="cite" data-src="plummer" data-line="21400" data-k="three conditions of discipleship">Plummer</a>).</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 26–27</div><h3>Shame and glory</h3><p>Whoever is ashamed of him, he will be ashamed of, when he comes in glory. And some standing there will see the kingdom of God before they die. Eight days later, three of them do (9:28).</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Why keep it quiet: in Galilee, “Messiah” meant a king who would fight Rome</h2>
+ <div class="two">
+  <div>
+   <h3>The people wanted a king</h3>
+   <p>After the feeding, the crowd tried “to take Jesus by force and make Him their Messiah-King” (John 6:15), and he refused (<a class="cite" data-src="elt" data-line="38237" data-k="Messiah-King">Edersheim</a>). Plummer: he ordered silence “because of the grossly erroneous views about the Messiah which prevailed among the people” (<a class="cite" data-src="plummer" data-line="21297" data-k="grossly erroneous">Plummer</a>). Robertson: the word <i>Christos</i> had “political meaning to the Jews. Its use by the disciples would lead to revolution” (<a class="cite" data-src="rwp" data-line="5755" data-k="political meaning">Robertson</a>).</p>
+   <p>Edersheim sums up the rabbis' hope: “all that Israel hoped for, was national restoration and glory,” with the Messiah “only the grand instrument” (<a class="cite" data-src="elt" data-line="9998" data-k="national restoration and glory">Edersheim</a>). They knew of a suffering Messiah only dimly, though Isaiah 53 was there (<a class="cite" data-src="elt" data-line="10040" data-k="sufferings, and even the death">Edersheim</a>). The disciples shared the hope: “they imagined that he would procure for them earthly happiness” (<a class="cite" data-src="calvin2" data-line="12097" data-k="earthly happiness">Calvin</a>).</p>
+  </div>
+  <div>
+   <h3>Galilee was full of would-be kings</h3>
+   <p>When Herod the Great died in 4 BC, “the opportunity that now offered itself induced a great many to set up for kings” (<a class="cite" data-src="war" data-line="5223" data-k="set up for kings">Josephus, <i>War</i> 2.4.1</a>). In AD 6 Judas the Galilean led a revolt against the Roman census: it was cowardly to “submit to mortal men as their lords” (<a class="cite" data-src="war" data-line="5567" data-k="a certain Galilean">Josephus, <i>War</i> 2.8.1</a>). His followers said “God is to be their only Ruler and Lord” (<a class="cite" data-src="jos" data-line="10071" data-k="fourth sect">Josephus, <i>Ant.</i> 18.1.6</a>).</p>
+   <p>So a man proclaimed “Christ” in Galilee would be heard as a rebel king. That is exactly the charge brought to Pilate: “saying that he himself is Christ, a king” (<a class="cite" data-src="web" data-line="1114">23:2</a>). <span class="flag">My observation</span> connects 23:2 to the silence here.</p>
+  </div>
+ </div>
+ <h3>Other reasons the sources give</h3>
+ <div class="cards views" id="silence"></div>
+ <p>The weight of the archive falls on two together: the political danger, and the disciples' need to learn what kind of Christ he was before they announced him. Godet: the “contradiction between the hopes which this title had awakened in the minds of the people, and the way in which this office was to be realized in Him” (<a class="cite" data-src="godet1" data-line="20039" data-k="contradiction between the hopes">Godet</a>).</p>
+</div></section>
+
+<section id="cross" class="band"><div class="wrap">
+ <h2>A cross was not a symbol yet: Galileans had watched thousands die on them</h2>
+ <div class="two">
+  <div>
+   <h3>What the crowd heard in “take up his cross”</h3>
+   <p>“This is the first mention of the cross in Lk.” Its associations “must have been startling. The Jews, especially in Galilee, knew well what the cross meant. Hundreds of the followers of Judas and Simon had been crucified” (<a class="cite" data-src="plummer" data-line="21391" data-k="first mention of the cross">Plummer</a>). It meant “not so much a burden as an instrument of death” (<a class="cite" data-src="plummer" data-line="21396" data-k="instrument of death">Plummer</a>).</p>
+   <p>Josephus tells the story Plummer means. After Herod's death, Judas son of Ezekias gathered men “about Sepphoris in Galilee” and seized the royal armory (<a class="cite" data-src="jos" data-line="9256" data-k="Sepphoris in Galilee">Josephus, <i>Ant.</i> 17.10.5</a>). The Roman governor Varus burned Sepphoris and enslaved its people (<a class="cite" data-src="jos" data-line="9360" data-k="took Sepphoris">Josephus</a>), then hunted the rebels: “the number of those that were crucified on this account were two thousand” (<a class="cite" data-src="jos" data-line="9390" data-k="two thousand">Josephus, <i>Ant.</i> 17.10.10</a>; <a class="cite" data-src="war" data-line="5331" data-k="about two thousand">Josephus, <i>War</i> 2.5.2</a>).</p>
+  </div>
+  <div>
+   <h3>“Carry his own cross to the place of execution”</h3>
+   <p>Easton: “the most horrible form of death,” and to a Jew it carried the curse of Deuteronomy 21:23. “The condemned one carried his own cross to the place of execution” (<a class="cite" data-src="easton" data-line="4111" data-k="most horrible form of death">Easton</a>; <a class="cite" data-src="easton" data-line="4121" data-k="carried his own cross">Easton</a>). Godet: “take up” alludes “to the custom of making criminals carry their cross to the place of punishment.” Jesus pictures his followers as “a train of crucified persons” (<a class="cite" data-src="godet1" data-line="20191" data-k="custom of making criminals">Godet</a>; <a class="cite" data-src="godet1" data-line="20180" data-k="train of crucified persons">Godet</a>).</p>
+   <p>Edersheim: “They knew the torture which their masters... the Romans, were wont to inflict” (<a class="cite" data-src="elt" data-line="41130" data-k="torture which their masters">Edersheim</a>). Josephus records no crucifixions after Judas the Galilean's own revolt of AD 6, but his two sons were later crucified by the governor Tiberius Alexander (<a class="cite" data-src="jos" data-line="12813" data-k="sons of Judas">Josephus, <i>Ant.</i> 20.5.2</a>).</p>
+  </div>
+ </div>
+ <div class="odds">
+  <div style="--k:var(--c1)"><div class="big">2,000</div><p>Crucified by Varus after the risings of 4 BC, which began in Galilee at Sepphoris (<a class="cite" data-src="jos" data-line="9390" data-k="two thousand">Josephus</a>). Sepphoris is about an hour's walk from Nazareth <span class="flag">Not from the archive</span>.</p></div>
+  <div style="--k:var(--c2)"><div class="big">800</div><p>Hung on crosses in Jerusalem by the Jewish king Alexander Jannaeus, a century earlier (<a class="cite" data-src="war" data-line="456" data-k="eight hundred to be hung">Josephus, <i>War</i> 1.4.6</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="big">1st</div><p>Mention of the cross in Luke, and Jesus says it about his followers before he says it about himself (<a class="cite" data-src="plummer" data-line="21391" data-k="first mention of the cross">Plummer</a>). Only at 24:7 is “crucified” spoken.</p></div>
+  <div style="--k:var(--c4)"><div class="big">daily</div><p>Luke's word: “no end to our warfare till we leave the world” (<a class="cite" data-src="calvin2" data-line="12253" data-k="very emphatic">Calvin</a>); “the commonplace trials of ordinary Christian life” (<a class="cite" data-src="bruce" data-line="10536" data-k="commonplace trials">Bruce</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="crowd" class="band"><div class="wrap">
+ <h2>The crowd's three guesses: respectful, and all wrong</h2>
+ <p>The disciples report the same rumors Herod had heard (9:7–8) (<a class="cite" data-src="rwp" data-line="5725" data-k="rumours heard by Herod">Robertson</a>). Calvin notes these were the respectful opinions, “the sounder and better part of the people” (<a class="cite" data-src="calvin2" data-line="11622" data-k="sounder and better part">Calvin</a>).</p>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="guesses"></div>
+ <h3>Did people think souls came back in new bodies? Two views</h3>
+ <div class="pair" id="souls"></div>
+ <p>What all three guesses shared, in Edersheim's words: “they regarded Him not as an ordinary man... but His Mission as straight from heaven; and, alas, in this also, that they did not view Him as the Messiah” (<a class="cite" data-src="elt" data-line="40836" data-k="regarded Him not as an ordinary">Edersheim</a>).</p>
+</div></section>
+
+<section id="gospels" class="band"><div class="wrap">
+ <h2>Three Gospels tell it: Luke keeps the confession and the cross, and drops the rest</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 16:13–28</th><th>Mark 8:27–9:1</th><th>Luke 9:18–27</th></tr></thead>
+  <tbody id="cmp"></tbody>
+ </table></div>
+ <h3>Why does Luke leave things out?</h3>
+ <p>Luke skips everything in Mark 6:45–8:26, from the walking on the water to the trip north (<a class="cite" data-src="plummer" data-line="21228" data-k="omits the sequel">Plummer</a>; <a class="cite" data-src="farrar" data-line="11058" data-k="considerable gap">Farrar</a>). Godet and Plummer think the material was not in the sources Luke used (<a class="cite" data-src="godet1" data-line="19889" data-k="omission can only be accounted">Godet</a>). Bruce thinks it “can hardly be without intention”: Luke spent his space on the long journey to Jerusalem instead (<a class="cite" data-src="bruce" data-line="10419" data-k="hardly be without">Bruce</a>). Either way, in Luke the scene “remains unchanged... that of the feeding of the 5000” (<a class="cite" data-src="bruce" data-line="10410" data-k="the scene remains unchanged">Bruce</a>).</p>
+ <p>It is not hostility to Peter. Luke drops both the praise and the rebuke, and Mark, often linked with Peter, drops the praise too (<a class="cite" data-src="plummer" data-line="21372" data-k="ill-will to Peter">Plummer</a>; <a class="cite" data-src="farrar" data-line="11205" data-k="omits the presumption and rebuke">Farrar</a>; <a class="cite" data-src="elt" data-line="41241" data-k="anti-Petrine tendency">Edersheim</a>). The “rock” saying of Matthew 16:18 divides Catholic and Protestant readers: Cyril in the Catena calls Peter “worthy of such chief honor” (<a class="cite" data-src="catena" data-line="3567" data-k="chief honor">Cyril</a>); Edersheim argues from Mark's and Luke's silence that it “could never have been intended as the foundation” of a lasting supremacy (<a class="cite" data-src="elt" data-line="40904" data-k="only recorded by St. Matthew">Edersheim</a>). Luke does not have it, so this page leaves it to Matthew.</p>
+ <h3>Does “the Christ of God” mean less than Matthew's “Son of the living God”?</h3>
+ <p>No, the sources agree. Godet: Luke's form “holds a middle place” (<a class="cite" data-src="godet1" data-line="19928" data-k="differently expressed">Godet</a>). Calvin: “the meaning is the same” (<a class="cite" data-src="calvin2" data-line="11678" data-k="But the meaning is the same">Calvin</a>). Cyril: Luke “agrees indeed in the same opinion as Matthew... but speaking briefly” (<a class="cite" data-src="catena" data-line="3563" data-k="speaking briefly">Cyril</a>). Edersheim thinks Luke's is the most exact form, and that to confess the true “Messiah of God” is to confess the Son of the Living God (<a class="cite" data-src="elt" data-line="40861" data-k="most exact form">Edersheim</a>).</p>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>Words worth knowing</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>English</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="wordrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Honor and shame, profit and loss: the words a market town would understand</h2>
+ <div class="two">
+  <div>
+   <h3>A profit-and-loss sum for the soul</h3>
+   <p>“Note the mercantile terms in this passage (gain, lose, fine or forfeit, exchange)” (<a class="cite" data-src="rwp" data-line="5784" data-k="mercantile terms">Robertson</a>). To gain the whole world and lose yourself is, in Godet's picture, “To draw in a lottery a gallery of pictures..., and at the same time to become blind!” (<a class="cite" data-src="godet1" data-line="20271" data-k="To draw in a lottery">Godet</a>). Where Matthew and Mark say “his soul,” Luke says “himself,” “which plainly intimates that our souls are ourselves” (<a class="cite" data-src="henry" data-line="1260" data-k="our souls are ourselves">Henry</a>). Farrar records that Ignatius Loyola won Francis Xavier by repeating this verse (<a class="cite" data-src="farrar" data-line="11223" data-k="Ignatius Loyola">Farrar</a>).</p>
+   <p>It echoes the temptation: the devil had offered Jesus “all the kingdoms of the world” (4:5–7), which TSK lists for this verse (<a class="cite" data-src="tsk" data-line="887" data-k="4:5-7">TSK</a>).</p>
+  </div>
+  <div>
+   <h3>Being ashamed of someone</h3>
+   <p>In a world run on reputation, to be ashamed of a man was to disown him in public. JFB: “The sense of shame is one of the strongest in our nature,” founded on “our love of reputation” (<a class="cite" data-src="jfb" data-line="1041" data-k="sense of shame">JFB</a>). Jesus turns it around: he will disown that person “before the most august of all assemblies” (<a class="cite" data-src="jfb" data-line="1043" data-k="most august">JFB</a>). Theophylact: ashamed of Christ is the one who says, “Am I to believe on Him that is crucified?” (<a class="cite" data-src="catena" data-line="3615" data-k="Am I to believe on Him that is crucified">Theophylact</a>).</p>
+   <h3>“Taste of death”</h3>
+   <p>A Jewish idiom, frequent in the rabbis though not in the Old Testament, implying “experience of the bitterness of death” (<a class="cite" data-src="plummer" data-line="21452" data-k="found in the Talmud">Plummer</a>; <a class="cite" data-src="elt" data-line="41331" data-k="Rabbinic writings">Edersheim</a>).</p>
+  </div>
+ </div>
+ <h3>The council that would reject him</h3>
+ <p>“Elders, chief priests and scribes” names the Sanhedrin in full: “the elders, or presidents of synagogues; the high priests, the heads of twenty-four classes of priests; and scribes, or men learned in the law” (<a class="cite" data-src="godet1" data-line="20059" data-k="three classes">Godet</a>; <a class="cite" data-src="easton" data-line="3934" data-k="supreme council">Easton</a>). One Greek article covers all three “as forming one body” (<a class="cite" data-src="plummer" data-line="21344" data-k="as forming one body">Plummer</a>). Godet: “What a complete reversal of the disciples' Messianic ideas was this rejection of Jesus by the very authorities from whom they expected the recognition and proclamation of the Messiah!” (<a class="cite" data-src="godet1" data-line="20072" data-k="complete reversal">Godet</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Luke gives no place; the other Gospels put it under Hermon, beside a temple to Caesar</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Galilee and the north, with Caesarea Philippi, Mount Hermon, Bethsaida, Capernaum, Sepphoris, Nazareth and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The site of Bethsaida is uncertain. The dashed line is the trip north that Matthew and Mark describe and Luke leaves out.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>Caesarea Philippi</h3>
+ <p>The old town of Paneas, “nestling amid three valleys on a terrace in the angle of Hermon,” 1,147 feet above the sea, two days' walk from the lake (<a class="cite" data-src="elt" data-line="40619" data-k="1,147 feet">Edersheim</a>; <a class="cite" data-src="elt" data-line="40569" data-k="Two days' journey">Edersheim</a>). From a cave under a cliff “bursts a river,” one of the sources of the Jordan; the cave was dedicated “to Pan and the Nymphs” (<a class="cite" data-src="elt" data-line="40630" data-k="bursts a river">Edersheim</a>; <a class="cite" data-src="smith" data-line="20726" data-k="Pan and the Nymphs">Smith</a>). Herod the Great built a “temple of white marble” to Augustus, “setting the bust of Caesar hard by the shrine of Pan,” and Philip the tetrarch renamed the town “his Caesarea — Caesarea Philippi” (<a class="cite" data-src="smith" data-line="20758" data-k="white marble">Smith</a>; <a class="cite" data-src="smith" data-line="20761" data-k="Caesarea Philippi">Smith</a>). G. A. Smith: the first clear confession of Christ “was made near the shrine in which men already worshipped a fellow-man as God” (<a class="cite" data-src="smith" data-line="20929" data-k="clear confession">Smith</a>). None of this is in Luke's text; it is the setting Matthew and Mark give.</p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>The “must” thread through Luke</h3>
+ <p>Plummer: <i>dei</i> “expresses logical necessity rather than moral obligation... It is a Divine decree” (<a class="cite" data-src="plummer" data-line="21325" data-k="logical necessity">Plummer</a>). Luke uses it more than any other Gospel, from the boy in the Temple to the risen Lord. <span class="flag">My selection</span></p>
+ <div class="divs" id="musts"></div>
+</div></section>
+
+<section id="kingdom" class="band"><div class="wrap">
+ <h2>“Some standing here will see the kingdom”: four readings, and the one the text puts first</h2>
+ <p>Plummer: “The meaning is much disputed” (<a class="cite" data-src="plummer" data-line="21460" data-k="much disputed">Plummer</a>). A fifth reading, the Second Coming (Meyer, Weiss), would make the promise a mistake; Plummer and Godet reject it, and so does this page (<a class="cite" data-src="plummer" data-line="21468" data-k="Second Advent">Plummer</a>; <a class="cite" data-src="godet1" data-line="20318" data-k="Meyer thinks">Godet</a>).</p>
+ <div class="cards views" id="views"></div>
+ <h3>The weight of the evidence</h3>
+ <p>All three Gospels put the transfiguration right after this saying, and Luke ties them: “About eight days after these sayings” (<a class="cite" data-src="web" data-line="464">9:28</a>). So the transfiguration is the first and plainest fulfillment: three of those standing there saw his glory before they died. The resurrection and Pentecost, in Calvin's and Godet's reading, are the fuller coming of the same kingdom, and do not contradict it. Plummer's test is the word “some”: it must be a privilege of a few, not something everyone saw (<a class="cite" data-src="plummer" data-line="21476" data-k="exceptional privilege">Plummer</a>). Scene 36 covers the transfiguration itself.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Rejected like the stone, suffering like the Servant, raised on the third day</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:3 · c. 700 BC</span><q>“He was despised and rejected by men, a man of suffering... we didn't respect him.”</q></div>
+  <div class="mid"><div class="arrow">→</div>The Servant suffers, dies, and then “will prolong his days” (53:10). Jesus later quotes 53:12 with his own “must” (22:37).</div>
+  <div class="end"><span class="r">Luke 9:22</span><q>“The Son of Man must suffer many things, and be rejected...”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 118:22</span><q>“The stone which the builders rejected has become the cornerstone.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Luke's verb <i>apodokimazō</i>, “reject after testing,” is this verse's verb in the Greek Old Testament. Jesus quotes it at 20:17.</div>
+  <div class="end"><span class="r">Luke 9:22</span><q>“...rejected by the elders, chief priests, and scribes”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Hosea 6:2 · c. 750 BC</span><q>“On the third day he will raise us up, and we will live before him.”</q></div>
+  <div class="mid"><div class="arrow">→</div>Clarke: the only Old Testament place “where his resurrection on the third day seems to be hinted at.”</div>
+  <div class="end"><span class="r">Luke 9:22; 24:7, 46</span><q>“...and the third day be raised up.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 52:13–54:1</a> · <a class="cite" data-src="ps" data-line="3864" data-k="Psalm 118:22">Psalm 118:22</a> · <a class="cite" data-src="hos" data-line="117" data-k="Hosea 6:2">Hosea 6:2</a> · <a class="cite" data-src="hos" data-line="175" data-k="only place in the Scriptures">Clarke on Hosea</a> · <a class="cite" data-src="web" data-line="964">Luke 20:17</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Questioned</h3>
+ <ul>
+  <li><b>Isaiah 53:3 and the word “rejected.”</b> The index lists Isaiah 53:3 for 9:22, and the substance fits. But the Greek Old Testament of Isaiah 53:3 does not use Luke's verb; it reads “he was dishonoured, and not esteemed” (<a class="cite" data-src="isa" data-line="3888" data-k="dishonoured, and not esteemed">Isaiah 53:3, Greek OT</a>). The word points to Psalm 118, the pattern to Isaiah. <span class="flag">My observation</span></li>
+  <li><b>9:27 in the predictions index.</b> The index gives the transfiguration as the fulfillment. That is the oldest view and the one the text's order favors, but Calvin, Godet, Plummer and Edersheim read it otherwise (see above).</li>
+  <li><b>Psalm 2:2 and Hosea 6:2</b> are sound callbacks, but no commentator in the archive names them at Luke 9:20 or 9:22 themselves.</li>
+ </ul>
+ <h3>Not yet in the index</h3>
+ <p>Malachi 4:5 at 9:19 (Elijah expected; indexed only at 9:8) (<a class="cite" data-src="mal" data-line="499" data-k="Malachi 4:5-6">Malachi 4:5–6</a>); Daniel 9:26, “the Anointed One will be cut off,” and Psalm 22 at 9:22, from TSK (<a class="cite" data-src="dan" data-line="788" data-k="Daniel 9:21-27">Daniel 9:21–27</a>; <a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalm 22</a>; <a class="cite" data-src="tsk" data-line="881" data-k="Da 9:26">TSK</a>); Psalm 49:7–8 at 9:25, no ransom for a life, from TSK (<a class="cite" data-src="tsk" data-line="887" data-k="Ps 49:6-8">TSK</a>); 1 Samuel 24:6, “the LORD's anointed,” Plummer's link for “the Lord's Christ” (<a class="cite" data-src="plummer" data-line="10485" data-k="1 Sam. xxiv. 7">Plummer</a>). A prediction not in the predictions index: 9:26, the Son of Man coming in glory (still future; compare 21:27).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li><b>Everyone has an opinion about Jesus, and he asks for yours.</b> The crowds said John, Elijah, a prophet: respectful, and wrong. The real question is “But who do <i>you</i> say that I am?”</li>
+  <li><b>Peter got it right: the Christ of God.</b> The anointed King the prophets promised, the one Simeon waited to see.</li>
+  <li><b>The Christ “must” suffer.</b> Not by accident or defeat, but by God's plan in the Scriptures: rejected like the stone, suffering like the Servant, raised on the third day.</li>
+  <li><b>The prediction came true in every detail, and Luke shows it.</b> The same three groups reject him, he is killed, and on the third day the angels say, “Remember what he told you in Galilee.”</li>
+  <li><b>A cross was an execution, not a decoration.</b> Galileans had seen thousands crucified. “Take up your cross” meant “walk to your death behind me,” and Luke adds “daily.”</li>
+  <li><b>You keep your life by giving it away.</b> The whole world is a bad trade for yourself. And he asks us not to be ashamed of him.</li>
+  <li><b>Prayer comes first.</b> Luke shows Jesus praying before this turning point, as before every big step.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 9:18–27, especially (1) Luke's omission of Caesarea Philippi and of Mark 6:45–8:26; (2) whether anyone in Jesus' day expected a suffering Messiah; (3) the meaning of 9:27; (4) whether “daily” (v. 23) is original; (5) whether Psalm 2:2 and Hosea 6:2 are fair callbacks for 9:20 and 9:22.</li>
+  <li><b>From my own knowledge, not the archive:</b> the AD 32 estimate; that Sepphoris is about an hour's walk from Nazareth; the map coordinates; that the WEB lacks “daily” because it follows the Majority Text; that the Greek Old Testament of Isaiah 53:3 lacks Luke's verb; the echoes of 9:20 at 23:35, of 9:23 at 23:26, and of 9:26 at Peter's denial; the observations on 24:6–8; the selection of “must” verses.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="35-peters-confession-first-passion-prediction.md">Scene 35 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 35. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: the prediction of 9:22 and its fulfillment ----------
+const MUSTS = [
+ {r:"2:49", ch:2, v:49}, {r:"4:43", ch:4, v:43}, {r:"9:22", ch:9, v:22, big:true}, {r:"13:33", ch:13, v:33},
+ {r:"17:25", ch:17, v:25}, {r:"22:37", ch:22, v:37}, {r:"24:7", ch:24, v:7}, {r:"24:26", ch:24, v:26}, {r:"24:44", ch:24, v:44}
+];
+const AX0 = 16, AX1 = 384, AY = 40;
+const xOf = m => AX0 + ((m.ch - 1) + m.v / 60) / 24 * (AX1 - AX0);
+const LEFT = [
+ ["“must suffer", "many things”"],
+ ["“be rejected by elders,", "chief priests, scribes”"],
+ ["“and be killed”", ""],
+ ["“and the third day", "be raised up”"]
+];
+const RIGHT = [
+ ["Mocked, beaten, scorned", "22:63–65; Herod, 23:11"],
+ ["Elders, chief priests and", "scribes in council · 22:66–71"],
+ ["“They crucified him”", "“he breathed his last” · 23:46"],
+ ["“He is risen” · 24:6", "“the third day” · 24:21"]
+];
+const BY0 = 114, BDY = 56, BH = 46, LX = 4, RX = 220, BW = 176;
+const LBL = [[0,"2:49",-11,"middle"],[1,"4:43",15,"middle"],[2,"9:22",-13,"middle"],[3,"13:33",15,"middle"],[4,"17:25",-11,"middle"],[5,"22:37",15,"middle"],[6,"24:7, 26, 44",-11,"end"]];
+const yB = j => BY0 + j * BDY;
+let h = `<text class="hd" x="${AX0}" y="14">THE “MUST” THREAD THROUGH LUKE'S 24 CHAPTERS</text>`;
+h += `<line class="axis" x1="${AX0}" y1="${AY}" x2="${AX1}" y2="${AY}"/>`;
+for (let ch = 1; ch <= 24; ch++) { const x = AX0 + (ch - 1) / 24 * (AX1 - AX0); h += `<line class="tick" x1="${x}" y1="${AY - 4}" x2="${x}" y2="${AY + 4}"/>`; if ([1, 5, 9, 13, 17, 21, 24].includes(ch)) h += `<text class="mut" x="${x + 2}" y="${AY + 27}">${ch}</text>`; }
+MUSTS.forEach((m, k) => { const x = xOf(m), s = m.big ? 8 : 5.5; h += `<g class="pick" data-i="1" tabindex="0" role="button" aria-label="Must, Luke ${m.r}"><path class="dm" id="dm${k}" d="M${x},${AY - s} L${x + s},${AY} L${x},${AY + s} L${x - s},${AY} Z"/></g>`; });
+LBL.forEach(l => { const x = l[3] === "end" ? AX1 + 4 : xOf(MUSTS[l[0]]); h += `<text class="dl" id="dl${l[0]}" x="${x}" y="${AY + l[2]}" text-anchor="${l[3]}">${l[1]}</text>`; });
+h += `<text class="conf pick" id="conf" data-i="0" tabindex="0" role="button" x="200" y="86" text-anchor="middle">9:20 “The Christ of God” → 9:22 “must suffer”</text>`;
+h += `<text class="hd" x="${LX}" y="106">SPOKEN IN GALILEE · 9:22</text><text class="hd" x="${RX}" y="106">DONE IN JERUSALEM · 22–24</text>`;
+LEFT.forEach((t, j) => { const a = yB(j) + BH / 2; h += `<path class="ln" id="ln${j}" d="M${LX + BW},${a} L${RX},${a}"/>`; });
+LEFT.forEach((t, j) => { h += `<g class="bx pick" id="L${j}" data-i="${j + 2}" tabindex="0" role="button" aria-label="${t.join(" ").replace(/[“”]/g, "")}"><rect x="${LX}" y="${yB(j)}" width="${BW}" height="${BH}" rx="5"/><text class="b" x="${LX + 9}" y="${yB(j) + (t[1] ? 19 : 28)}">${t[0]}</text><text class="b" x="${LX + 9}" y="${yB(j) + 35}">${t[1]}</text></g>`; });
+RIGHT.forEach((t, j) => { h += `<g class="bx pick" id="R${j}" data-i="${j + 2}" tabindex="0" role="button" aria-label="${t.join(" ").replace(/[“”]/g, "")}"><rect x="${RX}" y="${yB(j)}" width="${BW}" height="${BH}" rx="5"/><text class="b" x="${RX + 8}" y="${yB(j) + 19}">${t[0]}</text><text class="q" x="${RX + 8}" y="${yB(j) + 35}">${t[1]}</text></g>`; });
+h += `<path class="back" id="back" d="M200,346 C200,334 90,346 90,${yB(3) + BH + 2}"/>`;
+h += `<g class="bx pick" id="B6" data-i="6" tabindex="0" role="button" aria-label="Luke 24:6 to 8, the angels say remember"><rect x="${LX}" y="346" width="392" height="50" rx="5"/><text class="b" x="${LX + 9}" y="365">24:6–8 · The angels: “Remember what he told you</text><text class="q" x="${LX + 9}" y="384">when he was still in Galilee...” “They remembered his words.”</text></g>`;
+h += `<g class="bx pick" id="B7" data-i="7" tabindex="0" role="button" aria-label="Luke 24:26 and 44 to 46, the Christ had to suffer"><rect x="${LX}" y="406" width="392" height="44" rx="5"/><text class="b" x="${LX + 9}" y="424">24:26, 44–46 · “Didn't the Christ have to suffer</text><text class="q" x="${LX + 9}" y="441">these things?” All “must be fulfilled”: Moses, the prophets, the psalms</text></g>`;
+$("pic").innerHTML = h;
+
+const MOMENTS = [
+ {t:"The confession", h:"“But who do you say that I am?” “The Christ of God.”", p:"Jesus has been praying alone. The crowds guess John, Elijah, or a prophet. Then: “But <i>you</i>.” Peter answers for the Twelve: the Anointed of God, the King the prophets promised. Jesus does not praise the answer in Luke. He sternly forbids them to tell anyone, and in the same sentence turns to the cross. Bruce: the talk about the Christ was “a mere prelude to a very formal, solemn, and plain-spoken announcement on a painful theme.”", s:c("Plummer","plummer",21278,"With great emphasis") + " · " + c("Bruce","bruce",10461,"The truth is that") + " · " + c("Robertson","rwp",5733,"Messiah of God")},
+ {t:"“Must”", h:"Not “will,” but “must”: <i>dei</i>", p:"Plummer: it “expresses logical necessity rather than moral obligation... It is a Divine decree, a law of the Divine nature, that the Son of Man must suffer. Prophecy had repeatedly intimated this decree.” Luke uses the word more than any other Gospel. The diamonds mark where Jesus says he must: in his Father's house (2:49), preach (4:43), suffer (9:22, 17:25), die in Jerusalem (13:33), be counted with transgressors (22:37), rise (24:7), and at last explains why (24:26, 44).", s:c("Plummer","plummer",21325,"logical necessity") + " · " + c("Godet","godet1",20057,"on account of the prophecies")},
+ {t:"Clause 1", h:"“...must suffer many things”", p:"Farrar: it was necessary “to dissipate the crude Messianic conceptions of earthly splendour and victory” and put “a suffering for that of a triumphant Messiah.” In Jerusalem the guards mock him, blindfold him and beat him (22:63–65), and Herod and his soldiers treat him with contempt (23:11). At Emmaus Jesus asks, “Didn't the Christ have to suffer these things?” (24:26).", s:c("Farrar","farrar",11161,"crude Messianic conceptions") + " · " + c("22:63–65","web",1101,"") + " · " + c("23:11","web",1123,"")},
+ {t:"Clause 2", h:"“...be rejected by the elders, chief priests, and scribes”", p:"<i>Apodokimazō</i>: “to reject after trial,” the verb of Psalm 118:22, “the stone which the builders rejected.” Plummer: like the scrutiny an Athenian official had to pass, the leaders would examine his claim to be the Christ and reject it. The three groups are the Sanhedrin. At 22:66 Luke names exactly the same three: “the elders of the people... both chief priests and scribes,” who hear him and say, “Why do we need any more witness?” (22:71).", s:c("Robertson","rwp",5761,"reject after trial") + " · " + c("Plummer","plummer",21335,"scrutiny which") + " · " + c("22:66","web",1104,"") + " · " + c("Psalm 118:22","ps",3864,"Psalm 118:22")},
+ {t:"Clause 3", h:"“...and be killed”", p:"He does not yet say how. Farrar: the manner of death and the handing over to the Gentiles “were culminating horrors which He mercifully kept back till the last journey” (18:32–33). Yet the cross is already in verse 23. In Jerusalem: “they crucified him there” (23:33), and “Father, into your hands I commit my spirit!... he breathed his last” (23:46).", s:c("Farrar","farrar",11171,"culminating horrors") + " · " + c("23:33","web",1145,"") + " · " + c("23:46","web",1158,"")},
+ {t:"Clause 4", h:"“...and the third day be raised up”", p:"Calvin: the bare mention of the cross must have hurt their weak minds, so “he presently heals the wound by saying, that on the third day he will rise again.” Hosea 6:2: “On the third day he will raise us up.” At dawn on the first day of the week the angels say, “He isn't here, but is risen” (24:6), and that evening Cleopas says, without knowing what he is saying, “it is now the third day” (24:21).", s:c("Calvin","calvin2",12106,"heals the wound") + " · " + c("Hosea 6:2","hos",117,"Hosea 6:2") + " · " + c("24:6","web",1177,"") + " · " + c("24:21","web",1192,"")},
+ {t:"“Remember”", h:"“Remember what he told you when he was still in Galilee”", p:"The disciples could not take it in: “It was concealed from them” (9:45). Godet: they heard “death” and “resurrection” as figures of speech. So at the tomb the angels quote this very prediction back, now with the word Jesus had held back: “must be delivered up into the hands of sinful men and be <b>crucified</b>, and the third day rise again.” “They remembered his words” (24:6–8). <span class='flag'>My observation</span> “In Galilee” points to this scene.", s:c("Godet","godet1",20121,"the apostles never thought") + " · " + c("9:45","web",481,"") + " · " + c("24:6–8","web","1177-L1179","")},
+ {t:"“It was necessary”", h:"“Didn't the Christ have to suffer these things and enter into his glory?”", p:"The risen Jesus explains the “must” from the Scriptures: “Beginning from Moses and from all the prophets” (24:27), and again, “all things which are written in the law of Moses, the prophets, and the psalms concerning me must be fulfilled... it was necessary for the Christ to suffer and to rise from the dead the third day” (24:44–46). This is the Emmaus payoff the whole callback system builds to: Isaiah 53, Psalm 118, Hosea 6.", s:c("24:26","web",1197,"") + " · " + c("24:44","web",1215,"") + " · " + c("24:46","web",1217,"") + " · " + c("Isaiah 53","isa",3840,"Isaiah 52:13-54:1")}
+];
+const steps = Scene.stepper("steps", MOMENTS, i => {
+ const lit = new Set();
+ MUSTS.forEach((m, k) => { const on = i === 1 || (i === 0 && m.big) || (i >= 2 && i <= 6 && m.big) || (i === 7 && (k >= 7 || m.big)) || (i === 6 && m.r === "24:7"); $("dm" + k).classList.toggle("on", on); if (on) lit.add(Math.min(k, 6)); });
+ LBL.forEach(l => $("dl" + l[0]).classList.toggle("on", lit.has(l[0])));
+ $("conf").classList.toggle("on", i === 0);
+ for (let j = 0; j < 4; j++) {
+  const cur = i === j + 2, seen = (i >= 2 && j + 2 < i) || i >= 6;
+  ["L", "R"].forEach(s => { const g = $(s + j); g.classList.toggle("on", cur); g.classList.toggle("seen", seen && !cur); g.classList.toggle("dim", i <= 1); });
+  $("ln" + j).classList.toggle("on", cur);
+ }
+ $("B6").classList.toggle("on", i === 6); $("B6").classList.toggle("dim", i < 6);
+ $("B7").classList.toggle("on", i === 7); $("B7").classList.toggle("dim", i < 6);
+ $("back").classList.toggle("on", i === 6);
+}, {unit:"Step", next:"Next"});
+for (const g of document.querySelectorAll("#pic .pick")) {
+ const go = () => steps.show(+g.dataset.i);
+ g.addEventListener("click", go);
+ g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+}
+
+// ---------- Reasons for silence ----------
+$("silence").innerHTML = [
+ ["var(--c1)", "Ambrose", "Lest an uproar should arise", "And to teach humility, “that they might afterwards preach Him crucified.”", c("Ambrose","catena",3569,"lest an uproar should arise")],
+ ["var(--c2)", "Chrysostom", "A faith torn up hardly takes root again", "“If Peter was offended merely by what he heard, what would be the feelings of those many” who saw him crucified?", c("Chrysostom","catena",3571,"offended merely by what he heard")],
+ ["var(--c3)", "Cyril, Henry", "There is a time for every thing", "First the cross and resurrection, then the preaching. Henry: the resurrection would be “the most convincing proof.”", c("Cyril","catena",3573,"time for every thing") + " · " + c("Henry","henry",1254,"most convincing proof")],
+ ["var(--c4)", "Farrar, Calvin", "They were not ready", "The work was unfinished, their faith weak, the Spirit not yet given. Calvin: they were “so weak in faith, that their confession of it would have exposed them to ridicule.”", c("Farrar","farrar",11153,"commanded them to tell no man") + " · " + c("Calvin","calvin2",12128,"were so weak in")]
+].map(v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join("");
+
+// ---------- The crowd's guesses ----------
+$("guesses").innerHTML = [
+ ["var(--c1)", "Guess 1", "“John the Baptizer”", "Ambrose: John, “whom they knew to be beheaded.” Herod himself feared this one (9:7–9). Edersheim: it could only mean someone carrying on John's work, since “all knew them to have been contemporaries.”", c("Ambrose","catena",3561,"whom they knew to be beheaded") + " · " + c("Edersheim","elt",40830,"continuation of the work of John")],
+ ["var(--c2)", "Guess 2", "“Elijah”", "Malachi had promised: “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes” (4:5). Ambrose: Elijah, “whom they thought would come.”", c("Malachi 4:5–6","mal",499,"Malachi 4:5-6") + " · " + c("Ambrose","catena",3561,"whom they thought would come")],
+ ["var(--c3)", "Guess 3", "“One of the old prophets has risen”", "Matthew names Jeremiah. Edersheim: some saw “a second Jeremiah, denouncing woe on Israel,” others a prophet of judgment or glory. He doubts a return of Jeremiah was really expected.", c("Edersheim","elt",40830,"continuation of the work of John") + " · " + c("Edersheim","elt",41201,"strong doubts")]
+].map(v => `<div class="step" style="--k:${v[0]}"><div class="v">${v[1]}</div><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join("");
+
+$("souls").innerHTML = [
+ ["var(--c2)", "Calvin", "Yes: the people held a mistaken belief", "“A preconceived opinion, which had taken a firm hold of the minds of the common people, that souls passed from one body to another, made them more ready to adopt this groundless fancy.”", c("Calvin","calvin2",11640,"souls passed from one body")],
+ ["var(--c3)", "Edersheim", "No: they meant someone like John or Elijah", "“The Pharisees did not teach, nor the Jews believe in, a transmigration of souls.” The guesses describe roles, not reincarnations. Edersheim's view fits the fact that John and Jesus were alive at the same time.", c("Edersheim","elt",40824,"transmigration of souls")]
+].map(v => `<div style="--k:${v[0]}"><div class="lbl">${v[1]}</div><div class="s">${v[2]}</div><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join("");
+
+// ---------- Three Gospels ----------
+Scene.rows("cmp", [
+ ["<b>Place</b>", "“The region of Caesarea Philippi”", "“The villages of Caesarea Philippi... on the way”", "None. Jesus is “praying alone” " + c("Plummer","plummer",21241,"confines of heathenism")],
+ ["<b>Before the question</b>", "Travel", "On the road", "Prayer: one of seven times only Luke records it " + c("Plummer","plummer",2614,"prediction of the Passion")],
+ ["<b>Peter's answer</b>", "“You are the Christ, the Son of the living God”", "“You are the Christ”", "“The Christ of God” " + c("Godet","godet1",19928,"differently expressed")],
+ ["<b>Jesus' reply to Peter</b>", "“Blessed are you... on this rock... the keys”", "Omitted", "Omitted " + c("Plummer","plummer",21293,"omit the praise bestowed")],
+ ["<b>Silence ordered</b>", "Yes", "Yes, with rebuke", "Yes: “rebuke and command” " + c("Edersheim","elt",41311,"conveys both rebuke and command")],
+ ["<b>Peter's protest and “Get behind me, Satan”</b>", "Yes", "Yes", "Omitted " + c("Plummer","plummer",21370,"omits Peter’s protest")],
+ ["<b>Take up the cross</b>", "To the disciples", "To the crowd with the disciples", "“To all,” and “daily” " + c("Robertson","rwp",5785,"Peculiar to Luke")],
+ ["<b>Coming in glory</b>", "“In the glory of his Father”", "“In the glory of his Father”", "“In his glory, and the glory of the Father, and of the holy angels” " + c("Robertson","rwp",5806,"This item added")],
+ ["<b>The kingdom saying</b>", "“The Son of Man coming in his kingdom”", "“The kingdom of God come with power”", "“God's Kingdom” " + c("Plummer","plummer",21458,"Mk. adds")]
+]);
+
+// ---------- Words ----------
+Scene.rows("wordrows", [
+ ["18", "“alone”", "<i>kata monas</i>", "In private, a solitary spot: it excludes the crowd, not the disciples. " + c("Plummer","plummer",21263,"solitary spot") + "; " + c("Godet","godet1",19905,"in no way excludes")],
+ ["20", "“But who do you say”", "<i>hymeis de tina legete</i>", "“You” thrown forward for emphasis. “This is really what mattered now with Jesus.” " + c("Robertson","rwp",5730,"really what mattered")],
+ ["20", "“The Christ of God”", "<i>ton christon tou theou</i>", "The Anointed of God; “He who belongs to God, and whom God sends,” as in “Lamb of God.” <i>Christos</i> is Greek for <i>mashiach</i>, Messiah. " + c("Godet","godet1",19932,"Lamb of God") + "; " + c("Easton","easton",3313,"Anointed, the Greek translation")],
+ ["21", "“warned... commanded”", "<i>epitimēsas... parēngeilen</i>", "The first word is a rebuke. Luke's phrase “conveys both rebuke and command.” " + c("Edersheim","elt",41311,"conveys both rebuke and command")],
+ ["22", "“must”", "<i>dei</i>", "A divine necessity. " + c("Plummer","plummer",21328,"Divine decree")],
+ ["22", "“the Son of Man”", "<i>ho huios tou anthrōpou</i>", "Jesus' title for himself, from Daniel 7:13; it “suggested, while it veiled, His Messiahship.” " + c("Plummer","plummer",21331,"suggested, while it veiled") + "; " + c("Easton","easton",16646,"Dan. 7:13")],
+ ["22", "“be rejected”", "<i>apodokimasthēnai</i>", "Rejected after testing, as a candidate fails scrutiny. Psalm 118:22's verb. " + c("Robertson","rwp",5761,"reject after trial") + "; " + c("Godet","godet1",20076,"deliberate rejection")],
+ ["22", "“the third day”", "<i>tēi tritēi hēmerai</i>", "Mark's “after three days” is “just a free way of saying ‘on the third day.’” " + c("Robertson","rwp",5765,"free way of saying")],
+ ["23", "“come after me... follow me”", "<i>opisō mou elthein... akoloutheitō</i>", "Become a disciple, then keep following loyally (present tense). " + c("Plummer","plummer",21399,"follow Me loyally") + "; " + c("Robertson","rwp",5792,"keep on following")],
+ ["23", "“deny himself”", "<i>aparnēsasthō heauton</i>", "Basil: “a forsaking of his own will.” " + c("Basil","catena",3591,"forsaking of his own will")],
+ ["23", "“daily”", "<i>kath' hēmeran</i>", "Only in Luke; missing from some manuscripts. " + c("Robertson","rwp",5785,"Peculiar to Luke") + "; " + c("Bruce","bruce",10533,"daily, in Lk. only")],
+ ["24", "“life”", "<i>psychē</i>", "Life and soul: “a lower and a higher, the natural and the spiritual.” " + c("JFB","jfb",1037,"double sense")],
+ ["25", "“profit... gains... forfeits”", "<i>ōpheleitai, kerdēsas, zēmiōtheis</i>", "Business words: gain, loss, a fine. " + c("Robertson","rwp",5784,"mercantile terms") + "; " + c("Plummer","plummer",21420,"common in Grk")],
+ ["26", "“be ashamed”", "<i>epaischynthēi</i>", "From <i>aischynē</i>, shame “in the eyes of men.” " + c("Robertson","rwp",5801,"shame (in the eyes of men)")],
+ ["27", "“taste of death”", "<i>geusōntai thanatou</i>", "A rabbinic idiom for the bitterness of dying. " + c("Plummer","plummer",21454,"bitterness of death")]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Caesarea Philippi", lon:35.694, lat:33.248, r:"Matthew and Mark's setting: a mostly Gentile town at the springs of the Jordan, with Pan's grotto and Herod's temple to Augustus. Luke does not name it. " + c("Edersheim","elt",40652,"chiefly Gentile district") + "; " + c("Smith","smith",20758,"white marble"), o:[-10,4,"end"]},
+ {n:"Mount Hermon", lon:35.857, lat:33.416, r:"The snow mountain above Caesarea Philippi. Many put the transfiguration (Scene 36) on its slopes. " + c("Plummer","plummer",21525,"Hermon"), o:[-10,-6,"end"]},
+ {n:"Bethsaida", lon:35.630, lat:32.910, r:"Luke's last named place (9:10). In Luke the scene follows straight on from the feeding near here. Site uncertain. " + c("Bruce","bruce",10410,"the scene remains unchanged"), o:[10,-4,"start"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:"Jesus' base by the lake. Edersheim traces the road north from here: two days to Caesarea Philippi. " + c("Edersheim","elt",40569,"Two days' journey"), o:[-10,10,"end"]},
+ {n:"Sepphoris", lon:35.279, lat:32.753, r:"Where Judas son of Ezekias seized the armory in 4 BC; Varus burned it, then crucified about 2,000 rebels. " + c("Josephus","jos",9256,"Sepphoris in Galilee") + "; " + c("Josephus","jos",9390,"two thousand"), o:[-10,-4,"end"]},
+ {n:"Nazareth", lon:35.297, lat:32.700, r:"Jesus' hometown, close to Sepphoris <span class='flag'>Not from the archive</span>.", o:[10,10,"start"]},
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:"Where the council of “elders, chief priests and scribes” met, and where every clause of 9:22 came true (22:66–24:7). " + c("22:66","web",1104,""), o:[10,4,"start"]}
+], {routes:[["Bethsaida","Caesarea Philippi"]]}, "places");
+document.querySelector("#map .route")?.setAttribute("stroke-dasharray", "6 5");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["Jesus is the Christ, the anointed King of God.", "Calvin: the confession is “short, but it embraces all that is contained in our salvation,” for “Christ, or Anointed, includes both an everlasting Kingdom and an everlasting Priesthood.” Ambrose: “In this one name there is the expression both of His divinity and incarnation, and the belief of His passion.” " + c("Calvin","calvin2",11671,"short, but it embraces") + " · " + c("Ambrose","catena",3565,"In this one name")],
+ ["The Christ must suffer, by God's plan.", "Not an accident or a defeat, but “on account of the prophecies and of the divine purpose.” Luke's “must” runs from 2:49 to 24:44. " + c("Godet","godet1",20057,"on account of the prophecies") + " · " + c("Plummer","plummer",21330,"Comp. xili. 33")],
+ ["The cross and the resurrection belong together.", "Calvin: preachers must always show “the glory of his resurrection... in connection with the ignominy of his death.” Godet: the words “He shall rise again the third day” “furnish the solution.” " + c("Calvin","calvin2",12114,"ignominy of his death") + " · " + c("Godet","godet1",20079,"furnish the solution")],
+ ["The disciple's road is the Master's road.", "Cyril: Jesus would not let them think he would suffer “but that they might lead a soft life.” Edersheim: not “a Messianic Kingdom, with glory to its heralds and chieftains - but self-denial.” Calvin: none are his disciples “unless they are true imitators of him.” " + c("Cyril","catena",3581,"lead a soft life") + " · " + c("Edersheim","elt",41127,"glory to its heralds") + " · " + c("Calvin","calvin2",12224,"true imitators")],
+ ["You save your life by losing it.", "Godet calls it a Hebrew <i>mashal</i>, a paradox-proverb: “No axiom was more frequently repeated by Jesus” (17:33). Gregory: in persecution lay down your life; in peace conquer your desires. " + c("Godet","godet1",20253,"No axiom was more") + " · " + c("Gregory","catena",3611,"time of persecution")],
+ ["The Son of Man who suffers is the Judge who comes in glory.", "Cyril: the Son “is no less God, seeing that He promises to come in the glory of God the Father.” Bruce: the three glories are “a sort of trinitarian formula.” " + c("Cyril","catena",3617,"no less God") + " · " + c("Bruce","bruce",10557,"trinitarian formula")],
+ ["They heard it and did not understand it until Easter.", "Godet: they took “death” and “resurrection” as figures of speech. Farrar: “how entirely they failed to attach any distinct meaning to these words.” That is why the angels say “Remember.” " + c("Godet","godet1",20121,"the apostles never thought") + " · " + c("Farrar","farrar",11197,"failed to attach any distinct meaning")],
+ ["Revelation comes in prayer.", "Edersheim: the confession “followed after solitary prayer by Christ.” Godet: he would “prepare Himself for this important step by prayer.” " + c("Edersheim","elt",40900,"followed after solitary prayer") + " · " + c("Godet","godet1",19901,"prepare Himself for this important step")]
+]);
+
+$("musts").innerHTML = [
+ ["2:49", "“I must be in my Father's house”", 136], ["4:43", "“I must preach the good news”", 226], ["9:22", "“The Son of Man must suffer”", 458],
+ ["13:33", "“I must go on my way... a prophet”", 698], ["17:25", "“He must suffer many things”", 835], ["22:37", "“Must still be fulfilled in me”", 1075],
+ ["24:7", "“Must be delivered up... crucified”", 1178], ["24:26", "“Didn't the Christ have to suffer?”", 1197], ["24:44", "“All things... must be fulfilled”", 1215]
+].map(d => `<div><b>${c(d[0], "web", d[2], "")}</b><br>${d[1]}</div>`).join("");
+
+// ---------- 9:27 ----------
+$("views").innerHTML = [
+ ["var(--c1)", "View 1 · the Fathers, Theophylact, Farrar, Robertson", "The transfiguration, eight days later", "Theophylact: “Peter, James, and John, who shall not reach death before they have seen at the time of My transfiguration what will be the glory.” Farrar: “the primary reference,” as 2 Peter 1:16 understands it. Robertson: “may be the first fulfilment in the mind of Jesus.”", c("Theophylact","catena",3621,"transfiguration") + " · " + c("Farrar","farrar",11249,"primary reference") + " · " + c("Robertson","rwp",5822,"Transfiguration follows in a week")],
+ ["var(--c2)", "View 2 · Calvin, Cajetan, Beza", "The resurrection and the sending of the Spirit", "Calvin: “the manifestation of heavenly glory, which Christ began to make at his resurrection, and which he afterwards made more fully by sending the Holy Spirit.”", c("Calvin","calvin2",12341,"Coming in his kingdom") + " · " + c("Plummer","plummer",21463,"Cajetan, Calvin")],
+ ["var(--c3)", "View 3 · Godet, Bruce, Gregory, JFB, Henry", "Pentecost and the Church's spread", "Godet: “some” are those present who would receive the Holy Spirit at Pentecost. JFB: “the firm establishment and victorious progress” of the kingdom. Henry combines Pentecost, the Gentile mission and Jerusalem's fall.", c("Godet","godet1",20380,"Holy Spirit at Pentecost") + " · " + c("JFB","jfb",1047,"firm establishment and victorious progress") + " · " + c("Henry","henry",1264,"when the Spirit was poured out")],
+ ["var(--c4)", "View 4 · Edersheim, Alford, Plummer (in part)", "The fall of Jerusalem in AD 70", "Edersheim: “The flames of the City and Temple would be the light in that nation's darkness.” Plummer keeps this and the transfiguration, and says “both may be right.” Farrar: John lived to see it.", c("Edersheim","elt",41147,"flames of the City") + " · " + c("Plummer","plummer",21480,"both may be right") + " · " + c("Farrar","farrar",11256,"again fulfilled")]
+].map(v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join("");
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Didn't the disciples already know he was the Messiah?", "In part. Peter's answer was “not a new discovery” but their settled conviction. What they did not know was how he would be the Christ. Godet: “They knew that He was the Christ; they had yet to learn how He was to be it.”", c("Robertson","rwp",5737,"settled conviction") + " · " + c("Godet","godet1",19970,"They knew that He was the Christ")],
+ ["Why did Jesus forbid them to tell anyone?", "Because people expected a political Messiah, and the word would have started a revolt, as nearly happened after the feeding. And the disciples did not yet understand the cross; the proof would come with the resurrection.", c("Plummer","plummer",21297,"grossly erroneous") + " · " + c("Robertson","rwp",5755,"political meaning") + " · " + c("Henry","henry",1252,"time for all things")],
+ ["Why does Luke leave out the “rock” and “Get behind me, Satan”?", "He leaves out the place and the whole trip north too. Since he drops both the praise and the rebuke, it is not hostility to Peter. Some think the material was not in his sources; Bruce thinks Luke chose what to tell.", c("Plummer","plummer",21370,"omits Peter’s protest") + " · " + c("Farrar","farrar",11205,"omits the presumption and rebuke") + " · " + c("Bruce","bruce",10419,"hardly be without")],
+ ["What does “Son of Man” mean?", "Jesus' favorite name for himself. It means a human being, and it points to the figure in Daniel 7:13 who comes with the clouds and is given an everlasting kingdom. It “suggested, while it veiled,” that he was the Messiah.", c("Easton","easton",16646,"Dan. 7:13") + " · " + c("Plummer","plummer",21331,"suggested, while it veiled") + " · " + c("Daniel 7:13–14","dan",502,"Daniel 7:13-14")],
+ ["Who were “the elders, chief priests and scribes”?", "The three groups of the Sanhedrin, the high council in Jerusalem: lay leaders, the senior priests, and the experts in the Law. The very men who should have welcomed the Messiah.", c("Godet","godet1",20059,"three classes") + " · " + c("Easton","easton",3934,"supreme council")],
+ ["Did Galileans know what crucifixion was?", "Yes. After Herod's death in 4 BC, the Romans crucified about two thousand rebels, after a rising at Sepphoris in Galilee. Plummer: “especially in Galilee, knew well what the cross meant.”", c("Plummer","plummer",21392,"knew well what the cross meant") + " · " + c("Josephus","jos",9390,"two thousand")],
+ ["Why does Luke add “daily”?", "To show that bearing the cross is not only for the rare martyr but for every day of ordinary life. Some manuscripts lack the word, but the archive's scholars take it as genuine.", c("Calvin","calvin2",12253,"very emphatic") + " · " + c("Bruce","bruce",10536,"commonplace trials") + " · " + c("Godet","godet1",20197,"wanting in some MSS")],
+ ["If he told them so plainly, why were they surprised at Easter?", "They took his words as figures of speech, and Luke says the saying “was concealed from them” (9:45). The angels at the tomb remind the women of these very words (24:6–8).", c("Godet","godet1",20121,"the apostles never thought") + " · " + c("9:45","web",481,"") + " · " + c("24:6–8","web","1177-L1179","")],
+ ["Did some of them really see the kingdom before they died?", "Yes, on any of the main readings: Peter, James and John saw the transfiguration a week later, and the eleven saw the risen Christ and Pentecost. Plummer adds the fall of Jerusalem, which John lived to see.", c("Plummer","plummer",21460,"much disputed") + " · " + c("Calvin","calvin2",12341,"Coming in his kingdom") + " · " + c("Theophylact","catena",3621,"transfiguration")],
+ ["Where did this happen?", "Luke doesn't say. Matthew and Mark say near Caesarea Philippi, a mostly Gentile town at the springs of the Jordan, with a shrine of Pan and a temple to Augustus.", c("Plummer","plummer",21241,"confines of heathenism") + " · " + c("Smith","smith",20758,"white marble")]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["9:22", "Isaiah 52:13–53:12<br><span class='src'>" + c("Isaiah","isa",3840,"Isaiah 52:13-54:1") + "</span>", "“Despised and rejected by men, a man of suffering”; the Servant dies for others and then lives. TSK lists it for 9:22 and 9:26. JFB on Isaiah: the correspondence with Jesus' life “is so minute.” " + c("TSK","tsk",881,"Isa 53:1-12") + " · " + c("JFB on Isaiah","isa",4043,"correspondence with the life and death"), "Fulfillment"],
+ ["9:22", "Psalm 118:22<br><span class='src'>" + c("Psalms","ps",3864,"Psalm 118:22") + "</span>", "“The stone which the builders rejected.” Same Greek verb; quoted at 20:17. Henry: rejected “by the rulers and people of the Jews.” " + c("Plummer","plummer",21339,"xvii. 25, xx. 17") + " · " + c("Henry on Psalm 118","ps",3922,"rejected by the builders"), "Allusion"],
+ ["9:22", "Hosea 6:2<br><span class='src'>" + c("Hosea","hos",117,"Hosea 6:2") + "</span>", "“On the third day he will raise us up.” JFB on Hosea: “antitypically... only to Messiah, the ideal Israel... raised on the third day.” " + c("JFB on Hosea","hos",163,"raised on the third day"), "Fulfillment"],
+ ["9:26", "Daniel 7:13–14<br><span class='src'>" + c("Daniel","dan",502,"Daniel 7:13-14") + "</span>", "“One like a son of man... Dominion was given him, and glory, and a kingdom.” The Son of Man coming in glory. Still future (21:27). " + c("Edersheim","elt",9943,"Son of Man") + " · " + c("TSK","tsk",889,"Da 7:10"), "Fulfillment (future)"],
+ ["9:20", "Psalm 2:1–2<br><span class='src'>" + c("Psalms","ps",113,"Psalm 2:1-2") + "</span>", "“Against Yahweh, and against his Anointed”; the Greek Old Testament: “against his Christ.” Henry: “the Lord's anointed, or Messiah, or Christ.” " + c("Henry on Psalm 2","ps",157,"Lord's anointed, or Messiah") + " · " + c("Calvin","calvin2",11679,"appellation anciently bestowed on kings"), "Fulfillment"],
+ ["9:19", "Malachi 4:5<br><span class='src'>" + c("Malachi","mal",499,"Malachi 4:5-6") + "</span>", "“I will send you Elijah the prophet.” Why some said Elijah. Not in the index at 9:19. " + c("TSK","tsk",875,"Mal 4:5"), "Background"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["The prediction ledger", "In Galilee, Jesus speaks four clauses. The player pins each one. Late in the game, in Jerusalem, each clause lights up as it comes true, and at the empty tomb the angels' “Remember” unlocks the set."],
+ ["Who do the crowds say?", "A rumor-gathering walk through the villages: John raised, Elijah, a prophet. Herod's court asks the same. Then Jesus turns and asks the player."],
+ ["The “must” cord", "Each “must” (2:49 to 24:44) is a knot on a cord that is only complete on the road to Emmaus."],
+ ["Keep the secret", "After the confession the player may not say it. Villagers want a king; the memory of Sepphoris and its 2,000 crosses shows why silence was wise."],
+ ["The trade", "A market stall for verse 25: the whole world on one side of the scales, “yourself” on the other. Bonus card: Ignatius Loyola winning Francis Xavier with this verse."],
+ ["Under Hermon (optional)", "From Matthew and Mark: the springs of the Jordan, Pan's cave and Caesar's white temple, with a caption that Luke names no place."]
+]);
+
+Scene.sources("srcs", {web:"The passage; the “must” verses; the fulfillment in chapters 22–24", kjv:"The passage", grc:"The Greek text; “daily”", rwp:"Greek words; the political meaning of “Christ”", plummer:"Luke's prayers; <i>dei</i>; “rejected”; the cross in Galilee; 9:27", godet1:"The three forms of the confession; the silence; the Sanhedrin; the traveler's cross; 9:27", farrar:"Luke's gap; reasons for silence; 9:27", bruce:"The great omission; “daily”; the three glories", calvin2:"The place; the crowd's opinions; “Christ of God”; the cross daily; 9:27", henry:"Prayer; silence; soul and self", jfb:"Life; shame; 9:27", clarke:"“Daily” in the manuscripts", catena:"Cyril, Theophylact, Ambrose, Chrysostom, Basil, Gregory", tsk:"Cross-references", elt:"Caesarea Philippi; opinions; the confession; messianic hope; 9:27", jos:"Sepphoris; Varus' 2,000; Judas the Galilean", war:"Would-be kings; Jannaeus' 800", easton:"Christ; crucifixion; Son of man; council", smith:"Caesarea Philippi", isa:"Isaiah 53", ps:"Psalms 2, 22, 118", hos:"Hosea 6:2", dan:"Daniel 7, 9", mal:"Malachi 4:5"});
+Scene.done();
+}
+</script>
+</body>
+</html>
