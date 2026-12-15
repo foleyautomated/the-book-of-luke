@@ -113,7 +113,7 @@ The New Testament itself treats them this way: Jesus is taken first to Annas (Jo
 **John in Josephus.** The Jewish historian Josephus, writing about AD 93, mentions John independently of the Gospels (*Antiquities* 18.5.2):
 
 - He "was called the Baptist," "a good man," who "commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10605 "called the Baptist")).
-- Crowds came, "for they were very greatly moved by hearing his words" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10612 "crowds about him")).
+- Crowds came, "for they were very greatly moved [or pleased] by hearing his words" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10612 "crowds about him")).
 - Herod "feared lest the great influence John had over the people might put it into his power and inclination to raise a rebellion" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10614 "great influence")).
 - So John "was sent a prisoner, out of Herod's suspicious temper, to Macherus... and was there put to death" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10619 "sent a prisoner")).
 - When Herod's army was later destroyed by King Aretas, "some of the Jews thought that the destruction of Herod's army came from God... as a punishment of what he did against John" ([Josephus](../../archive/context/josephus-antiquities-books-14-18-20.txt#L10603 "destruction of Herod's army")).
