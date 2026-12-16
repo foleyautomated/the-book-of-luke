@@ -6,7 +6,8 @@ All 94 scenes are written and published. Checks run over the whole book:
 
 - every verse of Luke is on its scene's page, matching the World English Bible in the archive;
 - every citation's keyword found at the cited line (Scenes 3-94; Scenes 1-2 predate that check);
-- about 28,600 quotations compared with the archive: differences of 8+ words in Scenes 1-54, and everything else that was flagged, read through by eye as a list; real misquotes corrected;
+- about 28,600 quoted phrases compared with the archive by script; the flagged ones were read as a list and the doubtful ones checked at the cited line. Real misquotes were corrected. This was not a line-by-line reading of every page;
+- the Evidence Unseen pages cited were opened live and the claims and quotes compared with them;
 - all links resolve; all pages run at phone width without errors; centerpiece labels checked for overlap at every step.
 
 **Your decisions:** the index and prediction changes below. Nothing in `data/` has been changed. Each scene's notes also list proposed additions under "Not yet in the index".
@@ -72,3 +73,14 @@ All 94 scenes are written and published. Checks run over the whole book:
 ## Predictions to add
 
 - 1:14 → 1:58 (Scene 5); 1:35 → 3:22, 9:35 (Scenes 3, 11); 5:35 bridegroom taken away (Scene 20); 6:22, 6:25, 6:38 (Scene 23); 8:50, 8:52 (Scene 32); 9:26 (Scene 35, still future); 9:31 the "exodus" at Jerusalem (Scene 36); 10:15 Capernaum brought down (Scene 40); 11:13 the Spirit given → Acts 2 (Scene 43); 12:2–3, 12:8–9 (Scene 46); 12:50 the "baptism" fulfilled at the cross (Scene 48); 11:49 prophets and apostles killed (Acts), 11:50–51 required of this generation (AD 70) (Scene 45); 13:3, 13:5 "you will all perish in the same way" (AD 70) (Scene 49); 13:35 "your house is left to you desolate" (AD 70) (Scene 52); 14:14, 14:24 (Scene 53); 17:24, 17:30 (future; Scene 60); 18:8 (Scene 61); four items in 20:14–17 (Scene 72); 20:42–43, 20:47 (Scene 75); 23:29–31 (AD 70; Scene 87).
+- 22:63–65 is listed as fulfilling 18:32, but the mockery only begins there (Scene 84).
+
+## Index additions suggested from the last scenes
+
+23:43 Gen 40:14; 23:44 Joel 2:31; 24:7 Isa 53:10–11; 24:47 Ps 22:27; 24:49 Isa 44:3; 24:50 Num 6:24–26; 24:51 Dan 7:13–14.
+
+## Smaller points
+
+- `scenes.md` calls the rooster the "third watch"; the sources point nearer dawn (Scene 83).
+- Scene 87 gives Hosea as about 750 BC, which is a conventional date no source in the archive was checked for.
+- The archive has little Baptist material on infant baptism, so that view is thin in Scene 62.

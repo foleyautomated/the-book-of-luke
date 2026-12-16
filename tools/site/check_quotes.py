@@ -1,6 +1,7 @@
 """Find quotations in the scene studies that do not appear in the archive.
 
     python tools/site/check_quotes.py [scene numbers...]      (default: all)
+    --all also lists quoted phrases with no close match (glosses, modern wording, or an invented quote)
 
 Every double-quoted passage of 4+ words is looked up, ignoring case, punctuation,
 line breaks and hyphenation, in the whole archive (commentaries, context, Old
@@ -83,7 +84,7 @@ def pieces(q):
             yield part.strip(), " ".join(w)
 
 def main():
-    nums = [int(a) for a in sys.argv[1:]]
+    nums = [int(a) for a in sys.argv[1:] if a.isdigit()]
     text = corpus()
     solid = text.replace(" ", "")           # ignores words split by the scans ("per sonal")
     total = miss = probable = 0
@@ -113,6 +114,9 @@ def main():
             for raw, run, n, ctx in near:
                 print(f"  [{run}/{n}] SCENE:   {raw[:260]}\n          ARCHIVE: …{ctx[:300]}…")
         probable += len(near)
+        if "--all" in sys.argv:
+            for raw, run, n, ctx in bad:
+                if (raw, run, n, ctx) not in near: print(f"  other ({p.name[:2]}{p.suffix}) [{run}/{n}] {raw[:230]}")
     print(f"\n{total} quotes checked: {probable} probable misquotes, {miss - probable} other phrases not in the archive")
 
 main()
