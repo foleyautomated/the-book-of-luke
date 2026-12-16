@@ -91,6 +91,12 @@ def page_for(repo_path):
     return None
 
 
+def doc_html(md):
+    """Markdown to HTML; wide tables scroll inside their own box on phones."""
+    out = MD().convert(md)
+    return out.replace("<table>", '<div class="scrollx"><table>').replace("</table>", "</table></div>")
+
+
 def rewrite_links(html_text, src_dir, out_dir):
     def fix(m):
         href = html.unescape(m[1])
@@ -150,6 +156,8 @@ table.scenes td:nth-child(5),table.scenes td:nth-child(6){font-size:14px}
 .doc{max-width:900px}
 .doc table{margin:1em 0 1.5em}.doc blockquote{margin:1em 0;padding:14px 20px;border-left:4px solid var(--purple);background:var(--panel);border-radius:0 6px 6px 0;font-family:"EB Garamond",serif;font-size:19px}
 .doc h2{margin-top:1.4em}.doc hr{border:0;border-top:1px solid var(--rule);margin:2em 0}
+@media(max-width:700px){.doc .scrollx table{min-width:600px}}
+.doc{overflow-wrap:anywhere}.doc td,.doc th{overflow-wrap:break-word}
 .doc code{font-size:.88em;background:var(--panel);padding:1px 5px;border-radius:4px}
 .doc ul,.doc ol{padding-left:1.3em}.doc li{margin:.3em 0;max-width:70ch}
 .callout{background:var(--panel);border-left:4px solid var(--red);border-radius:0 6px 6px 0;padding:14px 18px;margin:0 0 22px}
@@ -280,7 +288,7 @@ def notes_page(n, st, out):
     md = st["notes"].read_text(encoding="utf-8")
     title = md.splitlines()[0].lstrip("# ").strip()
     md = "\n".join(md.splitlines()[1:])
-    content = rewrite_links(MD().convert(md), "docs/scenes", "scenes")
+    content = rewrite_links(doc_html(md), "docs/scenes", "scenes")
     other = f'<p class="callout">These are the full research notes for Scene {n}. The <a href="{st["stem"]}.html">interactive breakdown</a> presents the same material visually.</p>' if st["breakdown"] else ""
     hero = f"""<p class="kicker"><a href="../index.html">The Book of Luke</a> · <a href="../arc-{a['n']}.html">Arc {a['n']}</a> · Scene {n} of 94 · Research notes</p>
 <h1>{html.escape(s['title'])}</h1><p class="lede">Luke {html.escape(s['verses'])}: every claim with its source, linked to the line in the archive.</p>"""
@@ -320,7 +328,7 @@ def breakdown_page(n, st):
 def build_doc(md_rel, out_rel, title, lede):
     md = (ROOT / md_rel).read_text(encoding="utf-8")
     md = "\n".join(md.splitlines()[1:]) if md.startswith("# ") else md
-    content = rewrite_links(MD().convert(md), posixpath.dirname(md_rel), posixpath.dirname(out_rel) or ".")
+    content = rewrite_links(doc_html(md), posixpath.dirname(md_rel), posixpath.dirname(out_rel) or ".")
     hero = f'<p class="kicker"><a href="index.html">The Book of Luke</a></p><h1>{html.escape(title)}</h1><p class="lede">{lede}</p>'
     write(out_rel, layout(title, hero, band(f'<article class="doc">{content}</article>'), out_rel))
 
