@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 85 breakdown: Before Pilate, then Herod</title>
+<meta name="description" content="Luke 23:1–12: the council hands Jesus to the Roman governor on three political charges. Pilate finds no basis for them and sends him to Herod, who wants a miracle and gets silence. Follow the prisoner across a plan of Jerusalem and test each charge against what Luke has shown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a schematic plan of Jerusalem; the prisoner is walked between the palaces. */
+#pic text{font-size:13px}
+#pic .mut{opacity:.72;font-size:12px}
+#pic .b{font-weight:700}
+#pic .wall{fill:light-dark(#ebe0c7,#1a150f);stroke:light-dark(#a88f5c,#7d6b48);stroke-width:3;stroke-linejoin:round}
+#pic .bld{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#8a744a,#a8946a);stroke-width:1.6}
+#pic .temple{fill:light-dark(#dccfa9,#332a1b);stroke:light-dark(#8a744a,#a8946a);stroke-width:1.6}
+#pic .valley{fill:none;stroke:light-dark(#8a7a5a,#8f826a);stroke-width:6;stroke-dasharray:1 9;stroke-linecap:round}
+#pic .bridge{stroke:light-dark(#8a744a,#a8946a);stroke-width:5}
+#pic .leg{fill:none;stroke:var(--c3);stroke-width:3;stroke-dasharray:7 5;opacity:.55}
+#pic .leg.now{stroke:var(--red);opacity:1;stroke-width:3.6}
+#pic .leg.off{display:none}
+#pic .lit{stroke:var(--red);stroke-width:3.2}
+#pic .walk{transition:transform .9s ease}
+#pic .jes{fill:var(--red);stroke:light-dark(#fff,#140f0a);stroke-width:2}
+#pic .robe{fill:none;stroke:light-dark(#b8860b,#ffe9a8);stroke-width:4;opacity:0;transition:opacity .4s}
+#pic .robe.on{opacity:1}
+#pic .grd{fill:light-dark(#3b2e17,#efe2c2)}
+#pic .pact{stroke:var(--c1);stroke-width:3;opacity:0;transition:opacity .5s}
+#pic .pact.on{opacity:1}
+#say{font:italic 600 19px/1.35 "EB Garamond",Georgia,serif;margin:8px 0 0;min-height:2.7em;max-width:none}
+@media(prefers-reduced-motion:reduce){#pic .walk,#pic .robe,#pic .pact{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 85 of 94</p>
+   <h1>The governor finds nothing wrong, Herod wants a show, and Jesus says almost nothing</h1>
+   <p class="lede">The council can condemn Jesus but can't lawfully execute him. So they take him to the Roman governor and change the charge from blasphemy to rebellion. Pilate sees through it. Then he hears the word “Galilee” and passes the prisoner to Herod, the ruler who killed John the Baptist.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 23:1–12 (the hearing before Herod is only in Luke)</dd>
+    <dt>Setting</dt><dd>Jerusalem: the governor's headquarters, then the palace where Herod is staying</dd>
+    <dt>People</dt><dd>Jesus; the council; Pontius Pilate; Herod Antipas and his soldiers; a gathering crowd</dd>
+    <dt>When</dt><dd>Early Friday morning of Passover week, AD 33</dd>
+    <dt>Fulfills</dt><dd>Psalm 2:1–2, rulers against the Lord's Anointed; Isaiah 53:7, the silent servant; Luke 18:32</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The morning's route through Jerusalem">
+    <div class="chips" role="group" aria-label="Where was Pilate staying?"><button type="button" id="siteA" aria-pressed="true">Pilate in Herod's palace</button><button type="button" id="siteB" aria-pressed="false">Pilate in the Antonia</button></div>
+    <svg id="pic" viewBox="0 0 380 322" role="img" aria-label="A schematic plan of Jerusalem, north at the top. The Temple is on the right with the Antonia fortress at its northwest corner. Herod the Great's palace is at the far left. The Hasmonean palace, where Herod Antipas stayed, lies between them by the bridge to the Temple. The high priest's house is below it. A marker for Jesus moves between them."></svg>
+    <p id="say"></p>
+    <div id="steps"></div>
+   </div>
+   <p class="src">A plan, not a survey. The sites of Pilate's and Herod's lodgings are the likely ones; the buttons above show the two views about Pilate.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#charges">The charges</a><a href="#history">Pilate and Rome</a><a href="#herod">Herod</a><a href="#culture">The robe</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Nobody tells Pilate what the council really condemned him for</h2>
+ <p>The council's question had been, “Are you then the Son of God?” (<a class="cite" data-src="web" data-line="1108">22:70</a>). To Pilate they don't mention it, or their own verdict (<a class="cite" data-src="rwp" data-line="12049" data-k="their real reason nor do they mention">Robertson</a>). “Christ” now means “a king,” a word Rome will punish.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>The whole company of them rose up and brought him before Pilate. <b>2</b>They began to accuse him, saying, “We found this man perverting the nation, forbidding paying taxes to Caesar, and saying that he himself is Christ, a king.” <b>3</b>Pilate asked him, “Are you the King of the Jews?” He answered him, “So you say.” <b>4</b>Pilate said to the chief priests and the multitudes, “I find no basis for a charge against this man.” <b>5</b>But they insisted, saying, “He stirs up the people, teaching throughout all Judea, beginning from Galilee even to this place.” <b>6</b>But when Pilate heard Galilee mentioned, he asked if the man was a Galilean. <b>7</b>When he found out that he was in Herod’s jurisdiction, he sent him to Herod, who was also in Jerusalem during those days. <b>8</b>Now when Herod saw Jesus, he was exceedingly glad, for he had wanted to see him for a long time, because he had heard many things about him. He hoped to see some miracle done by him. <b>9</b>He questioned him with many words, but he gave no answers. <b>10</b>The chief priests and the scribes stood, vehemently accusing him. <b>11</b>Herod with his soldiers humiliated him and mocked him. Dressing him in luxurious clothing, they sent him back to Pilate. <b>12</b>Herod and Pilate became friends with each other that very day, for before that they were enemies with each other.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1113-L1124">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>And the whole multitude of them arose, and led him unto Pilate. <b>2</b>And they began to accuse him, saying, We found this fellow perverting the nation, and forbidding to give tribute to Cæsar, saying that he himself is Christ a King. <b>3</b>And Pilate asked him, saying, Art thou the King of the Jews? And he answered him and said, Thou sayest it. <b>4</b>Then said Pilate to the chief priests and to the people, I find no fault in this man. <b>5</b>And they were the more fierce, saying, He stirreth up the people, teaching throughout all Jewry, beginning from Galilee to this place. <b>6</b>When Pilate heard of Galilee, he asked whether the man were a Galilæan. <b>7</b>And as soon as he knew that he belonged unto Herod’s jurisdiction, he sent him to Herod, who himself also was at Jerusalem at that time. <b>8</b>And when Herod saw Jesus, he was exceeding glad: for he was desirous to see him of a long season, because he had heard many things of him; and he hoped to have seen some miracle done by him. <b>9</b>Then he questioned with him in many words; but he answered him nothing. <b>10</b>And the chief priests and scribes stood and vehemently accused him. <b>11</b>And Herod with his men of war set him at nought, and mocked him, and arrayed him in a gorgeous robe, and sent him again to Pilate. <b>12</b>And the same day Pilate and Herod were made friends together: for before they were at enmity between themselves.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1113-L1124">Source text</a> · <a class="cite" data-src="grc" data-line="1113-L1124">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps">
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 1–2</div><h3>The charges</h3><p>The whole council brings Jesus to Pilate and accuses him of stirring revolt, forbidding the tax and claiming to be a king.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 3–5</div><h3>The verdict</h3><p>“I find no basis for a charge.” They press harder: he stirs up the whole country, from Galilee to here.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 6–10</div><h3>The detour</h3><p>Galilee is Herod's territory, so Pilate sends him there. Herod asks and asks. Jesus answers nothing.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 11–12</div><h3>The joke</h3><p>Herod's soldiers dress him as a king, mock him and send him back. Two enemies become friends.</p></div>
+ </div>
+</div></section>
+
+<section id="charges" class="band"><div class="wrap">
+ <h2>Three charges, and the player can already answer each one</h2>
+ <p>Luke alone spells them out (<a class="cite" data-src="plummer" data-line="38049" data-k="Lk. is alone in giving clearly">Plummer</a>).</p>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">1 · “Perverting the nation”</div><div class="s">A smear</div><p>It “had the advantage of being perfectly vague” (<a class="cite" data-src="farrar" data-line="20666" data-k="had the advantage of being per">Farrar</a>). Bede: rousing people by teaching “was an evidence not of sin, but of virtue” (<a class="cite" data-src="catena" data-line="7969" data-k="was an evidence not of sin">Catena</a>). Hours earlier Jesus had stopped his followers' swords (22:49–51).</p></div>
+  <div style="--k:var(--red)"><div class="lbl">2 · “Forbidding paying taxes to Caesar”</div><div class="s">A lie</div><p>He had said, “Give to Caesar the things that are Caesar’s” (<a class="cite" data-src="web" data-line="972">20:25</a>, <a href="73-taxes-to-caesar.html">Scene 73</a>). “This was a flat untruth” (<a class="cite" data-src="rwp" data-line="12064" data-k="This was a flat untruth">Robertson</a>). Godet gives their logic: a king ought to forbid the tax, so “it was as if He had done it” (<a class="cite" data-src="godet2" data-line="15206" data-k="Therefore it was as if He had done it">Godet</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">3 · “Saying that he himself is Christ, a king”</div><div class="s">True words, false meaning</div><p>“This charge is true, but not in the sense meant by them” (<a class="cite" data-src="rwp" data-line="12070" data-k="This charge is true, but not">Robertson</a>). He had always refused to be made that kind of king (<a class="cite" data-src="farrar" data-line="20679" data-k="effort to make Him a temporal king">Farrar</a>).</p></div>
+ </div>
+ <p style="margin-top:18px">Henry saw a bitter irony. Rebellion was the “pretended crime” here. A generation later it “was the real crime for which the Roman powers not long after destroyed them” (<a class="cite" data-src="henry" data-line="3003" data-k="was the real crime for which the Roman powers">Henry</a>).</p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Only Rome could lawfully put a man to death</h2>
+ <div class="two">
+  <div><h3>The power of life and death</h3>
+   <p>The first Roman governor of Judea came with “the power of [life and] death put into his hands by Caesar” (<a class="cite" data-src="war" data-line="5565" data-k="procurator, having the power of">Josephus, <i>War</i></a>). Plummer thinks it “almost certain” that the council had lost that right (<a class="cite" data-src="plummer" data-line="37993" data-k="this time the Jews were deprived">Plummer</a>). John 18:31 and the Talmud both say so (<a class="cite" data-src="godet2" data-line="15156" data-k="forty years before the destruction of the temple">Godet</a>).</p>
+   <p>The limit was sometimes ignored, as when Stephen was stoned (<a class="cite" data-src="plummer" data-line="37995" data-k="as in the case of S. Stephen">Plummer</a>). So Edersheim thinks the leaders also wanted a public sentence with Rome behind it (<a class="cite" data-src="etemple" data-line="6921" data-k="would scarcely have restrained them from killing">Edersheim, <i>Temple</i></a>).</p>
+   <h3>Why Pilate says “no” so fast</h3>
+   <p>Luke is brief. John records a private talk in between: “My Kingdom is not of this world” (<a class="cite" data-src="farrar" data-line="20720" data-k="My Kingdom is not of this world">Farrar</a>). Without it the shorter accounts are “scarcely intelligible” (<a class="cite" data-src="plummer" data-line="38109" data-k="is scarcely intelligible">Plummer</a>).</p></div>
+  <div><h3>Pontius Pilate, governor AD 26–36</h3>
+   <p>He lived at Caesarea and came to Jerusalem “to preserve order during the Passover” (<a class="cite" data-src="easton" data-line="14002" data-k="to preserve order during the Passover">Easton</a>). Josephus tells three stories about him:</p>
+   <ul>
+    <li><b>The standards.</b> He brought Caesar's images into Jerusalem by night. Crowds “laid their necks bare” rather than accept them, and he backed down (<a class="cite" data-src="jos" data-line="10271" data-k="laid their necks bare">Josephus</a>).</li>
+    <li><b>The aqueduct.</b> He paid for it “with the sacred money.” Soldiers in plain clothes beat the protesters, and many died (<a class="cite" data-src="jos" data-line="10278" data-k="did it with the sacred money">Josephus</a>).</li>
+    <li><b>The Samaritans.</b> He attacked a crowd at Mount Gerizim. That cost him his post (<a class="cite" data-src="jos" data-line="10427" data-k="Pilate prevented their going">Josephus</a>; <a class="cite" data-src="jos" data-line="10441" data-k="ordered Pilate to go to Rome">Josephus</a>).</li>
+   </ul>
+   <p>Luke adds the Galileans killed at their sacrifices (13:1, <a href="49-pilates-massacre-siloam-barren-fig-tree.html">Scene 49</a>).</p>
+   <h3>Evidence outside the Bible</h3>
+   <p>Josephus: Pilate, “at the suggestion of the principal men amongst us, had condemned him to the cross” (<a class="cite" data-src="jos" data-line="10299" data-k="at the suggestion of the principal men">Josephus</a>). Tacitus says it too (<a class="cite" data-src="farrar" data-line="20612" data-k="is also mentioned by Tacitus">Farrar</a>). A stone found at Caesarea in 1961 bears Pilate's name and calls him prefect of Judea. <span class="flag">Not from the archive</span></p></div>
+ </div>
+</div></section>
+
+<section id="herod" class="band"><div class="wrap">
+ <h2>Herod had wanted this meeting for years, for all the wrong reasons</h2>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="herod3">
+  <div class="step" style="--k:var(--c4)"><div class="v"><a class="cite" data-src="web" data-line="445">Luke 9:9</a> · <a href="33-the-twelve-sent-out-herod-perplexed.html">Scene 33</a></div><h3>Puzzled</h3><p>“I beheaded John, but who is this?” He sought to see Jesus.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v"><a class="cite" data-src="web" data-line="696">Luke 13:31–32</a> · <a href="52-the-narrow-door-that-fox-herod-lament.html">Scene 52</a></div><h3>Dangerous</h3><p>“Herod wants to kill you.” Jesus sends an answer to “that fox.”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v"><a class="cite" data-src="web" data-line="1120">Luke 23:8</a></div><h3>Delighted</h3><p>He sees him at last and hopes for a miracle, “like a stunt of a sleight-of-hand performer” (<a class="cite" data-src="rwp" data-line="12150" data-k="like a stunt of a sleight-of-hand">Robertson</a>).</p></div>
+ </div>
+ <div class="two" style="margin-top:22px">
+  <div><h3>Why send him there?</h3>
+   <p>Pilate “was already sick of the cause” (<a class="cite" data-src="henry" data-line="3013" data-k="Pilate was already sick of the cause">Henry</a>). Herod might give an expert opinion on a Galilean (<a class="cite" data-src="plummer" data-line="38169" data-k="to obtain official evidence from the tetrarch">Plummer</a>), and the gesture was “a cheap act of courtesy” (<a class="cite" data-src="farrar" data-line="20748" data-k="to do a cheap act of courtesy">Farrar</a>).</p>
+   <h3>Why had they been enemies?</h3>
+   <p>Nobody knows. Clarke calls the theories “mere guesses” (<a class="cite" data-src="clarke" data-line="5544" data-k="should be considered as mere guesses">Clarke</a>). Henry suggests the Galileans Pilate had killed, who were Herod's subjects (<a class="cite" data-src="henry" data-line="3013" data-k="probably upon Pilate's killing of the Galileans">Henry</a>). Calvin, Godet and Plummer suggest a quarrel over jurisdiction (<a class="cite" data-src="calvin3" data-line="10916" data-k="some dispute arose about their jurisdiction">Calvin</a>; <a class="cite" data-src="plummer" data-line="38265" data-k="dispute about jurisdiction">Plummer</a>).</p></div>
+  <div><h3>How does Luke know what happened inside?</h3>
+   <p>Only Luke tells it. Plummer, quoting Schleiermacher, says the writer “seems to have had an acquaintance in the house of Herod.” Joanna, whose husband was Herod's steward (8:3, <a href="28-women-who-support-jesus.html">Scene 28</a>), “would be a likely source of information” (<a class="cite" data-src="plummer" data-line="38180" data-k="our reporter seems to have had">Plummer</a>). She was in Jerusalem: Luke names her at the empty tomb (<a class="cite" data-src="web" data-line="1181">24:10</a>). It is an inference; Luke doesn't say.</p>
+   <h3>Curiosity is not faith</h3>
+   <p>“The poorest beggar, that asked a miracle for the relief of his necessity, was never denied; but this proud prince, that asked a miracle merely for the gratifying of his curiosity, is denied” (<a class="cite" data-src="henry" data-line="3013" data-k="The poorest beggar, that asked a miracle">Henry</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The robe was a joke about kings, and by accident a verdict</h2>
+ <p>Luke calls it only “bright” or “shining.” The sources agree that it mocked him as a king. They differ on the color.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>View</th><th>Who</th><th>Why</th></tr></thead>
+  <tbody id="robe"></tbody>
+ </table></div>
+ <div class="two">
+  <div><h3>What Herod's contempt admits</h3>
+   <p>Godet calls the costume “an indirect declaration of His innocence” (<a class="cite" data-src="godet2" data-line="15281" data-k="time an indirect declaration">Godet</a>). You don't dress up a man you think is a dangerous rebel. Farrar goes further: “a second distinct acquittal” (<a class="cite" data-src="farrar" data-line="20813" data-k="This involved a second distinct acquittal">Farrar</a>).</p></div>
+  <div><h3>They wouldn't step inside</h3>
+   <p>John 18:28 says the leaders stayed outside the governor's house to keep themselves clean for the Passover. So Pilate went back and forth between them and Jesus (<a class="cite" data-src="godet2" data-line="15220" data-k="Pilate went from them to Him">Godet</a>). Edersheim's phrase for it is “unscrupulous scrupulosity” (<a class="cite" data-src="elt" data-line="65372" data-k="only too many parallel instances of unscrupulous">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>“Beginning from Galilee even to this place”</h2>
+ <p>The accusers meant it as a charge. It is also the outline of Luke's Gospel, and Peter later uses nearly the same words to preach the good news, in Acts 10:37 (<a class="cite" data-src="rwp" data-line="12117" data-k="very words occur in the address of Peter">Robertson</a>).</p>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of places in the scene, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>Where in Jerusalem?</h3>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Pilate, view 1</div><div class="s">Herod the Great's palace</div><p>Josephus has a later governor take up quarters at the palace and set his judgment seat in front of it (<a class="cite" data-src="war" data-line="6556" data-k="Florus took up his quarters at the palace">Josephus, <i>War</i></a>). Edersheim: “the balance of probability is entirely in favour” (<a class="cite" data-src="elt" data-line="65384" data-k="speak with certainty, the balance of probability">Edersheim</a>). Farrar leans the same way (<a class="cite" data-src="farrar" data-line="20633" data-k="seems to have occupied an old palace of Herod">Farrar</a>). The evidence in the archive favors this view.</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Pilate, view 2</div><div class="s">The fortress Antonia</div><p>The garrison was there, beside the Temple. Tradition starts the Way of the Cross there (<a class="cite" data-src="godet2" data-line="15177" data-k="Tradition makes the Via Dolorosa begin">Godet</a>). Easton thinks it probable in one entry and names Herod's palace in another (<a class="cite" data-src="easton" data-line="10390" data-k="official residence when he was in Jerusalem">Easton</a>; <a class="cite" data-src="easton" data-line="13996" data-k="visit it he stayed in the palace of Herod the Great">Easton</a>).</p></div>
+  <div style="--k:var(--c1)"><div class="lbl">Herod Antipas</div><div class="s">The old Hasmonean palace</div><p>Plummer, Farrar, Godet and Edersheim all place him in the palace of the Maccabee kings (<a class="cite" data-src="plummer" data-line="38174" data-k="come up to keep the feast, and probably">Plummer</a>; <a class="cite" data-src="elt" data-line="7632" data-k="There Herod Antipas was when">Edersheim</a>). It stood by the bridge to the Temple (<a class="cite" data-src="war" data-line="6800" data-k="house of the Asamoneans">Josephus, <i>War</i></a>).</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>What does the new friendship mean?</h3>
+ <div class="cards" id="friends"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>The first Christians read this morning in a psalm a thousand years old</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 2:2 · David, c. 1000 BC</span><q>The kings of the earth take a stand, and the rulers take counsel together, against Yahweh, and against his Anointed</q></div>
+  <div class="mid"><div class="arrow">→</div>Acts 4:25–27 quotes it and names Herod and Pontius Pilate</div>
+  <div class="end"><span class="r">Luke 23:12</span><q>Herod and Pilate became friends with each other that very day</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:7 · c. 700 BC</span><q>As a sheep that before its shearers is silent, so he didn’t open his mouth.</q></div>
+  <div class="mid"><div class="arrow">→</div>Silence he chose</div>
+  <div class="end"><span class="r">Luke 23:9</span><q>He questioned him with many words, but he gave no answers.</q></div>
+ </div>
+ <p>“Anointed” is <i>Messiah</i> in Hebrew and <i>Christ</i> in Greek (<a class="cite" data-src="ps" data-line="197" data-k="anointed--Hebrew">JFB on the psalm</a>). It is the very word in the charge at 23:2.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Jesus' own words, coming true</h3>
+ <p>“He will be delivered up to the Gentiles, will be mocked” (<a class="cite" data-src="web" data-line="882">18:32</a>, <a href="64-third-passion-prediction.html">Scene 64</a>). Bede makes the link at verse 1 (<a class="cite" data-src="catena" data-line="7955" data-k="That the word of Jesus might be fulfilled">Catena</a>). He had also told his followers they would stand “before kings and governors” (<a class="cite" data-src="web" data-line="1009">21:12</a>). He goes first. <span class="flag">My observation</span></p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The council could not lawfully execute Jesus. They needed Rome, so they turned a religious charge into a political one.</li>
+  <li>They made three charges. The player knows the tax charge is a lie.</li>
+  <li>Pilate said, “I find no basis for a charge.” He will say it twice more.</li>
+  <li>He knew the right answer and tried to make it someone else's decision.</li>
+  <li>Herod Antipas, who had killed John, wanted a miracle for entertainment. Jesus said nothing to him at all.</li>
+  <li>Isaiah had written about 700 years earlier of a servant who “didn’t open his mouth.”</li>
+  <li>Two enemies became friends that day. The first Christians saw Psalm 2 in it.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 23:1–12, especially the council's power of execution, Pilate's title, the site of his headquarters, the force of “So you say,” and the robe.</li>
+  <li><b>From my own knowledge, not the archive:</b> the Caesarea inscription and the title “prefect”; that parts of Josephus' paragraph on Jesus are widely thought to have been touched up by Christian copyists; the wording of Acts 4, John 18 and the Old Testament passages marked “not yet in the index,” beyond what the sources say; the layout of the plan, which is schematic; the map coordinates.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="85-before-pilate-then-herod.md">Scene 85 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 85. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece: plan of Jerusalem ----------
+let h = `<path class="wall" d="M34,128 L196,122 L262,118 L262,86 L302,86 L302,104 L356,104 L356,236 L300,240 L262,306 L150,300 L60,262 L34,232 Z"/>`;
+h += `<path class="valley" d="M250,128 L246,190 L250,250 L256,296"/>`;
+h += `<line class="bridge" x1="222" y1="170" x2="292" y2="170"/>`;
+h += `<rect class="temple" x="290" y="112" width="60" height="120"/><rect class="bld" x="312" y="152" width="18" height="34"/><text class="b" x="320" y="212" text-anchor="middle">Temple</text>`;
+h += `<rect class="bld" id="bAnt" x="266" y="88" width="32" height="22"/><text x="282" y="78" text-anchor="middle">Antonia</text>`;
+h += `<rect class="bld" id="bPal" x="42" y="142" width="32" height="80"/><rect class="bld" x="42" y="132" width="9" height="12"/><rect class="bld" x="54" y="132" width="9" height="12"/><rect class="bld" x="66" y="132" width="9" height="12"/><text x="34" y="100">Herod the Great’s</text><text x="34" y="116">palace</text>`;
+h += `<rect class="bld" id="bHas" x="194" y="158" width="28" height="24"/><text x="192" y="136" text-anchor="middle">Herod Antipas</text><text class="mut" x="192" y="151" text-anchor="middle">Hasmonean palace</text>`;
+h += `<rect class="bld" id="bHp" x="170" y="236" width="22" height="18"/><text x="180" y="272" text-anchor="middle">high priest’s house</text>`;
+h += `<text class="mut" x="108" y="250" text-anchor="middle">Upper City</text><text class="mut" x="372" y="16" text-anchor="end">north ↑</text>`;
+h += `<g id="legs"></g><line class="pact" id="pact"/>`;
+h += `<g class="walk" id="walk">${[[-15,9],[-17,-3],[-8,17],[15,11],[16,-2]].map(p => `<circle class="grd" cx="${p[0]}" cy="${p[1]}" r="3.4"/>`).join("")}<circle class="robe" id="robeRing" r="12.5"/><circle class="jes" r="8.5"/></g>`;
+$("pic").innerHTML = h;
+
+const HP = [181, 232], HAS = [208, 184], GATE = {A: [90, 186], B: [264, 122]};
+const LEG = {
+ A: ["M181,232 Q140,200 90,186", "M90,186 Q150,160 208,184", "M208,184 Q150,208 90,186"],
+ B: ["M181,232 Q232,200 264,122", "M264,122 Q226,140 208,184", "M208,184 Q250,180 264,122"]
+};
+// each step: where the prisoner is, how many legs are drawn, which building is lit
+const AT = [
+ {at: "hp", legs: 0, lit: "bHp", say: "The whole company of them rose up."},
+ {at: "pil", legs: 1, lit: "pil", say: "“We found this man perverting the nation …”"},
+ {at: "pil", legs: 1, lit: "pil", say: "“I find no basis for a charge against this man.”"},
+ {at: "pil", legs: 1, lit: "pil", say: "He asked if the man was a Galilean."},
+ {at: "has", legs: 2, lit: "bHas", say: "He questioned him with many words, but he gave no answers."},
+ {at: "has", legs: 2, lit: "bHas", say: "Dressing him in luxurious clothing, they sent him back.", robe: 1},
+ {at: "pil", legs: 3, lit: "pil", say: "Herod and Pilate became friends with each other that very day.", robe: 1, pact: 1}
+];
+let site = "A", now = 0;
+function draw() {
+ const s = AT[now], g = GATE[site], pos = s.at === "hp" ? HP : s.at === "has" ? HAS : g;
+ $("walk").style.transform = `translate(${pos[0]}px,${pos[1]}px)`;
+ $("legs").innerHTML = LEG[site].map((d, i) => `<path class="leg ${i >= s.legs ? "off" : i === s.legs - 1 ? "now" : ""}" d="${d}"/>`).join("");
+ for (const id of ["bAnt", "bPal", "bHas", "bHp"]) $(id).classList.toggle("lit", id === (s.lit === "pil" ? (site === "A" ? "bPal" : "bAnt") : s.lit));
+ $("robeRing").classList.toggle("on", !!s.robe);
+ const p = $("pact"); p.classList.toggle("on", !!s.pact);
+ const a = site === "A" ? [74, 160] : [268, 108];
+ p.setAttribute("x1", a[0]); p.setAttribute("y1", a[1]); p.setAttribute("x2", site === "A" ? 194 : 212); p.setAttribute("y2", site === "A" ? 166 : 158);
+ $("say").textContent = s.say;
+ for (const k of ["A", "B"]) { $("site" + k).classList.toggle("on", k === site); $("site" + k).setAttribute("aria-pressed", k === site); }
+}
+Scene.stepper("steps", [
+ {t:"Verse 1", h:"The council sets out", p:`It is early; Edersheim guesses “about seven in the morning.” The whole council takes its prisoner through the streets to the governor.`, s:`<a class="cite" data-src="elt" data-line="65445" data-k="about seven in the morning">Edersheim</a> · <a class="cite" data-src="rwp" data-line="12043" data-k="The whole company (hapan">Robertson</a>`},
+ {t:"Verse 2", h:"Three political charges", p:`Pilate will not sentence a man without a charge. So they supply three: he misleads the nation, forbids Caesar's tax, and calls himself a king.`, s:`<a class="cite" data-src="elt" data-line="65451" data-k="while it was of the essence of Roman procedure">Edersheim</a> · <a class="cite" data-src="plummer" data-line="38049" data-k="Lk. is alone in giving clearly">Plummer</a>`},
+ {t:"Verses 3–4", h:"“I find no basis for a charge”", p:`Pilate asks one thing: “Are you the King of the Jews?” “So you say.” John records the longer talk behind this. Pilate is satisfied that Jesus is no threat to Caesar.`, s:`<a class="cite" data-src="farrar" data-line="20718" data-k="This conclusion, which sounds so">Farrar</a> · <a class="cite" data-src="godet2" data-line="15230" data-k="do with a rival of C">Godet</a>`},
+ {t:"Verses 5–7", h:"A word that opens a door", p:`They insist: he stirs up everyone, “beginning from Galilee.” Pilate hears a way out. Galilee belongs to Herod Antipas, and Herod is in town.`, s:`<a class="cite" data-src="rwp" data-line="12127" data-k="6. A Galilean">Robertson</a> · <a class="cite" data-src="catena" data-line="7967" data-k="purposely made mention of Galilee">Theophylact in the Catena</a>`},
+ {t:"Verses 8–10", h:"Herod asks, Jesus is silent", p:`Herod is delighted and hopes for a miracle. Question follows question. “He was silent and did nothing, for Herod's unbelief deserved not to see Him.” The priests shout accusations.`, s:`<a class="cite" data-src="catena" data-line="7983" data-k="deserved not to see Him">Ambrose in the Catena</a> · <a class="cite" data-src="rwp" data-line="12157" data-k="10. Stood (">Robertson</a>`},
+ {t:"Verse 11", h:"Dressed up as a king", p:`Slighted, Herod turns to mockery. He puts a splendid robe on Jesus, “probably a cast-off royal mantle of his own,” and sends him back, “a man to be laughed at, not to be feared or punished.”`, s:`<a class="cite" data-src="bruce" data-line="25655" data-k="probably a cast-off royal mantle">Bruce</a>`},
+ {t:"Verse 12", h:"Two enemies become friends", p:`Jesus stands before Pilate again, and nothing has been decided. The one result of the trip is a friendship between two rulers.`, s:`<a class="cite" data-src="bruce" data-line="25670" data-k="that the one posi-">Bruce</a>`}
+], i => { now = i; draw(); }, {unit:"Moment", next:"Next moment"});
+$("siteA").addEventListener("click", () => { site = "A"; draw(); });
+$("siteB").addEventListener("click", () => { site = "B"; draw(); });
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["2", "“We found”", "<i>heuramen</i>", `As if caught in the act (<a class="cite" data-src="rwp" data-line="12052" data-k="We found (heura">Robertson</a>). Pilate answers with the same verb: “I find no basis,” “a direct contradiction” (<a class="cite" data-src="farrar" data-line="20855" data-k="is a direct contradiction of that">Farrar</a>).`],
+ ["2", "“perverting”", "<i>diastrephonta</i>", `“To turn this way and that, distort, disturb.” <a class="cite" data-src="rwp" data-line="12056" data-k="Perverting our nation">Robertson</a>`],
+ ["3", "“So you say”", "<i>sy legeis</i>", `“A real affirmative” (<a class="cite" data-src="rwp" data-line="12086" data-k="A real affirmative as in">Robertson</a>). Calvin hears a guarded answer that John fills out (<a class="cite" data-src="calvin3" data-line="10816" data-k="Evangelists put down a doubtful reply">Calvin</a>).`],
+ ["4", "“no basis for a charge”", "<i>ouden aition</i>", `No ground for guilt. In Luke's Gospel it comes only in Pilate's three statements, at vv. 4, 14 and 22. <a class="cite" data-src="plummer" data-line="38121" data-k="is peculiar to Lk., and is always combined with a negative">Plummer</a>`],
+ ["5", "“He stirs up”", "<i>anaseiei</i>", `To shake up, “back and forth.” <a class="cite" data-src="rwp" data-line="12112" data-k="He stirred up the people">Robertson</a>`],
+ ["7", "“sent him”", "<i>anepempsen</i>", `A legal word for referring a case to another court. Verse 11 uses it for the return. <a class="cite" data-src="farrar" data-line="20742" data-k="The word used is technical">Farrar</a>`],
+ ["10", "“vehemently”", "<i>eutonōs</i>", `“At full stretch.” <a class="cite" data-src="plummer" data-line="38223" data-k="At full stretch, vehemently">Plummer</a>`],
+ ["11", "“humiliated him”", "<i>exouthenēsas</i>", `“To count as nothing … as zero” (<a class="cite" data-src="rwp" data-line="12169" data-k="11. Set him at nought">Robertson</a>). Henry: “To make nothing of him who made all things” (<a class="cite" data-src="henry" data-line="3013" data-k="To make nothing of him who made all things">Henry</a>).`]
+]);
+
+// ---------- Robe ----------
+Scene.rows("robe", [
+ ["White, the color of Jewish royalty", "Clarke, Barnes, Godet", `Pilate's Roman soldiers later used purple, Rome's royal color. <a class="cite" data-src="clarke" data-line="5538" data-k="It probably means a white robe">Clarke</a> · <a class="cite" data-src="barnes" data-line="7433" data-k="The Jewish kings wore a white robe">Barnes</a> · <a class="cite" data-src="godet2" data-line="15276" data-k="denotes not a purple garment">Godet</a>`],
+ ["Splendid, color unknown", "Plummer, Bruce", `The word means “gorgeous.” Commentators “vainly inquire” about the color. <a class="cite" data-src="plummer" data-line="38256" data-k="its colour, but its">Plummer</a> · <a class="cite" data-src="bruce" data-line="25655" data-k="probably a cast-off royal mantle">Bruce</a>`],
+ ["Purple", "Easton", `No reason given. <a class="cite" data-src="easton" data-line="14021" data-k="clad in a purple robe of mockery">Easton</a>`]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:`“This place” (v. 5). Pilate and Herod have both come for the feast. <a class="cite" data-src="farrar" data-line="20753" data-k="lived at Tiberias, and Pilate at Caesarea">Farrar</a>`, o:[10,4,"start"]},
+ {n:"Caesarea", lon:34.892, lat:32.500, r:`Pilate's headquarters on the coast. <a class="cite" data-src="easton" data-line="13981" data-k="His headquarters were at Caesarea">Easton</a>`, o:[10,4,"start"]},
+ {n:"Tiberias", lon:35.531, lat:32.794, r:`Herod's capital on the lake. <a class="cite" data-src="farrar" data-line="20753" data-k="lived at Tiberias, and Pilate at Caesarea">Farrar</a>`, o:[10,10,"start"]},
+ {n:"Nazareth", lon:35.297, lat:32.702, r:`Where Jesus grew up, in Herod's Galilee. <a class="cite" data-src="clarke" data-line="5526" data-k="The city of Nazareth, in which Christ had continued">Clarke</a>`, o:[-8,14,"end"]},
+ {n:"Capernaum", lon:35.575, lat:32.881, r:`His base in Galilee, also under Herod. <a class="cite" data-src="clarke" data-line="5526" data-k="The city of Nazareth, in which Christ had continued">Clarke</a>`, o:[8,-8,"start"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The judge himself says he is innocent.", `Calvin: “it was proper that he should first be condemned by the mouth of his judge, that it might afterwards be evident that he was condemned for the sake of others, and not for his own.” <a class="cite" data-src="calvin3" data-line="10855" data-k="was come to bear the punishment of our sins">Calvin</a>`],
+ ["He is a king, but not Caesar's rival.", `He doesn't deny the title. He lets Pilate say it. “He did not claim to be a king in the ordinary sense.” <a class="cite" data-src="plummer" data-line="38114" data-k="not claim to be a king in the ordinary sense">Plummer</a>`],
+ ["His silence is chosen.", `He “had a defense at hand, but voluntarily abstained from producing it.” <a class="cite" data-src="calvin3" data-line="10822" data-k="that he had a defense at hand">Calvin</a>`],
+ ["Hearing without following shuts a door.", `Gregory warns of people who “always praise what they hear, yet never follow what they praise.” Herod had liked to listen to John, too, and killed him. <a class="cite" data-src="catena" data-line="7985" data-k="always praise what they hear">Gregory in the Catena</a> · <a class="cite" data-src="farrar" data-line="20785" data-k="seems to have deteriorated">Farrar</a>`],
+ ["Passing the problem on is also a decision.", `Godet: “It was already a denial of justice to send Jesus to Herod after having acknowledged His innocence.” <a class="cite" data-src="godet2" data-line="15342" data-k="already a denial of justice to send Jesus">Godet</a>`]
+]);
+Scene.cards("friends", [
+ ["A pact against him", `Bede: Jews and Gentiles who differ in everything “agree together in persecuting Christians.” <a class="cite" data-src="catena" data-line="7997" data-k="agree together in persecuting Christians">Catena</a>`],
+ ["A sign of hope", `Ambrose: enemies “made friends by Jesus Christ” picture Israel and the nations at peace through his death. <a class="cite" data-src="catena" data-line="7995" data-k="who from enemies were made friends by Jesus Christ">Catena</a>`],
+ ["Less than it seems", `Plummer: “Both were willing to set Jesus free,” so they were hardly leagued to crush him. <a class="cite" data-src="plummer" data-line="38319" data-k="Both were willing to set Jesus">Plummer</a>`]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why didn't the council just execute him?", "They lacked the legal right, and they wanted Rome's sentence behind it.", `<a class="cite" data-src="plummer" data-line="37993" data-k="this time the Jews were deprived">Plummer</a> · <a class="cite" data-src="etemple" data-line="6921" data-k="would scarcely have restrained them from killing">Edersheim, <i>Temple</i></a>`],
+ ["Is “So you say” a yes or a no?", "Most read it as a yes: he is a king. John adds the rest of the answer, that his kingdom is not the kind Pilate means.", `<a class="cite" data-src="rwp" data-line="12086" data-k="A real affirmative as in">Robertson</a> · <a class="cite" data-src="calvin3" data-line="10816" data-k="Evangelists put down a doubtful reply">Calvin</a> · <a class="cite" data-src="tsk" data-line="2139" data-k="This was the most solemn mode of affirmation">TSK</a>`],
+ ["If Pilate thought he was innocent, why not let him go?", "He was afraid of a riot, and looked for someone else to decide.", `<a class="cite" data-src="calvin3" data-line="10858" data-k="from a dread of exciting a tumult">Calvin</a> · <a class="cite" data-src="jfb" data-line="2489" data-k="hoping thus to escape the dilemma">JFB</a>`],
+ ["Which Herod is this?", "Herod Antipas, ruler of Galilee, who beheaded John the Baptist. His father, Herod the Great, ruled when Jesus was born.", `<a class="cite" data-src="easton" data-line="1299" data-k="(1.) Herod Antipas, a son of Herod the Great">Easton</a>`],
+ ["Why didn't Jesus answer Herod?", "Herod wanted entertainment, not truth. He had already silenced John.", `<a class="cite" data-src="farrar" data-line="20792" data-k="motive than mean curiosity">Farrar</a> · <a class="cite" data-src="godet2" data-line="15269" data-k="words nor miracles for a man">Godet</a>`],
+ ["Did Herod find him guilty?", "No. He mocked him and sent him back. Pilate takes that as “not guilty” (v. 15).", `<a class="cite" data-src="plummer" data-line="38233" data-k="not suppose that Antipas formally pronounced">Plummer</a> · <a class="cite" data-src="farrar" data-line="20813" data-k="This involved a second distinct acquittal">Farrar</a>`],
+ ["Why don't the other Gospels mention Herod's part?", "They don't say. Luke seems to have had a source in Herod's household. Plummer: the account is “too circumstantially detailed to admit a doubt.”", `<a class="cite" data-src="plummer" data-line="38179" data-k="The transaction is too circumstantially detailed">Plummer</a>`]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["23:1–12", `Psalm 2:1–2<br><span class="src"><a class="cite" data-src="ps" data-line="113" data-k="## Psalm 2:1-2">Psalm 2</a></span>`, `Rulers against the Lord's Anointed. Henry: the trip to Herod was “for the more evident fulfilling of the scripture.” <a class="cite" data-src="henry" data-line="3013" data-k="for the more evident fulfilling of the scripture">Henry</a> · <a class="cite" data-src="ps" data-line="197" data-k="he here depicts it in its culminating aspect">JFB</a>`, "Fulfilled; stated in Acts 4"],
+ ["23:9", `Isaiah 53:7<br><span class="src"><a class="cite" data-src="isa" data-line="3840" data-k="## Isaiah 52:13-54:1">Isaiah 53</a></span>`, `Silent before his accusers. <a class="cite" data-src="calvin3" data-line="10846" data-k="thus was fulfilled the prediction of Isaiah">Calvin</a> · <a class="cite" data-src="farrar" data-line="20790" data-k="A murderer of the Prophets">Farrar</a>`, "Fulfilled"],
+ ["23:11", `Psalm 22:6–7<br><span class="src"><a class="cite" data-src="ps" data-line="620" data-k="## Psalm 22:1-23:5">Psalm 22</a></span>`, `“A reproach of men, and despised by the people. All those who see me mock me.” <a class="cite" data-src="tsk" data-line="2155" data-k="Ac 4:27,28; set.">TSK</a> Farrar adds Isaiah 53:3. <a class="cite" data-src="farrar" data-line="20806" data-k="He is despised and rejected of men">Farrar</a>`, "Fulfilled"],
+ ["23:2", "1 Kings 18:17", `King Ahab calls Elijah the troubler of Israel. A prophet is blamed for the rulers' harm. <a class="cite" data-src="plummer" data-line="38068" data-k="1 Kings xviii. 17, 18">Plummer</a> · <a class="cite" data-src="tsk" data-line="2137" data-k="perverting.; 5; 1Ki 18:17">TSK</a>`, "Pattern · not yet in the index"],
+ ["23:9", "Psalm 38:13–14", `The sufferer is like a mute man who doesn't open his mouth. <a class="cite" data-src="barnes" data-line="7421" data-k="Ps 38:13,14, 39:1,9">Barnes</a>`, "Pattern · not yet in the index"],
+ ["23:12", "Psalm 83:5–7", `Rival peoples make a pact against Israel. <a class="cite" data-src="henry" data-line="3013" data-k="were confederate against the Israel of God">Henry</a> · <a class="cite" data-src="barnes" data-line="7441" data-k="simply to oppose religion. Comp. Ps 83:5-7">Barnes</a>`, "Pattern · not yet in the index"],
+ ["23:8", "Judges 16:25", `“Fine sport thou expectedst, as the Philistines with Samson.” <a class="cite" data-src="jfb" data-line="2495" data-k="Fine sport thou expectedst">JFB</a>`, "Pattern · not yet in the index"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Check the charge sheet", "Three charges appear. The player pulls up saved moments (20:25, 22:51) and marks each one true, false or twisted."],
+ ["Follow the prisoner", "A map of the Upper City with the route of the morning. Each leg is a walk through a crowd preparing for the feast."],
+ ["Herod's questions", "The player, as Herod, can ask anything they like. Every question gets the same silence."],
+ ["Joanna's account", "The palace scene is told by a servant in a doorway, with Scene 28's Joanna card lit up."],
+ ["Psalm 2 card", "Place the psalm's words (“kings,” “rulers,” “his Anointed”) on the people in the scene."]
+]);
+
+Scene.sources("srcs", {
+ web:"The text", kjv:"The text", grc:"The text",
+ rwp:"Greek words; the charges",
+ plummer:"Who could execute; the sites; Joanna; the robe (exegesis only)",
+ godet2:"The change of charge; Herod; the robe (exegesis only)",
+ farrar:"Pilate's motives; the silence (exegesis only)",
+ bruce:"The robe; the reconciliation",
+ calvin3:"Innocence and silence",
+ henry:"Motives; Herod's curiosity; Psalm 2",
+ catena:"Bede, Theophylact, Ambrose, Gregory",
+ elt:"The hour; the sites; Roman procedure",
+ etemple:"Why the case went to Rome",
+ jos:"Pilate as governor; Jesus under Pilate",
+ war:"The governor's power; the palaces",
+ easton:"Pilate and Antipas",
+ ps:"Psalms 2 and 22", isa:"Isaiah 53"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

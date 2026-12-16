@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 79 breakdown: the Last Supper</title>
+<meta name="description" content="Luke 22:7–23: the man with the water jar, the upper room, and the Passover meal step by step. See where Luke's two cups fit, what the new covenant is, and how Christians have understood 'This is my body.'">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the Passover table from above, the four cups, and the Hallel psalms. */
+#pic .table{fill:light-dark(#d9bf8f,#4a3821);stroke:light-dark(#7a5c2c,#b5925a);stroke-width:1.5}
+#pic .cloth{fill:light-dark(#fffaf0,#332a1c)}
+#pic .body{stroke:light-dark(#a3916d,#85775b);stroke-width:13;stroke-linecap:round}
+#pic .head{fill:light-dark(#6f5f41,#cdbb92)}
+#pic .jes .body{stroke:color-mix(in srgb,var(--red) 60%,transparent)}
+#pic .jes .head{fill:var(--red)}
+#pic .hand{stroke:light-dark(#6f5f41,#cdbb92);stroke-width:3;stroke-linecap:round}
+#pic .dish{opacity:.5;transition:opacity .4s}
+#pic .dish.lit{opacity:1}
+#pic .dish.lit .ring{stroke:var(--red);stroke-width:2.5}
+#pic .ring{fill:light-dark(#f3ecdc,#221c14);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1}
+#pic .loaf{fill:light-dark(#d9a95c,#c99a55);stroke:light-dark(#6d4f22,#f0d39a)}
+#pic .lamb{fill:light-dark(#9a5a3c,#b97a58)}
+#pic .herb{fill:none;stroke:light-dark(#4d7a34,#9ccb7c);stroke-width:2.4;stroke-linecap:round}
+#pic .paste{fill:light-dark(#8a4a2b,#a8643f)}
+#pic .wine{fill:light-dark(#8c1c33,#d4546e)}
+#pic .cup{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#7a5c2c,#b5925a);stroke-width:1.6}
+#pic .cupg .fill{opacity:0;transition:opacity .4s}
+#pic .cupg.full .fill{opacity:1}
+#pic .cupg.full .cup{stroke:var(--red);stroke-width:2.4}
+#pic .cupg.drunk .cup{fill:light-dark(#e6d3b0,#4a3821)}
+#pic .meal{fill:light-dark(#e6d7b4,#362c1d)}
+#pic .meal.lit{fill:color-mix(in srgb,var(--c4) 45%,transparent)}
+#pic .pill rect{fill:light-dark(#fffaf0,#2c251b);stroke:var(--c1);stroke-width:1.4}
+#pic .pill text{font-weight:700;font-size:13px;fill:var(--c1)}
+#pic .pill.lit rect{fill:var(--red);stroke:var(--red)}
+#pic .pill.lit text{fill:light-dark(#fff,#1d1820)}
+#pic .pill.maybe rect{stroke-dasharray:3 3}
+#pic .ps rect{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .ps.sung rect{fill:color-mix(in srgb,var(--c3) 30%,transparent)}
+#pic .ps.lit rect{fill:color-mix(in srgb,var(--c3) 30%,transparent);stroke:var(--c3);stroke-width:2.5}
+#pic .big{font-size:15px;font-weight:700}
+#pic .sm{font-size:13.5px}
+#pic .src-l{font-weight:700;fill:var(--red)}
+#pic .src-c{font-weight:700;fill:var(--c3)}
+#pic .off{display:none}
+@media(prefers-reduced-motion:no-preference){#pic .pill{transition:transform .6s ease}}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 79 of 94</p>
+   <h1>The old meal of rescue becomes a new one</h1>
+   <p class="lede">For centuries Israel had eaten the Passover to remember the night God set them free. On the night before he dies, Jesus takes the bread and the cup of that meal and says: this is about me.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 22:7–23</dd>
+    <dt>Setting</dt><dd>Jerusalem: the streets, then a large, furnished upper room</dd>
+    <dt>People</dt><dd>Jesus, Peter and John, a man with a water jar, the owner of a house, and the twelve apostles, Judas among them</dd>
+    <dt>When</dt><dd>Thursday night of Passion week, AD 33 on this project's dating</dd>
+    <dt>Fulfills</dt><dd>Jeremiah 31:31–34 (the new covenant); Psalm 41:9, as John tells us; the pattern of Exodus 12 (the lamb) and Exodus 24:8 (the blood of the covenant)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The Passover meal step by step, with Luke's words placed beside the Jewish custom">
+    <div class="chips" id="fits" role="group" aria-label="Where do Luke's two cups fit? Compare four answers">
+     <button type="button" data-n="edersheim">Cups: Edersheim</button>
+     <button type="button" data-n="godet">Godet</button>
+     <button type="button" data-n="farrar">A third view</button>
+     <button type="button" data-n="plummer">Plummer</button>
+    </div>
+    <svg id="pic" viewBox="0 0 400 384" role="img" aria-label="Schematic. A low table seen from above, with thirteen people reclining around it and one end open for serving. On the table: lamb, unleavened bread, bitter herbs and a fruit paste. Below it, the four cups of the Passover in order with the meal between the second and third, and the six Hallel psalms, 113 to 118. Markers show where Luke 22 verses 17, 19 and 20 may fit."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Which day?</a><a href="#culture">The meal</a><a href="#cups">Two cups</a><a href="#geography">Geography</a><a href="#body">“This is my body”</a><a href="#theology">Theology</a><a href="#judas">The betrayer</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>Watch for “for you,” which Luke has twice, and “until,” which he also has twice. The WEB's “I have earnestly desired” is literally “with desire I have desired,” as in the KJV: a Hebrew way of speaking (<a class="cite" data-src="rwp" data-line="11564" data-k="With desire I have desired">Robertson</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>7</b>The day of unleavened bread came, on which the Passover must be sacrificed. <b>8</b>Jesus sent Peter and John, saying, “Go and prepare the Passover for us, that we may eat.” <b>9</b>They said to him, “Where do you want us to prepare?” <b>10</b>He said to them, “Behold, when you have entered into the city, a man carrying a pitcher of water will meet you. Follow him into the house which he enters. <b>11</b>Tell the master of the house, ‘The Teacher says to you, “Where is the guest room, where I may eat the Passover with my disciples?”’ <b>12</b>He will show you a large, furnished upper room. Make preparations there.” <b>13</b>They went, found things as Jesus had told them, and they prepared the Passover. <b>14</b>When the hour had come, he sat down with the twelve apostles. <b>15</b>He said to them, “I have earnestly desired to eat this Passover with you before I suffer, <b>16</b>for I tell you, I will no longer by any means eat of it until it is fulfilled in God’s Kingdom.” <b>17</b>He received a cup, and when he had given thanks, he said, “Take this and share it among yourselves, <b>18</b>for I tell you, I will not drink at all again from the fruit of the vine, until God’s Kingdom comes.” <b>19</b>He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.” <b>20</b>Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you. <b>21</b>But behold, the hand of him who betrays me is with me on the table. <b>22</b>The Son of Man indeed goes as it has been determined, but woe to that man through whom he is betrayed!” <b>23</b>They began to question among themselves which of them it was who would do this thing.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1045-L1061">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>7</b>Then came the day of unleavened bread, when the passover must be killed. <b>8</b>And he sent Peter and John, saying, Go and prepare us the passover, that we may eat. <b>9</b>And they said unto him, Where wilt thou that we prepare? <b>10</b>And he said unto them, Behold, when ye are entered into the city, there shall a man meet you, bearing a pitcher of water; follow him into the house where he entereth in. <b>11</b>And ye shall say unto the goodman of the house, The Master saith unto thee, Where is the guestchamber, where I shall eat the passover with my disciples? <b>12</b>And he shall shew you a large upper room furnished: there make ready. <b>13</b>And they went, and found as he had said unto them: and they made ready the passover. <b>14</b>And when the hour was come, he sat down, and the twelve apostles with him. <b>15</b>And he said unto them, With desire I have desired to eat this passover with you before I suffer: <b>16</b>For I say unto you, I will not any more eat thereof, until it be fulfilled in the kingdom of God. <b>17</b>And he took the cup, and gave thanks, and said, Take this, and divide it among yourselves: <b>18</b>For I say unto you, I will not drink of the fruit of the vine, until the kingdom of God shall come. <b>19</b>And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me. <b>20</b>Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you. <b>21</b>But, behold, the hand of him that betrayeth me is with me on the table. <b>22</b>And truly the Son of man goeth, as it was determined: but woe unto that man by whom he is betrayed! <b>23</b>And they began to enquire among themselves, which of them it was that should do this thing.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1045-L1061">Source text</a> · <a class="cite" data-src="grc" data-line="1045-L1061">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 7–9</div><h3>The errand</h3><p>The day has come. Jesus sends Peter and John to prepare. Only Luke gives their names (<a class="cite" data-src="plummer" data-line="36323" data-k="Lk. alone">Plummer</a>).</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 10–13</div><h3>The sign</h3><p>A man with a water jar leads them to a house, and a room is ready. “The correspondence was exact” (<a class="cite" data-src="plummer" data-line="36425" data-k="correspondence was exact">Plummer</a>).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 14–18</div><h3>The longing</h3><p>He has longed for this Passover. He will not eat it again until it is fulfilled in God's Kingdom. A cup goes round.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 19–20</div><h3>The gift</h3><p>Bread: “my body which is given for you.” A cup: “the new covenant in my blood.”</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 21–23</div><h3>The hand</h3><p>“The hand of him who betrays me is with me on the table.” They ask one another who it could be.</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Why a sign and not an address?</h3>
+   <p>Because Judas was listening. Cyril, long ago: Jesus “had not divulged either the house, or the man,” so that Judas could not betray him before the feast (<a class="cite" data-src="catena" data-line="7523" data-k="had not divulged">Catena</a>). Godet, Plummer and Edersheim say the same (<a class="cite" data-src="godet2" data-line="13521" data-k="He wishes the house">Godet</a>; <a class="cite" data-src="plummer" data-line="36332" data-k="Judas must">Plummer</a>; <a class="cite" data-src="elt" data-line="61195" data-k="neither the house">Edersheim</a>).</p></div>
+  <div><h3>The man who was easy to spot</h3>
+   <p>Carrying water was usually a job for women or servants, so a man with a water jar was “a very unusual sight” (<a class="cite" data-src="farrar" data-line="19686" data-k="very unusual sight">Farrar</a>; <a class="cite" data-src="plummer" data-line="36338" data-k="specially the work">Plummer</a>). Godet thinks instead of a custom: each father drew fresh water that evening to make the unleavened bread (<a class="cite" data-src="godet2" data-line="13529" data-k="The sign indicated">Godet</a>).</p></div>
+ </div>
+ <h3>The four actions are back</h3>
+ <div class="then">
+  <div><div class="lbl">Scene 34 · <a class="cite" data-src="web" data-line="452">Luke 9:16</a></div><div class="s">He <b>took</b> the five loaves… he <b>blessed</b> them, <b>broke</b> them, and <b>gave</b> them.</div></div>
+  <div><div class="lbl">This scene · <a class="cite" data-src="web" data-line="1057">Luke 22:19</a></div><div class="s">He <b>took</b> bread, and when he had <b>given thanks</b>, he <b>broke</b> and <b>gave</b> it to them.</div></div>
+  <div><div class="lbl">Scene 92, Emmaus · <a class="cite" data-src="web" data-line="1201">Luke 24:30</a></div><div class="s">He <b>took</b> the bread and <b>gave thanks</b>. <b>Breaking</b> it, he <b>gave</b> it to them.</div></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Everyone agrees on Thursday night. The question is the date</h2>
+ <p>Passover lambs were killed on the afternoon of 14 Nisan, the first month of the Jewish religious year. They were eaten that night, when 15 Nisan began. Matthew, Mark and Luke call this supper the Passover. John says that on Friday morning the priests had still to “eat the passover” (<a class="cite" data-src="farrar" data-line="23101" data-k="seems quite as dis">Farrar lists the texts</a>). How do the accounts fit together? All the writers below trust the Gospels. They answer differently.</p>
+ <div class="scrollx"><table class="stack"><thead><tr><th>View</th><th>Who</th><th>How it works</th><th>What others object</th></tr></thead><tbody id="days"></tbody></table></div>
+ <div class="two">
+  <div><h3>How this fits AD 33</h3>
+   <p>This project dates the crucifixion to AD 33. Evidence Unseen, following Harold Hoehner, says 14 Nisan fell on a Friday only in AD 27, 30, 33 and 36 (<a href="https://evidenceunseen.com/theology/historical-theology/dating-jesus-death-april-3-ad-33" target="_blank" rel="noopener">Dating Jesus' death</a>). On that count Jesus died on the afternoon the lambs were killed, and the supper came the evening before. The last four views allow for that; the first puts the Friday on 15 Nisan. <span class="flag">Evidence Unseen is not in the archive; matching the views to the year is my step</span></p></div>
+  <div><h3>What doesn't depend on the answer</h3>
+   <p>On every view Jesus called this meal “this Passover” and gave it “a Paschal character” (<a class="cite" data-src="farrar" data-line="23147" data-k="Paschal character">Farrar</a>). “Paschal” means “of the Passover.” Plummer says the question “cannot be conclusively solved with our present knowledge” (<a class="cite" data-src="plummer" data-line="36274" data-k="well-known difficulty">Plummer</a>).</p></div>
+ </div>
+ <h3>A city full of lambs</h3>
+ <div class="odds">
+  <div style="--k:var(--c2)"><div class="big">256,500</div><p>Passover lambs counted by the priests one year, according to Josephus (<a class="cite" data-src="war" data-line="13365" data-k="from the ninth"><i>War</i> 6</a>). Modern historians think his number much too high. <span class="flag">Modern view: Evidence Unseen, not the archive</span></p></div>
+  <div style="--k:var(--c3)"><div class="big">3 to 5 p.m.</div><p>“From the ninth hour till the eleventh”: when Josephus says the lambs were killed.</p></div>
+  <div style="--k:var(--c1)"><div class="big">10 to 20</div><p>People who shared one lamb. Jesus and the Twelve made thirteen (<a class="cite" data-src="etemple" data-line="5973" data-k="Each Paschal lamb">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>At this table, the food told the story</h2>
+ <div class="two">
+  <div><h3>Three things you had to explain</h3>
+   <p>Rabbi Gamaliel, Paul's teacher, said that nobody had really kept the Passover until three things were explained (<a class="cite" data-src="etemple" data-line="6406" data-k="Rabbi Gamaliel">Edersheim</a>):</p>
+   <dl class="kv"><dt>The lamb</dt><dd>God passed over the houses marked with its blood.</dd><dt>The unleavened bread</dt><dd>They left Egypt in such a hurry that the bread had no time to rise.</dd><dt>The bitter herbs</dt><dd>The Egyptians made their lives bitter.</dd></dl>
+   <p style="margin-top:1em">So everyone was ready to hear the food explained. Jesus explained it in a way nobody had heard before: “This is my body.” <span class="flag">This link is my observation</span></p></div>
+  <div><h3>“Why is this night different?”</h3>
+   <p>A son asked the question, and his father told the whole story, “beginning with our disgrace and ending with our glory” (<a class="cite" data-src="etemple" data-line="6490" data-k="The son asks">Edersheim</a>). God had planned for it in Egypt: “when your children ask you, ‘What do you mean by this service?’” (<a class="cite" data-src="exod" data-line="408" data-k="What do you mean">Exodus 12:26</a>).</p>
+   <h3>Lying down to eat</h3>
+   <p>In Egypt they ate “in haste,” dressed for the road (<a class="cite" data-src="exod" data-line="393" data-k="in haste">Exodus 12:11</a>). Now they lay on cushions around a low table. Slaves stood to eat; free people reclined (<a class="cite" data-src="etemple" data-line="6346" data-k="this leaning">Edersheim</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Four cups, even for the poorest</h3>
+   <p>The Law does not mention wine, but custom required at least four cups each, even if a poor man needed help from charity to buy them. The wine was red and mixed with water (<a class="cite" data-src="etemple" data-line="6366" data-k="use of wine">Edersheim</a>; <a class="cite" data-src="etemple" data-line="6427" data-k="Red wine">Edersheim</a>).</p></div>
+  <div><h3>How sure are we?</h3>
+   <p>The order shown at the top of this page comes from the Mishnah, the oldest written collection of Jewish rulings, as Edersheim explains it. It was written down after Jesus' time. Edersheim himself finds it “difficult to decide how much” was already fixed in Jesus' day (<a class="cite" data-src="elt" data-line="61710" data-k="difficult to decide">Edersheim</a>). Treat it as the likely shape of the evening, not a transcript.</p></div>
+ </div>
+</div></section>
+
+<section id="cups" class="band"><div class="wrap">
+ <h2>Luke has two cups, and some old copies have only one</h2>
+ <p>The Passover had four cups. Luke mentions one before the bread (v. 17) and one “after supper” (v. 20). The other accounts mention only one.</p>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Who</th><th>Cup of v. 17</th><th>Bread of v. 19</th><th>Cup of v. 20</th></tr></thead><tbody id="cuprows"></tbody></table></div>
+ <h3>The shorter and the longer text</h3>
+ <p>Nearly all the old copies have verses 19–20 as printed above. One Greek manuscript, known as D, and several Old Latin copies stop after “This is my body” (<a class="cite" data-src="bruce" data-line="24067" data-k="omitted in D">Bruce</a>). In them there is only one cup, and it comes before the bread. Which did Luke write?</p>
+ <div class="pair">
+  <div style="--k:var(--c4)"><div class="lbl">For the shorter text</div><div class="s">Someone added words from Paul</div>
+   <p>The extra words are very close to 1 Corinthians 11, so a scribe may have copied them from there. Westcott and Hort had “no moral doubt” of it (<a class="cite" data-src="plummer" data-line="36604" data-k="suspicious coincidence">quoted by Plummer</a>). J. Weiss and Wendt agreed (<a class="cite" data-src="bruce" data-line="24192" data-k="both">Bruce</a>). Plummer says this is the only way to escape the puzzle of the two cups (<a class="cite" data-src="plummer" data-line="36588" data-k="only way to">Plummer</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">For the longer text</div><div class="s">Nearly every copy has it</div>
+   <p>There is “overwhelming external evidence of almost all MSS. and Versions” (<a class="cite" data-src="plummer" data-line="36568" data-k="overwhelming external">Plummer</a>). Robertson calls the words “probably genuine,” and notes that without them the cup comes before the bread, which is strange too (<a class="cite" data-src="rwp" data-line="11602" data-k="probably genuine">Robertson</a>; <a class="cite" data-src="rwp" data-line="11617" data-k="if">Robertson</a>). Most editions today print them. <span class="flag">Last sentence not from the archive</span></p></div>
+ </div>
+ <p style="margin-top:1em">Little depends on it. “Do this” and “the new covenant in my blood” are in 1 Corinthians 11 either way, and Paul said he had received them from the Lord (<a class="cite" data-src="godet2" data-line="13970" data-k="received of the Lord">Godet</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From a night in Egypt to a room in Jerusalem</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Rameses in Egypt, Mount Sinai and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn, and the dashed line only joins the three places: it is not the route Israel walked. The sites of Rameses and Sinai are debated; the usual ones are shown. <span class="flag">Coordinates not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <h3>In and around the city</h3>
+ <div class="cards">
+  <div class="card"><h3>Bethany</h3><p>A village “about 2 miles east of Jerusalem” (<a class="cite" data-src="easton" data-line="2227" data-k="south-eastern slope">Easton</a>). Jesus “probably stayed at Bethany during the day” (<a class="cite" data-src="jfb" data-line="2430" data-k="stayed at Bethany">JFB</a>).</p></div>
+  <div class="card"><h3>The Temple</h3><p>The lambs could be killed only here (<a class="cite" data-src="deut" data-line="534" data-k="Deuteronomy 16:1-6">Deuteronomy 16:5–6</a>). On Edersheim's view Peter and John stood in the Priests' Court while the Levites sang and priests passed the blood along in bowls of gold and silver (<a class="cite" data-src="elt" data-line="61379" data-k="Peter and John">Edersheim</a>; <a class="cite" data-src="etemple" data-line="6010" data-k="most impressive">Edersheim</a>).</p></div>
+  <div class="card"><h3>The room</h3><p>Nobody knows which house. Edersheim and Farrar suggest the home of Mark's family (<a class="cite" data-src="elt" data-line="61282" data-k="seems most likely">Edersheim</a>; <a class="cite" data-src="farrar" data-line="19692" data-k="Evangelist St Mark">Farrar</a>). Visitors today are shown a room on Mount Zion, from a later tradition. <span class="flag">Last sentence not from the archive</span></p></div>
+  <div class="card"><h3>A word from Bethlehem</h3><p>“Guest room” is <i>katalyma</i>, the word for the “inn” with no space for Mary and Joseph (2:7). Edersheim: he who was born in a <i>katalyma</i> “was content to ask for His last Meal in a Katalyma.” The owner gave him the best room upstairs (<a class="cite" data-src="elt" data-line="61222" data-k="content to ask">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="body" class="band"><div class="wrap">
+ <h2>“This is my body”: Christians agree on the gift and differ on the “is”</h2>
+ <p>All four groups below agree that Jesus commanded this meal and that it points to his death for us. They differ on how he is present in it. Each view is put as its own people would put it. This page does not choose between them.</p>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c1)"><h3>Catholic</h3><p><b>The bread and wine truly become Christ's body and blood.</b> What they are changes; what you see and taste does not. The word for this is <i>transubstantiation</i>. Catholics point to Church Fathers such as Gregory of Nyssa: after it is consecrated the bread “is, and it is called, the Body of Christ” (<a class="cite" data-src="catena" data-line="7553" data-k="common bread">Catena</a>), and Cyril: “since He is the Truth, He lies not” (<a class="cite" data-src="catena" data-line="7555" data-k="He lies not">Catena</a>). Eastern Orthodox Christians also believe the bread and wine become his body and blood.</p></div>
+  <div class="card" style="--k:var(--c2)"><h3>Lutheran</h3><p><b>The bread stays bread, and Christ's true body is really given with it.</b> Martin Luther held firmly to the word “is.” The archive has only a summary by an opponent, Calvin: the bread is called body “because under it and along with it the body is received” (<a class="cite" data-src="calvin3" data-line="8113" data-k="bread is called body">Calvin</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><h3>Reformed</h3><p><b>The bread is a sign, but not an empty one.</b> Christ is in heaven, and by the Holy Spirit those who believe are truly fed by him. John Calvin: they “are actually made partakers of his flesh and blood” (<a class="cite" data-src="calvin3" data-line="8125" data-k="empty or unmeaning">Calvin</a>). Presbyterian and Reformed churches hold this, and many Anglicans. Edersheim is close to it (<a class="cite" data-src="elt" data-line="62458" data-k="conveys to the soul">Edersheim</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>Memorial</h3><p><b>“Is” means “stands for,”</b> as in “I am the door.” The meal remembers and proclaims his death. Zwingli taught this, and many Baptist and evangelical churches do. Clarke says the cup “signifies the blood of the new covenant” (<a class="cite" data-src="clarke" data-line="5274" data-k="signifies the blood">Clarke</a>). Godet finds the wording points to a symbol, yet would “leave to God the secret of what He gives us” (<a class="cite" data-src="godet2" data-line="13834" data-k="purely">Godet</a>; <a class="cite" data-src="godet2" data-line="14013" data-k="leave">Godet</a>).</p></div>
+ </div>
+ <p class="src" style="margin-top:14px"><span class="flag">Not from the archive: the names of Luther and Zwingli, which churches hold each view today, the Orthodox note, and the short definitions of the Catholic and Lutheran views</span></p>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="judas" class="band"><div class="wrap">
+ <h2>It was planned, and it was still Judas's fault</h2>
+ <div class="two">
+  <div><h3>Two truths in one sentence</h3>
+   <p>“The Son of Man indeed goes as it has been determined, but woe to that man through whom he is betrayed!” Calvin: God's plan to save the world “does not at all interfere with Judas being a wicked traitor” (<a class="cite" data-src="calvin3" data-line="7795" data-k="determination that the world">Calvin</a>). Plummer: God's knowing it “does not destroy the freedom or responsibility of Judas” (<a class="cite" data-src="plummer" data-line="36803" data-k="from all eternity">Plummer</a>).</p>
+   <p>Christians explain differently how both can be true. Calvin says God decreed it, and argues against those who say only that God foresaw it (<a class="cite" data-src="calvin3" data-line="7812" data-k="endeavor to avoid">Calvin</a>).</p></div>
+  <div><h3>Did Judas share the bread and the cup?</h3>
+   <p><b>Yes,</b> if Luke tells it in order: Henry, Godet, Chrysostom (<a class="cite" data-src="henry" data-line="2880" data-k="Judas did receive">Henry</a>; <a class="cite" data-src="godet2" data-line="14032" data-k="this form used by Luke">Godet</a>; <a class="cite" data-src="catena" data-line="7587" data-k="partaking of the mystery">Catena</a>). <b>No,</b> says Edersheim: in John, Judas leaves early in the meal (<a class="cite" data-src="etemple" data-line="6551" data-k="as Judas">Edersheim</a>). <b>We can't be certain,</b> say Plummer and Farrar (<a class="cite" data-src="plummer" data-line="36761" data-k="proper place">Plummer</a>; <a class="cite" data-src="farrar" data-line="19863" data-k="Whether Judas actually">Farrar</a>).</p>
+   <p>Luke does not say that anyone suspected him. Each of them wondered, “Is it I?” (<a class="cite" data-src="henry" data-line="2880" data-k="Is it I">Henry</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Jeremiah promised a new covenant. Jesus lifts the cup</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Exodus 24:8 · Sinai, c. 1446 BC</span><q>Look, this is the blood of the covenant, which Yahweh has made with you</q></div>
+  <div class="mid"><div class="arrow">→</div>Moses sprinkles the people with the blood of animals, and the first covenant is sealed (<a class="cite" data-src="exod" data-line="3253" data-k="Exodus 24:8">Exodus</a>). Israel broke it (Jeremiah 31:32)</div>
+  <div class="end"><span class="r">Jeremiah 31:31, 34 · c. 627–586 BC</span><q>I will make a new covenant… I will forgive their iniquity, and I will remember their sin no more</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Jeremiah 31 · about six centuries before</span><q>Behold, the days come</q></div>
+  <div class="mid"><div class="arrow">→</div>The promise (<a class="cite" data-src="jer" data-line="925" data-k="Jeremiah 31:31-34">Jeremiah</a>) is kept through Jesus' own blood. JFB adds that its fulfillment for the whole nation of Israel is still to come (<a class="cite" data-src="jer" data-line="1010" data-k="literal Israel">JFB on Jeremiah</a>)</div>
+  <div class="end"><span class="r">Luke 22:20</span><q>This cup is the new covenant in my blood, which is poured out for you.</q></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>What Jesus foretells here</h3>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Said</th><th>Prediction</th><th>Fulfilled</th></tr></thead><tbody id="preds"></tbody></table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus knew what was coming, and he wanted to be at this table with his friends.</li>
+  <li>The Passover remembered the night God rescued Israel from slavery through the blood of a lamb. Jesus is the true Passover Lamb.</li>
+  <li>He took, gave thanks, broke and gave, as with the five thousand. This time he says, “This is my body which is given for you.” Christians differ on how he is present in the bread.</li>
+  <li>Through Jeremiah God had promised a new covenant, with sins forgiven. Jesus says it comes in his blood.</li>
+  <li>“Do this in memory of me.” Christians have kept this meal ever since, and they look forward to the feast in God's Kingdom.</li>
+  <li>The betrayer was close enough to share the table. That did not break God's plan, and Judas was still responsible.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <p class="src">Outside the archive: Evidence Unseen, <a href="https://evidenceunseen.com/bible-difficulties-2/nt-difficulties/john-acts/jn-131-does-john-contradict-the-synoptics-regarding-the-passover-meal/" target="_blank" rel="noopener">on the Passover in John and the other Gospels</a> and <a href="https://evidenceunseen.com/theology/historical-theology/dating-jesus-death-april-3-ad-33" target="_blank" rel="noopener">on the date of Jesus' death</a>.</p>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 22:7–23, especially which parts of the Passover order are older than AD 70, the day of the meal, the longer text of verses 19–20, and which cups are meant.</li>
+  <li><b>From my own knowledge, not the archive:</b> Luther, Zwingli and the churches named under each view, with the short definitions of the Catholic and Lutheran views; that most editions today print the longer text; the room shown on Mount Zion; matching the views of the date to AD 33; the link between explaining the food and “This is my body”; the caution about turning the Supper into a game mechanic; the map coordinates.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="79-the-last-supper.md">Scene 79 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 79. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece ----------
+// Thirteen places: [head x, head y, feet x, feet y, hand x, hand y, name]
+const SEATS = [
+ [112,80,102,48,118,94,"John"],[160,80,150,48,166,94,"Jesus"],[208,80,198,48,214,94,"Judas"],[256,80,246,48,262,94],[304,80,296,48,306,94],
+ [336,100,366,78,322,106],[340,130,374,130,324,130],[336,160,366,182,322,154],
+ [304,180,296,212,306,166],[256,180,246,212,262,166],[208,180,198,212,214,166],[160,180,150,212,166,166],[112,180,102,212,118,166,"Peter"]
+];
+const CUPX = [44,130,268,356];
+const cup = (x, i) => `<g class="cupg" id="cup${i}" transform="translate(${x},284)"><path class="cup" d="M-15 -18 L15 -18 Q15 4 3 6 L3 14 L11 18 L-11 18 L-3 14 L-3 6 Q-15 4 -15 -18 Z"/><path class="fill wine" d="M-13 -12 L13 -12 Q12 2 0 4 Q-12 2 -13 -12 Z"/></g><text class="sm" x="${x}" y="318" text-anchor="middle">${["first","second","third","fourth"][i]}</text>`;
+const pill = v => `<g class="pill" id="p${v}"><rect x="-20" y="-10" width="40" height="20" rx="10"/><text x="0" y="4.5" text-anchor="middle">v. ${v}</text></g>`;
+
+$("pic").innerHTML = `
+ <text class="big" id="cap" x="10" y="20"></text>
+ <text class="sm" id="from" x="390" y="20" text-anchor="end"></text>
+ <rect class="table" x="92" y="92" width="234" height="76" rx="14"/>
+ <rect class="cloth" x="150" y="97" width="170" height="66" rx="10"/>
+ <text class="sm" x="44" y="126" text-anchor="middle">open end,</text><text class="sm" x="44" y="141" text-anchor="middle">for serving</text>
+ ${SEATS.map(s => `<g class="${s[6] === "Jesus" ? "jes" : ""}"><line class="body" x1="${s[0]}" y1="${s[1]}" x2="${s[2]}" y2="${s[3]}"/><circle class="head" cx="${s[0]}" cy="${s[1]}" r="7"/></g>`).join("")}
+ <g id="hands" class="off">${SEATS.map(s => `<line class="hand" x1="${s[0]}" y1="${s[1]}" x2="${s[4]}" y2="${s[5]}"/>`).join("")}</g>
+ <g id="names"><text class="sm" x="100" y="38" text-anchor="middle">John</text><text class="sm" x="148" y="38" text-anchor="middle" style="font-weight:700">Jesus</text><text class="sm" x="197" y="38" text-anchor="middle">Judas</text><text class="sm" x="72" y="210" text-anchor="middle">Peter</text></g>
+ <g class="dish" id="d-lamb"><circle class="ring" cx="174" cy="125" r="15"/><path class="lamb" d="M164 127 Q166 117 177 118 Q186 119 184 127 Q180 133 170 132 Z"/><text class="sm" x="174" y="155" text-anchor="middle">lamb</text></g>
+ <g class="dish" id="d-bread"><circle class="ring" cx="214" cy="125" r="15"/><g id="whole"><circle class="loaf" cx="214" cy="125" r="10"/></g><g id="broken" class="off"><path class="loaf" d="M211 115 A10 10 0 0 0 211 135 L213 129 L209 124 Z"/><path class="loaf" d="M218 115 A10 10 0 0 1 218 135 L216 129 L220 123 Z"/></g><text class="sm" x="214" y="155" text-anchor="middle">bread</text></g>
+ <g class="dish" id="d-herb"><circle class="ring" cx="254" cy="125" r="15"/><path class="herb" d="M248 131 Q250 121 246 117 M254 132 L254 116 M260 131 Q258 121 262 117"/><text class="sm" x="254" y="155" text-anchor="middle">herbs</text></g>
+ <g class="dish" id="d-paste"><circle class="ring" cx="294" cy="125" r="15"/><circle class="paste" cx="294" cy="125" r="9"/><text class="sm" x="294" y="155" text-anchor="middle">paste</text></g>
+ <rect class="meal" id="meal" x="158" y="270" width="82" height="28" rx="5"/><text class="sm" x="199" y="288" text-anchor="middle">the meal</text>
+ ${CUPX.map(cup).join("")}
+ ${pill(17)}${pill(19)}${pill(20)}
+ <text class="sm" x="22" y="342">The Hallel, psalms of praise</text>
+ ${[113,114,115,116,117,118].map((n, i) => `<g class="ps" id="ps${n}"><rect x="${22 + i * 60}" y="350" width="55" height="24" rx="4"/><text class="sm" x="${49.5 + i * 60}" y="366.5" text-anchor="middle">${n}</text></g>`).join("")}`;
+
+const tog = (id, cls, on) => $(id).classList.toggle(cls, !!on);
+// Where each writer puts verses 17, 19 and 20 along the row of cups
+const FITS = {
+ edersheim: {at:{17:44, 19:222, 20:268}, h:"First cup, then the third", p:`The usual view. The cup of verse 17 is the first of the evening. The bread comes after the meal, as the last piece of unleavened bread. The cup of verse 20 is the third, called “the cup of blessing.” <a class="cite" data-src="etemple" data-line="6461" data-k="in all">Edersheim</a> · <a class="cite" data-src="elt" data-line="62431" data-k="Breaking of Bread">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6586" data-k="reasonable doubt">Edersheim</a>`},
+ godet: {at:{17:44, 19:176, 20:268}, h:"First and third, with the bread earlier", p:`Godet places the same two cups. But he puts the bread at the point where the father of the house broke it, as the meal began, so that “a certain interval” passed before the cup. <a class="cite" data-src="godet2" data-line="13754" data-k="passed the first cup">Godet</a> · <a class="cite" data-src="godet2" data-line="13796" data-k="time when the Holy Supper">Godet</a> · <a class="cite" data-src="godet2" data-line="13856" data-k="certain interval">Godet</a> · <a class="cite" data-src="godet2" data-line="13865" data-k="third of the">Godet</a>`},
+ farrar: {at:{17:268, 19:312, 20:356}, h:"Third cup, then the fourth", p:`Farrar reports this view without adopting it. The cup of verse 17 has been supposed to be the third, and the cup of the new covenant the fourth. He calls such matches “somewhat precarious.” <a class="cite" data-src="farrar" data-line="19800" data-k="supposed to be the third">Farrar</a>`},
+ plummer: {at:{17:130, 19:199, 20:268}, maybe:true, h:"We can't be sure", p:`We do not know exactly how the Passover was kept then, or how closely Jesus followed it on so unusual a night. Plummer calls every attempt to number these cups “very precarious.” <a class="cite" data-src="plummer" data-line="36490" data-k="what the paschal ritual">Plummer</a> · <a class="cite" data-src="plummer" data-line="36495" data-k="very precarious">Plummer</a>`}
+};
+function place(f) {
+ for (const v of [17, 19, 20]) { $("p" + v).style.transform = `translate(${f.at[v]}px,247px)`; tog("p" + v, "maybe", f.maybe); }
+}
+// cups: how many are drunk; full: the cup now in use; d: dishes; ps: psalms being sung
+const VIEW = [
+ {cap:"The table is set", luke:1, cups:0, d:["lamb","bread","herb","paste"], names:1},
+ {cap:"The first cup", luke:1, cups:0, full:0, v:17},
+ {cap:"Washing, and bitter herbs", cups:1, d:["herb"]},
+ {cap:"The second cup is filled", cups:1, full:1},
+ {cap:"The first psalms", cups:2, ps:[113,114]},
+ {cap:"Bread, herbs and paste", cups:2, d:["bread","herb","paste"], broken:1, names:1},
+ {cap:"The lamb", cups:2, d:["lamb"], meal:1, broken:1},
+ {cap:"“This is my body”", luke:1, cups:2, d:["bread"], broken:1, v:19},
+ {cap:"The cup after supper", luke:1, cups:2, full:2, broken:1, v:20},
+ {cap:"Whose hand?", luke:1, cups:3, broken:1, hands:1},
+ {cap:"The last psalms", cups:3, full:3, ps:[115,116,117,118], broken:1}
+];
+function draw(i) {
+ const s = VIEW[i];
+ document.querySelectorAll("#fits button").forEach(b => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
+ place(FITS.edersheim);
+ $("cap").textContent = s.cap;
+ $("from").textContent = s.luke ? "Luke tells us" : "Jewish custom";
+ $("from").setAttribute("class", "sm " + (s.luke ? "src-l" : "src-c"));
+ for (const k of ["lamb","bread","herb","paste"]) tog("d-" + k, "lit", s.d && s.d.includes(k));
+ for (let c = 0; c < 4; c++) { tog("cup" + c, "full", s.full === c); tog("cup" + c, "drunk", c < s.cups); }
+ for (let n = 113; n <= 118; n++) { tog("ps" + n, "lit", s.ps && s.ps.includes(n)); tog("ps" + n, "sung", i > 4 && n < 115); }
+ for (const v of [17, 19, 20]) tog("p" + v, "lit", s.v === v);
+ tog("whole", "off", s.broken); tog("broken", "off", !s.broken);
+ tog("meal", "lit", s.meal); tog("hands", "off", !s.hands); tog("names", "off", !s.names);
+}
+const steps = Scene.stepper("steps", [
+ {t:"Verses 13–14", h:"“He sat down with the twelve apostles”", p:`Literally, he <i>reclined</i>. The names show where Edersheim thinks four of them lay, working from John's Gospel; Luke does not say. Luke names only bread and cups. The rest is what a Passover table held, and no Gospel mentions the lamb on it.`, s:`<a class="cite" data-src="rwp" data-line="11561" data-k="Reclined">Robertson</a> · <a class="cite" data-src="elt" data-line="61786" data-k="John occupied the place">Edersheim</a> · <a class="cite" data-src="farrar" data-line="23179" data-k="about the Lamb">Farrar</a>`},
+ {t:"Verses 15–18", h:"“I have earnestly desired to eat this Passover with you”", p:`The head of the company began with thanks over a cup: “Blessed art Thou… who has created the fruit of the vine!” Jesus gives thanks, passes the cup round, and speaks of “the fruit of the vine.” He will not drink it again until God's Kingdom comes.`, s:`<a class="cite" data-src="etemple" data-line="6437" data-k="first cup of wine">Edersheim</a> · <a class="cite" data-src="plummer" data-line="36460" data-k="intensity of the suffering">Plummer</a> · <a class="cite" data-src="farrar" data-line="19810" data-k="Jewish benediction">Farrar</a>`},
+ {t:"Custom", h:"Clean hands, bitter herbs", p:`The head of the company washed his hands. Edersheim thinks this is when Jesus washed the disciples' feet instead (John 13). Then bitter herbs were dipped in salt water and eaten, for the bitter years in Egypt.`, s:`<a class="cite" data-src="etemple" data-line="6458" data-k="self-humiliation">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6476" data-k="Paschal table was brought">Edersheim</a>`},
+ {t:"Custom", h:"“Why is this night distinguished from all other nights?”", p:`The second cup was filled, and the youngest asked the question. The answer was the whole story: Abraham's family, slavery, the lamb, the way out. “Every man is bound to look upon himself not otherwise than if he had himself come forth out of Egypt.”`, s:`<a class="cite" data-src="etemple" data-line="6490" data-k="The son asks">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6514" data-k="From generation to generation">Edersheim</a>`},
+ {t:"Custom", h:"“When Israel went out of Egypt”", p:`They sang Psalms 113 and 114, the first part of the Hallel (“praise”). The Levites had sung the same psalms that afternoon while the lambs were killed. Then the second cup was drunk.`, s:`<a class="cite" data-src="etemple" data-line="6524" data-k="first part of">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6039" data-k="When Israel went out">Edersheim</a>`},
+ {t:"Custom", h:"The broken bread and the dipped piece", p:`A flat cake of bread without yeast was broken: “the bread of poverty.” Pieces were dipped with bitter herbs in a sweet paste and handed round. Edersheim thinks this was the piece Jesus gave to Judas in John 13.`, s:`<a class="cite" data-src="etemple" data-line="6534" data-k="bread">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6544" data-k="Pieces of the broken">Edersheim</a>`},
+ {t:"Custom", h:"The lamb, whole and roasted", p:`The lamb was roasted with no bone broken, and nothing was to be eaten after it. Did Jesus and the Twelve eat a lamb that night? Edersheim is sure of it. Plummer thinks “perhaps there was none.” Either way, the true Lamb was at the table.`, s:`<a class="cite" data-src="etemple" data-line="6290" data-k="not a bone">Edersheim</a> · <a class="cite" data-src="etemple" data-line="6560" data-k="Paschal Supper itself">Edersheim</a> · <a class="cite" data-src="plummer" data-line="36385" data-k="any mention of a lamb">Plummer</a> · <a class="cite" data-src="etemple" data-line="6136" data-k="true Passover Lamb">Edersheim</a>`},
+ {t:"Verse 19", h:"“This is my body which is given for you”", p:`He took bread, gave thanks, broke it and gave it: the four actions of Scene 34. Then came words no one had ever said at a Passover. “Do this in memory of me” means “keep on doing this.”`, s:`<a class="cite" data-src="rwp" data-line="11608" data-k="keep on doing">Robertson</a> · <a class="cite" data-src="plummer" data-line="36683" data-k="calling to mind">Plummer</a> · <a class="cite" data-src="elt" data-line="62431" data-k="Breaking of Bread">Edersheim</a>`},
+ {t:"Verse 20", h:"“The new covenant in my blood”", p:`The third cup came after supper, and Jews called it “the cup of blessing,” as Paul does. Most who number the cups say this is the one. Use the buttons above the picture to see who places the cups where.`, s:`<a class="cite" data-src="etemple" data-line="6585" data-k="third cup was drunk">Edersheim</a> · <a class="cite" data-src="godet2" data-line="13865" data-k="third of the">Godet</a> · <a class="cite" data-src="plummer" data-line="36495" data-k="very precarious">Plummer's caution</a>`},
+ {t:"Verses 21–23", h:"“The hand of him who betrays me is with me on the table”", p:`“They all had their hands on the table. Whose hand was it?” Luke puts this after the cup; Matthew and Mark put it before the bread. They do not point at anyone. They start to ask which of them it could be.`, s:`<a class="cite" data-src="rwp" data-line="11653" data-k="hands on the table">Robertson</a> · <a class="cite" data-src="plummer" data-line="36433" data-k="declaration that one">Plummer</a>`},
+ {t:"Custom", h:"The fourth cup, and a hymn", p:`The evening ended with the fourth cup and Psalms 115–118. Matthew and Mark say they sang a hymn before going out, and it was probably this. Its words include “The stone which the builders rejected” and “Blessed is he who comes.”`, s:`<a class="cite" data-src="etemple" data-line="6596" data-k="fourth cup">Edersheim</a> · <a class="cite" data-src="elt" data-line="63720" data-k="The hymn">Edersheim</a> · <a class="cite" data-src="ps" data-line="3864" data-k="Psalm 118:22">Psalm 118:22</a> · <a class="cite" data-src="ps" data-line="3956" data-k="Psalm 118:26">118:26</a>`}
+], draw, {unit:"Moment", prev:"Back", next:"Next"});
+
+document.querySelectorAll("#fits button").forEach(b => b.addEventListener("click", () => {
+ const f = FITS[b.dataset.n];
+ document.querySelectorAll("#fits button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
+ place(f);
+ for (const v of [17, 19, 20]) tog("p" + v, "lit", true);
+ for (let c = 0; c < 4; c++) { tog("cup" + c, "full", !f.maybe && (f.at[17] === CUPX[c] || f.at[20] === CUPX[c])); tog("cup" + c, "drunk", false); }
+ for (const k of ["lamb","bread","herb","paste"]) tog("d-" + k, "lit", false);
+ for (let n = 113; n <= 118; n++) { tog("ps" + n, "lit", false); tog("ps" + n, "sung", false); }
+ tog("meal", "lit", false); tog("hands", "off", true); tog("names", "off", true);
+ $("cap").textContent = "Where do the cups fit?"; $("from").textContent = "";
+ steps.custom("Where do Luke's two cups fit?", f.h, f.p);
+}));
+
+// ---------- Which day ----------
+const EU = `<a href="https://evidenceunseen.com/bible-difficulties-2/nt-difficulties/john-acts/jn-131-does-john-contradict-the-synoptics-regarding-the-passover-meal/" target="_blank" rel="noopener">Evidence Unseen</a>`;
+Scene.rows("days", [
+ [`<b>It was the regular Passover meal.</b> John agrees when read rightly`, `<a class="cite" data-src="etemple" data-line="10640" data-k="very night">Edersheim</a>; <a class="cite" data-src="rwp" data-line="11517" data-k="Synoptics">Robertson</a>; <a class="cite" data-src="catena" data-line="7499" data-k="fifteenth">Bede</a>`, `“Passover” can also mean the other offerings of the week. Being unclean lasted only until evening, so it would not have kept the priests from a supper that night (<a class="cite" data-src="etemple" data-line="10912" data-k="judgment-hall">Edersheim</a>)`, `That Friday had trials, executions and buying, like a common day (<a class="cite" data-src="farrar" data-line="23166" data-k="occupations of the Friday">Farrar</a>)`],
+ [`<b>Jesus kept the Passover a day early,</b> knowing he would be dead by the usual hour`, `<a class="cite" data-src="plummer" data-line="36286" data-k="more easy to believe">Plummer</a>; <a class="cite" data-src="godet2" data-line="13567" data-k="necessity">Godet</a>`, `Jesus was “dying or dead upon the cross” when the lambs were killed (<a class="cite" data-src="plummer" data-line="36294" data-k="twenty hours">Plummer</a>)`, `No lamb could be offered in the Temple on another day (<a class="cite" data-src="etemple" data-line="6624" data-k="conclusive answer">Edersheim</a>). Plummer answers that perhaps there was no lamb; Godet, that it was prepared privately (<a class="cite" data-src="godet2" data-line="13735" data-k="nothing to prevent">Godet</a>)`],
+ [`<b>It was not the Jewish Passover meal,</b> but a new one to replace it`, `<a class="cite" data-src="farrar" data-line="23143" data-k="not the ordinary Jewish">Farrar</a>`, `No Gospel mentions a lamb at the table (<a class="cite" data-src="farrar" data-line="23179" data-k="about the Lamb">Farrar</a>)`, `Read plainly, the first three Gospels say it was the Passover, as Farrar admits (<a class="cite" data-src="farrar" data-line="23096" data-k="From the Synoptists alone">Farrar</a>)`],
+ [`<b>Jesus kept the right day; the leaders kept theirs a day later</b>`, `<a class="cite" data-src="calvin3" data-line="7579" data-k="observed the day appointed">Calvin</a>; <a class="cite" data-src="catena" data-line="7485" data-k="intent upon something else">Eusebius</a>`, `Calvin: when the feast fell on a Friday, custom moved it to the next day`, `“Void of all support in history or Jewish tradition” (<a class="cite" data-src="elt" data-line="61156" data-k="postponed the Paschal">Edersheim</a>)`],
+ [`<b>Two ways of counting days were in use</b>`, `Harold Hoehner; ${EU} prefers it <span class="flag">Not in the archive</span>`, `Galileans counted a day from sunrise, Judeans from sunset. Jesus ate a true Passover on Thursday; John uses the priests' count`, `The archive has no evidence for or against it. Farrar sets aside a similar idea (<a class="cite" data-src="farrar" data-line="23125" data-k="Two different days">Farrar</a>)`]
+]);
+
+Scene.rows("cuprows", [
+ [`<b>Edersheim</b>`, `First (<a class="cite" data-src="etemple" data-line="6461" data-k="in all">Edersheim</a>)`, `After the meal (<a class="cite" data-src="elt" data-line="62431" data-k="Breaking of Bread">Edersheim</a>)`, `Third, “the cup of blessing” (<a class="cite" data-src="etemple" data-line="6586" data-k="reasonable doubt">Edersheim</a>)`],
+ [`<b>Godet</b>`, `First (<a class="cite" data-src="godet2" data-line="13754" data-k="passed the first cup">Godet</a>)`, `When the father broke the bread (<a class="cite" data-src="godet2" data-line="13796" data-k="time when the Holy Supper">Godet</a>)`, `Third (<a class="cite" data-src="godet2" data-line="13865" data-k="third of the">Godet</a>)`],
+ [`<b>Calvin</b>`, `A cup of the old feast (<a class="cite" data-src="calvin3" data-line="7934" data-k="ancient">Calvin</a>)`, `After the Passover was finished (<a class="cite" data-src="calvin3" data-line="7949" data-k="end was then put">Calvin</a>)`, `Right after the bread`],
+ [`<b>Augustine</b>`, `The same cup as verse 20, mentioned early (<a class="cite" data-src="catena" data-line="7565" data-k="twice mentioned the cup">Catena</a>)`, `Between the two mentions`, `The one cup of the Supper`],
+ [`<b>Robertson, Plummer</b>`, `One of the four, “though which one is uncertain” (<a class="cite" data-src="rwp" data-line="11579" data-k="four">Robertson</a>)`, `Not placed`, `“Very precarious” to say (<a class="cite" data-src="plummer" data-line="36495" data-k="very precarious">Plummer</a>)`]
+]);
+
+Scene.map("map", [
+ {n:"Rameses", lon:31.82, lat:30.80, r:`Where Israel set out on the night of the first Passover (<a class="cite" data-src="exod" data-line="419" data-k="Rameses">Exodus 12:37</a>). The lamb's blood marked the doors (<a class="cite" data-src="exod" data-line="395" data-k="token">12:13</a>).`, o:[10,-8,"start"]},
+ {n:"Mount Sinai", lon:33.97, lat:28.54, r:`Where Moses sprinkled “the blood of the covenant” (<a class="cite" data-src="exod" data-line="3253" data-k="Exodus 24:8">Exodus 24:8</a>).`, o:[12,14,"start"]},
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:`The only place where the lamb could be sacrificed (<a class="cite" data-src="deut" data-line="534" data-k="Deuteronomy 16:1-6">Deuteronomy 16</a>), and where Jesus speaks of “the new covenant in my blood.”`, o:[-10,-8,"end"]}
+], {route:["Rameses","Mount Sinai","Jerusalem"]}, "places");
+
+Scene.points("theo", [
+ ["He wanted to be there.", `Henry: “He knew it was to be the prologue to his sufferings, and therefore he desired it” (<a class="cite" data-src="henry" data-line="2863" data-k="prologue to his sufferings">Henry</a>). Plummer: knowing how intense the suffering would be did not cancel “the intensity of the desire” (<a class="cite" data-src="plummer" data-line="36460" data-k="intensity of the suffering">Plummer</a>).`],
+ ["He is the Passover lamb.", `Paul says it outright: “Christ our passover is sacrificed for us” (<a class="cite" data-src="calvin3" data-line="7651" data-k="Christ our passover">quoted by Calvin</a>). In Egypt the lamb's blood on the door meant that God passed over the house (<a class="cite" data-src="exod" data-line="614" data-k="typical">Henry on Exodus</a>).`],
+ ["His death is “for you.”", `Luke has it over the bread and again over the cup. The words mean “given for your advantage” (<a class="cite" data-src="plummer" data-line="36634" data-k="being given for">Plummer</a>). Calvin: without his sacrifice the meal would be “unmeaning” (<a class="cite" data-src="calvin3" data-line="8246" data-k="unmeaning">Calvin</a>).`],
+ ["A covenant is sealed in blood.", `At Sinai it was “the blood of animals… but now the blood of the Word of God” (<a class="cite" data-src="catena" data-line="7567" data-k="blood of animals">Theophylact</a>). Zechariah sang of God's “holy covenant” before Jesus was born (<a class="cite" data-src="web" data-line="76">1:72</a>).`],
+ ["It is a meal to repeat.", `The Passover was a yearly reminder of rescue from Egypt. This is “a continual calling to mind of Him who redeemed men from the bondage of sin” (<a class="cite" data-src="plummer" data-line="36688" data-k="continual calling to mind">Plummer</a>).`],
+ ["It looks forward.", `“Until it is fulfilled in God's Kingdom.” Some read this as the Lord's Supper in the Church (<a class="cite" data-src="plummer" data-line="36471" data-k="The Passover of which Christ">Plummer</a>; <a class="cite" data-src="catena" data-line="7535" data-k="spiritually understood">Bede</a>). Others read it as the great feast at the end of all things (<a class="cite" data-src="godet2" data-line="13743" data-k="new banquet">Godet</a>; <a class="cite" data-src="rwp" data-line="11575" data-k="Messianic">Robertson</a>). Henry takes both (<a class="cite" data-src="henry" data-line="2865" data-k="complete accomplishment">Henry</a>).`]
+]);
+
+Scene.qa("qa", [
+ ["Was this really a Passover meal?", "Luke calls it one, again and again. Christians differ on how that fits John's timing. Either way, Jesus gave the Passover a new meaning.", `<a class="cite" data-src="etemple" data-line="10757" data-k="only one reply">Edersheim</a>; <a class="cite" data-src="farrar" data-line="23143" data-k="not the ordinary Jewish">Farrar</a>`],
+ ["Did Jesus know about the man with the jar, or had he arranged it?", "Luke does not say. Plummer is uncertain, though he thinks the Gospels hint that Jesus simply knew. Calvin calls the sign a miracle, meant to keep the disciples' faith strong when they saw him weak.", `<a class="cite" data-src="plummer" data-line="36347" data-k="we are uncertain">Plummer</a>; <a class="cite" data-src="plummer" data-line="36426" data-k="seem to intimate">Plummer</a>; <a class="cite" data-src="calvin3" data-line="7620" data-k="chose">Calvin</a>`],
+ ["What was on the table?", "At a Passover: bread without yeast, bitter herbs, a fruit paste called charoseth, wine, and roast lamb. Luke himself names only the bread and the cups.", `<a class="cite" data-src="etemple" data-line="6408" data-k="unleavened bread">Edersheim</a>; <a class="cite" data-src="etemple" data-line="6423" data-k="twice partaken">Edersheim</a>`],
+ ["Why did Jesus say he would not eat it again?", "Because he was about to die. The next time would be in God's Kingdom.", `<a class="cite" data-src="godet2" data-line="13782" data-k="This is my last Passover">Godet</a>; <a class="cite" data-src="plummer" data-line="36537" data-k="paschal food">Plummer</a>`],
+ ["Did Jesus drink from the cup?", "Luke does not say. Plummer and Godet think he did, and then said that it was the last time.", `<a class="cite" data-src="plummer" data-line="36540" data-k="Jesus drank">Plummer</a>; <a class="cite" data-src="godet2" data-line="13765" data-k="Did Jesus Himself drink">Godet</a>`],
+ ["What is a covenant?", "A solemn bond between God and his people. The one at Sinai was sealed with the blood of a sacrifice. Jesus seals the new one with his own.", `<a class="cite" data-src="easton" data-line="3960" data-k="covenant is a">Easton</a>; <a class="cite" data-src="exod" data-line="3298" data-k="setting their seal">JFB on Exodus 24</a>`],
+ ["Why do Christians still do this?", "Because Jesus told them to. The Greek means “keep on doing this,” and they have done it since the earliest days of the Church.", `<a class="cite" data-src="rwp" data-line="11608" data-k="keep on doing">Robertson</a>; <a class="cite" data-src="godet2" data-line="13844" data-k="certified fact">Godet</a>`],
+ ["If it was planned, how could it be Judas's fault?", "Jesus says both at once. It was determined, and woe to the man who did it. Judas chose it.", `<a class="cite" data-src="rwp" data-line="11646" data-k="absolve">Robertson</a>; <a class="cite" data-src="plummer" data-line="36803" data-k="from all eternity">Plummer</a>`]
+]);
+
+Scene.rows("callbacks", [
+ ["22:20", `<a class="cite" data-src="jer" data-line="925" data-k="Jeremiah 31:31-34">Jer 31:31–34</a>`, "The new covenant: God's law written on the heart, and sins remembered no more", "Fulfillment"],
+ ["22:21", `<a class="cite" data-src="ps" data-line="1659" data-k="Psalm 41:9">Ps 41:9</a>`, `“My own familiar friend… who ate bread with me.” Luke does not quote it; Jesus does in John 13:18 (<a class="cite" data-src="ps" data-line="1719" data-k="applies them to Judas">JFB on Psalm 41</a>)`, "Pattern, fulfilled (John 13:18)"],
+ ["22:7", `<a class="cite" data-src="deut" data-line="534" data-k="Deuteronomy 16:1-6">Deut 16:5–6</a>`, "The lamb may be killed only in the place God chooses", "Law"],
+ ["22:15", `<a class="cite" data-src="exod" data-line="403" data-k="kill the Passover">Exod 12:21–27</a>`, "The lamb whose blood saved the house", "Pattern / type"],
+ ["22:19", `<a class="cite" data-src="exod" data-line="396" data-k="memorial">Exod 12:14</a>`, `“This day shall be a memorial for you.” Both feasts were started before the rescue they remember (<a class="cite" data-src="exod" data-line="1021" data-k="close analogy">JFB on Exodus</a>)`, "Allusion"],
+ ["22:20", `<a class="cite" data-src="exod" data-line="3253" data-k="Exodus 24:8">Exod 24:8</a>`, "“The blood of the covenant”", "Allusion / type"],
+ ["22:20", `<a class="cite" data-src="zech" data-line="172" data-k="Zechariah 9:11">Zech 9:11</a>`, "“Because of the blood of your covenant, I have set free your prisoners”: two verses after the king on the donkey (Scene 68)", "Allusion"],
+ ["22:16, 18", `<a class="cite" data-src="isa" data-line="1979" data-k="Isaiah 25:6-9">Isa 25:6–9</a>`, "The feast for all peoples, when God swallows up death. Still to be completed", "Allusion / promise"],
+ ["22:19", `<a class="cite" data-src="deut" data-line="545" data-k="bread of affliction">Deut 16:3</a>`, "“The bread of affliction… that you may remember.” Not yet in the index", "Allusion"],
+ ["22:20", `<a class="cite" data-src="isa" data-line="3878" data-k="poured out his soul">Isa 53:12</a>`, `“He poured out his soul to death… he bore the sins of many” (<a class="cite" data-src="godet2" data-line="13938" data-k="many">Godet</a>). Jesus quotes this verse in Scene 80. Not yet in the index at this point`, "Allusion"],
+ ["22:21", `<a class="cite" data-src="sam2" data-line="295" data-k="Ahithophel">2 Sam 15:31</a>`, `Ahithophel, the adviser who betrayed David: “the type of Judas” (<a class="cite" data-src="farrar" data-line="19871" data-k="Ahithophel">Farrar</a>). Not yet in the index`, "Pattern / type"],
+ ["22:10", "1 Sam 10:2–7", `Samuel tells Saul whom he will meet on the road (<a class="cite" data-src="catena" data-line="7491" data-k="as Samuel to Saul">Chrysostom</a>; <a class="cite" data-src="elt" data-line="61203" data-k="Samuel of old">Edersheim</a>). Not yet in the index`, "Pattern"]
+]);
+
+Scene.rows("preds", [
+ ["22:10–12", "A man with a water jar, and an owner who will show them a furnished upper room", `The same day: they “found things as Jesus had told them” (<a class="cite" data-src="web" data-line="1051">22:13</a>)`],
+ ["22:16, 18", "No more Passover or wine until God's Kingdom comes", "In the Lord's Supper, at the final feast, or both: see “What the scene teaches”"],
+ ["22:21", "The betrayer is at the table", `That night: “Judas, do you betray the Son of Man with a kiss?” (<a class="cite" data-src="web" data-line="1086">22:48</a>)`]
+]);
+
+Scene.cards("ideas", [
+ ["Follow the water jar", "Peter and John pick out one man with a pitcher in a street full of pilgrims and follow him home."],
+ ["Set the table", "Place each food and learn what it recalls: lamb, bread without yeast, bitter herbs, four cups."],
+ ["The youngest asks", "The player asks, “Why is this night distinguished from all other nights?” and hears the story of the Exodus."],
+ ["The four actions", "The card from Scene 34 (took, blessed, broke, gave) lights up, with one slot left for Emmaus."],
+ ["Old covenant, new covenant", "Match Exodus 24 and Jeremiah 31 to Jesus' words over the cup."],
+ ["The word that comes back", "<i>Katalyma</i> pairs this room with the one in Bethlehem that had no space."],
+ ["Christians differ", "Four short, fair cards on “This is my body,” with no right answer marked."],
+ ["Handle with care", "Don't turn the bread and cup into a reward or a power-up. Christians of many traditions hold them holy."]
+]);
+
+Scene.sources("srcs", {
+ web:"The text", kjv:"The text", grc:"The Greek text", rwp:"Greek words; the longer text", plummer:"The cups, the text, the date, “do this”", godet2:"The date, the order of the meal, the covenant", farrar:"The date; the water jar; customs", bruce:"The manuscripts of verses 19–20",
+ calvin3:"The date; Christ's presence; God's plan and Judas", catena:"Church Fathers: Cyril, Gregory of Nyssa, Eusebius, Bede, Augustine and others", henry:"Meaning and application", jfb:"Where Jesus spent the day", clarke:"The cup as a sign", easton:"Bethany; covenant",
+ etemple:"The Passover meal, step by step; the date", elt:"The room, the seats, the Supper", war:"The count of lambs",
+ exod:"The Passover; the covenant at Sinai", deut:"The place of sacrifice; the bread of affliction", jer:"The new covenant", ps:"Psalm 41; the Hallel", isa:"The feast; the Servant's death", zech:"The blood of the covenant", sam2:"Ahithophel"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

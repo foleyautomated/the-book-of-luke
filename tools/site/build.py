@@ -83,6 +83,8 @@ def page_for(repo_path):
     if m and int(m[1]) in STUDIES:
         st = STUDIES[int(m[1])]
         return f"scenes/{st['stem']}.html" if (m[2] == "html" or not st["breakdown"]) else f"scenes/{st['stem']}-notes.html"
+    if m and int(m[1]) in SCENE:                  # a scene that isn't published yet: its arc page
+        return f"arc-{SCENE[int(m[1])][1]['n']}.html"
     if (ROOT / repo_path).is_file() and repo_path.split("/")[0] in ("archive", "data", "docs"):
         SOURCES[repo_path] = True
         return f"source/{repo_path}.html"

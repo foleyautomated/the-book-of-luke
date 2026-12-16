@@ -1,5 +1,12 @@
 # Review notes from the scene studies
 
+## Where the work stopped
+
+- Published: Scenes 1-85 and 87.
+- Unfinished drafts, on the local disk only: `86-barabbas-released.md` and `88-crucifixion-the-two-criminals.md` (notes drafted, a few citation fixes left, no breakdown page yet).
+- Not started: Scenes 89-94. Use `docs/scenes/assets/BRIEF.md` and `GUIDE.md`.
+- Then the whole-book check: shorter quotation differences (`tools/site/check_quotes.py`), and a decision on the index and prediction changes listed below.
+
 Points the scene writers raised that need a decision or a cross-scene fix. The reference index (`data/luke-ot-references.tsv`) and predictions file (`data/luke-predictions.tsv`) have **not** been edited yet; each scene's notes list its own proposed additions under "Not yet in the index", so those are not repeated here.
 
 ## Fixed across scenes

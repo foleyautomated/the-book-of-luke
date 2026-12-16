@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 82 breakdown: Arrest</title>
+<meta name="description" content="Luke 22:47–53: Judas comes with a kiss, a disciple swings a sword, and Jesus heals the man who was struck. Step through the arrest on a plan of Gethsemane by night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a night plan of the garden. It is dark in both themes, so its text is always light. */
+#pic{border-radius:5px}
+#pic text{font-size:12px;fill:light-dark(#f3ecdc,#f3ecdc)}
+#pic .mut{font-size:11px;opacity:.8}
+#pic .cap{font-size:14px;font-weight:700}
+#pic .sky{fill:light-dark(#26304d,#151a2b);transition:fill .8s}
+#pic .hill{fill:light-dark(#313f4a,#1f2932)}
+#pic .gard{fill:light-dark(#3a4d48,#26352f);stroke:light-dark(#8d8468,#75704f);stroke-width:3}
+#pic .vl{fill:none;stroke:light-dark(#172036,#0a0e1a);stroke-width:26;stroke-linecap:round}
+#pic .road{fill:none;stroke:light-dark(#9a8c6c,#7b7055);stroke-width:2.5;stroke-dasharray:6 5}
+#pic .wall{fill:light-dark(#6f6a5c,#4d493e)}
+#pic .tm{fill:light-dark(#d9d1bb,#a79f88)}
+#pic .tree{fill:light-dark(#5f7a5a,#45603f)}
+#pic .moon{fill:light-dark(#f4efd8,#e6dfc0)}
+#pic .man{fill:light-dark(#b9c3d9,#9aa5bf)}
+#pic .band{fill:light-dark(#d08a72,#b87460)}
+#pic .jes{fill:light-dark(#ffffff,#ffffff);stroke:light-dark(#ff7f62,#ff7f62);stroke-width:3}
+#pic .jud{fill:light-dark(#ffb84d,#f0a73c)}
+#pic .pet{fill:light-dark(#8fd0ff,#7dbdec)}
+#pic .mal{fill:light-dark(#e6a5ee,#d58bdb)}
+#pic .torch{fill:light-dark(#ffcf5c,#ffcf5c)}
+#pic .glow{fill:light-dark(#ffb84d,#ffb84d);opacity:.2}
+#pic .sword{stroke:light-dark(#ffffff,#ffffff);stroke-width:3;stroke-linecap:round}
+#pic .heal{fill:none;stroke:light-dark(#ffffff,#ffffff);stroke-width:2;stroke-dasharray:3 4}
+#pic .dark{fill:#05060d;opacity:0;transition:opacity .9s}
+#pic .mv{transition:transform .8s ease,opacity .5s}
+#pic .off{opacity:0}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 82 of 94</p>
+   <h1>They come with swords, and he heals one of them</h1>
+   <p class="lede">Jesus has been praying on the Mount of Olives. A crowd with torches arrives, and one of the Twelve is leading it. There is a kiss, a sword, and a severed ear. Jesus heals the ear and gives himself up.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 22:47–53 (also Matthew 26:47–56; Mark 14:43–52; John 18:2–11)</dd>
+    <dt>Setting</dt><dd>A garden on the Mount of Olives, by night. Matthew and Mark call it Gethsemane</dd>
+    <dt>People</dt><dd>Jesus and his disciples; Judas; chief priests, Temple captains and elders; a wounded servant</dd>
+    <dt>When</dt><dd>The night after the supper, spring AD 33</dd>
+    <dt>OT callbacks</dt><dd>Joab’s murderous kiss (2 Samuel 20:9–10); the trusted friend of Psalm 41:9</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A plan of the garden by night">
+    <svg id="pic" viewBox="0 0 400 344" role="img" aria-label="A schematic night plan. The city wall and Temple are on the left, the Kidron valley runs down the middle, and a walled garden with olive trees is on the right. Figures move with each step: a band with torches, Judas, Jesus, one disciple with a sword, and the high priest's servant."></svg>
+    <div id="steps"></div>
+   </div>
+   <p class="src" style="color:inherit">The plan is schematic, not to scale. Where each person stands is <span class="flag">My placement</span></p>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Who came?</a><a href="#verse51">Verse 51</a><a href="#four">Four accounts</a><a href="#words">Words</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Jesus speaks three times, and each time he is in charge</h2>
+ <p>He speaks to Judas, then about the sword, then to the leaders. They do not take hold of him until verse 54. Only Luke has the question about the kiss (<a class="cite" data-src="henry" data-line="2940" data-k="which we have not in the other">Henry</a>), the question about the sword (<a class="cite" data-src="rwp" data-line="11842" data-k="Luke alone gives this question">Robertson</a>), and the healing (<a class="cite" data-src="plummer" data-line="37594" data-k="the physician alone records">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>47</b>While he was still speaking, a crowd appeared. He who was called Judas, one of the twelve, was leading them. He came near to Jesus to kiss him. <b>48</b>But Jesus said to him, “Judas, do you betray the Son of Man with a kiss?” <b>49</b>When those who were around him saw what was about to happen, they said to him, “Lord, shall we strike with the sword?” <b>50</b>A certain one of them struck the servant of the high priest, and cut off his right ear. <b>51</b>But Jesus answered, “Let me at least do this”—and he touched his ear and healed him. <b>52</b>Jesus said to the chief priests, captains of the temple, and elders, who had come against him, “Have you come out as against a robber, with swords and clubs? <b>53</b>When I was with you in the temple daily, you didn’t stretch out your hands against me. But this is your hour, and the power of darkness.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1085-L1091">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>47</b>And while he yet spake, behold a multitude, and he that was called Judas, one of the twelve, went before them, and drew near unto Jesus to kiss him. <b>48</b>But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss? <b>49</b>When they which were about him saw what would follow, they said unto him, Lord, shall we smite with the sword? <b>50</b>And one of them smote the servant of the high priest, and cut off his right ear. <b>51</b>And Jesus answered and said, Suffer ye thus far. And he touched his ear, and healed him. <b>52</b>Then Jesus said unto the chief priests, and captains of the temple, and the elders, which were come to him, Be ye come out, as against a thief, with swords and staves? <b>53</b>When I was daily with you in the temple, ye stretched forth no hands against me: but this is your hour, and the power of darkness.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1085-L1091">Source text</a> · <a class="cite" data-src="grc" data-line="1085-L1091">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 47–48</div><h3>The kiss</h3><p>Judas leads the crowd and comes close. “With a kiss?” Jesus asks.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 49–50</div><h3>The sword</h3><p>“Shall we strike?” One disciple does not wait for an answer.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 51</div><h3>The touch</h3><p>Jesus stops the fight and heals the servant’s ear.</p></div>
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 52–53</div><h3>The hour</h3><p>He asks why they come armed, by night. “This is your hour.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A small army for one unarmed teacher</h2>
+ <div class="two">
+  <div>
+   <h3>Who came</h3>
+   <div class="scrollx"><table class="stack"><thead><tr><th>Group</th><th>Told by</th><th>What the sources say</th></tr></thead><tbody id="who"></tbody></table></div>
+  </div>
+  <div>
+   <h3>Why so many?</h3>
+   <p>They feared a riot (<a class="cite" data-src="catena" data-line="7849" data-k="fearing an outbreak">Chrysostom, in the Catena</a>). They feared his miracles (<a class="cite" data-src="calvin3" data-line="9344" data-k="The reason for such careful">Calvin</a>). And it made him look dangerous (<a class="cite" data-src="calvin3" data-line="9659" data-k="intended to bring odium">Calvin</a>).</p>
+   <h3>Had Pilate approved it?</h3>
+   <p>Calvin says the soldiers came “by request from Pilate” (<a class="cite" data-src="calvin3" data-line="9339" data-k="of a captain and band">Calvin</a>). Edersheim says in one book that the commander must have asked him (<a class="cite" data-src="elt" data-line="64056" data-k="its commander would scarcely">Life and Times</a>), and in another that there was “no need to apply for Pilate’s permission” (<a class="cite" data-src="etemple" data-line="7257" data-k="no need to apply">The Temple</a>). The Gospels don’t say.</p>
+   <h3>Why does Luke not name Peter?</h3>
+   <p>The sources think it was not yet safe. John wrote later and names both men, Peter and Malchus (<a class="cite" data-src="plummer" data-line="37554" data-k="All three use this indefinite">Plummer</a>; <a class="cite" data-src="rwp" data-line="11848" data-k="follows Luke in this item">Robertson</a>). John was known in the high priest’s house, so he would know the servant’s name (<a class="cite" data-src="plummer" data-line="37558" data-k="As a friend">Plummer</a>).</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="verse51" class="band"><div class="wrap">
+ <h2>Four ways to hear verse 51, and all of them end the fight</h2>
+ <p>In Greek Jesus says only “Allow ... as far as this” (<i>eate heōs toutou</i>). He does not say who should allow it, or what.</p>
+ <div class="cards views" id="v51"></div>
+ <p style="margin-top:1em">“Jesus answered” follows the disciples’ question and the blow, which favors the first two (<a class="cite" data-src="godet2" data-line="14708" data-k="answering, shows that the">Godet</a>). Two commentators add that no one would invent a line this unclear: the roughness is a sign that it was really said (<a class="cite" data-src="plummer" data-line="37567" data-k="The obscurity of the saying">Plummer</a>; <a class="cite" data-src="farrar" data-line="20255" data-k="snatches of dialogue">Farrar</a>).</p>
+</div></section>
+
+<section id="four" class="band"><div class="wrap">
+ <h2>Four witnesses, and each one saw something the others leave out</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Detail</th><th>Matthew 26</th><th>Mark 14</th><th>Luke 22</th><th>John 18</th></tr></thead>
+  <tbody id="fourrows"></tbody>
+ </table></div>
+ <p class="src"><a class="cite" data-src="calvin3" data-line="9444" data-k="one of those who were with Jesus">Calvin’s harmony</a> · <a class="cite" data-src="plummer" data-line="37522" data-k="it was a prearranged sign">Plummer</a> · <a class="cite" data-src="elt" data-line="64086" data-k="Combining the notices">Edersheim</a> · <a class="cite" data-src="catena" data-line="7827" data-k="and lastly, what John records">Augustine, in the Catena, on the order of the sayings</a></p>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>Words worth knowing</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>English</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="wordrows"></tbody>
+ </table></div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A kiss was an ordinary hello, and that is what makes it terrible</h2>
+ <div class="two">
+  <div>
+   <h3>How you greeted your teacher</h3>
+   <p>The kiss was “the usual form of salutation, especially between disciples and their master” (<a class="cite" data-src="godet2" data-line="14664" data-k="no refinement of hypocrisy">Godet</a>). In Luke, a Pharisee is faulted for not giving one (<a class="cite" data-src="web" data-line="369">7:45</a>), and a father kisses the son who comes home (<a class="cite" data-src="web" data-line="761">15:20</a>).</p>
+   <h3>Christians remembered it</h3>
+   <p>The early church kept a “kiss of peace” in worship. On Good Friday they left it out, because of this one (<a class="cite" data-src="plummer" data-line="37579" data-k="in memory of this treacherous act">Plummer</a>).</p>
+  </div>
+  <div>
+   <h3>Swords on a holy night</h3>
+   <p>Farrar says it was illegal to carry a sword on a feast day (<a class="cite" data-src="farrar" data-line="20233" data-k="illegal to carry">Farrar</a>). Edersheim answers that even the rule for the Sabbath was disputed (<a class="cite" data-src="elt" data-line="64229" data-k="not lawful to carry swords">Edersheim</a>). Chrysostom wondered if these “swords” were knives for the Passover lamb (<a class="cite" data-src="plummer" data-line="37214" data-k="Chrysostom has supposed">Plummer</a>).</p>
+   <h3>The man with the wound</h3>
+   <p>He was a slave of the high priest, perhaps his personal servant (<a class="cite" data-src="elt" data-line="64337" data-k="The definite article">Edersheim</a>). In the middle of his own arrest, Jesus stops for him.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>He went where Judas would be sure to look</h2>
+ <div class="two">
+  <div>
+   <p>Jesus went to the hill “as his custom was” (<a class="cite" data-src="web" data-line="1077">22:39</a>). It would have been easy to go somewhere else. By staying, “He surrendered Himself voluntarily” (<a class="cite" data-src="plummer" data-line="37508" data-k="possible for Jesus to have evaded">Plummer</a>).</p>
+   <p>Everything here lies within about a mile, so there is no map. The plan at the top of the page shows the way. <span class="flag">Distance is my estimate</span></p>
+  </div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>What the sources say</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Another kiss, another blade, a thousand years before</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">2 Samuel 20:9–10 · David’s time</span><q>“Joab took Amasa by the beard with his right hand to kiss him. But Amasa took no heed to the sword that was in Joab’s hand.”</q></div>
+  <div class="mid"><div class="arrow">→</div>A friend’s greeting hides a killing. Amasa did not see it coming. Jesus did. <span class="flag">My observation</span></div>
+  <div class="end"><span class="r">Luke 22:48</span><q>“Judas, do you betray the Son of Man with a kiss?”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="sam2" data-line="365" data-k="2 Samuel 20:9-10">2 Samuel 20:9–10</a> · <a class="cite" data-src="sam2" data-line="406" data-k="deep hypocrisy of Joab">JFB on 2 Samuel</a> · <a class="cite" data-src="tsk" data-line="2085" data-k="2Sa 20:9,10">TSK</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Two of Jesus’ own predictions come true</h3>
+ <ul>
+  <li>“The Son of Man will be delivered up into the hands of men” (<a class="cite" data-src="web" data-line="480">9:44</a>).</li>
+  <li>“The hand of him who betrays me is with me on the table” (<a class="cite" data-src="web" data-line="1059">22:21</a>).</li>
+ </ul>
+ <h3>Two threads that run through Luke</h3>
+ <ul>
+  <li><b>Robbers.</b> Jesus told the Temple traders they had made God’s house “a den of robbers” (<a class="cite" data-src="web" data-line="942">19:46</a>). Now the Temple’s leaders come for him as if he were the robber. It is the same Greek word. <span class="flag">My observation</span></li>
+  <li><b>Darkness and light.</b> Zechariah promised light for “those who sit in darkness” (<a class="cite" data-src="web" data-line="83">1:79</a>). Tonight darkness has its hour. Tomorrow it will cover the land for three hours (<a class="cite" data-src="web" data-line="1156">23:44</a>). <span class="flag">My observation</span></li>
+ </ul>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li><b>Judas used a greeting to betray him,</b> in the place where Jesus prayed.</li>
+  <li><b>Jesus knew,</b> and still called him by name.</li>
+  <li><b>One disciple fought.</b> Jesus stopped it.</li>
+  <li><b>The last healing before the cross</b> was for a man on the other side.</li>
+  <li><b>They could have taken him any day in the Temple.</b> They came at night, with weapons.</li>
+  <li><b>Darkness has an hour.</b> It is only an hour.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 22:47–53, especially verse 51, whether Roman troops took part, how normal a kiss was between teacher and disciple, and carrying weapons at a feast.</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of Matthew, Mark and John beyond what the sources quote; Proverbs 27:6; the contrast between Amasa and Jesus, and “a thousand years before”; Isaiah 53:12 as beginning here; the “robber” and darkness threads; the link to 9:54; that Christians differ on war and self-defense; and the positions and distances on the plan.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="82-arrest.md">Scene 82 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 82. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece: the garden by night ----------
+const dots = (list, cls, r) => list.map(p => `<circle class="${cls}" cx="${p[0]}" cy="${p[1]}" r="${r || 6}"/>`).join("");
+const tree = (x, y, r) => `<circle class="tree" cx="${x}" cy="${y}" r="${r}"/><circle class="tree" cx="${x + r * .7}" cy="${y + r * .4}" r="${r * .7}"/>`;
+const torch = (x, y) => `<circle class="glow" cx="${x}" cy="${y}" r="17"/><circle class="torch" cx="${x}" cy="${y}" r="3.5"/>`;
+let h = `<rect class="sky" id="sky" x="0" y="0" width="400" height="344"/><path class="hill" d="M128 0 H400 V312 H150 C120 210 118 100 128 0 Z"/><path class="vl" d="M108 14 C94 100 98 200 122 296"/>`;
+h += `<rect class="wall" x="62" y="20" width="9" height="270"/><rect class="tm" x="16" y="84" width="40" height="56"/><path class="road" d="M70 170 C100 176 130 190 182 190"/>`;
+h += `<path class="gard" d="M182 176 V48 H388 V286 H182 V204"/>`;
+h += [[206,74,12],[246,66,10],[292,72,12],[342,70,13],[370,112,11],[366,170,12],[368,232,13],[330,262,11],[206,264,11]].map(t => tree(...t)).join("");
+h += `<circle class="moon" cx="112" cy="26" r="10"/>`;
+h += `<text class="mut" x="36" y="154" text-anchor="middle">Temple</text><text class="mut" x="36" y="280" text-anchor="middle">city</text><text class="mut" x="122" y="304" text-anchor="middle">Kidron</text><text class="mut" x="285" y="42" text-anchor="middle">garden on the Mount of Olives</text>`;
+h += `<rect class="dark" id="dark" x="0" y="0" width="400" height="344"/>`;
+h += `<g id="friends">${dots([[318,140],[334,154]], "man")}${dots([[234,256],[250,262],[266,256],[282,263],[298,256],[250,276],[270,276],[290,276]], "man", 5.5)}<text class="mut" x="352" y="205" text-anchor="middle">disciples</text></g>`;
+h += `<g class="mv" id="crew">${dots([[-8,-16],[-8,0],[-8,16],[-22,-9],[-22,9],[-36,-16],[-36,0],[-36,16],[-50,-8],[-50,8]], "band", 5.5)}${torch(-15,-26)}${torch(-15,27)}${torch(-44,-26)}${torch(-44,27)}</g>`;
+h += `<g class="mv" id="mal"><circle class="mal" r="7"/></g><g class="mv" id="jud"><circle class="jud" r="7"/></g>`;
+h += `<g class="mv" id="pet"><circle class="pet" r="7"/><path class="sword" id="sword" d="M-6 4 L-22 14"/></g>`;
+h += `<g class="mv" id="jes"><circle class="jes" r="8"/></g><circle class="heal" id="heal" cx="244" cy="206" r="17"/>`;
+h += `<g id="names"><text id="nJ" x="284" y="152" text-anchor="middle" font-weight="700">Jesus</text><text class="mv" id="nU" text-anchor="middle">Judas</text><text class="mv" id="nP" text-anchor="middle">a disciple</text><text class="mv" id="nM" text-anchor="middle">servant</text></g>`;
+h += `<text class="cap" id="cap" x="200" y="330" text-anchor="middle"></text>`;
+$("pic").innerHTML = h;
+
+const M = [
+ {t:"Verse 47", cap:"Torches cross the valley", c:[112,186], m:[118,176], u:[134,188], j:[284,170], p:[304,160],
+  h:"“While he was still speaking”", p2:`Jesus is telling his disciples to pray. Men with torches and lamps are coming from the city, though the moon is full. He could still leave. He goes to meet them.`, s:`<a class="cite" data-src="etemple" data-line="6905" data-k="They were all armed">Edersheim, The Temple</a> · <a class="cite" data-src="elt" data-line="64020" data-k="the heavy tramp">Edersheim</a> · <a class="cite" data-src="plummer" data-line="37508" data-k="possible for Jesus to have evaded">Plummer</a>`},
+ {t:"Verse 47", cap:"One of the Twelve walks in front", c:[206,190], m:[220,200], u:[254,178], j:[284,170], p:[304,160], n:"U",
+  h:"“He who was called Judas, one of the twelve”", p2:`He “knew the place well.” He goes a little ahead of the others. Three Gospels repeat “one of the twelve” here: it is the worst part of the story.`, s:`<a class="cite" data-src="rwp" data-line="11832" data-k="Judas was leading the band">Robertson</a> · <a class="cite" data-src="elt" data-line="64087" data-k="Judas went">Edersheim</a> · <a class="cite" data-src="farrar" data-line="20201" data-k="narrating the scene">Farrar</a>`},
+ {t:"Verse 48", cap:"“With a kiss?”", c:[206,190], m:[220,200], u:[269,172], j:[284,170], p:[304,160], n:"U",
+  h:"“Judas, do you betray the Son of Man with a kiss?”", p2:`It was how a disciple said hello. Jesus calls him by name, “like one lamenting and recalling him.” He says “the Son of Man,” not “me.”`, s:`<a class="cite" data-src="godet2" data-line="14664" data-k="no refinement of hypocrisy">Godet</a> · <a class="cite" data-src="catena" data-line="7819" data-k="one lamenting">Chrysostom, in the Catena</a> · <a class="cite" data-src="plummer" data-line="37539" data-k="He reminds Judas">Plummer</a>`},
+ {t:"Verses 49–50", cap:"“Shall we strike with the sword?”", c:[206,190], m:[244,206], u:[238,160], j:[284,170], p:[270,198], n:"PM", sw:1,
+  h:"One of them doesn’t wait for the answer", p2:`He strikes the high priest’s servant and cuts off his right ear. John says it was Peter, and the servant was Malchus. “Peter aimed at his head.”`, s:`<a class="cite" data-src="rwp" data-line="11848" data-k="follows Luke in this item">Robertson</a> · <a class="cite" data-src="plummer" data-line="37560" data-k="Malchus was probably">Plummer</a>`},
+ {t:"Verse 51", cap:"“He touched his ear and healed him”", c:[206,190], m:[244,206], u:[232,160], j:[262,194], p:[306,178], n:"M", hl:1,
+  h:"He heals a man who came to seize him", p2:`Jesus stops the fight and touches the man’s ear. Only Luke, the physician, records it. Easton calls it “the last miracle of bodily cure wrought by our Lord.”`, s:`<a class="cite" data-src="plummer" data-line="37594" data-k="the physician alone records">Plummer</a> · <a class="cite" data-src="easton" data-line="11379" data-k="the last miracle of bodily cure">Easton</a> · <a class="cite" data-src="hobart" data-line="3477" data-k="it was of such a">Hobart</a>`},
+ {t:"Verse 52", cap:"“As against a robber?”", c:[212,190], m:[230,212], u:[222,152], j:[272,186], p:[308,168],
+  h:"He turns to the men in charge", p2:`Chief priests, Temple captains and elders have come themselves. They bring swords and clubs, as if he were a bandit. He has been in their Temple every day.`, s:`<a class="cite" data-src="plummer" data-line="37613" data-k="There is nothing improbable">Plummer</a> · <a class="cite" data-src="rwp" data-line="11872" data-k="a bandit like Barabbas">Robertson</a>`},
+ {t:"Verse 53", cap:"“This is your hour”", c:[216,190], m:[232,212], u:[222,152], j:[272,186], p:[320,166], d:1,
+  h:"“... and the power of darkness”", p2:`God lets them have their way “for a short time.” The night around them is a picture of what they are doing. Jesus goes with them, and no one has had to drag him.`, s:`<a class="cite" data-src="calvin3" data-line="9695" data-k="this is your hour">Calvin</a> · <a class="cite" data-src="bruce" data-line="25049" data-k="the physical darkness">Bruce</a>`}
+].map(m => ({...m, p:m.p2, pos:{crew:m.c, mal:m.m, jud:m.u, jes:m.j, pet:m.p}}));
+const put = (id, [x, y]) => { $(id).style.transform = `translate(${x}px,${y}px)`; };
+const steps = Scene.stepper("steps", M, (i, m) => {
+ for (const k in m.pos) put(k, m.pos[k]);
+ const show = m.n || "";
+ for (const [id, key, who, dx, dy] of [["nU","U","jud",-8,24],["nP","P","pet",22,22],["nM","M","mal",0,26]]) {
+  const [x, y] = m.pos[who]; put(id, [x + dx, y + dy]); $(id).classList.toggle("off", !show.includes(key));
+ }
+ $("nJ").setAttribute("y", m.pos.jes[1] - 15); $("nJ").setAttribute("x", m.pos.jes[0] + 4);
+ $("sword").classList.toggle("off", !m.sw);
+ $("heal").classList.toggle("off", !m.hl);
+ $("dark").style.opacity = m.d ? .6 : 0;
+ $("cap").textContent = m.cap;
+}, {unit:"Moment", next:"Next moment"});
+
+const views = (id, list) => { $(id).innerHTML = list.map(v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p></div>`).join(""); };
+views("v51", [
+ ["var(--c3)", "To the disciples", "“Let them arrest me.”", `<a class="cite" data-src="catena" data-line="7839" data-k="They must be permitted to advance">Augustine</a>. Plummer and Robertson think it probable. <a class="cite" data-src="plummer" data-line="37569" data-k="If addressed to the disciples">Plummer</a>; <a class="cite" data-src="rwp" data-line="11855" data-k="If addressed to Peter">Robertson</a>`],
+ ["var(--c1)", "To the disciples", "“Stop. No more of that.”", `Godet: “strike no such second blow.” Bruce: “cease, it is enough.” <a class="cite" data-src="godet2" data-line="14715" data-k="strike no such second blow">Godet</a>; <a class="cite" data-src="bruce" data-line="24937" data-k="Perhaps the most">Bruce</a>; <a class="cite" data-src="calvin3" data-line="9629" data-k="His reproof of the">Calvin</a>`],
+ ["var(--c2)", "To the captors", "“Excuse this much resistance.”", `Whitby thinks he was calming them, so that they would not attack the disciples. <a class="cite" data-src="henry" data-line="2942" data-k="Dr. Whitby thinks">Whitby, in Henry</a>; <a class="cite" data-src="farrar" data-line="20252" data-k="Probably addressed to the captors">Farrar</a>`],
+ ["var(--c4)", "To the captors", "“Let me go this far, to heal him.”", `Clarke, and the WEB’s “Let me at least do this.” Plummer objects that Jesus was still free. <a class="cite" data-src="clarke" data-line="5416" data-k="Suffer me to go thus far">Clarke</a>; <a class="cite" data-src="plummer" data-line="37574" data-k="It can hardly">Plummer</a>`]
+]);
+
+Scene.rows("who", [
+ ["<b>Judas</b>", "All four", `In front. He knew the garden. <a class="cite" data-src="etemple" data-line="6636" data-k="for Judas knew the place">Edersheim, The Temple</a>`],
+ ["<b>Temple guard</b>", "Luke, John", `Levites who policed the Temple, “neither regularly armed nor trained.” <a class="cite" data-src="elt" data-line="64037" data-k="served merely">Edersheim</a>`],
+ ["<b>Servants of the high priest</b>", "All four", `Malchus was “perhaps the Jewish leader of the band.” <a class="cite" data-src="elt" data-line="64133" data-k="struck at Malchus">Edersheim</a>`],
+ ["<b>Chief priests, elders</b>", "Luke", `Anxious that nothing go wrong (<a class="cite" data-src="plummer" data-line="37613" data-k="There is nothing improbable">Plummer</a>); or safely at the back (<a class="cite" data-src="farrar" data-line="20260" data-k="The expres">Farrar</a>); or present only through the men they sent (<a class="cite" data-src="catena" data-line="7853" data-k="who came to Him">Bede</a>).`],
+ ["<b>Roman soldiers</b>", "John", `A unit from the fort by the Temple, probably not the whole cohort of 400 to 600. <a class="cite" data-src="elt" data-line="64045" data-k="armed Cohort">Edersheim</a>; <a class="cite" data-src="elt" data-line="64055" data-k="no reason for believing">Edersheim</a>`]
+]);
+
+Scene.rows("fourrows", [
+ ["<b>The kiss</b>", "Given", "Given", "He comes near to kiss", "Not mentioned"],
+ ["<b>Jesus to Judas</b>", "“Friend...”", "—", "<b>“With a kiss?”</b>", "—"],
+ ["<b>At the sight of him</b>", "—", "—", "—", "“I am he.” They fall to the ground"],
+ ["<b>Who struck</b>", "One of them", "One of them", "One of them, <b>after asking</b>", "Simon Peter; he hits Malchus"],
+ ["<b>The ear</b>", "Cut off", "Cut off", "Right ear, <b>healed</b>", "Right ear"],
+ ["<b>About the sword</b>", "“Put it back”; legions of angels", "—", "“Let me at least do this”", "“Put it away”; the cup"],
+ ["<b>The last word</b>", "The Scriptures fulfilled", "The Scriptures fulfilled", "<b>“Your hour, and the power of darkness”</b>", "—"]
+]);
+
+Scene.rows("wordrows", [
+ ["48", "“with a kiss”", "<i>philēmati</i>", `First in the Greek sentence: “Is it with a kiss that thou betrayest?” (<a class="cite" data-src="plummer" data-line="37533" data-k="First, with great emphasis">Plummer</a>)`],
+ ["50", "“right ear”", "<i>to ous to dexion</i>", `Matthew and Mark don’t say which ear. “Luke the Physician does” (<a class="cite" data-src="rwp" data-line="11846" data-k="His right ear">Robertson</a>).`],
+ ["51", "“touched his ear”", "<i>hapsamenos tou ōtiou</i>", `The ear itself, “not the place where the ear had been.” A complete cure (<a class="cite" data-src="plummer" data-line="37595" data-k="A complete restoration">Plummer</a>). Whether he picked up the piece “is not said” (<a class="cite" data-src="rwp" data-line="11860" data-k="picked up the piece">Robertson</a>).`],
+ ["52", "“robber”", "<i>lēstēs</i>", `A bandit. Farrar: “Am I one of the Sicarii, or bandits?” (<a class="cite" data-src="farrar" data-line="20265" data-k="robber">Farrar</a>)`],
+ ["53", "“the power”", "<i>exousia</i>", `Authority, power that is “delegated or permitted” (<a class="cite" data-src="farrar" data-line="20287" data-k="delegated or permitted">Farrar</a>). In the wilderness the devil offered Jesus this same <i>exousia</i> (<a class="cite" data-src="web" data-line="189">4:6</a>).`]
+]);
+
+Scene.rows("places", [
+ ["<b>Gethsemane</b>", `The name means “oil-press”: an enclosed garden with olive trees. <a class="cite" data-src="elt" data-line="63740" data-k="the Oil-press">Edersheim</a>`],
+ ["<b>The way there</b>", `Out of the city, across the Kidron and up the slope, about half a mile. <a class="cite" data-src="farrar" data-line="20074" data-k="brook, or, rather">Farrar</a>`],
+ ["<b>The Kidron</b>", `A winter torrent, says Edersheim; a dry stream bed, says Farrar. <a class="cite" data-src="elt" data-line="63733" data-k="black Kidron">Edersheim</a>`],
+ ["<b>The spot today</b>", `Edersheim thinks tradition is probably right. Easton quotes a traveler who thought it too close to the main road. <a class="cite" data-src="elt" data-line="63743" data-k="The present Gethsemane is">Edersheim</a>; <a class="cite" data-src="easton" data-line="7177" data-k="The exact site of Gethsemane">Easton</a>`]
+]);
+
+Scene.points("theo", [
+ ["He gives himself up.", `The moral value of the cross “consists in the voluntariness of his death.” <a class="cite" data-src="rwp" data-line="11875" data-k="So Jesus surrenders">Robertson</a>; <a class="cite" data-src="catena" data-line="7851" data-k="of My own accord">Cyril, in the Catena</a>`],
+ ["He does what he taught.", `“Love your enemies, do good to those who hate you” (<a class="cite" data-src="web" data-line="299">6:27</a>). “While they are bringing death upon the righteous, He heals the wounds of His persecutors.” <a class="cite" data-src="catena" data-line="7841" data-k="never forgetful of His loving kindness">Bede, in the Catena</a>`],
+ ["His cause is not served by the sword.", `“Christ’s cause is served by dying, not by killing.” Godet: the blow also put at risk what Jesus would tell Pilate, that his servants do not fight. <a class="cite" data-src="farrar" data-line="20238" data-k="Future">Farrar</a>; <a class="cite" data-src="godet2" data-line="14716" data-k="not only compromised">Godet</a>`],
+ ["He still reaches for Judas.", `Ambrose hears “a lover’s affection” in the question. <a class="cite" data-src="catena" data-line="7817" data-k="arrests the traitor">Ambrose, in the Catena</a>`],
+ ["Evil gets an hour, and no more.", `“It is but an hour.” Neither they nor the prince of darkness can go “a hair’s breadth” further than God permits. <a class="cite" data-src="henry" data-line="2948" data-k="It is but an hour">Henry</a>; <a class="cite" data-src="clarke" data-line="5424" data-k="breadth against me">Clarke</a>`]
+]);
+
+Scene.qa("qa", [
+ ["Why a kiss?", `It was a normal greeting for a teacher, and in the dark it showed the guards which man to take.`, `<a class="cite" data-src="godet2" data-line="14664" data-k="no refinement of hypocrisy">Godet</a>; <a class="cite" data-src="elt" data-line="64081" data-k="signal by which to recognise">Edersheim</a>`],
+ ["Hadn’t Jesus told them to buy swords?", `He had (<a class="cite" data-src="web" data-line="1074">22:36</a>), and they showed him two. Farrar says they had taken him too literally: he could not have been thinking of “two miserable swords” against “a world in arms.”`, `<a class="cite" data-src="farrar" data-line="20045" data-k="stolid literal">Farrar</a>; <a class="cite" data-src="plummer" data-line="37242" data-k="will be sufficient for the pro">Plummer</a>`],
+ ["Why does only Luke tell about the healing?", `We aren’t told. Hobart thinks it would strike a doctor, who had never seen a lost part of the body restored.`, `<a class="cite" data-src="hobart" data-line="3477" data-k="it was of such a">Hobart</a>`],
+ ["Why didn’t the healing stop the arrest?", `Calvin and Henry are amazed too. “Their hearts were hardened.”`, `<a class="cite" data-src="henry" data-line="2942" data-k="their hearts were hardened">Henry</a>; <a class="cite" data-src="calvin3" data-line="9642" data-k="fearful and amazing">Calvin</a>`],
+ ["Did Malchus become a believer?", `The Bible doesn’t say. Calvin thinks not.`, `<a class="cite" data-src="calvin3" data-line="9653" data-k="foolish imagination of the monks">Calvin</a>`],
+ ["Is it always wrong to use a sword?", `Jesus stops it here. Calvin says judges may still use force, and that self-defense can be lawful but is rarely free of anger and revenge. Christians differ on war and self-defense.`, `<a class="cite" data-src="calvin3" data-line="9536" data-k="properly and lawfully defend">Calvin</a>; <a class="cite" data-src="calvin3" data-line="9543" data-k="wrest the sword out">Calvin</a>`],
+ ["What is “the power of darkness”?", `The devil’s power. It is real, and it is allowed only for a time. Paul uses the same phrase for what God rescues people from (Colossians 1:13).`, `<a class="cite" data-src="calvin3" data-line="9696" data-k="The power of darkness">Calvin</a>; <a class="cite" data-src="plummer" data-line="37656" data-k="phrase occurs">Plummer</a>`]
+]);
+
+Scene.rows("callbacks", [
+ ["22:47–48", `2 Samuel 20:9–10<br><span class="src"><a class="cite" data-src="sam2" data-line="365" data-k="2 Samuel 20:9-10">2 Samuel</a></span>`, `Joab greets Amasa as “my brother,” moves to kiss him, and stabs him.`, "Pattern (in the index)"],
+ ["22:47–48", `Psalm 41:9<br><span class="src"><a class="cite" data-src="ps" data-line="1659" data-k="Psalm 41:9">Psalms</a></span>`, `“My own familiar friend” is literally “the man of my peace.” Clarke hears the man who said “peace be to thee” and kissed me. <a class="cite" data-src="ps" data-line="1727" data-k="the man of my peace">Clarke on Psalms</a>`, "Fulfillment (indexed at 22:21)"],
+ ["22:48", "Proverbs 27:6", `An enemy’s kisses can’t be trusted. <a class="cite" data-src="tsk" data-line="2085" data-k="Pr 27:6">TSK</a>`, "Allusion (not indexed)"],
+ ["22:52", `Isaiah 53:12<br><span class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah</a></span>`, `“Counted with the transgressors.” Jesus had quoted it earlier that night (<a class="cite" data-src="web" data-line="1075">22:37</a>). Now they come for him as for a robber. <span class="flag">My observation</span>`, "Fulfillment beginning (indexed at 23:32)"],
+ ["22:47", `2 Samuel 15:30–31<br><span class="src"><a class="cite" data-src="sam2" data-line="286" data-k="2 Samuel 15:30-31">2 Samuel</a></span>`, `On this same hill David learned that Ahithophel, his adviser, had joined his enemies.`, "Pattern (indexed at 22:39)"]
+]);
+
+Scene.cards("ideas", [
+ ["Lights across the valley", "The player sees torches leave the city, cross the Kidron and climb the hill. There is time to run. Jesus stays."],
+ ["The question without an answer", "“Shall we strike with the sword?” appears as a choice. Before the player can pick, someone has already struck."],
+ ["Hold the lamp", "The player’s one action is to hold a light while Jesus touches the man’s ear."],
+ ["Four witnesses", "Put the four accounts together like a case file: who was there, who struck, which ear, who was healed."],
+ ["The word trail", "Add 22:53 to the “authority” collection begun in Scene 71."],
+ ["Keep it gentle", "No wound needs to be shown. The touch is the picture."]
+]);
+Scene.sources("srcs", {web:"Bible text", kjv:"Bible text", grc:"Greek text", rwp:"Greek words; the right ear", plummer:"Exegesis only: the kiss, verse 51, who came, darkness", godet2:"Exegesis only: the kiss as a greeting; verse 51", farrar:"Exegesis only: the band; the sword; “robber”", bruce:"Verse 51; darkness", calvin3:"The sword; the healing; the hour", henry:"What only Luke has; good for evil; the hour", clarke:"Verse 51; God's permission", catena:"Ambrose, Augustine, Bede, Chrysostom, Cyril", tsk:"Cross-references", elt:"The band; order of events; Gethsemane", etemple:"Torches and moon; Pilate", hobart:"The healing", easton:"Gethsemane; Malchus", sam2:"Joab's kiss; David on Olivet", ps:"The trusted friend", isa:"Counted with the transgressors"});
+Scene.done();
+}
+</script>
+</body>
+</html>
