@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 91 breakdown: The empty tomb</title>
+<meta name="description" content="Luke 24:1–12: the women find the stone rolled away and the body gone, and two men in dazzling clothes tell them to remember what Jesus said. Walk through the tomb plan step by step and watch the prediction come true.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: plan of a rock-cut tomb, with the prediction ledger under it. */
+#pic text{font-size:11.5px}
+#pic .s{font-size:10.5px}
+#pic .b{font-weight:700}
+#pic .sky{fill:light-dark(#b9b2cc,#1a1526);transition:fill .8s}
+#pic .sky.dawn{fill:light-dark(#f7d3ae,#553626)}
+#pic .rock{fill:light-dark(#cdbb92,#3a3122)}
+#pic .room{fill:light-dark(#fffaf0,#1c1710);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .place{fill:none;stroke:var(--red);stroke-width:2;stroke-dasharray:4 3}
+#pic .stone{fill:light-dark(#8a7a5a,#a8946a);stroke:light-dark(#3b2e17,#efe2c2);stroke-width:1;transition:transform .8s}
+#pic .stone.open{transform:translateY(-52px)}
+#pic .body{fill:light-dark(#8a7a5a,#a8946a)}
+#pic .cloth{stroke:light-dark(#3b2e17,#efe2c2);stroke-width:2;fill:none}
+#pic .woman{fill:var(--c1)}
+#pic .peter{fill:var(--c3)}
+#pic .man{fill:#fff;stroke:var(--red);stroke-width:2.5}
+#pic .ray{stroke:var(--c4);stroke-width:2}
+#pic .fig{transition:transform .8s,opacity .5s}
+#pic .off{opacity:0}
+#pic .chip{opacity:.45;transition:opacity .5s}
+#pic .chip rect{fill:none;stroke:currentColor;stroke-width:1.2}
+#pic .chip.on{opacity:1}
+#pic .chip.on rect{fill:light-dark(#c2361c,#8f2a17)}
+#pic .chip.on text{fill:#fff}
+@media(prefers-reduced-motion:reduce){#pic *{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 7 · Scene 91 of 94</p>
+   <h1>They came to finish a burial, and were told to remember</h1>
+   <p class="lede">At first light on Sunday the women from Galilee bring spices to the tomb. The stone is moved and the body is gone. Two men in dazzling clothes ask why they look for the living among the dead, and remind them that Jesus had said this would happen. The apostles think it is nonsense. Peter runs to see.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 24:1–12 (parallels Matthew 28:1–10; Mark 16:1–11; John 20:1–18)</dd>
+    <dt>Setting</dt><dd>A new rock-cut tomb outside Jerusalem; then the apostles' lodgings</dd>
+    <dt>People</dt><dd>Mary Magdalene, Joanna, Mary of James and other women; two men in dazzling clothes; the Eleven and the rest; Peter</dd>
+    <dt>When</dt><dd>The first day of the week, deep dawn, AD 33. Perhaps April 5 <span class="flag">My arithmetic, from Evidence Unseen's April 3 for the cross</span></dd>
+    <dt>Fulfills</dt><dd>Jesus' own words at 9:22, 9:44 and 18:31–33; Hosea 6:2 (the third day); Psalm 16:10 (no decay); Jonah 1:17 (the sign of Jonah)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A step-through plan of a rock-cut tomb from Friday evening to Sunday morning">
+    <svg id="pic" viewBox="0 0 400 322" role="img" aria-label="Plan of a rock-cut tomb seen from above. On the left, a garden. A stone at the entrance, a square forecourt, and an inner chamber with eight burial niches. Below, four phrases of Jesus' prediction that light up when the women remember."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#ledger">“Remember”</a><a href="#history">History</a><a href="#culture">The witnesses</a><a href="#four">Four Gospels</a><a href="#other">Other explanations</a><a href="#words">Words</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>An open tomb, a missing body, a message: nobody sees him rise</h2>
+ <p>No Gospel describes the resurrection itself, “no one having been present” (<a class="cite" data-src="godet2" data-line="16562" data-k="no one having been present">Godet</a>). Only Luke has the question about the living and the dead, and the reminder of what Jesus said in Galilee (<a class="cite" data-src="plummer" data-line="39897" data-k="is peculiar to Lk. On the other">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>1</b>But on the first day of the week, at early dawn, they and some others came to the tomb, bringing the spices which they had prepared. <b>2</b>They found the stone rolled away from the tomb. <b>3</b>They entered in, and didn’t find the Lord Jesus’ body. <b>4</b>While they were greatly perplexed about this, behold, two men stood by them in dazzling clothing. <b>5</b>Becoming terrified, they bowed their faces down to the earth. The men said to them, “Why do you seek the living among the dead? <b>6</b>He isn’t here, but is risen. Remember what he told you when he was still in Galilee, <b>7</b>saying that the Son of Man must be delivered up into the hands of sinful men and be crucified, and the third day rise again?” <b>8</b>They remembered his words, <b>9</b>returned from the tomb, and told all these things to the eleven and to all the rest. <b>10</b>Now they were Mary Magdalene, Joanna, and Mary the mother of James. The other women with them told these things to the apostles. <b>11</b>These words seemed to them to be nonsense, and they didn’t believe them. <b>12</b>But Peter got up and ran to the tomb. Stooping and looking in, he saw the strips of linen lying by themselves, and he departed to his home, wondering what had happened.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1172-L1183">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>1</b>Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them. <b>2</b>And they found the stone rolled away from the sepulchre. <b>3</b>And they entered in, and found not the body of the Lord Jesus. <b>4</b>And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments: <b>5</b>And as they were afraid, and bowed down their faces to the earth, they said unto them, Why seek ye the living among the dead? <b>6</b>He is not here, but is risen: remember how he spake unto you when he was yet in Galilee, <b>7</b>Saying, The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again. <b>8</b>And they remembered his words, <b>9</b>And returned from the sepulchre, and told all these things unto the eleven, and to all the rest. <b>10</b>It was Mary Magdalene, and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles. <b>11</b>And their words seemed to them as idle tales, and they believed them not. <b>12</b>Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1172-L1183">Source text</a> · <a class="cite" data-src="grc" data-line="1172-L1183">Greek (Majority Text)</a></p></div>
+ </div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 1–3</div><h3>Found and not found</h3><p>They find the stone rolled away. They do not find the body. “The empty grave was a surprise” (<a class="cite" data-src="bruce" data-line="26696" data-k="empty grave was a surprise">Bruce</a>).</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 4–8</div><h3>“Remember”</h3><p>Two men explain the empty tomb with Jesus' own words. “How remarkable it is to hear angels quoting a whole sentence of Christ's” (<a class="cite" data-src="jfb" data-line="2580" data-k="angels quoting a whole sentence">JFB</a>).</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 9–11</div><h3>“Nonsense”</h3><p>The women tell the Eleven and everyone else. The apostles “kept on distrusting the story of the women” (<a class="cite" data-src="rwp" data-line="12640" data-k="They kept on distrusting">Robertson</a>).</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verse 12</div><h3>Peter runs</h3><p>He stoops, sees the linen lying by itself, and goes home wondering. “Who but the other day ran from his Master” (<a class="cite" data-src="henry" data-line="3147" data-k="ran from his Master">Henry</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="ledger" class="band"><div class="wrap">
+ <h2>The prediction of chapter 9 is read back, line by line, and every line has come true</h2>
+ <p><a href="35-peters-confession-first-passion-prediction.html">Scene 35</a> opened this ledger. Here it closes. Plummer ties the words to 9:22 and 18:32–33 (<a class="cite" data-src="plummer" data-line="39896" data-k="on the third day">Plummer</a>). The line-by-line match is made from the Greek text <span class="flag">My comparison</span>.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>At the tomb, 24:7</th><th>9:22, in Galilee</th><th>9:44, in Galilee</th><th>18:31–33, on the road</th><th>It happened</th></tr></thead>
+  <tbody id="match"></tbody>
+ </table></div>
+ <div class="two">
+  <div><h3>The messengers changed two words</h3>
+   <p>Jesus had said “the hands of men”; they say “<b>sinful</b> men.” Clarke hears the Romans in that (<a class="cite" data-src="clarke" data-line="3736" data-k="Or heathens">Clarke</a>); Bruce, people in general (<a class="cite" data-src="bruce" data-line="26813" data-k="necessarily Gentiles only">Bruce</a>). And in Luke Jesus had always said “killed.” They say “<b>crucified</b>,” because now it has been done <span class="flag">My observation</span>.</p></div>
+  <div><h3>“Must”</h3>
+   <p>The Greek <i>dei</i>, “it is necessary,” covers both halves: the death and the rising. “It is a Divine decree” (<a class="cite" data-src="plummer" data-line="21328" data-k="It is a Divine decree">Plummer on 9:22</a>). That does not excuse anyone: they “were not the less sinful for doing it” (<a class="cite" data-src="henry" data-line="3141" data-k="not the less sinful">Henry</a>). The risen Jesus repeats the point at <a class="cite" data-src="web" data-line="1197">24:26</a> and <a class="cite" data-src="web" data-line="1215">24:44</a>.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A tomb cut in rock, a stone too heavy for a few women, and no one expecting a resurrection</h2>
+ <div class="two">
+  <div><h3>How such tombs worked</h3>
+   <p>Edersheim gives the rabbis' figures: a forecourt nine feet square “to hold the bier and its bearers” (<a class="cite" data-src="elt" data-line="52914" data-k="to hold the bier and its">Edersheim</a>), then a chamber about six feet by nine with niches for eight bodies (<a class="cite" data-src="elt" data-line="52903" data-k="three on each of the">Edersheim</a>). A great stone, the <i>Golel</i>, was rolled across the entrance (<a class="cite" data-src="elt" data-line="67430" data-k="the so-called Dopheq">Edersheim</a>). It took “the united efforts of several men” to move one (<a class="cite" data-src="easton" data-line="17535" data-k="could only be removed by the united">Easton</a>).</p>
+   <p>The plan at the top of this page uses those figures. It is a typical tomb, not a survey of Joseph's. His may have had a bench instead of niches, as <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/empty-tomb-of-jesus">Evidence Unseen</a> thinks <span class="flag">Not from the archive</span>.</p></div>
+  <div><h3>Why the spices matter</h3>
+   <p>They show what the women expected: a body. Friday's burial had been hasty, and “there was a second embalming found necessary” (<a class="cite" data-src="clarke" data-line="5742" data-k="second embalming">Clarke</a>). Edersheim: the disciples “did not expect Him to rise again from the dead” (<a class="cite" data-src="elt" data-line="68287" data-k="they did not expect Him to rise">Edersheim</a>). They “had seen Him dead,” and a report about angels “did not cancel that” (<a class="cite" data-src="plummer" data-line="39974" data-k="They had seen Him dead">Plummer</a>).</p>
+   <h3>The third day</h3>
+   <p>“Friday, Saturday, Sunday” (<a class="cite" data-src="elt" data-line="69503" data-k="Friday, Saturday, Sunday">Edersheim</a>). Jews counted part of a day as a day (<a class="cite" data-src="jonah" data-line="214" data-k="counting the first and third parts">JFB on Jonah</a>).</p></div>
+ </div>
+ <h3>Why was the stone moved?</h3>
+ <p>For the visitors. Chrysostom: it “was rolled away after the resurrection, on account of the women, that they might believe” (<a class="cite" data-src="catena" data-line="8279" data-k="on account of the women">Catena</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The first witnesses were people whose word a court might not take</h2>
+ <div class="cards" id="women"></div>
+ <div class="two">
+  <div><h3>Women's testimony in that age</h3>
+   <p>Josephus: “But let not the testimony of women be admitted, on account of the levity and boldness of their sex” (<a href="https://penelope.uchicago.edu/josephus/ant-4.html"><i>Antiquities</i> 4.8.15</a>) <span class="flag">Not from the archive, which lacks Book 4</span>. His translator Whiston noted that the Old Testament has no such rule and thought it was the scribes' teaching. Edersheim quotes a rabbinic saying, “Women are of a light mind” (<a class="cite" data-src="esocial" data-line="3640" data-k="of a light mind">Jewish Social Life</a>).</p></div>
+  <div><h3>Why that helps the account</h3>
+   <p>Someone inventing this story to win people over would hardly choose women as its first witnesses, or add that the apostles called it nonsense. The simplest reason to write it is that it happened (<a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/empty-tomb-of-jesus">Evidence Unseen</a>) <span class="flag">Not from the archive</span>. One limit: this shows the report is honest. It does not by itself prove what emptied the tomb.</p></div>
+ </div>
+ <p>Christians from early on saw an honor here. Cyril: woman “is now the first to receive and tell the awful mystery of the resurrection” (<a class="cite" data-src="catena" data-line="8297" data-k="minister of death">Catena</a>). Calvin: for a short time Christ committed to them “the apostolic office” (<a class="cite" data-src="calvin3" data-line="13253" data-k="distinguished honor">Calvin</a>). Ambrose adds that this does not make them teachers in the church (<a class="cite" data-src="catena" data-line="8299" data-k="not allowed to women">Catena</a>). Luke reports what they did; he does not discuss church office here.</p>
+</div></section>
+
+<section id="four" class="band"><div class="wrap">
+ <h2>Four Gospels, one morning: the details differ, the news does not</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th></th><th>Matthew 28</th><th>Mark 16</th><th>Luke 24</th><th>John 20</th></tr></thead>
+  <tbody id="gospels"></tbody>
+ </table></div>
+ <p class="src">Matthew and Mark as printed in <a class="cite" data-src="calvin3" data-line="13183" data-k="Now in the evening of the Sabbaths">Calvin</a>. John 20 from the commentators cited below and <span class="flag">my own knowledge</span>.</p>
+ <div class="two">
+  <div><h3>One order that fits</h3>
+   <ol class="big">
+    <li>Several women set out before light, perhaps in two groups.</li>
+    <li>Mary Magdalene sees the stone moved, thinks the body was taken, and runs to Peter and John.</li>
+    <li>The others go in and meet the angels. They leave afraid, then tell the disciples.</li>
+    <li>Peter and John run, see the cloths and go home.</li>
+    <li>Mary, back at the tomb, is the first to see Jesus.</li>
+    <li>The women's reports reach everyone, and are not believed.</li>
+   </ol>
+   <p class="src">Following <a class="cite" data-src="godet2" data-line="16652" data-k="was therefore the course of events">Godet</a> and <a class="cite" data-src="elt" data-line="68722" data-k="Without waiting for further inquiry">Edersheim</a>. It is a reconstruction. Calvin, for one, counts Jesus' meeting with the women on the road as a separate event (<a class="cite" data-src="calvin3" data-line="13586" data-k="her companions also saw Christ">Calvin</a>), where Godet thinks it is Mary's (<a class="cite" data-src="godet2" data-line="16626" data-k="can be no other than that which">Godet</a>).</p></div>
+  <div><h3>How the sources weigh the differences</h3>
+   <p>Farrar: “There is no discrepancy in the different narratives, although, as we might have expected, they are fragmentary” (<a class="cite" data-src="farrar" data-line="21723" data-k="There is no discrepancy">Farrar</a>). Edersheim: any hesitation is about “minute particulars,” not “the great facts of the case” (<a class="cite" data-src="elt" data-line="68682" data-k="hesitation only attaches">Edersheim</a>). Schaff admits “serious difficulties in harmonizing the accounts” but thinks denying the event creates greater ones (<a class="cite" data-src="schaff" data-line="3195" data-k="serious difficulties in">Schaff</a>).</p>
+   <p>Each writer names a few women out of a larger group (<a class="cite" data-src="calvin3" data-line="13269" data-k="customary with the sacred writers">Calvin</a>).</p></div>
+ </div>
+ <h3>One angel or two? A man or an angel?</h3>
+ <div class="cards" id="angels"></div>
+</div></section>
+
+<section id="other" class="band"><div class="wrap">
+ <h2>If he did not rise, what emptied the tomb? Five other answers, and how they fare</h2>
+ <p>These are old questions, and fair ones. No argument here can force belief. Schaff says none will persuade critics “who start with the philosophical assumption that miracles are impossible” (<a class="cite" data-src="schaff" data-line="3171" data-k="will avail with those critics">Schaff</a>). But each rival explanation can be tested.</p>
+ <div class="cards" id="theories"></div>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>Words worth knowing, including one a doctor would use</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>English</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="wordrows"></tbody>
+ </table></div>
+ <h3>Is verse 12 original?</h3>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Doubtful · Plummer, Robertson (undecided)</div><p>One famous manuscript and some Old Latin copies leave it out, and it is close to John 20. It “has the look of an insertion,” perhaps from a second edition (<a class="cite" data-src="plummer" data-line="39988" data-k="absent from important Western">Plummer</a>). “Not easy to reach a final conclusion” (<a class="cite" data-src="rwp" data-line="12652" data-k="not easy to reach a final">Robertson</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">Genuine · Godet, Farrar</div><p>A copyist borrowing from John would have mentioned John too (<a class="cite" data-src="godet2" data-line="16691" data-k="interpolation taken from John">Godet</a>). The other Greek manuscripts have it, and <a class="cite" data-src="web" data-line="1195">24:24</a> needs it. “Probably genuine” (<a class="cite" data-src="farrar" data-line="21820" data-k="probably genuine">Farrar</a>).</p></div>
+ </div>
+ <p>The weight of the evidence leans to genuine. Either way, John 20 and 24:24 tell of the same visit.</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>The tomb is at Jerusalem, but the words were spoken in Galilee</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Caesarea Philippi, Magdala, Jericho and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. The dashed line joins the places in order; it is not a road.</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+   <h3>Where was the tomb?</h3>
+   <p>Luke says only that it was “cut in stone” and unused (<a class="cite" data-src="web" data-line="1165">23:53</a>). Easton argued for a site north of the city, near the Damascus Gate, against the Church of the Holy Sepulchre (<a class="cite" data-src="easton" data-line="17532" data-k="somewhere near the Damascus gate">Easton</a>). Most archaeologists today favor the Holy Sepulchre <span class="flag">Not from the archive</span>.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>A search in chapter 2, a search in chapter 24</h3>
+ <div class="then">
+  <div><div class="lbl"><a class="cite" data-src="web" data-line="133-L136">Luke 2:46–49</a> · age twelve, Passover, Jerusalem</div><div class="s">Found “after three days.” “Why were you looking for me? Didn't you know that I must be in my Father's house?”</div></div>
+  <div><div class="lbl"><a class="cite" data-src="web" data-line="1176-L1178">Luke 24:5–7</a> · Passover week, Jerusalem</div><div class="s">“Why do you seek the living among the dead?... the Son of Man must be... crucified, and the third day rise again.”</div></div>
+ </div>
+ <p class="src">Plummer links the two rebukes (<a class="cite" data-src="plummer" data-line="39874" data-k="A rebuke">Plummer</a>). The three days and the “must” are <span class="flag">My observation</span></p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>On the third day: what Hosea, David and Jonah had already said</h2>
+ <div class="ledger">
+  <div class="end"><span class="r"><a class="cite" data-src="hos" data-line="117" data-k="Hosea 6:2">Hosea 6:2</a> · 8th century BC</span><q>“After two days he will revive us. On the third day he will raise us up, and we will live before him.”</q></div>
+  <div class="mid"><div class="arrow">→</div>First a hope for Israel; in “its full accuracy only” of the Messiah (<a class="cite" data-src="hos" data-line="163" data-k="raised on the third day">JFB</a>)</div>
+  <div class="end"><span class="r">Luke 24:7</span><q>“...and the third day rise again.”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r"><a class="cite" data-src="ps" data-line="439" data-k="Psalm 16:8-11">Psalm 16:10</a> · David, c. 1000 BC</span><q>“For you will not leave my soul in Sheol, neither will you allow your holy one to see corruption.”</q></div>
+  <div class="mid"><div class="arrow">→</div>David was carried “quite beyond the consideration of himself” (<a class="cite" data-src="ps" data-line="478" data-k="quite beyond the consideration of himself">Henry</a>). Peter preaches this in Acts 2.</div>
+  <div class="end"><span class="r">Luke 24:3, 6</span><q>“They... didn't find the Lord Jesus' body... He isn't here, but is risen.”</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r"><a class="cite" data-src="jonah" data-line="16" data-k="Jonah 1:4-17">Jonah 1:17</a></span><q>“Jonah was in the belly of the fish three days and three nights.”</q></div>
+  <div class="mid"><div class="arrow">→</div>“No sign will be given to it but the sign of Jonah” (<a class="cite" data-src="web" data-line="575-L576">11:29–30</a>)</div>
+  <div class="end"><span class="r">Luke 24:1–7</span><q>The sign is given: the tomb is open on the third day.</q></div>
+ </div>
+ <p>Luke 24:7 quotes none of these. Hosea is linked by the phrase “the third day,” which Jesus says was “written” (<a class="cite" data-src="web" data-line="1217">24:46</a>). Edersheim reports that the rabbis cited Hosea 6:2 about the resurrection of the dead (<a class="cite" data-src="elt" data-line="68707" data-k="referring in proof to Hos">Edersheim</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>On Sunday at first light, women who had followed Jesus from Galilee came to finish burying him. The stone was moved and the body was gone.</li>
+  <li>Two messengers told them why: he is alive. They brought no new teaching. They said, “Remember.”</li>
+  <li>Jesus had said it in advance: delivered up, killed, raised on the third day. It all stood under God's “must.”</li>
+  <li>The first to be told were Mary Magdalene, Joanna, Mary the mother of James and other women. The apostles called it nonsense. It is hard to see why an inventor would tell it that way.</li>
+  <li>No one was expecting a resurrection. That is part of the evidence.</li>
+  <li>Peter ran, saw the empty linen, and went home wondering. The empty tomb raises the question. The answer comes when they meet him.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 24:1–12, especially how far women's testimony was excluded; the shape of first-century tombs; the text of verses 3, 6 and 12; who Mary of James was; the order of events; modern estimates of Hobart; the site of the tomb.</li>
+  <li><b>Fetched, not in the archive:</b> Evidence Unseen on the <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/empty-tomb-of-jesus">empty tomb</a>, the <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/conspiracy-theory-the-disciples-stole-the-body">stolen body</a>, the <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/swoon-theory-jesus-didnt-really-die-he-revived-in-the-tomb">swoon</a> and the <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/wrong-tomb-theory-the-women-visited-the-wrong-tomb-and-thought-jesus-rose">wrong tomb</a>; <a href="https://penelope.uchicago.edu/josephus/ant-4.html">Josephus, <i>Antiquities</i>, Book 4</a>.</li>
+  <li><b>From my own knowledge, not the archive:</b> the wording of John 20, Acts 2 and Matthew 12:40, 20:19 and 28:11–15; modern opinion on the tomb's site; the date April 5; the comparison of the predictions; the parallels with 2:46–49 and 9:30; the map coordinates.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="91-the-empty-tomb.md">Scene 91 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 91. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+// ---------- Centerpiece: the tomb, Friday to Sunday ----------
+const $ = Scene.$;
+const niche = (x, y, w, h) => `<rect class="room" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+const woman = (x, y) => `<circle class="woman" cx="${x}" cy="${y}" r="6"/>`;
+const man = (x, y) => `<circle class="man" cx="${x}" cy="${y}" r="7"/>` + [[0, -1], [1, 0], [0, 1], [-1, 0], [.7, .7], [-.7, .7], [.7, -.7], [-.7, -.7]].map(([a, b]) => `<line class="ray" x1="${x + a * 10}" y1="${y + b * 10}" x2="${x + a * 14}" y2="${y + b * 14}"/>`).join("");
+const CHIPS = [["“must”", "9:22"], ["“delivered up”", "9:44 · 18:32"], ["“crucified”", "“killed,” 9:22"], ["“third day rise”", "9:22 · 18:33"]];
+$("pic").innerHTML =
+ `<rect class="sky" id="sky" x="0" y="0" width="400" height="236" rx="5"/>
+ <path class="rock" d="M112,14 H388 a6,6 0 0 1 6,6 V216 a6,6 0 0 1 -6,6 H112 Z"/>
+ <rect class="room" x="112" y="106" width="30" height="24"/>
+ <rect class="room" x="140" y="78" width="80" height="80"/>
+ <rect class="room" x="218" y="108" width="20" height="20"/>`
+ + [243, 269, 295].map(x => niche(x, 37, 14, 56) + niche(x, 143, 14, 56)).join("")
+ + niche(314, 99, 56, 14) + niche(314, 123, 56, 14)
+ + `<rect class="room" x="236" y="91" width="80" height="54"/>
+ <rect class="place" x="314" y="99" width="56" height="14"/>
+ <rect class="body fig" id="body" x="320" y="102" width="44" height="8" rx="4"/>
+ <path class="cloth fig" id="cloth" d="M321,104 h18 M324,108 h22 M346,104 h8"/>
+ <rect class="stone" id="stone" x="101" y="98" width="11" height="40" rx="4"/>
+ <text x="180" y="72" text-anchor="middle">forecourt</text>
+ <text x="180" y="176" text-anchor="middle" class="s">low inner door</text>
+ <path d="M200,166 L226,132" stroke="currentColor" stroke-width="1" fill="none"/>
+ <text x="276" y="30" text-anchor="middle">chamber with niches</text>
+ <text class="s" x="390" y="90" text-anchor="end">where he lay</text>
+ <text class="s" x="390" y="152" text-anchor="end">(exact place</text>
+ <text class="s" x="390" y="165" text-anchor="end">unknown)</text>
+ <text x="50" y="26" text-anchor="middle" id="when" class="b"></text>
+ <text x="50" y="44" text-anchor="middle">garden</text>
+ <text class="s" x="96" y="154" text-anchor="end" id="stonelab">stone</text>
+ <g class="fig" id="women">${woman(-9, -8)}${woman(9, -8)}${woman(-9, 9)}${woman(9, 9)}</g>
+ <text class="b" id="wlab" x="50" y="218" text-anchor="middle"></text>
+ <g class="fig" id="men">${man(300, 104)}${man(300, 133)}</g>
+ <g class="fig" id="peter"><circle class="peter" r="7"/><text class="b" x="0" y="-12" text-anchor="middle">Peter</text></g>
+ <text x="6" y="255" class="b">What Jesus had told them</text>`
+ + CHIPS.map((t, j) => `<g class="chip" data-chip><rect x="${5 + j * 98}" y="264" width="94" height="46" rx="5"/><text class="b s" x="${52 + j * 98}" y="284" text-anchor="middle">${t[0]}</text><text class="s" x="${52 + j * 98}" y="301" text-anchor="middle">${t[1]}</text></g>`).join("");
+
+// w: women's place; m: men shown; p: Peter's place; c: ledger lit
+const S = [
+ {when: "Friday, dusk", night: 1, shut: 1, body: 1, w: [46, 180], lab: "watching"},
+ {when: "Sunday", w: [60, 118], lab: "with spices"},
+ {when: "Sunday", w: [262, 118], lab: ""},
+ {when: "Sunday", w: [262, 118], m: 1, lab: ""},
+ {when: "Sunday", w: [262, 118], m: 1, c: 1, lab: ""},
+ {when: "Sunday", w: [34, 180], c: 1, lab: "to the Eleven"},
+ {when: "Sunday", p: [206, 118], cl: 1, c: 1, lab: ""}
+];
+const off = (id, hide) => $(id).classList.toggle("off", !!hide);
+Scene.stepper("steps", [
+ {t: "Friday evening", h: "They see where he is laid", p: `The women from Galilee “saw the tomb and how his body was laid.” The stone is rolled shut and the Sabbath begins. They are the same women who will come back.`, s: `<a class="cite" data-src="web" data-line="1167-L1168">23:55–56</a> · <a class="cite" data-src="elt" data-line="67430" data-k="the so-called Dopheq">Edersheim</a>`},
+ {t: "Verses 1–2", h: "Deep dawn, and the stone is moved", p: `“Literally, at deep dawn”: dark when they started, light when they arrived. They bring spices for a body. The stone is already rolled away.`, s: `<a class="cite" data-src="rwp" data-line="12566" data-k="At early dawn">Robertson</a> · <a class="cite" data-src="catena" data-line="8279" data-k="on account of the women">Chrysostom</a>`},
+ {t: "Verse 3", h: "They go in. No body", p: `They found the stone moved. They did not find “the Lord Jesus' body.” This is the first time Luke's story itself joins those two words, “Lord Jesus.” It will be everywhere in Acts.`, s: `<a class="cite" data-src="rwp" data-line="12587" data-k="precise combination">Robertson</a> · <a class="cite" data-src="bruce" data-line="26696" data-k="empty grave was a surprise">Bruce</a>`},
+ {t: "Verses 4–5", h: "Two men in clothes like lightning", p: `The women bow their faces to the ground. “Why do you seek the living among the dead?” Later they are called angels (24:23).`, s: `<a class="cite" data-src="farrar" data-line="21791" data-k="as with lightning">Farrar</a> · <a class="cite" data-src="jfb" data-line="2572" data-k="the Living One">JFB</a> · <a class="cite" data-src="web" data-line="1194">24:23</a>`},
+ {t: "Verses 6–8", h: "“Remember what he told you”", p: `The messengers give no new teaching. They quote Jesus: the Son of Man must be delivered up, be crucified, and rise the third day. The ledger lights up. “They remembered his words.”`, s: `<a class="cite" data-src="henry" data-line="3141" data-k="not any new gospel">Henry</a> · <a class="cite" data-src="web" data-line="458">9:22</a> · <a class="cite" data-src="web" data-line="480">9:44</a> · <a class="cite" data-src="web" data-line="882-L883">18:32–33</a>`},
+ {t: "Verses 9–11", h: "The apostles call it nonsense", p: `Mary Magdalene, Joanna, Mary of James and the others tell the Eleven and all the rest. Luke uses a word that doctors used for a delirious patient's talk.`, s: `<a class="cite" data-src="hobart" data-line="11384" data-k="wild talk of the sick">Hobart</a> · <a class="cite" data-src="plummer" data-line="39974" data-k="They had seen Him dead">Plummer</a>`},
+ {t: "Verse 12", h: "Peter sees the linen, and wonders", p: `He runs, stoops and looks in. The strips of linen are there by themselves, “without the body.” He goes home wondering. No one in Luke has yet seen Jesus alive.`, s: `<a class="cite" data-src="rwp" data-line="12656" data-k="Without the body">Robertson</a> · <a class="cite" data-src="clarke" data-line="5792" data-k="Had the body been stolen away">Clarke</a>`}
+], i => {
+ const s = S[i];
+ $("sky").classList.toggle("dawn", !s.night);
+ $("stone").classList.toggle("open", !s.shut);
+ $("stonelab").setAttribute("y", s.shut ? 154 : 72);
+ $("when").textContent = s.when;
+ off("body", !s.body); off("cloth", !s.cl); off("men", !s.m); off("women", !s.w); off("peter", !s.p);
+ if (s.w) $("women").style.transform = `translate(${s.w[0]}px,${s.w[1]}px)`;
+ $("peter").style.transform = s.p ? `translate(${s.p[0]}px,${s.p[1]}px)` : "translate(50px,180px)";
+ $("wlab").textContent = s.lab;
+ document.querySelectorAll("[data-chip]").forEach(g => g.classList.toggle("on", !!s.c));
+}, {unit: "Moment", next: "Next moment"});
+
+// ---------- The ledger ----------
+Scene.rows("match", [
+ [`<b>“the Son of Man must”</b> (<i>dei</i>)`, `The same word, <i>dei</i> (<a class="cite" data-src="web" data-line="458">9:22</a>)`, `“will be”`, `“all the things that are written... will be completed”`, `“thus it was necessary” (<a class="cite" data-src="web" data-line="1217">24:46</a>)`],
+ [`<b>“be delivered up”</b>`, `“be rejected by the elders, chief priests, and scribes”`, `The same verb (<a class="cite" data-src="web" data-line="480">9:44</a>)`, `The same verb: “to the Gentiles” (<a class="cite" data-src="web" data-line="882">18:32</a>)`, `The arrest, 22:47–54; Pilate, 23:1`],
+ [`<b>“into the hands of sinful men”</b>`, ``, `“into the hands of men”`, `“mocked, treated shamefully, and spit on”`, `22:63–65; 23:11`],
+ [`<b>“and be crucified”</b>`, `“be killed”`, ``, `“scourge and kill him”`, `23:33`],
+ [`<b>“and the third day rise again”</b>`, `The same Greek words (<a class="cite" data-src="grc" data-line="458">Greek</a>)`, ``, `“On the third day, he will rise again” (<a class="cite" data-src="web" data-line="883">18:33</a>)`, `“He isn't here, but is risen” (<a class="cite" data-src="web" data-line="1177">24:6</a>)`]
+]);
+
+// ---------- Witnesses ----------
+Scene.cards("women", [
+ ["Mary Magdalene", `Freed from seven demons (<a class="cite" data-src="web" data-line="379">8:2</a>). All four Gospels put her first at the tomb (<a class="cite" data-src="plummer" data-line="39929" data-k="All four place Mary Magdalen first">Plummer</a>).`],
+ ["Joanna", `Wife of Herod's steward (<a class="cite" data-src="web" data-line="380">8:3</a>). Only Luke names her here. She may be his source for these details (<a class="cite" data-src="plummer" data-line="39933" data-k="it is from her">Plummer</a>).`],
+ ["Mary of James", `Almost certainly James's mother, and probably the wife of Clopas in John 19:25 (<a class="cite" data-src="plummer" data-line="39948" data-k="There is little doubt">Plummer</a>).`],
+ ["The others", `More of the women who came with him from Galilee. They stood at the cross (<a class="cite" data-src="web" data-line="1161">23:49</a>) and saw the burial (<a class="cite" data-src="web" data-line="1167">23:55</a>). Mark names Salome (<a class="cite" data-src="plummer" data-line="39933" data-k="Salome by Mk. alone">Plummer</a>). Meet them in <a href="28-women-who-support-jesus.html">Scene 28</a>.`]
+]);
+
+// ---------- Four Gospels ----------
+Scene.rows("gospels", [
+ ["<b>Women named</b>", "Mary Magdalene, “the other Mary”", "Mary Magdalene, Mary of James, Salome", "Mary Magdalene, Joanna, Mary of James, others", "Mary Magdalene, who says “we”"],
+ ["<b>Time</b>", "Toward dawn", "Very early, the sun rising", "Deep dawn", "Still dark"],
+ ["<b>The stone</b>", "Rolled away by an angel", "Already rolled away", "Already rolled away", "Already taken away"],
+ ["<b>Messengers</b>", "An angel", "A young man in white", "Two men in dazzling clothes", "Two angels, seen by Mary later"],
+ ["<b>Message</b>", "Risen. Go to Galilee", "Risen. Tell the disciples and Peter. Go to Galilee", "Risen. Remember what he said in Galilee", "“Why are you weeping?”"],
+ ["<b>Who goes to look</b>", "", "", `Peter (“some of us,” <a class="cite" data-src="web" data-line="1195">24:24</a>)`, "Peter and “the other disciple”"]
+]);
+Scene.cards("angels", [
+ ["Two, but one spoke", `Calvin: the women's attention “was chiefly directed to the angel who spoke,” so Matthew and Mark report only him (<a class="cite" data-src="calvin3" data-line="13396" data-k="chiefly directed to the angel who spoke">Calvin</a>).`],
+ ["Different moments", `Augustine: one seen first, then two further in (<a class="cite" data-src="catena" data-line="8287" data-k="one Angel was seen by the women">Catena</a>). Edersheim: perhaps one group saw one and another saw two (<a class="cite" data-src="elt" data-line="69537" data-k="to one company of women">Edersheim</a>).`],
+ ["Nobody was counting", `Lessing: “Cold discrepancy-mongers, do ye not then see that the Evangelists do not count the angels?” (<a class="cite" data-src="farrar" data-line="21749" data-k="Evangelists do not count">quoted by Farrar</a>).`],
+ ["A man or an angel?", `Both. In the Bible angels appear to people in human form (<a class="cite" data-src="easton" data-line="1168" data-k="always in a human form">Easton</a>), and Luke uses both words (<a class="cite" data-src="web" data-line="1194">24:23</a>). “Behold, two men” also opens the meeting with Moses and Elijah (<a class="cite" data-src="web" data-line="466">9:30</a>) <span class="flag">My observation</span>.`]
+]);
+
+// ---------- Other explanations ----------
+Scene.cards("theories", [
+ ["The disciples stole the body", `The oldest rival (Matthew 28:11–15), still told in the second century (<a class="cite" data-src="elt" data-line="68915" data-k="the time of Justin Martyr">Edersheim</a>). Sleeping guards could not see thieves, and waking ones would have stopped them (<a class="cite" data-src="schaff" data-line="3223" data-k="2. The Theory of Fraud">Schaff</a>). Robbers do not leave the wrappings (<a class="cite" data-src="clarke" data-line="5792" data-k="Had the body been stolen away">Clarke</a>). And the disciples suffered for the claim; even the skeptic Strauss thought fraud did not fit their later lives (<a class="cite" data-src="elt" data-line="68402" data-k="even Strauss">Edersheim</a>).`],
+ ["The authorities moved it", `Then, when Peter began to preach in the same city weeks later, “they could easily have silenced Peter” (<a class="cite" data-src="elt" data-line="68450" data-k="could easily have silenced">Edersheim</a>).`],
+ ["The women went to the wrong tomb", `Luke says they “saw the tomb” on Friday (<a class="cite" data-src="web" data-line="1167">23:55</a>). Joseph knew it too, and Peter checked. A mistake would not explain the meetings with Jesus (<a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/wrong-tomb-theory-the-women-visited-the-wrong-tomb-and-thought-jesus-rose">Evidence Unseen</a>) <span class="flag">Not from the archive</span>.`],
+ ["He had only fainted", `He had been crucified and pierced by a spear. A man who crept out needing a nurse “would have only in the end deepened their gloom” (<a class="cite" data-src="schaff" data-line="3255" data-k="only in the end deepened their">Schaff</a>). He would not have convinced them that he had beaten death.`],
+ ["They saw visions", `Such visions “presuppose a previous expectancy,” and they expected nothing (<a class="cite" data-src="elt" data-line="68416" data-k="such visions presuppose">Edersheim</a>). And a vision does not empty a tomb (<a class="cite" data-src="schaff" data-line="3299" data-k="first insuperable argument">Schaff</a>). Scenes 92 and 93 take this further.`]
+]);
+
+// ---------- Words ----------
+Scene.rows("wordrows", [
+ ["1", "at early dawn", "<i>orthrou batheos</i>", `“Literally, at deep dawn,” an idiom found in Plato (<a class="cite" data-src="rwp" data-line="12566" data-k="At early dawn">Robertson</a>).`],
+ ["4", "stood by them", "<i>epestēsan</i>", `“To step up suddenly” (<a class="cite" data-src="rwp" data-line="12608" data-k="step up suddenly">Robertson</a>). The verb used of the angel and the shepherds (<a class="cite" data-src="web" data-line="96">2:9</a>).`],
+ ["5", "the living", "<i>ton zōnta</i>", `One person: “the Living One” (<a class="cite" data-src="jfb" data-line="2572" data-k="the Living One">JFB</a>).`],
+ ["6", "Remember what", "<i>mnēsthēte hōs</i>", `Remember <i>how</i> he said it: “the wording of the statement” (<a class="cite" data-src="plummer" data-line="39895" data-k="wording of the statement">Plummer</a>).`],
+ ["11", "nonsense", "<i>lēros</i>", `Only here in the New Testament. Doctors used it of “the wild talk of the sick during delirium” (<a class="cite" data-src="hobart" data-line="11384" data-k="wild talk of the sick">Hobart</a>). Other writers used it simply for “nonsense” (<a class="cite" data-src="rwp" data-line="12636" data-k="As idle talk">Robertson</a>).`],
+ ["11", "they didn't believe", "<i>ēpistoun</i>", `A continuing tense: they went on not believing (<a class="cite" data-src="farrar" data-line="21814" data-k="incredulity">Farrar</a>).`],
+ ["12", "stooping and looking in", "<i>parakypsas</i>", `“To stoop besides and peer into” (<a class="cite" data-src="rwp" data-line="12652" data-k="Stooping and looking">Robertson</a>), or a quick look with the neck stretched out (<a class="cite" data-src="bruce" data-line="26927" data-k="stolen hasty">Bruce</a>).`],
+ ["12", "to his home, wondering", "<i>pros heauton</i>", `Either “to his home” or “wondering to himself” (<a class="cite" data-src="plummer" data-line="40021" data-k="he went away to his home">Plummer</a>).`]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n: "Caesarea Philippi", lon: 35.694, lat: 33.248, r: `Near here Jesus first said it (9:22). The place comes from Matthew and Mark; Bruce thinks the angels mean this moment. <a class="cite" data-src="bruce" data-line="26790" data-k="the reference is to what Jesus told">Bruce</a>`, o: [-10, 4, "end"]},
+ {n: "Magdala", lon: 35.516, lat: 32.825, r: `Mary Magdalene's home town, on the lake in Galilee. JFB: the women “themselves belonged” to Galilee. <a class="cite" data-src="jfb" data-line="2576" data-k="these women themselves belonged">JFB</a>`, o: [-10, 4, "end"]},
+ {n: "Jericho", lon: 35.444, lat: 31.871, r: `The third prediction (18:31–33) came on the way up, shortly before Jericho, to the Twelve. <a class="cite" data-src="web" data-line="881-L885">18:31–35</a>`, o: [10, 4, "start"]},
+ {n: "Jerusalem", lon: 35.235, lat: 31.778, r: `The cross, the tomb and the apostles. In Luke every resurrection appearance is in or near the city. <a class="cite" data-src="elt" data-line="68268" data-k="Easter Day in Jerusalem">Edersheim</a>`, o: [-10, 18, "end"]}
+], {routes: [["Caesarea Philippi", "Magdala", "Jericho", "Jerusalem"]]}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He is alive, not merely remembered.", `“The living” is set against “the dead.” Calvin: there is no gospel “unless we believe that Christ is risen from the dead” (<a class="cite" data-src="calvin3" data-line="13230" data-k="unless we believe that Christ is risen">Calvin</a>).`],
+ ["The cross was not an accident, and the resurrection was not a rescue plan.", `One “must” covers both (<a class="cite" data-src="web" data-line="1178">24:7</a>).`],
+ ["Faith begins with remembering what Jesus said.", `Calvin: what they had learned “was not lost, but was choked up, until in due time it yielded fruit” (<a class="cite" data-src="calvin3" data-line="13486" data-k="was not lost, but was choked up">Calvin</a>). Henry: “seasonable remembrance of the words of Christ will help us” (<a class="cite" data-src="henry" data-line="3143" data-k="seasonable remembrance">Henry</a>).`],
+ ["God gave the news first to people others would not credit.", `Mary Magdalene had been possessed; all of them were women. Calvin: he “began with the women” (<a class="cite" data-src="calvin3" data-line="13245" data-k="He began with the women">Calvin</a>).`],
+ ["Doubt is part of the story, and God uses it.", `Bede: their doubt was “not so much their weakness, as so to speak our strength,” because it led to many proofs (<a class="cite" data-src="catena" data-line="8307" data-k="not so much their weakness">Catena</a>).`]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Did anyone see Jesus rise?", "No, and no Gospel claims it. They report the empty tomb, the angels, and then meetings with him.", `<a class="cite" data-src="godet2" data-line="16562" data-k="no one having been present">Godet</a>`],
+ ["Had Jesus really told them this would happen?", "Yes: at 9:22 and 9:44 in Galilee, and again on the way to Jerusalem. Luke says they did not understand.", `<a class="cite" data-src="web" data-line="458">9:22</a> · <a class="cite" data-src="web" data-line="480-L481">9:44–45</a> · <a class="cite" data-src="web" data-line="881-L884">18:31–34</a>`],
+ ["Were the women there when he said it?", "Luke doesn't say so at 9:22. But they travelled with him in Galilee, and the men at the tomb say he told “you.”", `<a class="cite" data-src="bruce" data-line="26792" data-k="There is no indica">Bruce</a> · <a class="cite" data-src="web" data-line="378-L380">8:1–3</a>`],
+ ["Why were they bringing spices?", "To honor the body properly. Friday's burial was rushed, and they kept the Sabbath. They did not expect a resurrection.", `<a class="cite" data-src="clarke" data-line="5742" data-k="second embalming">Clarke</a> · <a class="cite" data-src="web" data-line="1168">23:56</a>`],
+ ["Why didn't the apostles believe them?", "They had seen him dead and had not understood his predictions.", `<a class="cite" data-src="plummer" data-line="39974" data-k="They had seen Him dead">Plummer</a> · <a class="cite" data-src="elt" data-line="68287" data-k="they did not expect Him to rise">Edersheim</a>`],
+ ["Is Mary Magdalene the sinful woman of chapter 7?", "Nothing in the Bible says so. Scene 28 tells how the idea grew up.", `<a class="cite" data-src="plummer" data-line="19492" data-k="three distinct persons">Plummer</a>`],
+ ["What do the grave cloths prove?", "By themselves, not everything. But robbers in a hurry would not unwrap a body, and John adds that the head cloth lay rolled up by itself.", `<a class="cite" data-src="clarke" data-line="5792" data-k="Had the body been stolen away">Clarke</a> · <a class="cite" data-src="elt" data-line="68807" data-k="no sign of haste">Edersheim</a>`],
+ ["Did Peter believe when he saw them?", "Luke says he wondered. By evening the group is saying that the Lord “has appeared to Simon.”", `<a class="cite" data-src="web" data-line="1183">24:12</a> · <a class="cite" data-src="web" data-line="1205">24:34</a>`],
+ ["Where was John?", "He ran with Peter, as John's own Gospel tells. Luke names only Peter here, but 24:24 says “some of us” went.", `<a class="cite" data-src="farrar" data-line="21819" data-k="The presence of John">Farrar</a> · <a class="cite" data-src="web" data-line="1195">24:24</a>`]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["24:7", `Isaiah 53:10–11<br><span class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah</a></span>`, `The Servant dies and yet “will prolong his days.” The index has it at 24:46.`, "Allusion · not yet in the index here"],
+ ["24:11", `Genesis 19:14<br><span class="src"><a class="cite" data-src="gen" data-line="2731" data-k="Genesis 19:1-29">Genesis</a></span>`, `Lot passes on the angels' warning, “But he seemed to his sons-in-law to be joking.” True news taken for nonsense. Listed by TSK (<a class="cite" data-src="tsk" data-line="2269" data-k="Ge 19:14; 2Ki 7:2">TSK</a>).`, "Pattern · not yet in the index"],
+ ["24:5", "Isaiah 8:19", `Asking the dead about the living. Plummer sees “possibly a reference” (<a class="cite" data-src="plummer" data-line="39875" data-k="There is possibly a reference to Is">Plummer</a>). The setting is different.`, "Questioned"]
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["“Remember”", "The player searches their own journal for what Jesus said at 9:22 and 9:44. If they collected those lines earlier, the ledger fills itself in."],
+ ["Found and not found", "A short first-person walk: stone, forecourt, low door, niche. The game records what is found and what is not."],
+ ["Tell the apostles", "As Joanna, the player reports what she saw, choosing only true sentences. The answer is disbelief. The point is faithfulness, not winning."],
+ ["Four witnesses", "Place statements from four Gospels on one morning's timeline. More than one arrangement works, and the game says so."],
+ ["Case board", "Stolen, moved, wrong tomb, fainted, visions: lay the facts beside each and see what is left unexplained. A skeptic gets to ask real questions."],
+ ["Peter's run", "The man who ran away now runs toward the tomb, and goes home without an answer yet."]
+]);
+
+Scene.sources("srcs", {
+ rwp: "Greek words; deep dawn; verse 12",
+ plummer: "What only Luke has; the women; unbelief; verse 12 (exegesis only)",
+ godet2: "No eyewitness of the rising; order of events; verse 12 (exegesis only)",
+ farrar: "Harmony; Lessing on the angels; verse 12 (exegesis only)",
+ bruce: "Surprise; the reference to Galilee; Peter's look",
+ calvin3: "The women's commission; the angels; text of Matthew 28 and Mark 16",
+ henry: "Remembering; Peter's run",
+ jfb: "Angels quoting Jesus; the Living One",
+ clarke: "Spices; the cloths; “sinful men”",
+ catena: "Chrysostom, Augustine, Cyril, Ambrose, Bede",
+ tsk: "Genesis 19:14",
+ elt: "Tombs; third day; order of events; other explanations",
+ esocial: "Rabbinic view of women",
+ schaff: "Theft, swoon and vision theories",
+ easton: "The stone; the tomb's site; angels",
+ hobart: "Lēros as a medical word",
+ hos: "The third day", ps: "No corruption", jonah: "Three days", isa: "The Servant lives", gen: "Lot's warning"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 92 breakdown: The road to Emmaus</title>
+<meta name="description" content="Luke 24:13–35: two sad disciples walk seven miles with a stranger who explains Moses and all the prophets. Walk the road and watch the Old Testament texts from earlier scenes light up one by one, then see him take, bless, break and give the bread.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the road, with a lamp for every text collected in earlier scenes; then the table. */
+#pic{border-radius:6px}
+#pic .sky{fill:light-dark(#faf4e4,#2a2219);transition:fill .8s}
+#pic.eve .sky{fill:light-dark(#f3d9ac,#3a2618)}
+#pic.night{color:#f3e6c8}
+#pic.night .sky{fill:#1b2336}
+#pic .road{fill:none;stroke:light-dark(#d8c394,#5d4c31);stroke-width:13;stroke-linecap:round}
+#pic.night .road{stroke:#5d5540}
+#pic .mile{fill:light-dark(#8a7552,#b09a72)}
+#pic .wall{fill:light-dark(#d9c9a3,#4a3d28);stroke:light-dark(#8a7552,#a08c66)}
+#pic.night .wall{fill:#4a3d28;stroke:#a08c66}
+#pic .win{fill:light-dark(#f0b93a,#ffce5c)}
+#pic .sm{font-size:11.5px}
+#pic .xs{font-size:10.5px}
+#pic .part{font-weight:700;font-size:13px}
+#pic .pole{stroke:currentColor;stroke-width:1.2;opacity:.55}
+#pic .bulb{fill:light-dark(#e6dcc4,#15110b);stroke:currentColor;stroke-width:1.3;transition:fill .5s}
+#pic .glow{fill:#ffc94a;opacity:0;transition:opacity .6s}
+#pic .lamp text{opacity:.5;transition:opacity .5s}
+#pic .lit{cursor:pointer}
+#pic .lit .bulb{fill:#ffc94a}
+#pic .lit .glow{opacity:.38}
+#pic .lit text{opacity:1;font-weight:600}
+#pic .sel .bulb{stroke:var(--red);stroke-width:3.5}
+#pic .two{display:inline;fill:var(--c1);stroke:light-dark(#fff,#1d1820);stroke-width:1.5}
+#pic.night .two{fill:#d58bdb}
+#pic .him{fill:var(--red);stroke:light-dark(#fff,#1d1820);stroke-width:1.5;transition:fill .6s}
+#pic .unk .him{fill:light-dark(#fffaf0,#2a2219);stroke:currentColor;stroke-width:1.8;stroke-dasharray:3 2.5}
+#pic .gone .him{fill:none;stroke:currentColor;stroke-dasharray:2 4;opacity:.65}
+#pic .board{fill:light-dark(#b98552,#7a5230);stroke:light-dark(#6d4a26,#c99a66);stroke-width:2}
+#pic .loaf{fill:light-dark(#f0d8a4,#e2bf7c);stroke:light-dark(#6d4f22,#6d4f22);stroke-width:1.4}
+#pic .verb{font:700 17px "EB Garamond",serif;fill:var(--red)}
+#pic .flame{fill:#f2852e}
+#pic .off{display:none}
+.stage a{color:var(--red)}
+.stage .note{font-size:14px;margin:10px 0 0}
+.stage .chips{margin:10px 0 0;min-height:42px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;margin:8px 0 0}
+.key svg{width:14px;height:14px;display:inline-block;vertical-align:-2px;margin-right:5px}
+#collection .chips button{border-color:var(--rule)}
+.coll .card{border-top:6px solid var(--k)}
+.coll q{display:block;font:19px/1.35 "EB Garamond",serif;quotes:none;margin:2px 0 8px}
+.coll p{font-size:15px;margin:0 0 .5em}
+.coll .d{font-size:13.5px;color:var(--mute)}
+.part-h{margin-top:1.6em}
+.views .card{border-top:6px solid var(--k)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 7 · Scene 92 of 94</p>
+   <h1>Seven miles with a stranger, and all the Scriptures light up</h1>
+   <p class="lede">Two disciples walk away from Jerusalem with their hopes dead. A stranger joins them and explains, from Moses and all the prophets, why the Christ had to suffer. They beg him to stay for supper. He breaks the bread, and they know him. Only Luke tells this story.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 24:13–35</dd>
+    <dt>Setting</dt><dd>The road from Jerusalem to Emmaus, about seven miles; a house there; the road back</dd>
+    <dt>People</dt><dd>Cleopas; a companion Luke doesn't name; Jesus, unrecognized; the Eleven and their friends</dd>
+    <dt>When</dt><dd>The afternoon and night of the resurrection, AD 33</dd>
+    <dt>Fulfills</dt><dd>“Beginning from Moses and from all the prophets”: the place where every callback meets</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="A schematic road from Jerusalem to Emmaus with a lamp beside it for each Old Testament text, then the table at Emmaus">
+    <svg id="pic" viewBox="0 0 420 400" role="img" aria-label="Schematic, not a map. A winding road leads from Jerusalem at the bottom right to Emmaus at the top right. Lamps stand along it in three stretches: Moses, the Prophets, the Psalms. Two travelers walk it; a third joins them. The lamps light up as he explains the Scriptures. Then a table with bread, where he is recognized and vanishes. Last, the same road at night, with two travelers back at Jerusalem."></svg>
+    <div class="key" id="key"></div>
+    <div id="cardbar"></div>
+    <div id="steps"></div>
+    <p class="note"><b>Luke does not list the texts.</b> These are the likeliest ones, and every one was met in an earlier scene. The road is a picture, not a map.</p>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#collection">The collection</a><a href="#history">History</a><a href="#who">The two travelers</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#table">The table</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>A story about seeing and not seeing</h2>
+ <p>Their eyes “were kept from recognizing him.” The others who went to the tomb “didn't see him,” and Cleopas says so to Jesus' face. Then “their eyes were opened,” and at once “he vanished out of their sight.” Luke uses one verb for the opening of their eyes and the opening of the Scriptures (<a class="cite" data-src="plummer" data-line="40482" data-k="Note the asyndeton">Plummer</a>). He “almost certainly obtained his information from one of the two disciples” (<a class="cite" data-src="plummer" data-line="40036" data-k="almost certainly obtained">Plummer</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>13</b>Behold, two of them were going that very day to a village named Emmaus, which was sixty stadia from Jerusalem. <b>14</b>They talked with each other about all of these things which had happened. <b>15</b>While they talked and questioned together, Jesus himself came near, and went with them. <b>16</b>But their eyes were kept from recognizing him. <b>17</b>He said to them, “What are you talking about as you walk, and are sad?” <b>18</b>One of them, named Cleopas, answered him, “Are you the only stranger in Jerusalem who doesn’t know the things which have happened there in these days?” <b>19</b>He said to them, “What things?” They said to him, “The things concerning Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people; <b>20</b>and how the chief priests and our rulers delivered him up to be condemned to death, and crucified him. <b>21</b>But we were hoping that it was he who would redeem Israel. Yes, and besides all this, it is now the third day since these things happened. <b>22</b>Also, certain women of our company amazed us, having arrived early at the tomb; <b>23</b>and when they didn’t find his body, they came saying that they had also seen a vision of angels, who said that he was alive. <b>24</b>Some of us went to the tomb and found it just like the women had said, but they didn’t see him.” <b>25</b>He said to them, “Foolish people, and slow of heart to believe in all that the prophets have spoken! <b>26</b>Didn’t the Christ have to suffer these things and to enter into his glory?” <b>27</b>Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself. <b>28</b>They came near to the village where they were going, and he acted like he would go further. <b>29</b>They urged him, saying, “Stay with us, for it is almost evening, and the day is almost over.” He went in to stay with them. <b>30</b>When he had sat down at the table with them, he took the bread and gave thanks. Breaking it, he gave it to them. <b>31</b>Their eyes were opened and they recognized him; then he vanished out of their sight. <b>32</b>They said to one another, “Weren’t our hearts burning within us while he spoke to us along the way, and while he opened the Scriptures to us?” <b>33</b>They rose up that very hour, returned to Jerusalem, and found the eleven gathered together, and those who were with them, <b>34</b>saying, “The Lord is risen indeed, and has appeared to Simon!” <b>35</b>They related the things that happened along the way, and how he was recognized by them in the breaking of the bread.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1184-L1206">Source text</a> · <a class="cite" data-src="grc" data-line="1184-L1206">Greek (Majority Text)</a></p></div>
+  <div><h3>Words worth knowing</h3>
+   <div class="scrollx"><table class="stack">
+    <thead><tr><th>Verse</th><th>Phrase</th><th>What the Greek adds</th></tr></thead>
+    <tbody id="words"></tbody>
+   </table></div></div>
+ </div>
+ <details><summary>King James Version</summary>
+  <p class="quote"><b>13</b>And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs. <b>14</b>And they talked together of all these things which had happened. <b>15</b>And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them. <b>16</b>But their eyes were holden that they should not know him. <b>17</b>And he said unto them, What manner of communications are these that ye have one to another, as ye walk, and are sad? <b>18</b>And the one of them, whose name was Cleopas, answering said unto him, Art thou only a stranger in Jerusalem, and hast not known the things which are come to pass there in these days? <b>19</b>And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people: <b>20</b>And how the chief priests and our rulers delivered him to be condemned to death, and have crucified him. <b>21</b>But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done. <b>22</b>Yea, and certain women also of our company made us astonished, which were early at the sepulchre; <b>23</b>And when they found not his body, they came, saying, that they had also seen a vision of angels, which said that he was alive. <b>24</b>And certain of them which were with us went to the sepulchre, and found it even so as the women had said: but him they saw not. <b>25</b>Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken: <b>26</b>Ought not Christ to have suffered these things, and to enter into his glory? <b>27</b>And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself. <b>28</b>And they drew nigh unto the village, whither they went: and he made as though he would have gone further. <b>29</b>But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them. <b>30</b>And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. <b>31</b>And their eyes were opened, and they knew him; and he vanished out of their sight. <b>32</b>And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures? <b>33</b>And they rose up the same hour, and returned to Jerusalem, and found the eleven gathered together, and them that were with them, <b>34</b>Saying, The Lord is risen indeed, and hath appeared to Simon. <b>35</b>And they told what things were done in the way, and how he was known of them in breaking of bread.</p>
+  <p class="textlinks"><a class="cite" data-src="kjv" data-line="1184-L1206">Source text</a></p>
+ </details>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 13–16</div><h3>Walking away</h3><p>Two disciples leave Jerusalem, talking it all over. Jesus catches up with them. They don't know him.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 17–24</div><h3>“We were hoping”</h3><p>He asks what is wrong. They tell him his own story: a prophet, a cross, an empty tomb, angels. But no Jesus.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 25–27</div><h3>The Scriptures</h3><p>“Didn't the Christ have to suffer these things and to enter into his glory?” He explains from Moses onward.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 28–32</div><h3>The table</h3><p>They urge him to stay. He takes, blesses, breaks, gives. They know him, and he is gone.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 33–35</div><h3>Back to the city</h3><p>That same hour they return to the city. The others speak first: “The Lord is risen indeed, and has appeared to Simon!”</p></div>
+ </div>
+</div></section>
+
+<section id="collection" class="band"><div class="wrap">
+ <h2>“Beginning from Moses”: the nineteen texts you have already collected</h2>
+ <p>Luke gives no list. Clarke: “What a pity this discourse had not been preserved!” (<a class="cite" data-src="clarke" data-line="5856" data-k="What a pity">Clarke</a>). Henry answers that “we have the substance of it in other scriptures” (<a class="cite" data-src="henry" data-line="3190" data-k="substance of it in other scriptures">Henry</a>). So this is a reconstruction, from what Jesus says about himself elsewhere in Luke and from the passages the commentators name here.</p>
+ <p>There are nineteen texts. Six are cited in Luke's own Gospel, nine are promises or prophecies, and four are types. Each card says how strong the case is, who proposed it, and which scene taught it.</p>
+ <div class="chips" id="filters" role="group" aria-label="Filter the texts by kind"></div>
+ <p class="src" id="kindnote" aria-live="polite"></p>
+ <div id="coll"></div>
+ <p class="src" style="margin-top:18px">Also named by the commentators for this verse: the star of Numbers 24:17 and the Branch of Jeremiah 23:5 (<a href="05-johns-birth-and-the-benedictus.html">Scene 5</a>), Isaiah 7:14 (<a href="03-annunciation-to-mary.html">Scene 3</a>), Isaiah 9:6 (<a href="07-angels-and-shepherds.html">Scene 7</a>), the shepherd of Isaiah 40:11 and Ezekiel 34 (<a href="66-zacchaeus.html">Scene 66</a>), Malachi 3:1 (<a href="26-johns-question-from-prison.html">Scene 26</a>); and, not yet met in this project, the bronze serpent (Numbers 21), Judah's scepter (Genesis 49:10), the struck rock (Numbers 20) and the struck shepherd (Zechariah 13:7) (<a class="cite" data-src="plummer" data-line="40311" data-k="Such prophecies">Plummer</a>; <a class="cite" data-src="farrar" data-line="21997" data-k="Immanuel">Farrar</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Gen 49:10, Nu 21:8-9">Barnes</a>). Verse 27 speaks of “Moses,” “all the prophets” and “all the Scriptures.” The Psalms are named at 24:44, in Scene 93.</p>
+ <h3>What they say together</h3>
+ <div class="pair">
+  <div style="--k:var(--c1)"><div class="lbl">Suffering</div><div class="s">“I gave my back to those who beat me.” “The Anointed One will be cut off.” “They divide my garments among them.”</div></div>
+  <div style="--k:var(--red)"><div class="lbl">Both at once</div><div class="s">Bruised, and victorious (Genesis 3:15). Pierced, and exalted (Isaiah 53). Rejected, and made the cornerstone (Psalm 118:22).</div></div>
+  <div style="--k:var(--c4)"><div class="lbl">Glory</div><div class="s">“Your King comes to you!” “One like a son of man” with the clouds. “Sit at my right hand.”</div></div>
+ </div>
+ <p style="margin-top:1em">“The suffering comes first, and is the road to the glory” (<a class="cite" data-src="plummer" data-line="40307" data-k="the suffering comes first">Plummer</a>). That is verse 26. <span class="flag">The three-way grouping is my observation</span></p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>They had every fact right, and it broke their hearts</h2>
+ <div class="two">
+  <div><h3>“We were hoping”</h3>
+   <p>The tense says it is over: they hoped “until His death put an end to our expectation” (<a class="cite" data-src="plummer" data-line="40199" data-k="were hoping">Plummer</a>). They had wanted Israel redeemed “from the bondage of Rome, no doubt” (<a class="cite" data-src="rwp" data-line="12709" data-k="bondage of Rome">Robertson</a>).</p>
+   <p>This is Luke's oldest hope. Before Jesus was born, Zechariah praised God because he “has visited and redeemed his people” (<a class="cite" data-src="web" data-line="72">1:68</a>, <a href="05-johns-birth-and-the-benedictus.html">Scene 5</a>). Anna told everyone “looking for redemption in Jerusalem” about the baby (<a class="cite" data-src="web" data-line="125">2:38</a>, <a href="08-presentation-simeon-and-anna.html">Scene 8</a>). Now two of his own followers speak of it in the past tense.</p></div>
+  <div><h3>“It is now the third day”</h3>
+   <p>Cleopas reports the empty tomb, the angels, even the third day, and doesn't hear what he is saying. He gives it as hearsay of hearsay: women who say that angels say he is alive (<a class="cite" data-src="farrar" data-line="21968" data-k="double hearsay">Farrar</a>).</p>
+   <p>Jesus had told them this would happen (9:22, <a href="35-peters-confession-first-passion-prediction.html">Scene 35</a>; 18:31–33, <a href="64-third-passion-prediction.html">Scene 64</a>). “They understood none of these things” (<a class="cite" data-src="web" data-line="884">18:34</a>).</p></div>
+ </div>
+ <div class="two">
+  <div><h3>What they had missed</h3>
+   <p>The weight falls on one word: slow to believe in <i>all</i> that the prophets have spoken. “Like most Jews, they remembered only the promises of the glories of the Messiah, and ignored the predictions of His sufferings” (<a class="cite" data-src="plummer" data-line="40289" data-k="special point">Plummer</a>). So the cross looked like proof against Jesus, when it was “the strongest proof that he was the Messiah of the Old Testament” (<a class="cite" data-src="rwp" data-line="12744" data-k="Was it not necessary">Robertson</a>).</p></div>
+  <div><h3>Did anyone expect a Messiah who suffers?</h3>
+   <p>Edersheim read the rabbis, whose writings are mostly much later than Jesus. They do speak at times of a Messiah who suffers, partly because of Isaiah 53. But what most people looked for was “national restoration and glory” (<a class="cite" data-src="elt" data-line="9996" data-k="All that Israel">Edersheim</a>; <a class="cite" data-src="elt" data-line="10039" data-k="frequent reference">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="who" class="band"><div class="wrap">
+ <h2>One of them is named. The other could be anyone</h2>
+ <div class="two">
+  <div><h3>Cleopas</h3>
+   <p>His name is short for Cleopatros, a Greek name. John 19:25 mentions a man called Clopas, whose name is Hebrew. Clarke thinks they are the same man (<a class="cite" data-src="clarke" data-line="5818" data-k="same as Alpheus">Clarke</a>); Plummer says the names are not the same (<a class="cite" data-src="plummer" data-line="40160" data-k="not to be identified">Plummer</a>); Farrar says it is possible that the men were (<a class="cite" data-src="farrar" data-line="21865" data-k="may have been the same">Farrar</a>). Easton: “We know nothing definitely regarding him” (<a class="cite" data-src="easton" data-line="3595" data-k="abbreviation of Cleopatros">Easton</a>).</p>
+   <p>His obscurity is a point in the story's favor. Plummer: naming him “is a mark of reality” (<a class="cite" data-src="plummer" data-line="40163" data-k="mark of reality">Plummer</a>).</p></div>
+  <div><h3>The companion: five guesses</h3>
+   <ul>
+    <li><b>Luke himself.</b> “Some say” so (<a class="cite" data-src="catena" data-line="8325" data-k="Luke was one of these two">Theophylact</a>), and Godet is open to it (<a class="cite" data-src="godet2" data-line="16736" data-k="As to the other">Godet</a>). Farrar: “no shadow of probability” (<a class="cite" data-src="farrar" data-line="21867" data-k="no shadow">Farrar</a>).</li>
+    <li><b>Simon.</b> Origen's name for him (<a class="cite" data-src="plummer" data-line="40056" data-k="Origen twice">Plummer</a>). But Simon Peter was with the Eleven (<a class="cite" data-src="henry" data-line="3154" data-k="could not be Peter">Henry</a>).</li>
+    <li><b>Nathanael.</b> Epiphanius (<a class="cite" data-src="plummer" data-line="40058" data-k="Epiphanius">Plummer</a>).</li>
+    <li><b>“Ammaon.”</b> Ambrose (<a class="cite" data-src="catena" data-line="8327" data-k="Ammaon">Catena</a>).</li>
+    <li><b>Cleopas's wife.</b> A modern suggestion. <span class="flag">Not from the archive</span></li>
+   </ul>
+   <p>Plummer: “all such conjectures are worthless” (<a class="cite" data-src="plummer" data-line="40059" data-k="could hardly be right">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>You did not let a traveler walk on into the night</h2>
+ <div class="two">
+  <div><h3>A duty, and an honor</h3>
+   <p>“Israel was always distinguished for hospitality” (<a class="cite" data-src="esocial" data-line="1303" data-k="always distinguished">Edersheim</a>). The rabbis said that “the entertainment of travellers was as great a matter as the reception of the Shechinah,” the presence of God himself (<a class="cite" data-src="esocial" data-line="1329" data-k="Thus it was declared">Edersheim</a>). Farrar thinks of Hebrews 13:2, about people who took in strangers and “entertained angels unawares” (<a class="cite" data-src="farrar" data-line="22051" data-k="angels unawares">Farrar</a>).</p>
+   <h3>He waits to be asked</h3>
+   <p>A polite stranger “will not thrust himself rudely upon your house” (<a class="cite" data-src="henry" data-line="3192" data-k="thrust himself rudely">Henry</a>). So he walks on, and means it: “Of course he would have gone on if the disciples had not urged him to stay” (<a class="cite" data-src="rwp" data-line="12763" data-k="would have gone on">Robertson</a>).</p></div>
+  <div><h3>The guest takes the host's place</h3>
+   <p>Blessing and breaking the bread belonged to the head of the house (<a class="cite" data-src="clarke" data-line="5878" data-k="master and father of a family">Clarke</a>). Here the visitor does it. Farrar thinks that shows they were at an inn (<a class="cite" data-src="farrar" data-line="22055" data-k="kind of natural">Farrar</a>); Bruce and JFB think it was their own home (<a class="cite" data-src="bruce" data-line="27409" data-k="presumably in their home">Bruce</a>; <a class="cite" data-src="jfb" data-line="2596" data-k="probably lived there">JFB</a>).</p>
+   <h3>Scripture was road talk</h3>
+   <p>“It was a laudable custom of the Jews” to “converse about the law in all their journeyings” (<a class="cite" data-src="clarke" data-line="5806" data-k="laudable custom">Clarke</a>). But praising Jesus to a stranger that week took some nerve: “it was not safe to speak of him respectfully” (<a class="cite" data-src="calvin3" data-line="13919" data-k="generally held in">Calvin</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Everyone knows the story. Nobody is sure of the village</h2>
+ <p>Luke says sixty stadia: “about seven miles” (<a class="cite" data-src="rwp" data-line="12660" data-k="Sixty stadia">Robertson</a>). Josephus, too, knew a place “called Emmaus” that was “distant from Jerusalem threescore furlongs,” where eight hundred old soldiers were settled after the war (<a class="cite" data-src="war" data-line="14611" data-k="he assigned">Josephus</a>). But which place is it today?</p>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jerusalem and four of the places suggested as Emmaus, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No terrain or road is drawn. <span class="flag">Coordinates not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>The case for and against</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two">
+  <div><h3>Sixty, or a hundred and sixty?</h3>
+   <p>A few old manuscripts, the Codex Sinaiticus among them, say 160 stadia. That fits Amwas. Westcott and Hort call it “an Alexandrian geographical correction”: a copyist knew the famous Emmaus and changed the number to match (<a class="cite" data-src="plummer" data-line="40073" data-k="geographical correction">Plummer</a>). Farrar and Clarke agree (<a class="cite" data-src="farrar" data-line="21881" data-k="160 furlongs">Farrar</a>; <a class="cite" data-src="clarke" data-line="5800" data-k="this is a mistake">Clarke</a>).</p></div>
+  <div><h3>What we can say</h3>
+   <p>If sixty is right, it was not Amwas. Among the nearer places the sources are split, and the site “has been much disputed” (<a class="cite" data-src="easton" data-line="5848" data-k="much disputed">Easton</a>). Smith's <i>Historical Geography</i> knows Amwas as the Emmaus of the Maccabean wars (<a class="cite" data-src="smith" data-line="9951" data-k="Emmaus (now">Smith</a>); I found nothing in it about Luke's Emmaus.</p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="table" class="band"><div class="wrap">
+ <h2>Took, blessed, broke, gave: the last slot on the card</h2>
+ <p>In <a href="34-feeding-of-the-five-thousand.html">Scene 34</a> and <a href="79-the-last-supper.html">Scene 79</a> you watched Jesus do four things with bread. Here they come again.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Meal</th><th>He took</th><th>He blessed</th><th>He broke</th><th>He gave</th></tr></thead>
+  <tbody>
+   <tr><td><b>Five thousand</b> (<a class="cite" data-src="grc" data-line="452">9:16</a>)</td><td><i>labōn</i></td><td><i>eulogēsen</i>, blessed</td><td><i>kateklasen</i></td><td><i>edidou</i>, kept giving</td></tr>
+   <tr><td><b>Last Supper</b> (<a class="cite" data-src="grc" data-line="1057">22:19</a>)</td><td><i>labōn</i></td><td><i>eucharistēsas</i>, gave thanks</td><td><i>eklasen</i></td><td><i>edōken</i>, gave</td></tr>
+   <tr><td><b>Emmaus</b> (<a class="cite" data-src="grc" data-line="1201">24:30</a>)</td><td><i>labōn</i></td><td><i>eulogēsen</i>, blessed</td><td><i>klasas</i></td><td><i>epedidou</i>, began to give</td></tr>
+  </tbody></table></div>
+ <p style="margin-top:1em">Emmaus shares two more words with the five thousand: the day “wearing away” (9:12, 24:29) and the guests “reclining” (9:14, 24:30) (<a class="cite" data-src="plummer" data-line="40384" data-k="of the declining day">Plummer</a>; <a class="cite" data-src="plummer" data-line="40397" data-k="peculiar to Lk">Plummer</a>). The two had not been at the Last Supper, but “had probably often seen Jesus preside at meals” (<a class="cite" data-src="plummer" data-line="40429" data-k="preside at">Plummer</a>).</p>
+ <h3>Was this the Lord's Supper? Christians answer in three ways</h3>
+ <div class="cards views">
+  <div class="card" style="--k:var(--c1)"><h3>Yes, it was the sacrament</h3><p>Augustine: Christ stayed hidden “up to the sacrament of the bread” (<a class="cite" data-src="catena" data-line="8389" data-k="sacrament of the bread">Catena</a>). Theophylact, a Byzantine archbishop: “the eyes of those who receive the sacred bread are opened” (<a class="cite" data-src="catena" data-line="8391" data-k="receive the sacred bread">Catena</a>). The Catholic Maldonatus and the Anglican Wordsworth agreed (<a class="cite" data-src="plummer" data-line="40402" data-k="Maldonatus">Plummer</a>; <a class="cite" data-src="plummer" data-line="40417" data-k="regards this as a">Plummer</a>). “Breaking of bread” is a name for the Lord's Supper in Acts 2:42 (<a class="cite" data-src="easton" data-line="11103" data-k="breaking of bread">Easton</a>).</p></div>
+  <div class="card" style="--k:var(--c3)"><h3>No, it was supper</h3><p>Calvin: that view “rests on no probable grounds”; Jesus gave thanks “according to his custom” (<a class="cite" data-src="calvin3" data-line="14141" data-k="no probable grounds">Calvin</a>). Barnes, Clarke, Godet and Plummer agree (<a class="cite" data-src="barnes" data-line="7905" data-k="not a sacramental">Barnes</a>; <a class="cite" data-src="clarke" data-line="5884" data-k="holy eucharist">Clarke</a>; <a class="cite" data-src="godet2" data-line="16843" data-k="applies to a common">Godet</a>). There is no cup and no “this is my body,” and “gave” has the tense of the five thousand, not of the Last Supper (<a class="cite" data-src="plummer" data-line="40405" data-k="In the Last Supper">Plummer</a>).</p></div>
+  <div class="card" style="--k:var(--c4)"><h3>Supper, but it points there</h3><p>Henry: “a common meal,” yet Christ still “meets them at his table, in the ordinance of the Lord's supper” (<a class="cite" data-src="henry" data-line="3194" data-k="nor a sacramental meal">Henry</a>). Farrar hears “a sacramental character” in the words “the breaking of the bread” (<a class="cite" data-src="farrar" data-line="22086" data-k="sacramental">Farrar</a>).</p></div>
+ </div>
+ <p class="src" style="margin-top:14px">Today the Catholic Catechism compares the order of the Mass, Scripture first and then the table, with this story. The Orthodox read it in their cycle of resurrection Gospels at Sunday Matins. Many Protestants hold the third view. <span class="flag">These three sentences are not from the archive</span> This page does not choose. What Luke's own sentence stresses is the act: he “was recognized by them in the breaking of the bread.”</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Suffer first, then glory: Isaiah said it seven centuries before</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:5, 11 · c. 700 BC</span><q>he was pierced for our transgressions... After the suffering of his soul, he will see the light and be satisfied.</q></div>
+  <div class="mid"><div class="arrow">→</div>The index and the commentators put this text first for verse 26 (<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 52:13–53:12</a>; <a class="cite" data-src="henry" data-line="3186" data-k="fifty-third of Isaiah">Henry</a>). Luke names no passage.</div>
+  <div class="end"><span class="r">Luke 24:26 · AD 33</span><q>Didn't the Christ have to suffer these things and to enter into his glory?</q></div>
+ </div>
+ <p>The full set of texts is in <a href="#collection">the collection</a> above. The table below lists echoes in the story itself. They are similarities of wording or pattern, not prophecies.</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>A question about the index</h3>
+ <p>The project's index marks Genesis 3:15, Deuteronomy 18:15 and Isaiah 53 as “explicit” here. That is too strong. Jesus says outright that <i>the Scriptures</i> required his suffering; Luke does not say <i>which</i> Scriptures he used.</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>On the first Easter Sunday two disciples walked away from Jerusalem with their hopes gone. Jesus joined them, and they did not know him.</li>
+  <li>They already had the news: an empty tomb, angels, the third day. What they lacked was this: the Christ had to suffer first.</li>
+  <li>Jesus did not begin by telling them who he was. He began with Moses and all the prophets.</li>
+  <li>Luke doesn't say which passages. But his Gospel has been pointing to them since its first chapter, and you have been collecting them.</li>
+  <li>They asked the stranger to stay. He took the bread, blessed it, broke it and gave it, as he had for the five thousand, and they knew him.</li>
+  <li>Christians differ on whether that supper was the Lord's Supper. The text itself points to the breaking of the bread.</li>
+  <li>They walked the seven miles back to tell the others, and were told first: “The Lord is risen indeed, and has appeared to Simon!”</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 24:13–35, especially the site of Emmaus and the reading “160”; which texts they think stand behind verse 27; whether Jews of that time expected a suffering Messiah; the meal and the Lord's Supper; and whether Luke means us to think of Genesis 3:7.</li>
+  <li><b>From my own knowledge, not the archive:</b> map coordinates; Cleopas's wife as the companion; the Judges 13 parallel; the present-day notes on the meal; the “round trip” idea for Motza; that Mark 16:9–20 is missing from the oldest manuscripts; and the items flagged as my observations.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="92-the-road-to-emmaus.md">Scene 92 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 92. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+// The collection. g: m(oses) p(rophets) s(psalms); k: kind; n: scene; o: passage link; b: who proposed it; s: scene link
+const CARDS = [
+ {id:`gen3`,g:`m`,ref:`Genesis 3:15`,l:`Gen 3:15`,k:`promise`,n:40,d:`The first promise, in Eden`,q:`He will bruise your head, and you will bruise his heel.`,w:`God speaks to the serpent: a child of the woman will win, and be hurt in winning.`,o:`<a class="cite" data-src="gen" data-line="320" data-k="Genesis 3:15">Genesis 3:15</a>`,b:`<a class="cite" data-src="plummer" data-line="40311" data-k="iii. 15">Plummer</a>; <a class="cite" data-src="farrar" data-line="21991" data-k="promise to Eve">Farrar</a>; <a class="cite" data-src="henry" data-line="3188" data-k="heel bruised">Henry</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Gen 3:15">Barnes</a>`,s:`<a href="40-the-72-sent-out-and-return.html">Scene 40</a>`},
+ {id:`isaac`,g:`m`,ref:`Genesis 22:2`,l:`Gen 22:2`,k:`type`,n:11,d:`Abraham and Isaac`,q:`take your son, your only son, Isaac, whom you love`,w:`A father is ready to give up his beloved son, and a ram dies in the son's place. At the baptism the voice said, “my beloved Son.”`,o:`<a class="cite" data-src="gen" data-line="3229" data-k="Genesis 22:2">Genesis 22:2</a>`,b:`<a class="cite" data-src="catena" data-line="8373" data-k="sacrifice of Abraham">Chrysostom</a>`,s:`<a href="11-baptism-of-jesus.html">Scene 11</a>`},
+ {id:`oath`,g:`m`,ref:`Genesis 22:18`,l:`Gen 22:18`,k:`promise`,n:5,d:`God's oath to Abraham`,q:`All the nations of the earth will be blessed by your offspring`,w:`One family's descendant will bring blessing to everyone. Zechariah sang about this oath.`,o:`<a class="cite" data-src="gen" data-line="3289" data-k="Genesis 22:16-18">Genesis 22:16–18</a>`,b:`<a class="cite" data-src="plummer" data-line="40311" data-k="xxii. 18">Plummer</a>; <a class="cite" data-src="farrar" data-line="21992" data-k="promise to Abraham">Farrar</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="22:18">TSK</a>`,s:`<a href="05-johns-birth-and-the-benedictus.html">Scene 5</a>`},
+ {id:`lamb`,g:`m`,ref:`Exodus 12:13`,l:`Exod 12`,k:`type`,n:79,d:`The Passover lamb, c. 1446 BC`,q:`When I see the blood, I will pass over you`,w:`A lamb dies and a household lives. It was during this meal that Jesus said, “This is my body which is given for you.”`,o:`<a class="cite" data-src="exod" data-line="369" data-k="Exodus 12:1-14:31">Exodus 12</a>`,b:`<a class="cite" data-src="farrar" data-line="21992" data-k="Paschal">Farrar</a>`,s:`<a href="79-the-last-supper.html">Scene 79</a>`},
+ {id:`atone`,g:`m`,ref:`Leviticus 16:15–16`,l:`Lev 16`,k:`type`,n:61,d:`The Day of Atonement`,q:`He shall make atonement for the Holy Place`,w:`One goat's blood was brought behind the curtain. A second, the scapegoat, carried the people's sins away. The tax collector's prayer borrowed this language: “be merciful.”`,o:`<a class="cite" data-src="lev" data-line="859" data-k="Leviticus 16:15-16">Leviticus 16:15–16</a>`,b:`<a class="cite" data-src="plummer" data-line="40313" data-k="scape-goat">Plummer</a>; <a class="cite" data-src="farrar" data-line="21993" data-k="Scapegoat">Farrar</a>`,s:`<a href="61-persistent-widow-pharisee-tax-collector.html">Scene 61</a>`},
+ {id:`prophet`,g:`m`,ref:`Deuteronomy 18:15`,l:`Deut 18:15`,k:`cited`,n:36,d:`Moses' farewell, c. 1406 BC`,q:`Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him.`,w:`Cleopas calls Jesus “a prophet mighty in deed and word.” On the mountain, with Moses standing there, the voice said, “Listen to him!”`,o:`<a class="cite" data-src="deut" data-line="644" data-k="Deuteronomy 18:15">Deuteronomy 18:15</a>`,b:`<a class="cite" data-src="plummer" data-line="40311" data-k="xviii. 15">Plummer</a>; <a class="cite" data-src="farrar" data-line="21994" data-k="greater Prophet">Farrar</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="De 18:15">Barnes</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="De 18:15">TSK</a>`,s:`<a href="36-transfiguration.html">Scene 36</a>`},
+ {id:`beth`,g:`p`,ref:`Micah 5:2`,l:`Mic 5:2`,k:`promise`,n:6,d:`c. 735–700 BC`,q:`out of you one will come out to me who is to be ruler in Israel`,w:`The ruler comes from little Bethlehem.`,o:`<a class="cite" data-src="mic" data-line="155" data-k="Micah 5:2">Micah 5:2</a>`,b:`<a class="cite" data-src="farrar" data-line="22001" data-k="Ruler from Bethlehem">Farrar</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="Mic 5:2-4">TSK</a>`,s:`<a href="06-birth-of-jesus.html">Scene 6</a>`},
+ {id:`back`,g:`p`,ref:`Isaiah 50:6`,l:`Isa 50:6`,k:`promise`,n:64,d:`c. 700 BC`,q:`I gave my back to those who beat me`,w:`God's servant is beaten and spat on, and does not turn away.`,o:`<a class="cite" data-src="isa" data-line="3483" data-k="Isaiah 50:6-7">Isaiah 50:6–7</a>`,b:`<a class="cite" data-src="farrar" data-line="21999" data-k="Sufferer">Farrar</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="50:6">TSK</a>`,s:`<a href="64-third-passion-prediction.html">Scene 64</a>`},
+ {id:`servant`,g:`p`,ref:`Isaiah 52:13–53:12`,l:`Isa 53`,k:`cited`,n:80,d:`c. 700 BC`,q:`he was pierced for our transgressions`,w:`The plainest answer to “Didn't the Christ have to suffer?” The servant dies for others, then “he will see the light and be satisfied.” At the Last Supper Jesus quoted a line of it about himself: “He was counted with transgressors.”`,o:`<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 52:13–53:12</a>`,b:`<a class="cite" data-src="farrar" data-line="21999" data-k="bore our griefs">Farrar</a>; <a class="cite" data-src="henry" data-line="3186" data-k="fifty-third of Isaiah">Henry</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Is 53:1-12">Barnes</a>; <a class="cite" data-src="tsk" data-line="2299" data-k="Isa 53:1-12">TSK</a>`,s:`<a href="80-who-is-greatest-two-swords.html">Scene 80</a>`},
+ {id:`anointed`,g:`p`,ref:`Isaiah 61:1`,l:`Isa 61:1`,k:`cited`,n:14,d:`c. 700 BC`,q:`Yahweh has anointed me to preach good news to the humble`,w:`“Christ” means “anointed.” Jesus read this aloud at Nazareth and said, “Today, this Scripture has been fulfilled in your hearing.”`,o:`<a class="cite" data-src="isa" data-line="4796" data-k="Isaiah 61:1-3">Isaiah 61:1–3</a>`,b:`No one at 24:27. Easton cites it for the title <a class="cite" data-src="easton" data-line="3313" data-k="Anointed">“Christ”</a>`,s:`<a href="14-sermon-at-nazareth.html">Scene 14</a>`},
+ {id:`son`,g:`p`,ref:`Daniel 7:13–14`,l:`Dan 7:13`,k:`cited`,n:84,d:`6th century BC`,q:`there came with the clouds of the sky one like a son of man`,w:`He is given “dominion..., and glory, and a kingdom.” This is the “glory” half of verse 26. Jesus claimed it before the council.`,o:`<a class="cite" data-src="dan" data-line="502" data-k="Daniel 7:13-14">Daniel 7:13–14</a>`,b:`<a class="cite" data-src="tsk" data-line="2335" data-k="7:13; 9:24-27">TSK</a>, at 24:44`,s:`<a href="84-before-the-council.html">Scene 84</a>`},
+ {id:`cutoff`,g:`p`,ref:`Daniel 9:26`,l:`Dan 9:26`,k:`promise`,n:69,d:`6th century BC`,q:`the Anointed One will be cut off, and will have nothing`,w:`“Anointed One” and “cut off” in one sentence.`,o:`<a class="cite" data-src="dan" data-line="788" data-k="Daniel 9:21-27">Daniel 9:24–27</a>`,b:`<a class="cite" data-src="henry" data-line="3186" data-k="ninth of Daniel">Henry</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Dan 9:25-27">Barnes</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="Da 9:24-26">TSK</a>`,s:`<a href="69-jesus-weeps-over-jerusalem.html">Scene 69</a>`},
+ {id:`third`,g:`p`,ref:`Hosea 6:2`,l:`Hos 6:2`,k:`promise`,n:64,d:`c. 750 BC`,q:`On the third day he will raise us up`,w:`The nearest the Old Testament comes to “the third day.” In Hosea, Israel is speaking about itself. Christians have seen Jesus' resurrection in it too.`,o:`<a class="cite" data-src="hos" data-line="117" data-k="Hosea 6:2">Hosea 6:2</a>`,b:`No one at 24:27. <a class="cite" data-src="hos" data-line="175" data-k="only place in">Clarke</a> and <a class="cite" data-src="hos" data-line="163" data-k="third day">JFB</a> on Hosea`,s:`<a href="64-third-passion-prediction.html">Scene 64</a>`},
+ {id:`jonah`,g:`p`,ref:`Jonah 1:17`,l:`Jonah 1:17`,k:`type`,n:44,d:`Jonah and the great fish`,q:`Jonah was in the belly of the fish three days and three nights`,w:`Jesus had promised “the sign of Jonah.” Luke doesn't mention the fish; Matthew does, and the three days.`,o:`<a class="cite" data-src="jonah" data-line="16" data-k="Jonah 1:4-17">Jonah 1:17</a>`,b:`<a class="cite" data-src="farrar" data-line="22030" data-k="Prophetic Sign">Farrar</a>`,s:`<a href="44-beelzebul-controversy-sign-of-jonah.html">Scene 44</a>`},
+ {id:`king`,g:`p`,ref:`Zechariah 9:9`,l:`Zech 9:9`,k:`promise`,n:68,d:`c. 520–480 BC`,q:`your King comes to you! He is righteous, and having salvation; lowly`,w:`A king, but a humble one on a donkey's colt. Days earlier the crowds had watched him ride in.`,o:`<a class="cite" data-src="zech" data-line="96" data-k="Zechariah 9:9">Zechariah 9:9</a>`,b:`<a class="cite" data-src="farrar" data-line="22002" data-k="lowly King">Farrar</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="Zec 9:9">TSK</a>`,s:`<a href="68-triumphal-entry.html">Scene 68</a>`},
+ {id:`sheol`,g:`s`,ref:`Psalm 16:10`,l:`Ps 16:10`,k:`promise`,n:74,d:`David, c. 1000 BC`,q:`you will not leave my soul in Sheol, neither will you allow your holy one to see corruption`,w:`Sheol is the place of the dead. Seven weeks later Peter preached that this psalm was about Jesus rising.`,o:`<a class="cite" data-src="ps" data-line="439" data-k="Psalm 16:8-11">Psalm 16:8–11</a>`,b:`<a class="cite" data-src="catena" data-line="8369" data-k="see corruption">Theophylact</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Ps 16:1-11">Barnes</a>; <a class="cite" data-src="tsk" data-line="2301" data-k="Ps 16:9,10">TSK</a>`,s:`<a href="74-sadducees-and-the-resurrection.html">Scene 74</a>`},
+ {id:`lots`,g:`s`,ref:`Psalm 22`,l:`Ps 22`,k:`promise`,n:88,d:`David, c. 1000 BC`,q:`They divide my garments among them. They cast lots for my clothing.`,w:`Mocking, pierced hands and feet, lots for the clothes; and at the end, praise from “all the ends of the earth.”`,o:`<a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalm 22</a>`,b:`<a class="cite" data-src="catena" data-line="8369" data-k="pierced my hands">Theophylact</a>; <a class="cite" data-src="barnes" data-line="7885" data-k="Ps 22:1-31">Barnes</a>; <a class="cite" data-src="tsk" data-line="2299" data-k="Ps 22:1-31">TSK</a>`,s:`<a href="88-crucifixion-the-two-criminals.html">Scene 88</a>`},
+ {id:`lord`,g:`s`,ref:`Psalm 110:1`,l:`Ps 110:1`,k:`cited`,n:75,d:`David, c. 1000 BC`,q:`Sit at my right hand`,w:`The Christ is David's Lord, and his seat is beside God. Jesus asked the scribes about it, then claimed it before the council.`,o:`<a class="cite" data-src="ps" data-line="3529" data-k="Psalm 110:1-4">Psalm 110:1–4</a>`,b:`<a class="cite" data-src="barnes" data-line="7885" data-k="Ps 110:1-7">Barnes</a>; <a class="cite" data-src="tsk" data-line="2335" data-k="110:1-7">TSK</a>, at 24:44`,s:`<a href="75-davids-son-and-lord.html">Scene 75</a>`},
+ {id:`stone`,g:`s`,ref:`Psalm 118:22`,l:`Ps 118:22`,k:`cited`,n:72,d:`The psalm names no author`,q:`The stone which the builders rejected has become the cornerstone.`,w:`Rejected first, honored after: verse 26 in a single line. Jesus quoted it in the Temple that same week.`,o:`<a class="cite" data-src="ps" data-line="3864" data-k="Psalm 118:22">Psalm 118:22</a>`,b:`<a class="cite" data-src="tsk" data-line="2335" data-k="118:22">TSK</a>, at 24:44`,s:`<a href="72-parable-of-the-wicked-tenants.html">Scene 72</a>`}
+];
+const PART = {m:"Moses", p:"The Prophets", s:"The Psalms"};
+const KIND = {cited:"Cited in Luke", promise:"Promise or prophecy", type:"Type"};
+const KCOL = {cited:"var(--red)", promise:"var(--c4)", type:"var(--c3)"};
+const N = CARDS.length;
+
+// ---------- Centerpiece ----------
+// Bulb shapes: cited = circle with a ring, promise = circle, type = diamond.
+const bulb = (k, x, y) => k === "type" ? `<path class="bulb" d="M${x} ${y - 8}L${x + 8} ${y}L${x} ${y + 8}L${x - 8} ${y}Z"/>`
+ : `<circle class="bulb" cx="${x}" cy="${y}" r="7"/>` + (k === "cited" ? `<circle cx="${x}" cy="${y}" r="10" fill="none" stroke="currentColor" stroke-width="1.2"/>` : "");
+const RUN = {m:{y:352, a:302, b:86}, p:{y:254, a:72, b:344}, s:{y:156, a:310, b:140}};
+const lamps = ["m", "p", "s"].map(g => {
+ const r = RUN[g], L = CARDS.filter(c => c.g === g);
+ return L.map((c, i) => {
+  const x = Math.round(r.a + (r.b - r.a) * i / (L.length - 1)), y = r.y - (i % 2 ? 50 : 27);
+  return `<g class="lamp" id="lamp-${c.id}" style="transition-delay:${i * 60}ms"><line class="pole" x1="${x}" y1="${r.y - 6}" x2="${x}" y2="${y + 8}"/><circle class="glow" cx="${x}" cy="${y}" r="16"/>${bulb(c.k, x, y)}<text class="xs" x="${x}" y="${y - 13}" text-anchor="middle">${c.l}</text></g>`;
+ }).join("");
+}).join("");
+const flame = (x, y) => `<path class="flame" d="M${x} ${y - 13}Q${x + 9} ${y - 2} ${x} ${y + 5}Q${x - 9} ${y - 2} ${x} ${y - 13}Z"/>`;
+$("pic").innerHTML = `
+ <rect class="sky" x="0" y="0" width="420" height="400"/>
+ <g id="roadv">
+  <path class="road" id="road" d="M366 352H92C28 352 28 254 92 254H330C394 254 394 156 330 156H122C58 156 58 62 122 62H318"/>
+  <g id="miles"></g>
+  <g class="wall"><rect x="372" y="330" width="40" height="34"/><rect x="368" y="320" width="12" height="44"/><rect x="404" y="320" width="12" height="44"/></g>
+  <text class="sm" x="414" y="382" text-anchor="end" font-weight="600">Jerusalem</text>
+  <g class="wall"><rect x="330" y="40" width="44" height="32"/><rect x="326" y="35" width="52" height="7"/></g><rect class="win" x="346" y="50" width="11" height="22"/>
+  <text class="sm" x="352" y="28" text-anchor="middle" font-weight="600">Emmaus</text>
+  <text class="part" x="192" y="382" text-anchor="middle">Moses</text>
+  <text class="part" x="8" y="186">Prophets</text>
+  <text class="part" x="8" y="113">Psalms</text>
+  <text class="xs" x="180" y="44" text-anchor="middle">sixty stadia, about seven miles</text>
+  ${lamps}
+  <g id="w1"><circle class="two" r="7.5"/></g>
+  <g id="w3" class="unk"><circle class="him" r="8.5"/></g>
+  <g id="w2"><circle class="two" r="7.5"/></g>
+ </g>
+ <g id="tablev" class="off">
+  <g id="row"></g>
+  <text class="xs" x="210" y="62" text-anchor="middle">all ${N} texts, lit</text>
+  <text class="verb" id="vb" x="210" y="112" text-anchor="middle"></text>
+  <g id="t3"><circle class="him" cx="210" cy="180" r="24"/></g>
+  <circle class="two" cx="96" cy="222" r="22"/><circle class="two" cx="324" cy="222" r="22"/>
+  <g id="flames" class="off">${flame(96, 224)}${flame(324, 224)}</g>
+  <ellipse class="board" cx="210" cy="282" rx="150" ry="46"/>
+  <g id="whole"><ellipse class="loaf" cx="210" cy="272" rx="26" ry="13"/></g>
+  <g id="broken" class="off"><path class="loaf" d="M150 262Q124 260 126 276Q140 288 154 280L148 272Z"/><path class="loaf" d="M270 262Q296 260 294 276Q280 288 266 280L272 272Z"/></g>
+  <text class="sm" id="tcap" x="210" y="356" text-anchor="middle"></text>
+ </g>
+ <text class="sm" id="cap" x="12" y="20"></text>`;
+$("row").innerHTML = CARDS.map((c, i) => `<g class="lit">${`<circle class="glow" cx="${30 + i * 360 / (N - 1)}" cy="34" r="13"/>`}${bulb(c.k, 30 + i * 360 / (N - 1), 34)}</g>`).join("");
+$("key").innerHTML = ["cited", "promise", "type"].map(k => `<span><svg viewBox="-12 -12 24 24" aria-hidden="true"><g fill="#ffc94a" stroke="currentColor" stroke-width="2">${bulb(k, 0, 0)}</g></svg>${KIND[k]}</span>`).join("");
+
+const road = $("road"), LEN = road.getTotalLength();
+$("miles").innerHTML = [1, 2, 3, 4, 5, 6].map(m => { const p = road.getPointAtLength(LEN * m / 7); return `<circle class="mile" cx="${p.x}" cy="${p.y}" r="2.6"/>`; }).join("");
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let here = 40, raf = 0;
+const put = (id, s) => { const p = road.getPointAtLength(Math.max(0, Math.min(LEN, s))); $(id).setAttribute("transform", `translate(${p.x},${p.y})`); };
+const place = s => { here = s; put("w1", s + 19); put("w3", s); put("w2", s - 19); };
+function walk(to) {
+ cancelAnimationFrame(raf);
+ const from = here, t0 = performance.now(), ms = Math.min(1600, 300 + Math.abs(to - from) * 2);
+ if (calm || from === to) return place(to);
+ const tick = t => { const k = Math.min(1, (t - t0) / ms), e = k * (2 - k); place(from + (to - from) * e); if (k < 1) raf = requestAnimationFrame(tick); };
+ raf = requestAnimationFrame(tick);
+}
+const show = (id, on) => $(id).classList.toggle("off", !on);
+// Where the walkers stand at each step (distance along the road), and which lamps are lit.
+const STOP = [40, 56, 72, 88, 300, 640, 985, LEN - 20, LEN - 20, LEN - 20, 20];
+const CAP = ["", "a stranger catches up", "", "", "", "", "", "toward evening", "", "", "that same night"];
+const openCard = c => {
+ steps.custom(`${PART[c.g]} · ${KIND[c.k]} · ${c.d}`, c.ref, `<b>“${c.q}”</b> ${c.w}<span class="src" style="display:block">${c.o} · Taught in ${c.s}</span>`);
+ document.querySelectorAll("#cardbar button").forEach(b => { const on = b.dataset.id === c.id; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+ document.querySelectorAll("#pic .lamp").forEach(l => l.classList.toggle("sel", l.id === "lamp-" + c.id));
+};
+function draw(i) {
+ const table = i === 8 || i === 9;
+ show("roadv", !table); show("tablev", table);
+ $("pic").setAttribute("class", i >= 10 ? "night" : i >= 7 ? "eve" : "");
+ $("cap").textContent = CAP[i];
+ const lit = {m: i >= 4, p: i >= 5, s: i >= 6};
+ for (const c of CARDS) $("lamp-" + c.id).setAttribute("class", "lamp" + (lit[c.g] ? " lit" : ""));
+ show("w3", i >= 1 && i <= 7);
+ walk(STOP[i]);
+ if (table) {
+  $("t3").setAttribute("class", i === 9 ? "gone" : "");
+  show("whole", false); show("broken", true); show("flames", i === 9);
+  $("vb").textContent = i === 8 ? "took · blessed · broke · gave" : "";
+  $("tcap").textContent = i === 8 ? "“their eyes were opened and they recognized him”" : "“he vanished out of their sight”";
+ }
+ const g = {4:"m", 5:"p", 6:"s"}[i];
+ $("cardbar").innerHTML = g
+  ? `<div class="chips" role="group" aria-label="Texts from ${PART[g]}: open one">${CARDS.filter(c => c.g === g).map(c => `<button type="button" aria-pressed="false" data-id="${c.id}">${c.l}</button>`).join("")}</div>`
+  : `<p class="note">${i < 4 ? `The ${N} lamps are still dark. Step on to light them.` : `All ${N} lamps are lit. <a href="#collection">Open the whole collection</a>.`}</p>`;
+}
+$("cardbar").addEventListener("click", e => { const b = e.target.closest("button"); if (b) openCard(CARDS.find(c => c.id === b.dataset.id)); });
+$("pic").addEventListener("click", e => { const l = e.target.closest(".lamp.lit"); if (l) openCard(CARDS.find(c => "lamp-" + c.id === l.id)); });
+
+const steps = Scene.stepper("steps", [
+ {t:"Verses 13–14", h:"Two people leave the city", p:`It is Sunday afternoon, two days after the cross. Two disciples head for a village about seven miles off. Luke doesn't say why. Perhaps they “lived there and were going home after the Passover.” They can talk about nothing else.`, s:`<a class="cite" data-src="jfb" data-line="2596" data-k="probably lived there">JFB</a> · <a class="cite" data-src="rwp" data-line="12660" data-k="Sixty stadia">Robertson</a>`},
+ {t:"Verses 15–17", h:"Someone catches up with them", p:`“Jesus himself came near, and went with them. But their eyes were kept from recognizing him.” He asks what they are throwing back and forth: the word is used of tossing something “like a ball.” Some old manuscripts add that they stopped in the road, looking sad.`, s:`<a class="cite" data-src="plummer" data-line="40122" data-k="He overtook them">Plummer</a> · <a class="cite" data-src="rwp" data-line="12685" data-k="throw in turn">Robertson</a> · <a class="cite" data-src="farrar" data-line="21925" data-k="stood still">Farrar</a>`},
+ {t:"Verses 18–24", h:"“We were hoping that it was he”", p:`Cleopas is amazed that anyone hasn't heard. He tells the stranger about Jesus: a prophet, condemned, crucified. “We were hoping that it was he who would redeem Israel.” Some women found the tomb empty and spoke of angels. “But they didn't see him.”`, s:`<a class="cite" data-src="plummer" data-line="40199" data-k="were hoping">Plummer</a> · <a class="cite" data-src="rwp" data-line="12707" data-k="we were hoping">Robertson</a> · <a class="cite" data-src="web" data-line="1192">24:21</a>`},
+ {t:"Verses 25–26", h:"“Foolish people, and slow of heart”", p:`The word is gentler than the King James “fools”: it means they haven't understood. They believed the prophets about the glory and missed the suffering. “Didn't the Christ have to suffer these things and to enter into his glory?”`, s:`<a class="cite" data-src="farrar" data-line="21980" data-k="much too strong">Farrar</a> · <a class="cite" data-src="plummer" data-line="40289" data-k="special point">Plummer</a> · <a class="cite" data-src="godet2" data-line="16825" data-k="central word">Godet</a>`},
+ {t:"Verse 27", h:"Beginning from Moses", p:`The five books of Moses come first. The lamps of the first stretch light up: a promise in Eden, an oath to Abraham, a lamb, a prophet like Moses. <b>Press a text to see its words and the scene where you met it.</b>`, s:`<a class="cite" data-src="plummer" data-line="40311" data-k="Such prophecies">Plummer</a> · <a class="cite" data-src="farrar" data-line="21991" data-k="promise to Eve">Farrar</a> · <a class="cite" data-src="henry" data-line="3188" data-k="dispersed throughout">Henry</a>`},
+ {t:"Verse 27", h:"And from all the prophets", p:`Then the Prophets: Bethlehem, a beaten servant, the Anointed One cut off, the third day, a humble king. Plummer thinks he made “a fresh start” with each passage. Daniel stands here as in English Bibles.`, s:`<a class="cite" data-src="plummer" data-line="40318" data-k="fresh start">Plummer</a> · <a class="cite" data-src="farrar" data-line="21997" data-k="Immanuel">Farrar</a> · <a class="cite" data-src="barnes" data-line="7885" data-k="striking passages">Barnes</a>`},
+ {t:"Verse 27", h:"In all the Scriptures", p:`“All the Scriptures” takes in the Psalms too; Jesus names them that same night (24:44). Now every lamp is lit, and the village is in sight. The whole walk “afforded abundance of time.”`, s:`<a class="cite" data-src="calvin3" data-line="14004" data-k="journey of three or four hours">Calvin</a> · <a class="cite" data-src="web" data-line="1215">24:44</a>`},
+ {t:"Verses 28–29", h:"“Stay with us”", p:`He walks on as if going further, and he would have. They won't let him: “It is almost evening, and the day is almost over.” It is how the day ended before the five thousand were fed. He goes in.`, s:`<a class="cite" data-src="plummer" data-line="40352" data-k="No unreal acting">Plummer</a> · <a class="cite" data-src="rwp" data-line="12766" data-k="Constrained">Robertson</a> · <a class="cite" data-src="plummer" data-line="40384" data-k="of the declining day">Plummer</a>`},
+ {t:"Verses 30–31", h:"He takes, blesses, breaks and gives", p:`The guest does what the host should do. You have seen these four actions twice before, in <a href="34-feeding-of-the-five-thousand.html">Scene 34</a> and <a href="79-the-last-supper.html">Scene 79</a>. “Their eyes were opened and they recognized him.”`, s:`<a class="cite" data-src="clarke" data-line="5878" data-k="master and father of a family">Clarke</a> · <a class="cite" data-src="plummer" data-line="40426" data-k="must be explained">Plummer</a> · <a class="cite" data-src="rwp" data-line="12779" data-k="fully recognized">Robertson</a>`},
+ {t:"Verses 31–32", h:"An empty place and two burning hearts", p:`“He vanished out of their sight.” They don't say, “Where did he go?” They say, “Weren't our hearts burning within us while he spoke to us along the way, and while he opened the Scriptures to us?”`, s:`<a class="cite" data-src="plummer" data-line="40442" data-k="became invisible">Plummer</a> · <a class="cite" data-src="bruce" data-line="27456" data-k="burning, a beautiful">Bruce</a> · <a class="cite" data-src="clarke" data-line="5894" data-k="burning fire">Clarke</a>`},
+ {t:"Verses 33–35", h:"Back the same night", p:`They had said it was too late to travel. Now they go the whole way back. Before they can speak, the others tell them: “The Lord is risen indeed, and has appeared to Simon!” Then they tell how he was known to them “in the breaking of the bread.”`, s:`<a class="cite" data-src="farrar" data-line="22067" data-k="night journey">Farrar</a> · <a class="cite" data-src="rwp" data-line="12799" data-k="That very hour">Robertson</a> · <a class="cite" data-src="jfb" data-line="2620" data-k="so shamefully denied Him">JFB</a>`},
+], draw, {unit:"Step", next:"Walk on", prev:"Back"});
+
+// ---------- The collection ----------
+const NOTE = {
+ all: `All ${N} texts, in the order of an English Bible.`,
+ cited: "Elsewhere in Luke, Jesus (or the voice at the Transfiguration) uses these words about him. They are the safest guesses.",
+ promise: "Words that Christians read as being about the Messiah, often following other New Testament writers.",
+ type: "Not predictions in words. A person, event or ceremony that pictures Christ beforehand."
+};
+function fill(f) {
+ $("kindnote").textContent = NOTE[f];
+ $("coll").innerHTML = ["m", "p", "s"].map(g => {
+  const L = CARDS.filter(c => c.g === g && (f === "all" || c.k === f));
+  return L.length ? `<h3 class="part-h">${PART[g]}</h3><div class="cards coll">${L.map(c => `<div class="card" style="--k:${KCOL[c.k]}"><span class="tag">${KIND[c.k]}</span><h3>${c.ref}</h3><div class="d">${c.d}</div><q>“${c.q}”</q><p>${c.w}</p><p class="d">${c.o} · Taught in ${c.s}<br>Named for this passage by: ${c.b}</p></div>`).join("")}</div>` : "";
+ }).join("");
+ Scene.linkCites($("coll"));
+ document.querySelectorAll("#filters button").forEach(b => { const on = b.dataset.f === f; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+}
+$("filters").innerHTML = [["all", "All"], ["cited", KIND.cited], ["promise", KIND.promise], ["type", KIND.type]].map(([f, t]) => `<button type="button" data-f="${f}">${t} (${f === "all" ? N : CARDS.filter(c => c.k === f).length})</button>`).join("");
+$("filters").addEventListener("click", e => { const b = e.target.closest("button"); if (b) fill(b.dataset.f); });
+fill("all");
+
+Scene.rows("words", [
+ ["17", "“talking about”", `<i>Antiballō</i>, to throw back and forth “like a ball” (<a class="cite" data-src="rwp" data-line="12685" data-k="throw in turn">Robertson</a>)`],
+ ["18", "“the only stranger”", `<i>Paroikeō</i>, to live somewhere as a foreigner (<a class="cite" data-src="rwp" data-line="12699" data-k="alone sojourn">Robertson</a>)`],
+ ["21", "“redeem”", `<i>Lytroō</i>, to set free by paying a ransom (<a class="cite" data-src="plummer" data-line="40204" data-k="ransom">Plummer</a>)`],
+ ["25", "“foolish”", `<i>Anoētos</i>, “not understanding.” A milder word than in 12:20 (<a class="cite" data-src="rwp" data-line="12731" data-k="Foolish men">Robertson</a>; <a class="cite" data-src="farrar" data-line="21980" data-k="much too strong">Farrar</a>)`],
+ ["26", "“have to”", `<i>Edei</i>, “it was necessary”: what the Old Testament said must be fulfilled (<a class="cite" data-src="bruce" data-line="27300" data-k="always in Lk">Bruce</a>). The same “must” as in 9:22`],
+ ["27", "“explained”", `<i>Diermēneuō</i>, to interpret; also used of translating a foreign language (<a class="cite" data-src="plummer" data-line="40347" data-k="interpreting a foreign language">Plummer</a>)`],
+ ["29", "“urged”", `<i>Parabiazomai</i>, to use force; here “of courteous words” (<a class="cite" data-src="rwp" data-line="12766" data-k="Constrained">Robertson</a>)`],
+ ["31", "“opened”", `<i>Dianoigō</i>. The same verb in verse 32 for the Scriptures, and in 24:45 for their minds (<a class="cite" data-src="rwp" data-line="12795" data-k="same verb used of the eyes">Robertson</a>; <a class="cite" data-src="web" data-line="1216">24:45</a>)`],
+ ["31", "“vanished”", `<i>Aphantos</i>, “invisible.” Only here in the New Testament (<a class="cite" data-src="rwp" data-line="12781" data-k="Vanished">Robertson</a>)`],
+ ["34", "“indeed”", `<i>Ontōs</i>, “really” (<a class="cite" data-src="rwp" data-line="12807" data-k="Indeed">Robertson</a>)`],
+]);
+
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.23, lat:31.78, r:`Where they start, and where they return that night.`, o:[0,22,"middle"]},
+ {n:"El-Qubeibeh", lon:35.135, lat:31.84, r:`<b>For:</b> 63 stadia; “probably the place” (<a class="cite" data-src="plummer" data-line="40095" data-k="63 stadia">Plummer</a>); Easton mentions it first (<a class="cite" data-src="easton" data-line="5841" data-k="identified">Easton</a>). <b>Against:</b> the tradition goes back only to the Crusades (<a class="cite" data-src="plummer" data-line="40096" data-k="tradition in its favour">Plummer</a>).`, o:[0,-12,"middle"]},
+ {n:"Motza", lon:35.165, lat:31.795, r:`Also called Kolonieh. <b>For:</b> the name comes from the soldiers' <i>colonia</i>, so it may be Josephus' Emmaus; “now generally identified,” says Bruce (<a class="cite" data-src="bruce" data-line="26984" data-k="now generally identified">Bruce</a>). <b>Against:</b> too near, at 36 to 45 stadia (<a class="cite" data-src="plummer" data-line="40098" data-k="are too">Plummer</a>; <a class="cite" data-src="elt" data-line="69635" data-k="represent the Colonia">Edersheim</a>). The Latin copies of Josephus say thirty stadia, not sixty (<a class="cite" data-src="war" data-line="15639" data-k="sixty furlongs">Josephus</a>); Luke's sixty could then be the trip both ways. <span class="flag">Last idea not from the archive</span> Edersheim prefers Beit Mizza, higher up this valley (<a class="cite" data-src="elt" data-line="69640" data-k="regard as the real Emmaus">Edersheim</a>).`, o:[0,22,"middle"]},
+ {n:"Abu Ghosh", lon:35.108, lat:31.806, r:`Kuriet el-'Enab in the old books. Thomson's choice (<a class="cite" data-src="barnes" data-line="7750" data-k="Kuriet el 'Aineb">Barnes</a>).`, o:[0,22,"middle"]},
+ {n:"Amwas", lon:34.99, lat:31.84, r:`Later Nicopolis. <b>For:</b> the oldest tradition, from Eusebius on; Bede and Calvin accept it (<a class="cite" data-src="catena" data-line="8331" data-k="same as Nicopolis">Catena</a>; <a class="cite" data-src="calvin3" data-line="13844" data-k="ancient, and by no means">Calvin</a>). <b>Against:</b> 176 stadia, about twenty miles. They could not have walked there, eaten, and walked back the same night (<a class="cite" data-src="plummer" data-line="40082" data-k="fortified town">Plummer</a>; <a class="cite" data-src="farrar" data-line="21875" data-k="could not have been">Farrar</a>).`, o:[6,-12,"start"]},
+], {}, "places");
+
+Scene.points("theo", [
+ ["The Christ had to suffer, then enter his glory.", `Godet calls this “the central word of this narrative” (<a class="cite" data-src="godet2" data-line="16825" data-k="central word">Godet</a>). Henry: they had made “the ground of their despair” what was really “the surest ground of their hope” (<a class="cite" data-src="henry" data-line="3178" data-k="ground of their despair">Henry</a>).`],
+ ["Their hope had not been too big. It was too small.", `They wanted Israel redeemed, and thought his death had ended that. Henry: “is he not by his death paying the price of their redemption?” (<a class="cite" data-src="henry" data-line="3178" data-k="paying the price">Henry</a>).`],
+ ["He sends them to the Scriptures before he shows his face.", `They learned “that it needed not His seen Bodily Presence, if only He opened up to the heart and mind all the Scriptures concerning Himself” (<a class="cite" data-src="elt" data-line="69071" data-k="Resurrection-lesson">Edersheim</a>). Everyone who has read the story since is in their position. <span class="flag">Last sentence: my observation</span>`],
+ ["Abraham had said so.", `In the parable of the rich man, Abraham says, “If they don't listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (<a class="cite" data-src="web" data-line="807">16:31</a>, <a href="57-the-rich-man-and-lazarus.html">Scene 57</a>). Here one has risen from the dead, and he opens Moses and the prophets.`],
+ ["He waits to be invited.", `“Every gift of God is an invitation to claim a greater” (<a class="cite" data-src="godet2" data-line="16839" data-k="Every gift of God">Godet</a>). Gregory: “the Lord was not known when He was speaking, and He vouchsafed to be known when He is eating” (<a class="cite" data-src="catena" data-line="8395" data-k="vouchsafed to be known">Catena</a>): they took in a stranger, and met Christ.`],
+ ["He vanishes because his work there is done.", `He had come “to convince them that He was the Messiah and still alive.” “To abide with them in the old manner was not His object” (<a class="cite" data-src="plummer" data-line="40454" data-k="was withdrawn">Plummer</a>).`],
+ ["Simon is first.", `“The only one of the Eleven to whom He appeared alone was he, it seems, who had so shamefully denied Him” (<a class="cite" data-src="jfb" data-line="2620" data-k="so shamefully denied Him">JFB</a>). Jesus had told him, “when once you have turned again, establish your brothers” (<a class="cite" data-src="web" data-line="1070">22:32</a>, <a href="80-who-is-greatest-two-swords.html">Scene 80</a>). Nobody in the New Testament tells what was said; Paul knows of the meeting too, 1 Corinthians 15:5 (<a class="cite" data-src="farrar" data-line="22081" data-k="same appearance">Farrar</a>).`],
+]);
+
+Scene.qa("qa", [
+ ["Why didn't they recognize him?", `Luke says only that their eyes “were kept” from it. Calvin: God held their eyes. Clarke and Barnes: nothing supernatural; he looked different, and they thought he was dead. Henry, Godet and JFB: some of each. Augustine thought Satan blinded them, with Christ's permission. The same thing happened to Mary Magdalene and to the disciples at the lake (John 20:14; 21:4).`, `<a class="cite" data-src="calvin3" data-line="13872" data-k="eyes were restrained">Calvin</a>; <a class="cite" data-src="clarke" data-line="5812" data-k="supernatural">Clarke</a>; <a class="cite" data-src="barnes" data-line="7792" data-k="miraculous">Barnes</a>; <a class="cite" data-src="henry" data-line="3158" data-k="alteration of the object">Henry</a>; <a class="cite" data-src="godet2" data-line="16766" data-k="concurrence">Godet</a>; <a class="cite" data-src="jfb" data-line="2604" data-k="another form">JFB</a>; <a class="cite" data-src="catena" data-line="8389" data-k="caused by Satan">Catena</a>; <a class="cite" data-src="farrar" data-line="21914" data-k="two other instances">Farrar</a>`],
+ ["Was Jesus lying when he acted as if he would go further?", `The commentators say no. He really would have gone on if they had not asked him in. Calvin adds that he was not obliged to tell them everything he planned.`, `<a class="cite" data-src="rwp" data-line="12763" data-k="would have gone on">Robertson</a>; <a class="cite" data-src="plummer" data-line="40352" data-k="No unreal acting">Plummer</a>; <a class="cite" data-src="calvin3" data-line="14101" data-k="insincerity">Calvin</a>; <a class="cite" data-src="catena" data-line="8379" data-k="relates not to falsehood">Catena</a>`],
+ ["Why did he ask “What things?” when he knew?", `To get them to say it. “As a good teacher, in order to be heard, He begins by causing his auditors to speak.”`, `<a class="cite" data-src="godet2" data-line="16779" data-k="interrogates before instructing">Godet</a>; <a class="cite" data-src="plummer" data-line="40176" data-k="The question leads">Plummer</a>`],
+ ["Do we know what he explained?", `No. Luke gives no list. The collection on this page is a careful guess. Farrar thinks he did not go through each prophet one by one, but showed “the tenor of the Old Testament”; Plummer finds “nothing incredible” in his quoting from every one.`, `<a class="cite" data-src="farrar" data-line="22033" data-k="cannot suppose">Farrar</a>; <a class="cite" data-src="plummer" data-line="40326" data-k="There is">Plummer</a>`],
+ ["What finally opened their eyes?", `Two things at once. They saw how he took, blessed and broke the bread; and Luke says their eyes “were opened,” as something done for them. Barnes wonders if they saw the marks in his hands. Luke doesn't mention it.`, `<a class="cite" data-src="plummer" data-line="40426" data-k="must be explained">Plummer</a>; <a class="cite" data-src="bruce" data-line="27434" data-k="eyes were at length opened">Bruce</a>; <a class="cite" data-src="barnes" data-line="7905" data-k="prints in his hands">Barnes</a>`],
+ ["How could he vanish if he had a real body?", `Luke insists on both. Here he becomes invisible; later that night he can be touched, and he eats (Scene 93). Godet calls his body “already in course of glorification.” Barnes and Clarke think he just left quickly while they were stunned.`, `<a class="cite" data-src="plummer" data-line="40442" data-k="became invisible">Plummer</a>; <a class="cite" data-src="godet2" data-line="16854" data-k="supernatural character">Godet</a>; <a class="cite" data-src="barnes" data-line="7913" data-k="suddenly departed">Barnes</a>; <a class="cite" data-src="clarke" data-line="5888" data-k="withdrawing">Clarke</a>`],
+ ["When did Jesus appear to Peter?", `Some time that Sunday. Godet puts it when Peter went home from the tomb; Edersheim, after Emmaus. “There is not even a tradition as to the details.”`, `<a class="cite" data-src="godet2" data-line="16881" data-k="should probably be placed">Godet</a>; <a class="cite" data-src="elt" data-line="69082" data-k="appeared to Peter">Edersheim</a>; <a class="cite" data-src="farrar" data-line="22081" data-k="same appearance">Farrar</a>`],
+ ["Doesn't Mark say the others didn't believe them?", `Yes: Mark 16:13. Augustine: “there were some even then who refused to believe.” Plummer thinks the two accounts can't be fitted together here. Those verses of Mark are missing from the oldest manuscripts. <span class="flag">Last sentence not from the archive</span>`, `<a class="cite" data-src="catena" data-line="8411" data-k="refused to believe">Catena</a>; <a class="cite" data-src="plummer" data-line="40512" data-k="This was the statement">Plummer</a>`],
+]);
+
+Scene.rows("callbacks", [
+ ["24:21", `<a class="cite" data-src="isa" data-line="2927" data-k="Isaiah 41:14-16">Isaiah 41:14</a>; <a class="cite" data-src="isa" data-line="3787" data-k="Isaiah 52:9-10">52:9</a>`, `“Your Redeemer is the Holy One of Israel.” “He has redeemed Jerusalem.” The hope they had lost. The Treasury gives Psalm 130:8 (<a class="cite" data-src="tsk" data-line="2289" data-k="Ps 130:8">TSK</a>).`, "Echo"],
+ ["24:28–29", `<a class="cite" data-src="gen" data-line="2544" data-k="Genesis 18:4">Genesis 18</a>; <a class="cite" data-src="gen" data-line="2743" data-k="urged them greatly">19:3</a>`, `Abraham begs three strangers to rest and eat; Lot “urged them greatly” at evening. Both were receiving visitors from God without knowing it at first (<a class="cite" data-src="jfb" data-line="2616" data-k="Ge 18:3, 5">JFB</a>; <a class="cite" data-src="tsk" data-line="2305" data-k="Ge 19:3">TSK</a>).`, "Pattern · not yet in the index"],
+ ["24:31", `<a class="cite" data-src="gen" data-line="243" data-k="Genesis 3:7">Genesis 3:7</a>`, `The first couple ate, and “their eyes were opened,” and they were ashamed. Here two people are given bread, their eyes are opened, and they know the Lord. Plummer lists the verse for comparison (<a class="cite" data-src="plummer" data-line="40434" data-k="Gen. iii. 5, 7">Plummer</a>). That Emmaus <i>reverses</i> the Fall is a thought, not something Luke or any source in the archive says.`, "Echo only"],
+ ["24:30–31", "Judges 13:20–21", `Manoah and his wife offer a stranger food; he vanishes in the altar's flame, and then they know who he was. <span class="flag">My suggestion; not from the archive</span>`, "Pattern, unconfirmed"],
+ ["24:32", "Jeremiah 20:9; Psalm 39:3", `“His word was in our heart as a burning fire,” as Clarke gives it (<a class="cite" data-src="clarke" data-line="5894" data-k="burning fire">Clarke</a>; <a class="cite" data-src="barnes" data-line="7931" data-k="Jer 20:9">Barnes</a>; <a class="cite" data-src="tsk" data-line="2311" data-k="20:9">TSK</a>). Jeremiah could not hold it in. Neither can they.`, "Allusion · not yet in the index"],
+ ["24:17", "Genesis 40:7", `Joseph asks two prisoners why they look so sad, then explains their dreams. Plummer cites it for the rare word “sad” (<a class="cite" data-src="plummer" data-line="40154" data-k="Gen. xl. 7">Plummer</a>; <a class="cite" data-src="henry" data-line="3166" data-k="Gen. xl. 7">Henry</a>).`, "Possible echo"],
+]);
+
+Scene.cards("ideas", [
+ ["You are the one Luke doesn't name", "The second traveler is a blank. The player can be that person, and answer the stranger in their own words."],
+ ["The collection lights up", "Each text the player gathered in earlier scenes lights as a lamp: Moses, the Prophets, the Psalms. A missing one stays dark, and can be gone back for. Nothing new is explained; the player remembers where it was found."],
+ ["Sort the lamps", "Lay the cards under “suffering” and “glory.” Some won't stay on one side. Then verse 26 is heard."],
+ ["Ask him in", "At the door the stranger walks on. No prompt appears. If the player says nothing, he goes. (Then let them run after him.)"],
+ ["Four actions", "Took, blessed, broke, gave: the card from Scenes 34 and 79, with its last slot filled. The player should recognize him from memory, not from a caption."],
+ ["The empty place", "Broken bread on the table and nobody in the third seat. Hold the silence."],
+ ["The road back", "The same seven miles at night, with every lamp still burning."],
+ ["An honest label", "Every card keeps its mark: cited, promise or type. Ask “Did Jesus really mention this one?” and the answer is “Luke doesn't say.”"],
+]);
+
+Scene.sources("srcs", {web:"The text", kjv:"The text", grc:"The four actions in Greek", rwp:"Greek words; the cross as proof", plummer:"The texts Jesus used; Emmaus; the meal (not used for dating)", godet2:"The central word; the companion", farrar:"The longest list of texts; Emmaus; the bread", bruce:"The two at home; Kolonieh", calvin3:"Eyes held; why he went on; the bread", henry:"Hope and despair; collecting the texts", jfb:"Why they left; Simon", clarke:"The lost sermon; the burning heart", barnes:"A list of texts; the meal", catena:"Augustine, Theophylact, Gregory, Chrysostom, Ambrose, Bede", tsk:"Cross-references", elt:"Emmaus; what the rabbis hoped for; the lesson of the road", esocial:"Hospitality", war:"An Emmaus at sixty furlongs", easton:"Emmaus, Cleopas, Christ, Lord's Supper", smith:"The other Emmaus", gen:"Promises to Eve and Abraham; Isaac; strangers at the door", exod:"The Passover lamb", lev:"The Day of Atonement", deut:"The prophet like Moses", isa:"The suffering servant; the Anointed", dan:"The son of man; the Anointed One cut off", hos:"The third day", jonah:"Three days", mic:"Bethlehem", zech:"The humble king", ps:"Psalms 16, 22, 110, 118"});
+Scene.done();
+}
+</script>
+</body>
+</html>

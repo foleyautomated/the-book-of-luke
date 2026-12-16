@@ -231,7 +231,7 @@ Seeds only; no design decisions.
 | Hobart | [hobart-medical-language-of-luke.txt](../../archive/context/hobart-medical-language-of-luke.txt#L7517 "This word is also used by St. Mark, xv. 11") | Verse 5 |
 | Old Testament files | [Psalms](../../archive/old-testament/19-psalms.md#L113 "## Psalm 2:1-2"), [Isaiah](../../archive/old-testament/23-isaiah.md#L3840 "## Isaiah 52:13-54:1") | The callbacks |
 
-The notes for Scene 84 (the council) did not exist when this was written, so nothing here leans on them. No Evidence Unseen page was read for this scene.
+No Evidence Unseen page was read for this scene.
 
 **Check against IVP:** Bock and Keener on Luke 23:1–12, especially the Sanhedrin's power of execution; Pilate's title; the site of the Praetorium; the force of "So you say"; the robe; and why Luke includes the hearing before Herod.
 

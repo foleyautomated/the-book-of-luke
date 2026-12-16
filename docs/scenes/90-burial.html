@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 90 breakdown: Burial</title>
+<meta name="description" content="Luke 23:50–56: Joseph of Arimathea, a member of the council, buries Jesus in a new rock-cut tomb before the Sabbath. Follow the women from the cross to the tomb and see why it matters that they saw where he was laid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: plan of a typical rock-cut tomb, the light running out, and the chain of what the women saw. */
+#pic text{font-size:12px}
+#pic .hd{font-weight:700}
+#pic .sm{font-size:11.5px}
+#pic .mid{text-anchor:middle}
+#pic .rock{fill:light-dark(#cdbb92,#4a3f2c)}
+#pic .gard{fill:light-dark(#e4e8d0,#262b1d)}
+#pic .rm{fill:light-dark(#fffaf0,#1f1a13)}
+#pic .ni{fill:light-dark(#fffaf0,#1f1a13);stroke:light-dark(#b49c6b,#6d5c3d)}
+#pic .ni.here{stroke:var(--red);stroke-width:2.5}
+#pic .linen{fill:#fff;stroke:light-dark(#8a7a5a,#d8c9a4);stroke-width:1.5}
+#pic #body{transition:transform 1.4s ease,opacity .8s}
+#pic .p circle{fill:light-dark(#6b5a35,#c9b48a)}
+#pic .p{transition:transform 1.4s ease,opacity .8s}
+#pic .p.on circle{fill:var(--red)}
+#pic .p.on text{font-weight:700}
+#pic .see{stroke:var(--red);stroke-width:2;stroke-dasharray:5 4;opacity:0;transition:opacity .9s}
+#pic.saw .see{opacity:1}
+#pic #stone{fill:light-dark(#7d6a45,#a8946a);transition:transform 1.2s}
+#pic.shut #stone{transform:translateY(29px)}
+#pic #night{fill:#0b0910;opacity:0;transition:opacity 1.4s;pointer-events:none}
+#pic.rest #night{opacity:.5}
+#pic .tk{stroke:currentColor;stroke-width:1.5;opacity:.5}
+#pic .now{fill:var(--red);transition:cx .9s}
+#pic .nd rect{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .nd.on rect{fill:light-dark(#c2361c,#8f2a17);stroke:light-dark(#8f2a17,#ff7f62)}
+#pic .nd.on text{fill:#fff}
+#pic .nd.next rect{stroke-dasharray:5 4}
+.gnav{flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 90 of 94</p>
+   <h1>One councillor gives Jesus a grave, and the women see exactly where</h1>
+   <p class="lede">Joseph of Arimathea sits on the council that condemned Jesus, but he never agreed to it. He asks Pilate for the body, wraps it in linen and lays it in a new tomb before sunset. The women from Galilee follow, see the place, and go to prepare spices. Then the Sabbath begins, and they rest.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 23:50–56 (parallels Matthew 27:57–61; Mark 15:42–47; John 19:38–42)</dd>
+    <dt>Setting</dt><dd>A new rock-cut tomb; John says it was in a garden near the cross</dd>
+    <dt>People</dt><dd>Joseph of Arimathea; Pilate; the women from Galilee</dd>
+    <dt>When</dt><dd>Friday, late afternoon to sunset, then the Sabbath; AD 33</dd>
+    <dt>Fulfills</dt><dd>Isaiah 53:9, “with a rich man in his death”</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The burial, from the cross to the Sabbath">
+    <svg id="pic" viewBox="0 0 400 396" role="img" aria-label="A floor plan of a typical rock-cut tomb: a garden on the left, an entrance with a round stone beside it, a small court, and an inner chamber with eight niches. A linen shape is carried from the garden into one niche. Dots mark Joseph and the women. A line above shows the afternoon running out until the Sabbath. Three boxes below show what the women saw at the cross, at the tomb and on Sunday.">
+     <line class="tk" x1="50" y1="18" x2="350" y2="18"/><line class="tk" x1="240" y1="10" x2="240" y2="26"/>
+     <circle class="now" id="now" cx="50" cy="18" r="8"/>
+     <text class="sm mid" x="50" y="42">Friday, 3 p.m.</text><text class="sm mid" x="240" y="42">sunset</text><text class="sm mid" x="346" y="42">the Sabbath</text>
+
+     <rect class="gard" x="4" y="54" width="132" height="232" rx="5"/>
+     <rect class="rock" x="136" y="54" width="260" height="232" rx="5"/>
+     <rect class="rm" x="136" y="152" width="32" height="30"/>
+     <rect class="rm" x="166" y="122" width="68" height="90"/>
+     <rect class="rm" x="232" y="156" width="22" height="22"/>
+     <rect class="rm" x="252" y="122" width="84" height="90"/>
+     <g id="niches"></g>
+     <rect id="stone" x="128" y="122" width="11" height="32" rx="5"/>
+     <text class="sm mid" x="200" y="236">court</text><text class="sm hd" x="148" y="76">cut into the rock</text>
+     <text class="sm hd" x="12" y="76">outside</text>
+     <text class="sm mid" x="294" y="202">chamber</text>
+     <line class="see" x1="44" y1="250" x2="132" y2="170"/><line class="see" x1="132" y1="170" x2="250" y2="168"/><line class="see" x1="250" y1="168" x2="334" y2="150"/>
+     <g id="body"><rect class="linen" x="-17" y="-6" width="34" height="12" rx="6"/></g>
+     <g class="p" id="jos"><circle cx="0" cy="0" r="6"/><text class="sm mid" x="0" y="20">Joseph</text></g>
+     <g class="p" id="wom"><circle cx="20" cy="250" r="5"/><circle cx="32" cy="256" r="5"/><circle cx="44" cy="250" r="5"/><circle cx="56" cy="257" r="5"/><text class="sm" x="14" y="277">the women</text></g>
+     <rect id="night" x="4" y="54" width="392" height="232" rx="5"/>
+
+     <text class="hd" x="4" y="308">What the women saw</text>
+     <g class="nd" id="n0"><rect x="4" y="318" width="120" height="48" rx="5"/><text class="sm mid" x="64" y="338">The cross</text><text class="sm mid" x="64" y="355">23:49</text></g>
+     <g class="nd" id="n1"><rect x="140" y="318" width="120" height="48" rx="5"/><text class="sm mid" x="200" y="338">The tomb, the body</text><text class="sm mid" x="200" y="355">23:55</text></g>
+     <g class="nd next" id="n2"><rect x="276" y="318" width="120" height="48" rx="5"/><text class="sm mid" x="336" y="338">Sunday</text><text class="sm mid" x="336" y="355">24:1–2</text></g>
+     <line class="tk" x1="124" y1="342" x2="140" y2="342"/><line class="tk" x1="260" y1="342" x2="276" y2="342"/>
+     <text class="sm" x="4" y="388">A typical plan. The Gospels do not describe this tomb's layout.</text>
+    </svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Joseph</a><a href="#culture">Burial customs</a><a href="#witness">The women</a><a href="#geography">Places</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#arc">End of Arc 6</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>After a day of cruelty, someone does right</h2>
+ <p>Bruce calls it “the bright side of the tragic picture” (<a class="cite" data-src="bruce" data-line="26510" data-k="introducing the bright side">Bruce</a>). All four Gospels tell of the burial. Only Luke says that Joseph had not consented (<a class="cite" data-src="rwp" data-line="12499" data-k="This parenthesis">Robertson</a>), and that the women prepared spices and then rested.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>50</b>Behold, there was a man named Joseph, who was a member of the council, a good and righteous man <b>51</b>(he had not consented to their counsel and deed), from Arimathaea, a city of the Jews, who was also waiting for God’s Kingdom. <b>52</b>This man went to Pilate, and asked for Jesus’ body. <b>53</b>He took it down and wrapped it in a linen cloth, and laid him in a tomb that was cut in stone, where no one had ever been laid. <b>54</b>It was the day of the Preparation, and the Sabbath was drawing near. <b>55</b>The women who had come with him out of Galilee followed after, and saw the tomb and how his body was laid. <b>56</b>They returned and prepared spices and ointments. On the Sabbath they rested according to the commandment.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1162-L1168">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>50</b>And, behold, there was a man named Joseph, a counsellor; and he was a good man, and a just: <b>51</b>(The same had not consented to the counsel and deed of them;) he was of Arimathæa, a city of the Jews: who also himself waited for the kingdom of God. <b>52</b>This man went unto Pilate, and begged the body of Jesus. <b>53</b>And he took it down, and wrapped it in linen, and laid it in a sepulchre that was hewn in stone, wherein never man before was laid. <b>54</b>And that day was the preparation, and the sabbath drew on. <b>55</b>And the women also, which came with him from Galilee, followed after, and beheld the sepulchre, and how his body was laid. <b>56</b>And they returned, and prepared spices and ointments; and rested the sabbath day according to the commandment.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1162-L1168">Source text</a> · <a class="cite" data-src="grc" data-line="1162-L1168">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in three moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 50–52</div><h3>He asks</h3><p>Joseph, a councillor who had not agreed, goes to Pilate for the body.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 53–54</div><h3>He buries</h3><p>Linen, a new tomb cut in rock, and the Sabbath about to begin.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 55–56</div><h3>They see, and they rest</h3><p>The women note the tomb and how he was laid. They prepare spices. Then they keep the Sabbath.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Joseph asked Rome for the body of a man Rome had just executed as a king</h2>
+ <div class="two">
+  <div><h3>Four portraits of one man</h3>
+   <dl class="kv">
+    <dt>Matthew</dt><dd>A rich man, and a disciple</dd>
+    <dt>Mark</dt><dd>An honoured councillor, waiting for the kingdom</dd>
+    <dt>Luke</dt><dd>A councillor, good and righteous, who had not consented</dd>
+    <dt>John</dt><dd>A disciple in secret, for fear</dd>
+   </dl>
+   <p class="src"><a class="cite" data-src="plummer" data-line="39337" data-k="which refer to his life as a whole">Plummer</a> · <a class="cite" data-src="godet2" data-line="16189" data-k="Each  evangelist">Godet</a></p>
+   <h3>How had he “not consented”?</h3>
+   <p>Luke does not say. Plummer: “We do not know whether he had absented himself, or abstained from voting, or voted in opposition” (<a class="cite" data-src="plummer" data-line="39347" data-k="We do not know whether">Plummer</a>). Robertson thinks he was suspected of sympathy and not invited (<a class="cite" data-src="rwp" data-line="12501" data-k="It is fairly certain">Robertson</a>). Henry thinks he protested openly (<a class="cite" data-src="henry" data-line="3114" data-k="entered his protest">Henry</a>). Either way, Luke will not let us blame the whole council.</p>
+   <h3>Nicodemus</h3>
+   <p>Only John names him here. He once came to Jesus by night. Now he brings myrrh and aloes (<a class="cite" data-src="elt" data-line="67398" data-k="now another">Edersheim</a>).</p></div>
+  <div><h3>What usually happened</h3>
+   <p>A body could be left on the cross until it decayed or the birds had it (<a class="cite" data-src="elt" data-line="67267" data-k="and gave directions">Edersheim</a>). Calvin says the ordinary end was a ditch (<a class="cite" data-src="calvin3" data-line="12935" data-k="ditch in the ordinary way">Calvin</a>). But a governor could give it to someone who asked, “a favour not unfrequently accorded” (<a class="cite" data-src="elt" data-line="67370" data-k="Such was within his power">Edersheim</a>), and the Romans knew that Jews cared about burial (<a class="cite" data-src="farrar" data-line="21617" data-k="seems  to  have  granted">Farrar</a>).</p>
+   <p>Josephus says that Jews buried even crucified men before sunset (<i>War</i> 4.5.2). <span class="flag">Not from the archive</span></p>
+   <h3>What it cost him</h3>
+   <ul>
+    <li>The request was “bold,” and could have been “perilous” (<a class="cite" data-src="farrar" data-line="21615" data-k="This  was  a  bold">Farrar</a>).</li>
+    <li>It set him against his own colleagues (<a class="cite" data-src="calvin3" data-line="12958" data-k="exposed himself">Calvin</a>).</li>
+    <li>Touching a dead body made him ceremonially unclean at Passover (<a class="cite" data-src="farrar" data-line="21650" data-k="shewed  great  courage">Farrar</a>).</li>
+   </ul>
+   <p>He had hidden his faith while Jesus was alive and admired. He showed it when Jesus was dead and shamed. Edersheim: so “does trial elicit faith” (<a class="cite" data-src="elt" data-line="67360" data-k="So">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Buried the same day, in linen, in a room cut from rock</h2>
+ <div class="two">
+  <div><h3>Before sunset</h3>
+   <p>The Law said the body of a hanged man “shall not remain all night on the tree, but you shall surely bury him the same day” (<a class="cite" data-src="deut" data-line="832" data-k="Deuteronomy 21:22-23">Deuteronomy 21:22–23</a>). Jews usually buried their dead on the day they died in any case (<a class="cite" data-src="easton" data-line="6904" data-k="As a rule the burial">Easton</a>).</p>
+   <h3>Linen and spices</h3>
+   <p>The body was washed, wrapped in a large cloth, and spices were laid in the folds (<a class="cite" data-src="easton" data-line="6900" data-k="Immediately after decease">Easton</a>). Edersheim thinks a hasty anointing was done at the tomb. The women, watching from a distance, meant to do it properly later (<a class="cite" data-src="elt" data-line="67408" data-k="hasty embalmment">Edersheim</a>; <a class="cite" data-src="elt" data-line="67417" data-k="From where they">Edersheim</a>).</p>
+   <h3>When were the spices bought?</h3>
+   <p>Luke has the women prepare them before they rest. Mark 16:1 has them buy spices when the Sabbath was over. Godet: they began on Friday, ran out of time, and finished on Saturday evening (<a class="cite" data-src="godet2" data-line="16291" data-k="Mark  says">Godet</a>).</p></div>
+  <div><h3>The tomb</h3>
+   <p>Edersheim gives the common plan: an outer court for the bier, then a chamber “six feet long, nine feet wide, and ten feet high,” with niches for eight bodies (<a class="cite" data-src="esocial" data-line="4668" data-k="The caves, or rock-hewn">Edersheim, <i>Jewish Social Life</i></a>). A great stone closed the door. It took several men to move (<a class="cite" data-src="easton" data-line="17534" data-k="closed by a large">Easton</a>).</p>
+   <p>No one had yet been laid in this one. It was a mark of honour (<a class="cite" data-src="plummer" data-line="39422" data-k="mentioned as a mark of special honour">Plummer</a>), like the colt “which no man has ever sat upon” (<a class="cite" data-src="web" data-line="926">19:30</a>). Bede saw a use in it: no one could say that some other body had risen (<a class="cite" data-src="catena" data-line="8249" data-k="some other had risen again">Catena</a>).</p>
+   <h3>A Sabbath that “dawns” at sunset</h3>
+   <p>The Jewish day ran from sunset to sunset (<a class="cite" data-src="easton" data-line="4761" data-k="from sunset to sunset">Easton</a>). Luke's word means “was beginning to dawn.” Clarke thinks of the Sabbath lamps lit on Friday evening (<a class="cite" data-src="clarke" data-line="5714" data-k="candles which the Jews light">Clarke</a>). Plummer says the word had simply come to mean “was beginning” (<a class="cite" data-src="plummer" data-line="39466" data-k="An inaccurate expression">Plummer</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="witness" class="band"><div class="wrap">
+ <h2>The same women saw him die, saw him buried, and went back on Sunday</h2>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v"><a class="cite" data-src="web" data-line="1161">23:49</a></div><h3>At the cross</h3><p>They “stood at a distance, watching these things.”</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v"><a class="cite" data-src="web" data-line="1167">23:55</a></div><h3>At the tomb</h3><p>They “saw the tomb and how his body was laid.”</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v"><a class="cite" data-src="web" data-line="1172-L1173">24:1–2</a></div><h3>On Sunday</h3><p>“They found the stone rolled away from the tomb.”</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Why Luke tells us</h3>
+   <p>They knew which tomb it was, and they knew that his body was in it. Plummer: this “is part of the evidence for the Resurrection” (<a class="cite" data-src="plummer" data-line="39489" data-k="The fact of the women beholding">Plummer</a>). Luke introduced them in Galilee (<a class="cite" data-src="web" data-line="379-L380">8:2–3</a>; Scene 28) and will name them at <a class="cite" data-src="web" data-line="1181">24:10</a>: Mary Magdalene, Joanna, and Mary the mother of James.</p></div>
+  <div><h3>Would people believe them?</h3>
+   <p>Some rabbis said that “women are of a light mind” (<a class="cite" data-src="esocial" data-line="3640" data-k="Women are">Edersheim, <i>Jewish Social Life</i></a>). On Sunday the apostles will call their report “nonsense” (<a class="cite" data-src="web" data-line="1182">24:11</a>). <a href="https://evidenceunseen.com/theology/christ/defending-the-resurrection/empty-tomb-of-jesus">Evidence Unseen</a> argues from this that no one inventing the story would have chosen women as the first witnesses. <span class="flag">Not from the archive</span></p></div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Near the cross and outside the wall; the exact spot is debated</h2>
+ <div class="two">
+  <div><h3>Where was the tomb?</h3>
+   <p><b>Church of the Holy Sepulchre.</b> Easton and Edersheim, writing in the 1800s, rejected it (<a class="cite" data-src="easton" data-line="17531" data-k="All evidence is in favour">Easton</a>; <a class="cite" data-src="elt" data-line="66304" data-k="the traditional site must be abandoned">Edersheim</a>). Later digging showed that the spot was outside the wall in Jesus' day, in an old quarry with tombs, and most scholars now prefer it. <span class="flag">Not from the archive</span></p>
+   <p><b>North of the Damascus Gate.</b> Easton looked here. Edersheim thought of a tomb near Jeremiah's Grotto, but “we dare not positively assert” it (<a class="cite" data-src="elt" data-line="66325" data-k="Whether or not the tomb">Edersheim</a>). The “Garden Tomb” shown to visitors is in this area. It is generally dated centuries before Jesus, so it would not have been new. <span class="flag">Not from the archive</span></p></div>
+  <div><h3>Where was Arimathea?</h3>
+   <svg class="map" id="map" role="img" aria-label="Map of Jerusalem and three places suggested for Arimathea: er-Ram, Beit Rima and Ramleh, plotted by latitude and longitude"></svg>
+   <p class="src">Plotted to scale by latitude and longitude. No coastline or terrain is drawn. Coordinates are approximate <span class="flag">Not from the archive</span>.</p></div>
+ </div>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Wrapped and laid, twice</h3>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">Luke 2:7 · birth</div><div class="s">“She wrapped him in bands of cloth and laid him in a feeding trough.”</div><p class="src"><a class="cite" data-src="web" data-line="94">WEB</a></p></div>
+  <div style="--k:var(--c1)"><div class="lbl">Luke 23:53 · burial</div><div class="s">“Wrapped it in a linen cloth, and laid him in a tomb that was cut in stone.”</div><p class="src"><a class="cite" data-src="web" data-line="1165">WEB</a></p></div>
+ </div>
+ <p>Henry links the two kinds of wrapping: grave-clothes are like swaddling-clothes, which God's people “shall out-grow and put off” (<a class="cite" data-src="henry" data-line="3116" data-k="swaddling-clothes">Henry</a>). The likeness is in the picture. Luke's Greek verbs are different in the two places (<a class="cite" data-src="grc" data-line="94">2:7</a>; <a class="cite" data-src="grc" data-line="1165">23:53</a>).</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Meant for a criminal's grave, laid in a rich man's tomb</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:9 · c. 700 BC</span><q>They made his grave with the wicked, and with a rich man in his death, although he had done no violence.</q></div>
+  <div class="mid"><div class="arrow">→</div>Matthew says Joseph was rich. Luke shows that Jesus had done no wrong</div>
+  <div class="end"><span class="r">Luke 23:50–53</span><q>A man named Joseph... wrapped it in a linen cloth, and laid him in a tomb that was cut in stone.</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:9</a> · <a class="cite" data-src="farrar" data-line="21658" data-k="with  the  rich">Farrar</a> · <a class="cite" data-src="tsk" data-line="2239" data-k="Isa 53:9">TSK</a></p>
+ <p>JFB on Isaiah: the contrast is “between their design and the fact.” Men meant him to lie with criminals; God ordered it otherwise (<a class="cite" data-src="isa" data-line="4168" data-k="rich man">JFB on Isaiah</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p><b>Still open.</b> “On the third day he will rise again” (18:33). As this scene ends, no one in it is expecting that.</p>
+</div></section>
+
+<section id="arc" class="band"><div class="wrap">
+ <h2>The end of Arc 6: a closed tomb and a quiet Sabbath</h2>
+ <p>The arc began with the chief priests and scribes looking for a way to kill Jesus (<a class="cite" data-src="web" data-line="1039-L1040">22:1–2</a>). It ends with a member of their own council giving him a grave.</p>
+ <div class="cards" id="arcs"></div>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>A member of the council that condemned Jesus gave him an honourable burial. Not all of them had agreed.</li>
+  <li>Jesus was truly dead, and was buried before sunset as the Law required.</li>
+  <li>He was laid with a rich man in his death, as Isaiah had written.</li>
+  <li>The tomb was new, cut in rock, and known.</li>
+  <li>The women from Galilee saw where and how he was laid.</li>
+  <li>They prepared spices because they expected a body, and they rested on the Sabbath.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 23:50–56, especially Roman release of crucified bodies; Josephus, <i>War</i> 4.5.2; the plan and stone of first-century tombs; the site of the tomb; Arimathea; and the value of women's testimony.</li>
+  <li><b>From my own knowledge, not the archive:</b> the contents of Matthew, Mark, John, 1 Corinthians and Galatians beyond what the commentators quote; what Josephus says in <i>War</i> 4.5.2; the modern case for the Holy Sepulchre and the dating of the Garden Tomb; the remarks on the two Josephs and on the Greek verbs for wrapping and laying; the recommendation of Psalm 16:10 here; the threads listed for Arc 6; the map coordinates.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="90-burial.md">Scene 90 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 90. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece ----------
+// Niches: three above, three below, two at the far end; the far upper one (.here) receives the body.
+$("niches").innerHTML = [[258,84,18,38],[285,84,18,38],[312,84,18,38],[258,212,18,38],[285,212,18,38],[312,212,18,38]].map(n => `<rect class="ni" x="${n[0]}" y="${n[1]}" width="${n[2]}" height="${n[3]}"/>`).join("") + `<rect class="ni here" x="336" y="140" width="42" height="20"/><rect class="ni" x="336" y="178" width="42" height="20"/>`;
+// now = time marker; body, jos = positions (null = not shown); cls = picture state; n = lit box
+const S = [
+ {now:70,  body:null,      jos:[70,120], n:0},
+ {now:120, body:[68,170],  jos:[68,136], n:0},
+ {now:175, body:[357,150], jos:[200,138]},
+ {now:200, body:[357,150], jos:[200,138], cls:["saw"], n:1},
+ {now:226, body:[357,150], jos:null, cls:["shut"], n:1},
+ {now:346, body:[357,150], jos:null, cls:["shut","rest"]},
+ {now:346, body:[357,150], jos:null, cls:["shut","rest"], n:2}
+];
+Scene.stepper("steps", [
+ {t:"Verses 50–52", h:"Joseph asks for the body", p:`He is “a good and righteous man,” and he is waiting for God's kingdom, like old Simeon in the Temple. The body is in the governor's hands, so he goes to the governor. The Greek form shows that he asked “as a personal favour.” The women are still at a distance from the cross.`, s:`<a class="cite" data-src="web" data-line="1162-L1164">Luke</a> · <a class="cite" data-src="web" data-line="112">2:25</a> · <a class="cite" data-src="rwp" data-line="12507" data-k="Asked for">Robertson</a>`},
+ {t:"Verse 53", h:"Taken down and wrapped in linen", p:`There is not much time. The cloth is fine white linen, and Mark says Joseph bought it that day. By touching the dead he makes himself unclean for the feast.`, s:`<a class="cite" data-src="web" data-line="1165">Luke</a> · <a class="cite" data-src="farrar" data-line="21624" data-k="wrapped  it  in  linen">Farrar</a> · <a class="cite" data-src="farrar" data-line="21650" data-k="shewed  great  courage">Farrar</a>`},
+ {t:"Verse 53", h:"Laid in a new tomb", p:`It is cut into the rock, and no one has ever been laid in it. Isaiah had said: “with a rich man in his death.”`, s:`<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:9</a> · <a class="cite" data-src="plummer" data-line="39422" data-k="mentioned as a mark of special honour">Plummer</a> · <a class="cite" data-src="elt" data-line="67392" data-k="Such a rock-hewn tomb">Edersheim</a>`},
+ {t:"Verse 55", h:"The women see the tomb, and how he was laid", p:`They have followed Joseph from the cross. They see two things: which tomb it is, and the body in its place. Luke wants us to know that they know.`, s:`<a class="cite" data-src="web" data-line="1167">Luke</a> · <a class="cite" data-src="rwp" data-line="12553" data-k="the women saw">Robertson</a> · <a class="cite" data-src="plummer" data-line="39489" data-k="The fact of the women beholding">Plummer</a>`},
+ {t:"Verse 56", h:"Spices, while there is still light", p:`They go back and prepare spices and ointments. Henry calls it “more an evidence of their love than of their faith.” They expect to find a body. The other Gospels say that a great stone closed the tomb; Luke mentions it on Sunday.`, s:`<a class="cite" data-src="web" data-line="1168">Luke</a> · <a class="cite" data-src="henry" data-line="3124" data-k="evidence of their love">Henry</a> · <a class="cite" data-src="bruce" data-line="26687" data-k="the stone, not previ">Bruce</a>`},
+ {t:"The Sabbath", h:"They rest", p:`The sun sets and the work stops, “according to the commandment.” Bede: as the Creator rested on the seventh day, “the Lord on the Sabbath rested in the grave.”`, s:`<a class="cite" data-src="web" data-line="1168">Luke</a> · <a class="cite" data-src="exod" data-line="2784" data-k="Exodus 20:9-10">Exodus 20:10</a> · <a class="cite" data-src="catena" data-line="8249" data-k="Sabbath rested in the grave">Bede, in the Catena</a>`},
+ {t:"Looking ahead · 24:1–2", h:"“But on the first day of the week...”", p:`The same women will come back to the same tomb, with the spices they have made. That is the next scene.`, s:`<a class="cite" data-src="web" data-line="1172-L1173">24:1–2</a>`}
+], i => {
+ const s = S[i], p = $("pic"), c2 = s.cls || [];
+ for (const k of ["saw", "shut", "rest"]) p.classList.toggle(k, c2.includes(k));
+ $("now").setAttribute("cx", s.now);
+ const put = (id, at) => { const g = $(id); g.style.opacity = at ? 1 : 0; if (at) g.style.transform = `translate(${at[0]}px,${at[1]}px)`; };
+ put("body", s.body); put("jos", s.jos);
+ $("jos").classList.toggle("on", i < 3);
+ $("wom").classList.toggle("on", i >= 3);
+ [0, 1, 2].forEach(j => $("n" + j).classList.toggle("on", s.n === j));
+}, {unit:"Moment", next:"Next moment"});
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["50", "“a member of the council”", "<i>bouleutēs</i>", `A councillor: one of the Sanhedrin, about seventy leaders. <a class="cite" data-src="farrar" data-line="21584" data-k="member  of  the  Sanhedrin">Farrar</a>`],
+ ["51", "“had not consented”", "<i>synkatatetheimenos</i>", `He had not put down his vote with theirs. <a class="cite" data-src="rwp" data-line="12497" data-k="He had not consented">Robertson</a>`],
+ ["51", "“waiting for God's Kingdom”", "<i>prosedecheto</i>", `The word used of Simeon (2:25) and of Anna's hearers (2:38). <a class="cite" data-src="plummer" data-line="39379" data-k="He was waiting for the">Plummer</a>`],
+ ["53", "“a linen cloth”", "<i>sindōn</i>", `A “piece of fine white linen.” <a class="cite" data-src="farrar" data-line="21624" data-k="wrapped  it  in  linen">Farrar</a>`],
+ ["53", "“no one had ever been laid”", "<i>ouk ēn oudepō oudeis</i>", `The Greek piles up negatives to stress the honour. <a class="cite" data-src="bruce" data-line="26621" data-k="accumulation">Bruce</a>`],
+ ["54", "“the day of the Preparation”", "<i>paraskeuē</i>", `The day before the Sabbath. It became the ordinary Greek word for Friday. <a class="cite" data-src="farrar" data-line="21663" data-k="became  the  ordinary">Farrar</a>`],
+ ["55", "“followed after”", "<i>katakolouthēsasai</i>", `From the cross to the tomb, behind Joseph. <a class="cite" data-src="plummer" data-line="39482" data-k="Their following from the Crucifixion">Plummer</a>`],
+ ["56", "“spices and ointments”", "<i>arōmata kai myra</i>", `Dry and liquid. <a class="cite" data-src="bruce" data-line="26646" data-k="spices, dry">Bruce</a>`],
+ ["56", "“they rested”", "<i>hēsychasan</i>", `They were quiet, all through the Sabbath. <a class="cite" data-src="rwp" data-line="12557" data-k="On the sabbath they rested">Robertson</a>`]
+]);
+
+// ---------- Geography ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:`Joseph lived here, since he had a tomb here. <a class="cite" data-src="godet2" data-line="16201" data-k="As  to  Joseph">Godet</a>`, o:[-10,14,"end"]},
+ {n:"er-Ram", lon:35.234, lat:31.854, r:`Edersheim's choice for Arimathea, “two hours north of Jerusalem.” <a class="cite" data-src="elt" data-line="68150" data-k="modern Er-Ram">Edersheim</a>`, o:[-10,4,"end"]},
+ {n:"Beit Rima", lon:35.106, lat:32.034, r:`One site suggested for Ramathaim, Samuel's town in the hills of Ephraim. Bede, Godet and Easton connect Arimathea with that town. G. A. Smith reports this site for it. <a class="cite" data-src="smith" data-line="11690" data-k="It  has  been  identified  with  Beit-Rima">Smith</a> · <a class="cite" data-src="catena" data-line="8239" data-k="Ramatha">Bede, in the Catena</a> · <a class="cite" data-src="easton" data-line="1448" data-k="the same place as Ramathaim">Easton</a>`, o:[10,4,"start"]},
+ {n:"Ramleh", lon:34.87, lat:31.928, r:`On the plain. Easton and Farrar mention it as another suggestion. <a class="cite" data-src="easton" data-line="1450" data-k="Ramleh">Easton</a> · <a class="cite" data-src="farrar" data-line="21603" data-k="later  Hebrew">Farrar</a>`, o:[4,20,"start"]}
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["He really died.", `Calvin: he was buried “that it might be more fully attested that he suffered real death on our account.” <a class="cite" data-src="calvin3" data-line="12930" data-k="for another reason">Calvin</a>`],
+ ["Honour begins to return.", `Calvin calls the burial “an intermediate transition from the ignominy of the cross to the glory of the resurrection.” <a class="cite" data-src="calvin3" data-line="12928" data-k="intermediate transition">Calvin</a>`],
+ ["Some people were still waiting for the kingdom.", `Luke began with righteous people who were waiting: Simeon, and Anna's friends. He nears the end with another. His name is even Joseph, like the man who cared for Jesus at his birth. <span class="flag">My observation</span> <a class="cite" data-src="web" data-line="112">2:25</a> · <a class="cite" data-src="web" data-line="125">2:38</a>`],
+ ["Love can serve before it understands.", `The women made spices for a body. No one in this scene was expecting Sunday, so they did not invent it to fit their hopes. <a class="cite" data-src="henry" data-line="3124" data-k="evidence of their love">Henry</a>`],
+ ["The story stops for the Sabbath.", `Henry: they rested “not only according to the custom of their nation, but according to the commandments of their God.” Godet: “It was the last Sabbath of the old covenant.” <a class="cite" data-src="henry" data-line="3124" data-k="rested on the sabbath day">Henry</a> · <a class="cite" data-src="godet2" data-line="16304" data-k="last  Sabbath">Godet</a>`]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Why did Pilate say yes?", "Governors sometimes did. Joseph was an important man, and the Romans knew that Jews cared about burial.", `<a class="cite" data-src="elt" data-line="67370" data-k="Such was within his power">Edersheim</a>; <a class="cite" data-src="catena" data-line="8243" data-k="confidence in his rank">Augustine</a>; <a class="cite" data-src="farrar" data-line="21617" data-k="seems  to  have  granted">Farrar</a>`],
+ ["Why the hurry?", "The Sabbath began at sunset. After that the work had to stop.", `<a class="cite" data-src="rwp" data-line="12535" data-k="sundown">Robertson</a>; <a class="cite" data-src="calvin3" data-line="12942" data-k="when the evening was come">Calvin</a>`],
+ ["Where were the Twelve?", "Luke doesn't say. Edersheim thinks they had left. The women stayed to the end.", `<a class="cite" data-src="elt" data-line="67409" data-k="None of Christ's former disciples">Edersheim</a>`],
+ ["Hadn't Jesus told them he would rise?", "Yes, three times. But “they understood none of these things” (18:34). Godet thinks they expected him to come back in glory from heaven, not to rise from this tomb.", `<a class="cite" data-src="web" data-line="884">18:34</a>; <a class="cite" data-src="godet2" data-line="16295" data-k="It  has  been  asked">Godet</a>`],
+ ["What happened to Jesus between Friday and Sunday?", "His body lay in the tomb. He had committed his spirit to the Father and promised Paradise “today.” Christians also speak of a descent to the dead, and the churches explain it differently. Luke says nothing about it.", `<a class="cite" data-src="web" data-line="1155">23:43</a>; <a class="cite" data-src="web" data-line="1158">23:46</a>; <a class="cite" data-src="catena" data-line="8209" data-k="In respect of His body">John of Damascus, in the Catena</a>`],
+ ["Was it the day before Passover too?", "It was certainly the day before the Sabbath. Plummer, Godet and Farrar think it was both. Edersheim thinks the Passover had begun the night before. Scene 79 explains the two calendars.", `<a class="cite" data-src="plummer" data-line="39447" data-k="may mean either the eve">Plummer</a>; <a class="cite" data-src="godet2" data-line="16246" data-k="preparation">Godet</a>; <a class="cite" data-src="elt" data-line="67238" data-k="it was both a Sabbath">Edersheim</a>`]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["23:50–53", `<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:9</a>`, "His grave with the rich.", "Fulfillment"],
+ ["23:53", `<a class="cite" data-src="deut" data-line="832" data-k="Deuteronomy 21:22-23">Deuteronomy 21:22–23</a>`, `Buried the same day. The verse also calls a hanged man “accursed of God,” which Paul applies to the cross (Galatians 3:13). Bishop Patrick saw the burial as a sign that the curse was ended: the Law “demanded no more.” <a class="cite" data-src="deut" data-line="891" data-k="Bp. Patrick observes">TSK on Deuteronomy</a>`, "Law"],
+ ["23:56", `<a class="cite" data-src="exod" data-line="2784" data-k="Exodus 20:9-10">Exodus 20:10</a>`, `“You shall not do any work in it.” <a class="cite" data-src="barnes" data-line="7698" data-k="Ex 20:8-10">Barnes</a>`, "Law"],
+ ["23:53", `<a class="cite" data-src="ps" data-line="439" data-k="Psalm 16:8-11">Psalm 16:10</a>`, `“Neither will you allow your holy one to see corruption.” Clarke: long enough in the grave “to prove the reality of his death, but not long enough to produce corruption.” <a class="cite" data-src="ps" data-line="560" data-k="rest in the grave would be very short">Clarke on Psalm 16</a>`, "Fulfillment (indexed at 24:7; recommended here)"],
+ ["23:56", "2 Chronicles 16:14", `King Asa buried with spices. A custom, not a prophecy. <a class="cite" data-src="tsk" data-line="2245" data-k="2Ch 16:14">TSK</a>`, "Custom (not in the index)"]
+]);
+
+// ---------- Arc ----------
+Scene.cards("arcs", [
+ ["The innocent one", "Pilate, Herod, a criminal and a centurion all say he has done nothing to deserve death. Joseph had refused his consent."],
+ ["The prayers", "He prayed on the Mount of Olives. He prayed for those who crucified him. He died praying."],
+ ["The Scriptures", "Isaiah 53 runs through the arc: “counted with transgressors” (22:37), “righteous” (23:47), and a rich man's tomb (23:53). Psalms 22, 31, 38 and 69 stand beside the cross."],
+ ["Who failed, who stayed", "Judas sold him and Peter denied him. A man from Cyrene, a criminal, a centurion, a councillor and some women from Galilee are nearest at the end."],
+ ["Still open", "The third day. Luke leaves us at a closed tomb on a Sabbath. His next word is “But.”"]
+]);
+
+// ---------- Ideas ----------
+Scene.cards("ideas", [
+ ["Before sunset", "The light moves along the wall as Joseph goes to Pilate, buys the linen and reaches the tomb. The hurry is gentle, not a race."],
+ ["Walk with the women", "The player follows at a distance and notes two things: which tomb, and how he was laid. The note is needed in Scene 91."],
+ ["Two wrappings", "A quiet echo of the manger from Scene 6, shown for a moment and not explained."],
+ ["The waiting list", "Simeon, Anna, Joseph: the people in Luke who waited for the kingdom."],
+ ["A Sabbath of nothing", "One short screen in which nothing can be done. It is the end of the arc."],
+ ["Handle with care", "The body is only ever a linen shape. No wounds."]
+]);
+
+Scene.sources("srcs", {web:"The passage; links within Luke", kjv:"The passage", grc:"The passage; the verbs at 2:7 and 23:53", rwp:"Greek words; Joseph; the women", plummer:"Joseph; Preparation; the women as evidence (exegesis only)", godet2:"Joseph; spices; the last Sabbath (exegesis only)", farrar:"Courage; linen; tomb (exegesis only)", bruce:"The turn in the story; the new tomb", calvin3:"Why he was buried; Joseph's risk", henry:"Wrapping; love and faith; the Sabbath", clarke:"The Sabbath lamps", barnes:"Exodus 20", catena:"Bede, Augustine, John of Damascus", tsk:"Cross-references", elt:"The burial; the sites", esocial:"Tombs; sayings about women", easton:"Burial customs; tombs; Arimathea", smith:"Beit Rima", isa:"Isaiah 53:9", deut:"Burial the same day", exod:"The Sabbath", ps:"Psalm 16:10"});
+Scene.done();
+}
+</script>
+</body>
+</html>

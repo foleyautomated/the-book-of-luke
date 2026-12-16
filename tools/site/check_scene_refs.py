@@ -13,7 +13,7 @@ bad = 0
 for p in sorted((ROOT / "docs/scenes").glob("[0-9][0-9]-*")):
     t = re.sub(r"\]\([^)]*\)|<[^>]+>|[\[\]*]", "", p.read_text(encoding="utf-8"))
     hits = [(m[1], m[2], m[3], m[0]) for m in re.finditer(rf"Scene (\d+) \((?:[^()]{{0,40}}?[ ,;])?{V}[^()]{{0,30}}\)", t)]
-    hits += [(m[3], m[1], m[2], m[0]) for m in re.finditer(rf"{V}(?:[–-][\d:]+)? \(Scene (\d+)\)", t)]
+    hits += [(m[3], m[1], m[2], m[0]) for m in re.finditer(rf"(?<![A-Za-z] )(?<!\d){V}(?:[–-][\d:]+)? \(Scene (\d+)\)", t)]
     for n, c, v, s in hits:
         r = rng.get(int(n))
         if r and int(c) <= 24 and not (r[0] <= (int(c), int(v)) <= r[1]):

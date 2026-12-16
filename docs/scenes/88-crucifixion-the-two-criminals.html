@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 88 breakdown: Crucifixion; the two criminals</title>
+<meta name="description" content="Luke 23:32–43: Jesus is crucified between two criminals. Step through the scene beside the prophecies it fulfills, hear the three taunts of 'save yourself,' and follow the last conversation, from 'remember me' to 'today you will be with me in Paradise.'">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: three crosses in outline, and the passages being fulfilled. No figures are drawn on the crosses. */
+#pic text{font-size:13px;text-anchor:middle}
+#pic .cap{font:600 18px "EB Garamond",Georgia,serif}
+#pic .mut{font-size:12px;opacity:.8}
+#pic .rise{fill:light-dark(#d8c79d,#3a3122)}
+#pic .wall{fill:light-dark(#cdb98a,#54472f);opacity:.75}
+#pic .x{stroke:light-dark(#6b4c2a,#b08c5e);stroke-width:9;stroke-linecap:square;transition:stroke .5s,opacity .5s}
+#pic .x.mid{stroke:light-dark(#4b2f14,#d8b27c);stroke-width:11}
+#pic .cr.on .x{stroke:var(--red)}
+#pic .cr.dim{opacity:.4}
+#pic .g{transition:opacity .5s}
+#pic .off{opacity:0;pointer-events:none}
+#pic .ppl{fill:light-dark(#8a7a5a,#9b8c6f)}
+#pic .rul{fill:var(--c1)}
+#pic .sol{fill:var(--c3)}
+#pic .cloth{fill:light-dark(#f7efdc,#cbbd9b);stroke:light-dark(#8c7746,#f0e2bd);stroke-width:1.2}
+#pic .cup{fill:light-dark(#8a5d00,#e8b64a)}
+#pic .board{fill:light-dark(#fffdf6,#f1e7cf);stroke:light-dark(#4b2f14,#d8b27c);stroke-width:1.5}
+#pic .board+text{fill:#2b1d0c;font-size:9.5px;font-weight:700}
+#pic .glow{fill:light-dark(#f6d98a,#7a5c1f);opacity:.75}
+#pic .leaf{fill:light-dark(#3f7d3a,#7dbb6e)}
+#pic .trunk{stroke:light-dark(#6b4c2a,#b08c5e);stroke-width:3}
+#pic .cell{cursor:pointer}
+#pic .cell rect{fill:light-dark(#e8dcc0,#3a3122);stroke:light-dark(#9c8150,#7d6844)}
+#pic .cell.past rect{fill:light-dark(#f2d9a0,#5a4620)}
+#pic .cell.on rect{fill:#a82c15;stroke:#a82c15}
+#pic .cell.on text{fill:#fff}
+#pic .cell:focus{outline:none}
+#pic .cell:focus-visible rect{stroke:currentColor;stroke-width:3}
+.wr{display:block;border-left:4px solid var(--c4);padding:1px 0 1px 10px;margin:0 0 8px;font:18px/1.35 "EB Garamond",Georgia,serif}
+.wr b{display:block;font:600 12.5px Inter,sans-serif;color:var(--mute)}
+.wr.did{border-color:var(--red)}
+.gnav{flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 88 of 94</p>
+   <h1>Told three times to save himself, Jesus stays and saves the man beside him</h1>
+   <p class="lede">At a place called The Skull, Jesus is crucified between two criminals. He prays for the people doing it. Rulers, soldiers and one of the criminals jeer. The other asks to be remembered, and is promised Paradise that same day.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 23:32–43 (parallels in Matthew 27, Mark 15 and John 19)</dd>
+    <dt>Setting</dt><dd>“The Skull,” outside Jerusalem's wall. The exact spot is disputed</dd>
+    <dt>People</dt><dd>Jesus; two criminals; soldiers; the people; the rulers</dd>
+    <dt>When</dt><dd>Friday of Passover week, AD 33</dd>
+    <dt>Fulfills</dt><dd>Isaiah 53:12; Psalm 22:7–8, 17–18; Psalm 69:21. Echoes Genesis 2:8</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The scene at the cross beside the prophecies it fulfills">
+    <svg id="pic" viewBox="0 0 400 400" role="group" aria-label="Three crosses in outline on a low rise, with the city wall behind. No one is drawn on them. Step by step, the watching people, rulers, soldiers, the divided clothes, the sour wine and the title board appear, and at the end a garden beside one cross. Below are six buttons, one for each Old Testament passage, which light up as each is fulfilled."></svg>
+    <div id="steps"></div>
+   </div>
+   <p class="src" style="color:inherit">An outline, not a portrait. Luke doesn't say which side the second criminal was on. Putting him on the right follows later tradition.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">Crucifixion</a><a href="#prayer">“Forgive them”</a><a href="#taunts">“Save yourself”</a><a href="#title">The title</a><a href="#two">Two criminals</a><a href="#paradise">Paradise</a><a href="#culture">Wine and clothes</a><a href="#geography">The Skull</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Four words for the crucifixion, and the rest is what people said</h2>
+ <p>“They crucified him there.” Bruce notices “how he hurries over these brutalities” (<a class="cite" data-src="bruce" data-line="26217" data-k="how he hurries over these">Bruce</a>). Luke wants us to listen. Only he records the prayer, the soldiers' jeers, the talk between the criminals and the promise (<a class="cite" data-src="elt" data-line="67728" data-k="The peculiarities in it are">Edersheim</a>).</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>32</b>There were also others, two criminals, led with him to be put to death. <b>33</b>When they came to the place that is called “The Skull”, they crucified him there with the criminals, one on the right and the other on the left. <b>34</b>Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots. <b>35</b>The people stood watching. The rulers with them also scoffed at him, saying, “He saved others. Let him save himself, if this is the Christ of God, his chosen one!” <b>36</b>The soldiers also mocked him, coming to him and offering him vinegar, <b>37</b>and saying, “If you are the King of the Jews, save yourself!” <b>38</b>An inscription was also written over him in letters of Greek, Latin, and Hebrew: “THIS IS THE KING OF THE JEWS.” <b>39</b>One of the criminals who was hanged insulted him, saying, “If you are the Christ, save yourself and us!” <b>40</b>But the other answered, and rebuking him said, “Don’t you even fear God, seeing you are under the same condemnation? <b>41</b>And we indeed justly, for we receive the due reward for our deeds, but this man has done nothing wrong.” <b>42</b>He said to Jesus, “Lord, remember me when you come into your Kingdom.” <b>43</b>Jesus said to him, “Assuredly I tell you, today you will be with me in Paradise.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1144-L1155">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>32</b>And there were also two other, malefactors, led with him to be put to death. <b>33</b>And when they were come to the place, which is called Calvary, there they crucified him, and the malefactors, one on the right hand, and the other on the left. <b>34</b>Then said Jesus, Father, forgive them; for they know not what they do. And they parted his raiment, and cast lots. <b>35</b>And the people stood beholding. And the rulers also with them derided him, saying, He saved others; let him save himself, if he be Christ, the chosen of God. <b>36</b>And the soldiers also mocked him, coming to him, and offering him vinegar, <b>37</b>And saying, If thou be the king of the Jews, save thyself. <b>38</b>And a superscription also was written over him in letters of Greek, and Latin, and Hebrew, THIS IS THE KING OF THE JEWS. <b>39</b>And one of the malefactors which were hanged railed on him, saying, If thou be Christ, save thyself and us. <b>40</b>But the other answering rebuked him, saying, Dost not thou fear God, seeing thou art in the same condemnation? <b>41</b>And we indeed justly; for we receive the due reward of our deeds: but this man hath done nothing amiss. <b>42</b>And he said unto Jesus, Lord, remember me when thou comest into thy kingdom. <b>43</b>And Jesus said unto him, Verily I say unto thee, To day shalt thou be with me in paradise.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1144-L1155">Source text</a> · <a class="cite" data-src="grc" data-line="1144-L1155">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 32–34</div><h3>He prays</h3><p>Three men are crucified. Jesus asks his Father to forgive. The soldiers gamble for his clothes.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 35–38</div><h3>They jeer</h3><p>The people watch. The rulers scoff and the soldiers mock, under a sign that calls him king.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 39–42</div><h3>Two voices</h3><p>One criminal insults him. The other admits his own guilt, defends Jesus, and asks to be remembered.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verse 43</div><h3>He promises</h3><p>“Today you will be with me in Paradise.”</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Rome used the cross to make an example of people, and Judea had seen it often</h2>
+ <div class="two">
+  <div>
+   <h3>What it was</h3>
+   <p>“The most horrible form of death” (<a class="cite" data-src="easton" data-line="4111" data-k="most horrible form">Easton</a>), slow and public. It was not a Jewish punishment (<a class="cite" data-src="elt" data-line="66244" data-k="not a Jewish mode of punishment">Edersheim</a>). The condemned man was flogged, carried his cross to a busy place outside the city, and was guarded there by four soldiers (<a class="cite" data-src="easton" data-line="4115" data-k="This punishment began">Easton</a>; <a class="cite" data-src="elt" data-line="66218" data-k="Four soldiers would be">Edersheim</a>). It could take days (<a class="cite" data-src="farrar" data-line="21424" data-k="the  crucified  often  lingered">Farrar</a>).</p>
+   <p>Edersheim thinks the cross was low, the feet only a foot or two above the ground. People could stand close and talk (<a class="cite" data-src="elt" data-line="66452" data-k="It was not high">Edersheim</a>).</p>
+   <p>Jesus' hands were nailed (John 20:25). Plummer thinks we can't be sure about the feet; Farrar thinks Luke 24:39 shows it (<a class="cite" data-src="plummer" data-line="38737" data-k="It will always remain disputable">Plummer</a>; <a class="cite" data-src="farrar" data-line="21051" data-k="that  one  nail">Farrar</a>). In 1968 the heel bone of a crucified man was found near Jerusalem with the nail still in it. <span class="flag">Not from the archive</span></p>
+  </div>
+  <div>
+   <h3>Crosses in Josephus</h3>
+   <div class="scrollx"><table class="stack"><thead><tr><th>When</th><th>Who was crucified</th></tr></thead><tbody id="jos"></tbody></table></div>
+   <p class="src">Dates for Felix and Florus are <span class="flag">not from the archive</span></p>
+   <h3>Who were the other two?</h3>
+   <p>Luke says “criminals.” Matthew and Mark say “robbers,” a word used for bandits and rebels. Farrar, Godet and Easton guess they belonged to Barabbas' gang (<a class="cite" data-src="farrar" data-line="21143" data-k="followers  of  the  released  Barabbas">Farrar</a>; <a class="cite" data-src="godet2" data-line="15725" data-k="The  two  malefactors  were">Godet</a>; <a class="cite" data-src="easton" data-line="17435" data-k="followers of Barabbas">Easton</a>). The names Dismas and Gestas are later legend (<a class="cite" data-src="plummer" data-line="38923" data-k="the names of the two robbers">Plummer</a>).</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="prayer" class="band"><div class="wrap">
+ <h2>“Father, forgive them”: the sources all hear Jesus in it, though some old copies of Luke lack it</h2>
+ <p>He had told his followers to “love your enemies” and “pray for those who mistreat you” (<a class="cite" data-src="web" data-line="299-L300">6:27–28</a>). Now he does it himself (<a class="cite" data-src="catena" data-line="8105" data-k="teach us to pray for our persecutors">Chrysostom, in the Catena</a>; <a class="cite" data-src="henry" data-line="3068" data-k="This is Christ's example to his own rule">Henry</a>).</p>
+ <div class="two">
+  <div>
+   <h3>Did Luke write it?</h3>
+   <p><b>Without it:</b> some important early copies, including Codex Vaticanus and, as first written, Codex Bezae (<a class="cite" data-src="plummer" data-line="39614" data-k="Evidence against the passage">Plummer</a>). <b>With it:</b> most Greek copies, the Vulgate, and early writers such as Irenaeus and Hippolytus (<a class="cite" data-src="plummer" data-line="39600" data-k="Evidence for the passage">Plummer</a>).</p>
+   <ul>
+    <li><b>Yes, it is Luke's.</b> Farrar: “certainly genuine, though strangely omitted” (<a class="cite" data-src="farrar" data-line="21169" data-k="They  are  certainly  genuine">Farrar</a>). Edersheim and Godet agree (<a class="cite" data-src="elt" data-line="67704" data-k="The genuineness of these words">Edersheim</a>; <a class="cite" data-src="godet2" data-line="15772" data-k="The  prayer  of  ver.  34">Godet</a>).</li>
+    <li><b>Jesus said it, but Luke may not have written it here.</b> Plummer, and Robertson: “it is certain that Jesus spoke these words, for they are utterly unlike any one else” (<a class="cite" data-src="plummer" data-line="39625" data-k="would be very difficult to explain">Plummer</a>; <a class="cite" data-src="rwp" data-line="12340" data-k="oldest and best documents">Robertson</a>).</li>
+    <li><b>Some doubt, with regret.</b> Bruce, though he finds it “altogether true to the spirit of Jesus” (<a class="cite" data-src="bruce" data-line="26106" data-k="altogether true to the spirit">Bruce</a>).</li>
+   </ul>
+   <p>None of them would take it out of the Bible.</p>
+  </div>
+  <div>
+   <h3>Who are “they”?</h3>
+   <ul>
+    <li><b>The soldiers,</b> who were only obeying: <a class="cite" data-src="rwp" data-line="12348" data-k="Jesus evidently is praying">Robertson</a>.</li>
+    <li><b>The Jewish leaders and people,</b> not the soldiers: <a class="cite" data-src="plummer" data-line="38766" data-k="This cannot refer to the Roman">Plummer</a>; <a class="cite" data-src="godet2" data-line="15796" data-k="The  persons  for  whom  this  prayer">Godet</a>.</li>
+    <li><b>The misled crowd,</b> not the priests, who knew better: <a class="cite" data-src="calvin3" data-line="11787" data-k="did not pray for all">Calvin</a>.</li>
+    <li><b>Everyone who acted in ignorance:</b> <a class="cite" data-src="farrar" data-line="21170" data-k="We  must  surely  suppose">Farrar</a>; <a class="cite" data-src="barnes" data-line="7557" data-k="Perhaps he referred to both">Barnes</a>; <a class="cite" data-src="elt" data-line="67709" data-k="how far that">Edersheim</a>.</li>
+   </ul>
+   <p>Luke says only “them.” In Acts 3:17 Peter says both the people and their rulers acted in ignorance, which favors a wide reading. <span class="flag">My weighing</span></p>
+   <h3>Does not knowing make it all right?</h3>
+   <p>No. It makes the guilt less; it doesn't remove it (<a class="cite" data-src="plummer" data-line="38784" data-k="Their ignorance of what they were">Plummer</a>; <a class="cite" data-src="barnes" data-line="7569" data-k="Ignorance does not excuse altogether">Barnes</a>). That is why he asks for forgiveness.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="taunts" class="band"><div class="wrap">
+ <h2>“Save yourself,” three times: the voice from the wilderness is back</h2>
+ <div class="cards">
+  <div class="card" style="border-top:6px solid var(--c1)"><span class="tag">The rulers, verse 35</span><h3>“Let him save himself, if this is the Christ of God”</h3><p>“Christ of God” is what Peter had called him (<a class="cite" data-src="web" data-line="456">9:20</a>).</p></div>
+  <div class="card" style="border-top:6px solid var(--c3)"><span class="tag">The soldiers, verse 37</span><h3>“If you are the King of the Jews, save yourself!”</h3><p>They joke about the charge on the sign (<a class="cite" data-src="rwp" data-line="12375" data-k="The soldiers pick out">Robertson</a>).</p></div>
+  <div class="card" style="border-top:6px solid var(--c4)"><span class="tag">A criminal, verse 39</span><h3>“If you are the Christ, save yourself and us!”</h3><p>He repeats the rulers' taunt and adds himself (<a class="cite" data-src="bruce" data-line="26251" data-k="caught up the taunt">Bruce</a>).</p></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">The devil, at the start · Luke 4:3, 9</span><q>If you are the Son of God...</q></div>
+  <div class="mid"><div class="arrow">→</div>He “departed from him until another time” (4:13)</div>
+  <div class="end"><span class="r">At the cross · Luke 23:37</span><q>If you are the King of the Jews, save yourself!</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="web" data-line="186">4:3</a> · <a class="cite" data-src="web" data-line="192">4:9</a> · <a class="cite" data-src="web" data-line="196">4:13</a> · <a class="cite" data-src="elt" data-line="66694" data-k="But they also take up">Edersheim hears the same echo</a></p>
+ <p><b>The joke is truer than they know.</b> The mockers “fail to understand that Jesus could not save himself if he was to save others” (<a class="cite" data-src="rwp" data-line="12377" data-k="But both soldiers and rulers">Robertson</a>). Athanasius puts it in terms of a doctor: “neither is a physician by healing himself known to be a physician, unless he also gives proof of his skill towards the sick” (<a class="cite" data-src="catena" data-line="8127" data-k="neither is a physician by healing himself">Athanasius, in the Catena</a>). At Nazareth Jesus had expected that very jibe: “Physician, heal yourself!” (<a class="cite" data-src="web" data-line="206">4:23</a>; <a class="cite" data-src="farrar" data-line="21233" data-k="in  the  same  spirit  as  the  Nazarenes">Farrar</a>).</p>
+</div></section>
+
+<section id="title" class="band"><div class="wrap">
+ <h2>The charge against him was also the truth</h2>
+ <div class="two">
+  <div>
+   <p>A white board with black letters was fixed above his head. That was normal for a crucified man (<a class="cite" data-src="farrar" data-line="21274" data-k="written  in  black  letters">Farrar</a>). Pilate used it to insult the leaders who had pushed him into this (<a class="cite" data-src="godet2" data-line="15841" data-k="so  humbling  to  the  Jews">Godet</a>). Henry: “God intended it to be a declaration of what he really was” (<a class="cite" data-src="henry" data-line="3060" data-k="God intended it to be a declaration">Henry</a>).</p>
+   <h3>Three languages</h3>
+   <p>Latin, Greek and Aramaic (“Hebrew”): “the languages of Culture, of Empire, and of Religion” (<a class="cite" data-src="farrar" data-line="21284" data-k="three  great  languages">Farrar</a>). John 19:20 says so plainly. In Luke the oldest copies lack these words, and Plummer, Godet and Edersheim think a copyist added them from John (<a class="cite" data-src="plummer" data-line="38882" data-k="are almost">Plummer</a>; <a class="cite" data-src="godet2" data-line="15844" data-k="mention  of  the  three  languages">Godet</a>; <a class="cite" data-src="elt" data-line="67657" data-k="three languages in St. Luke is spurious">Edersheim</a>).</p>
+  </div>
+  <div>
+   <h3>Four Gospels, four wordings</h3>
+   <dl class="kv"><dt>Matthew</dt><dd>This is Jesus, the King of the Jews</dd><dt>Mark</dt><dd>The King of the Jews</dd><dt>Luke</dt><dd>This is the King of the Jews</dd><dt>John</dt><dd>Jesus of Nazareth, the King of the Jews</dd></dl>
+   <p>All four have the charge itself (<a class="cite" data-src="plummer" data-line="38877" data-k="All four variations contain">Plummer</a>). Farrar and Edersheim suggest the wording differed from one language to another, though they match them up differently (<a class="cite" data-src="farrar" data-line="21299" data-k="the  differences  arise  from">Farrar</a>; <a class="cite" data-src="elt" data-line="66494" data-k="trilingual">Edersheim</a>).</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="two" class="band"><div class="wrap">
+ <h2>Two men, the same sentence, the same view of Jesus, two different answers</h2>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">The first criminal</div><div class="s">“If you are the Christ, save yourself and us!”</div><p>He wants to get down from the cross. Barnes: “he asked not to be delivered from his sins” (<a class="cite" data-src="barnes" data-line="7590" data-k="This man did not seek for salvation truly">Barnes</a>).</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">The second criminal</div><div class="s">“Remember me when you come into your Kingdom.”</div><p>He doesn't ask to get down. “Some saw Jesus raise the dead, and did not believe. The robber sees Him being put to death, and yet believes” (<a class="cite" data-src="plummer" data-line="38982" data-k="Some saw Jesus raise">Plummer</a>).</p></div>
+ </div>
+ <h3>What the second man says, line by line</h3>
+ <div class="scrollx"><table class="stack"><thead><tr><th>He says</th><th>What it shows</th></tr></thead><tbody id="man2"></tbody></table></div>
+ <h3>Didn't both of them mock him?</h3>
+ <p>Matthew and Mark say “the robbers” did. Some think both began by mocking and one changed (Origen, Chrysostom, Jerome, Robertson). Others think the plural is a general way of speaking (Ambrose, Augustine, Calvin, Edersheim) (<a class="cite" data-src="plummer" data-line="38897" data-k="Harmonists suggest">Plummer lists them</a>; <a class="cite" data-src="rwp" data-line="12404" data-k="both robbers sneered">Robertson</a>; <a class="cite" data-src="calvin3" data-line="12039" data-k="by synecdoche">Calvin</a>; <a class="cite" data-src="elt" data-line="67772" data-k="The language of St. Matthew">Edersheim</a>). Luke doesn't settle it.</p>
+</div></section>
+
+<section id="paradise" class="band"><div class="wrap">
+ <h2>He asked about someday. Jesus said “today”</h2>
+ <div class="two">
+  <div>
+   <h3>Where does the comma go?</h3>
+   <p>“I tell you, today you will be with me,” or “I tell you today, you will be with me”? The second reading was already known in Chrysostom's time (<a class="cite" data-src="catena" data-line="8157" data-k="some do not read it">Catena</a>). Greek manuscripts had no commas, so it is a question of sense.</p>
+   <p>The sources choose the first. The other “robs it of almost all its force” (<a class="cite" data-src="plummer" data-line="39016" data-k="To take this with">Plummer</a>); <a class="cite" data-src="clarke" data-line="5672" data-k="a comma is placed after">Clarke</a> and <a class="cite" data-src="bruce" data-line="26338" data-k="connected with what follows">Bruce</a> agree. In Luke, “today” is when rescue arrives: “born to you today” (<a class="cite" data-src="web" data-line="98">2:11</a>); “Today, salvation has come to this house” (<a class="cite" data-src="web" data-line="905">19:9</a>). He uses “Amen, I tell you” five other times and never joins “today” to it. <span class="flag">My observation</span></p>
+   <p>Groups who hold that the dead are unconscious until the resurrection, such as Seventh-day Adventists and Jehovah's Witnesses, prefer the second. <span class="flag">Not from the archive</span></p>
+  </div>
+  <div>
+   <h3>A king's garden</h3>
+   <p>“Paradise” is a Persian word for a park or a “king's garden” (<a class="cite" data-src="easton" data-line="13379" data-k="A Persian word">Easton</a>). When Jews translated Genesis into Greek, they used it for Eden: “God planted a paradise in Eden” (<a class="cite" data-src="clarke" data-line="5674" data-k="In this light the Septuagint">Clarke</a>).</p>
+   <div class="ledger">
+    <div class="end"><span class="r">Genesis 2:8</span><q>Yahweh God planted a garden eastward, in Eden.</q></div>
+    <div class="mid"><div class="arrow">→</div></div>
+    <div class="end"><span class="r">Luke 23:43</span><q>Today you will be with me in Paradise.</q></div>
+   </div>
+   <p>Chrysostom: “The devil cast Adam out of Paradise. Christ brought the thief into Paradise” (<a class="cite" data-src="catena" data-line="8155" data-k="The devil cast Adam out of Paradise">Catena</a>). Luke had traced Jesus' family back to Adam (<a class="cite" data-src="web" data-line="180">3:38</a>).</p>
+  </div>
+ </div>
+ <h3>So where is it? Christians differ</h3>
+ <p><a href="57-the-rich-man-and-lazarus.html">Scene 57</a> set out the views on “Abraham's bosom.” They matter again here.</p>
+ <div class="cards" id="where"></div>
+ <p><b>What they share:</b> that same day he would be awake, happy and with Jesus (<a class="cite" data-src="barnes" data-line="7626" data-k="the souls of the righteous will be made happy">Barnes</a>; <a class="cite" data-src="plummer" data-line="39026" data-k="The promise implies the continuance">Plummer</a>), and the resurrection was still to come.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>Gambling for clothes, sharing cheap wine: an ordinary day's work for the soldiers</h2>
+ <div class="two">
+  <div>
+   <h3>The clothes</h3>
+   <p>They went to the squad on duty. John tells of four shares, and lots for the seamless tunic (<a class="cite" data-src="plummer" data-line="38793" data-k="Jn. tells us that it was">Plummer</a>). Godet says Roman law allowed this; Edersheim finds no proof of it (<a class="cite" data-src="godet2" data-line="15810" data-k="The  garment  of  the  cruciarii">Godet</a>; <a class="cite" data-src="elt" data-line="67671" data-k="this was the common Roman custom">Edersheim</a>). It treated Jesus as a man “whose career was closed” (<a class="cite" data-src="plummer" data-line="38799" data-k="and a criminal">Plummer</a>).</p>
+   <h3>The curse</h3>
+   <p>The Law said that anyone hanged on a tree was under God's curse (<a class="cite" data-src="deut" data-line="832" data-k="Deuteronomy 21:22-23">Deuteronomy 21:22–23</a>). To a Jew that made the cross worse still (<a class="cite" data-src="easton" data-line="4112" data-k="Jew it would acquire greater horror">Easton</a>). A crucified Messiah sounded impossible.</p>
+  </div>
+  <div>
+   <h3>Two drinks, easily confused</h3>
+   <ul>
+    <li><b>Before the nailing:</b> strong wine with myrrh, a “merciful Jewish practice” to dull the pain. Jesus refused it. Luke leaves this out (<a class="cite" data-src="elt" data-line="66471" data-k="merciful Jewish practice">Edersheim</a>; <a class="cite" data-src="farrar" data-line="21210" data-k="here  omits  our  Lord's  refusal">Farrar</a>).</li>
+    <li><b>On the cross:</b> sour wine, the soldiers' everyday drink. Luke counts it as mockery: a cup held up to a pretend king (<a class="cite" data-src="godet2" data-line="15831" data-k="The  soldiers  pretend  to">Godet</a>). Easton thinks it was given “from compassion” (<a class="cite" data-src="easton" data-line="17884" data-k="not in derision">Easton</a>).</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>The Skull was outside the wall and beside a road. Beyond that, be careful</h2>
+ <div class="two">
+  <div>
+   <p>The sources agree on the setting: outside the gate, near the city, close to a main road, with gardens and tombs nearby (<a class="cite" data-src="elt" data-line="66306" data-k="that Golgotha was outside">Edersheim</a>; <a class="cite" data-src="easton" data-line="7393" data-k="It is obvious from the">Easton</a>). Scripture never calls it a hill (<a class="cite" data-src="easton" data-line="2927" data-k="nowhere in Scripture">Easton</a>).</p>
+   <p><b>The name</b> probably comes from the shape of the ground (<a class="cite" data-src="rwp" data-line="12330" data-k="The skull">Robertson</a>). <i>Golgotha</i> is the Aramaic word for skull and <i>Calvary</i> comes from the Latin. Skulls lying about would have been unlawful (<a class="cite" data-src="elt" data-line="66295" data-k="The name cannot have been">Edersheim</a>). That Adam's skull was buried there is a legend (<a class="cite" data-src="plummer" data-line="38719" data-k="The ancient explanation">Plummer</a>).</p>
+   <p>Being put outside the city meant being shut out from the people (<a class="cite" data-src="godet2" data-line="15672" data-k="punishment  required  to  be  inflicted">Godet</a>).</p>
+  </div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>The case for it</th></tr></thead><tbody id="places"></tbody></table></div>
+   <p class="src">No map is drawn: the two sites are a few hundred meters apart, and neither is proven. <span class="flag">Distance not from the archive</span></p></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>Saved with nothing to offer: how Christians explain it</h3>
+ <div class="cards" id="saved"></div>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Executioners and enemies acted out the Psalms without knowing it</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Isaiah 53:12 · c. 700 BC</span><q>...and was counted with the transgressors; yet he bore the sins of many and made intercession for the transgressors.</q></div>
+  <div class="mid"><div class="arrow">→</div>Two halves of one verse, in two verses of Luke</div>
+  <div class="end"><span class="r">Luke 23:33–34</span><q>They crucified him there with the criminals... “Father, forgive them.”</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:12</a> · <a class="cite" data-src="isa" data-line="4224" data-k="This office He began on the cross">JFB on Isaiah</a> · <a class="cite" data-src="isa" data-line="3996" data-k="ranked with sinners">Henry on Isaiah</a> · <a class="cite" data-src="web" data-line="1075">Jesus had quoted it the night before, 22:37</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Was David writing about himself?</h3>
+ <p>Calvin: David used the lost garments as a picture, and in Christ it happened literally (<a class="cite" data-src="calvin3" data-line="11703" data-k="what David complained of">Calvin</a>). Henry thinks some of the details “were never true of David” (<a class="cite" data-src="ps" data-line="763" data-k="never true of David">Henry on the Psalm</a>). Edersheim says the ancient synagogue, too, read this psalm of the Messiah (<a class="cite" data-src="elt" data-line="66708" data-k="this Psalm">Edersheim</a>).</p>
+ <h3>Could it have been staged?</h3>
+ <p>A man on a cross doesn't choose who hangs beside him or who gambles for his clothes. The people who fulfilled these lines were his executioners and his enemies. <span class="flag">My observation</span></p>
+ <h3>Predictions</h3>
+ <ul>
+  <li><b>Fulfilled here:</b> “He was counted with transgressors” (<a class="cite" data-src="web" data-line="1075">22:37</a>); he “will be mocked” (<a class="cite" data-src="web" data-line="882">18:32</a>, and see <a href="64-third-passion-prediction.html">Scene 64</a>); a prophet must die at Jerusalem (<a class="cite" data-src="web" data-line="698">13:33</a>).</li>
+  <li><b>Made here:</b> “Today you will be with me in Paradise.” The man died that day (John 19:31–33). The rest can't be seen, and is received by faith.</li>
+ </ul>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li><b>Jesus died between two guilty men,</b> as Isaiah had written and as he had said.</li>
+  <li><b>He asked God to forgive</b> the people who were killing him.</li>
+  <li><b>The lots, the jeers and the sour wine</b> are lines from Psalms 22 and 69.</li>
+  <li><b>Three times he was told to save himself.</b> He stayed, because he was saving others.</li>
+  <li><b>Two men saw the same thing.</b> One joined the jeering. One admitted his guilt and asked for help.</li>
+  <li><b>He got more than he asked for:</b> today, with me, in Paradise.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 23:32–43, especially the text of verses 34 and 38; the site of Golgotha in light of modern digging; first-century Jewish uses of “Paradise”; and “in” or “into” your kingdom.</li>
+  <li><b>From my own knowledge, not the archive:</b> the contents of Matthew, Mark, John, Acts, Paul and Hebrews beyond what the commentators quote; the dates of Felix and Florus; the heel bone found in 1968; “Gordon's Calvary,” the distance between the sites, and the modern case for the Holy Sepulchre; who reads the comma after “today”; the Catholic, Orthodox and baptism-required answers; Luke's use of “Amen” and “today”; Joseph between two prisoners; the point about staging; the weighing of “them”; the caution about blame.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="88-crucifixion-the-two-criminals.md">Scene 88 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 88. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece: three crosses in outline, six passages ----------
+const cross = (id, x, top, w, mid) => `<g class="cr g" id="${id}"><line class="x ${mid}" x1="${x}" y1="${top}" x2="${x}" y2="232"/><line class="x ${mid}" x1="${x - w}" y1="${top + 30}" x2="${x + w}" y2="${top + 30}"/></g>`;
+const person = (x, y, k) => `<g class="${k}"><circle cx="${x}" cy="${y - 25}" r="5"/><path d="M${x - 4},${y - 18} h8 l4,18 h-16 Z"/></g>`;
+const tree = (x, y, r) => `<line class="trunk" x1="${x}" y1="${y}" x2="${x}" y2="${y - r - 10}"/><circle class="leaf" cx="${x}" cy="${y - r - 12}" r="${r}"/>`;
+let h = `<path class="wall" d="M0,196 V150 h10 v-8 h10 v8 h12 v-8 h10 v8 h12 v-8 h10 v8 h10 V196 Z"/>`;
+h += `<g class="g" id="garden"><ellipse class="glow" cx="326" cy="178" rx="72" ry="78"/>${tree(276, 238, 13)}${tree(362, 236, 18)}${tree(386, 244, 13)}</g>`;
+h += `<path class="rise" d="M0,266 V214 C70,196 120,226 200,222 C280,226 330,212 400,218 V266 Z"/>`;
+h += cross("cL", 98, 94, 30, "") + cross("cM", 200, 66, 38, "mid") + cross("cR", 306, 94, 30, "");
+h += `<g class="g" id="board"><rect class="board" x="164" y="58" width="72" height="24" rx="2"/><text x="200" y="74">KING OF THE JEWS</text></g>`;
+h += `<g class="g" id="people">${[14, 32, 50, 68].map((x, i) => person(x, 258 - (i % 2) * 5, "ppl")).join("")}</g>`;
+h += `<g class="g" id="rulers">${[122, 140, 158].map((x, i) => person(x, 258 - (i % 2) * 5, "rul")).join("")}</g>`;
+h += `<g class="g" id="soldiers">${[232, 250, 268].map((x, i) => person(x, 258 - (i % 2) * 5, "sol")).join("")}</g>`;
+h += `<g class="g" id="clothes"><path class="cloth" d="M176,240 l8,-5 h10 l8,5 l-4,6 l-3,-2 v12 h-12 v-12 l-3,2 Z"/><rect class="cloth" x="206" y="246" width="13" height="9"/></g>`;
+h += `<g class="g" id="wine"><path class="cup" d="M219,218 h12 l-2,10 h-8 Z"/><line class="trunk" x1="228" y1="244" x2="225" y2="228"/></g>`;
+h += `<text class="cap" id="cap" x="200" y="22"></text><text class="mut" id="sub" x="200" y="42"></text><text class="mut" id="who" x="200" y="282"></text>`;
+const CELLS = [["Isaiah 53:12", "counted", 0], ["Isaiah 53:12", "he prays", 1], ["Psalm 22:18", "the lots", 2], ["Psalm 22:7, 17", "they stare, scoff", 3], ["Psalm 69:21", "sour wine", 4], ["Genesis 2:8", "the garden", 8]];
+CELLS.forEach((k, i) => {
+ const x = 4 + (i % 3) * 132, y = 296 + Math.floor(i / 3) * 52;
+ h += `<g class="cell" id="k${i}" data-i="${k[2]}" tabindex="0" role="button" aria-label="${k[0]}: ${k[1]}"><rect x="${x}" y="${y}" width="128" height="46" rx="5"/><text x="${x + 64}" y="${y + 19}" font-weight="700">${k[0]}</text><text x="${x + 64}" y="${y + 36}">${k[1]}</text></g>`;
+});
+$("pic").innerHTML = h;
+
+const pair = (ref, w, v, d) => `<span class="wr"><b>Written: ${ref}</b>“${w}”</span><span class="wr did"><b>Happened: Luke ${v}</b>“${d}”</span>`;
+const MOM = [
+ {t:"Verses 32–33", c:0, cap:"The place called The Skull", sub:"“one on the right and the other on the left”", on:["cL","cM","cR"], show:[], h:"Counted among criminals", p:pair("Isaiah 53:12, c. 700 BC", "...and was counted with the transgressors", "23:33", "They crucified him there with the criminals") + `The night before, Jesus had said that this line “must still be fulfilled in me” (22:37). He is put in the middle, as if he were the worst.`, s:`<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:12</a> · <a class="cite" data-src="web" data-line="1075">22:37</a> · <a class="cite" data-src="calvin3" data-line="11814" data-k="between two">Calvin</a>`},
+ {t:"Verse 34", c:1, cap:"“Father, forgive them”", sub:"His first words on the cross", on:["cM"], show:["soldiers"], h:"He prays for them", p:pair("Isaiah 53:12", "...and made intercession for the transgressors", "23:34", "Father, forgive them, for they don’t know what they are doing.") + `While they were doing it, he was saying this. Some early copies of Luke lack the sentence. The commentators still hear Jesus in it.`, s:`<a class="cite" data-src="plummer" data-line="38762" data-k="The dé and the imperf.">Plummer</a> · <a class="cite" data-src="barnes" data-line="7557" data-k="fulfillment of the prophecy in Isa">Barnes</a> · <a class="cite" data-src="rwp" data-line="12340" data-k="oldest and best documents">Robertson</a>`},
+ {t:"Verse 34", c:2, cap:"“They cast lots”", sub:"The soldiers share out his clothes", on:[], show:["soldiers","clothes"], h:"Gambling for his clothes", p:pair("Psalm 22:18, David", "They divide my garments among them. They cast lots for my clothing.", "23:34", "Dividing his garments among them, they cast lots.") + `Luke uses the psalm's own words without saying so. John quotes it outright.`, s:`<a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalm 22:18</a> · <a class="cite" data-src="plummer" data-line="38789" data-k="The wording is very similar">Plummer</a>`},
+ {t:"Verse 35", c:3, cap:"The people watch. The rulers scoff", sub:"“He saved others. Let him save himself”", on:[], show:["people","rulers","soldiers"], h:"Staring and sneering", p:pair("Psalm 22:7, 17, David", "All those who see me mock me... They look and stare at me.", "23:35", "The people stood watching. The rulers with them also scoffed at him") + `The two Greek verbs, watch and scoff, stand together in the psalm too. Even the sneer admits that he saved others.`, s:`<a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalm 22</a> · <a class="cite" data-src="plummer" data-line="38809" data-k="Both words are from Ps">Plummer</a> · <a class="cite" data-src="catena" data-line="8125" data-k="unwillingly confess that He saved others">Bede</a>`},
+ {t:"Verses 36–37", c:4, cap:"The soldiers join in", sub:"“If you are the King of the Jews, save yourself!”", on:[], show:["people","rulers","soldiers","wine"], h:"Sour wine for a pretend king", p:pair("Psalm 69:21, David", "In my thirst, they gave me vinegar to drink.", "23:36", "The soldiers also mocked him, coming to him and offering him vinegar") + `It was the soldiers' own cheap drink. Luke counts it as part of the joke.`, s:`<a class="cite" data-src="ps" data-line="2172" data-k="Psalm 69:21">Psalm 69:21</a> · <a class="cite" data-src="easton" data-line="17881" data-k="a prophecy">Easton</a> · <a class="cite" data-src="godet2" data-line="15831" data-k="The  soldiers  pretend  to">Godet</a>`},
+ {t:"Verse 38", cap:"The sign above his head", sub:"“THIS IS THE KING OF THE JEWS”", on:["cM"], show:["people","rulers","soldiers","board"], h:"A charge that was true", p:`The board gave the crime for which a man was dying. This one was also Pilate's insult to the leaders. Henry: “God intended it to be a declaration of what he really was.”`, s:`<a class="cite" data-src="farrar" data-line="21274" data-k="written  in  black  letters">Farrar</a> · <a class="cite" data-src="godet2" data-line="15841" data-k="so  humbling  to  the  Jews">Godet</a> · <a class="cite" data-src="henry" data-line="3060" data-k="God intended it to be a declaration">Henry</a>`},
+ {t:"Verse 39", cap:"The first criminal", sub:"“Save yourself and us!”", on:["cL"], show:["people","rulers","soldiers","board"], h:"The third “save yourself”", p:`Rulers, soldiers, and now a dying man. In the wilderness the devil had begun the same way: “If you are the Son of God...” Jesus doesn't answer. “Jesus could not save himself if he was to save others.”`, s:`<a class="cite" data-src="web" data-line="186">4:3</a> · <a class="cite" data-src="elt" data-line="66694" data-k="But they also take up">Edersheim</a> · <a class="cite" data-src="rwp" data-line="12377" data-k="But both soldiers and rulers">Robertson</a>`},
+ {t:"Verses 40–42", cap:"The second criminal", sub:"“Remember me when you come into your Kingdom”", on:["cR"], show:["people","rulers","soldiers","board"], h:"“This man has done nothing wrong”", p:`He tells the other man to fear God. He says the two of them deserve this and Jesus doesn't. Then he speaks to a man on a cross as a king, and asks only to be remembered.`, s:`<a class="cite" data-src="farrar" data-line="21407" data-k="entire  innocence">Farrar</a> · <a class="cite" data-src="plummer" data-line="38982" data-k="Some saw Jesus raise">Plummer</a> · <a class="cite" data-src="calvin3" data-line="12143" data-k="since the creation of the">Calvin</a>`},
+ {t:"Verse 43", c:5, cap:"“Today you will be with me in Paradise”", sub:"", on:["cM","cR"], show:["board","garden"], h:"The garden is open again", p:pair("Genesis 2:8", "Yahweh God planted a garden eastward, in Eden", "23:43", "Today you will be with me in Paradise.") + `The Greek Old Testament calls Eden “paradise.” He asked to be remembered someday. Jesus gave him today. Ambrose: “the Lord ever gives more than He is asked for.”`, s:`<a class="cite" data-src="gen" data-line="116" data-k="Genesis 2:7-9">Genesis 2:8</a> · <a class="cite" data-src="easton" data-line="13379" data-k="A Persian word">Easton</a> · <a class="cite" data-src="catena" data-line="8151" data-k="the Lord ever gives more than He is asked for">Ambrose</a>`}
+];
+const PARTS = ["people", "rulers", "soldiers", "clothes", "wine", "board", "garden"];
+const stepper = Scene.stepper("steps", MOM, (i, m) => {
+ $("cap").textContent = m.cap; $("sub").textContent = m.sub;
+ PARTS.forEach(x => $(x).classList.toggle("off", !m.show.includes(x)));
+ const names = [["people", "the people"], ["rulers", "the rulers"], ["soldiers", "soldiers"]].filter(n => m.show.includes(n[0])).map(n => n[1]);
+ $("who").textContent = names.join(" · ");
+ ["cL", "cM", "cR"].forEach(x => { $(x).classList.toggle("on", m.on.includes(x)); $(x).classList.toggle("dim", m.on.length > 0 && !m.on.includes(x)); });
+ CELLS.forEach((k, j) => { $("k" + j).classList.toggle("on", m.c === j); $("k" + j).classList.toggle("past", k[2] < i); });
+}, {unit:"Moment", next:"Next moment"});
+CELLS.forEach((k, j) => {
+ const el = $("k" + j);
+ el.addEventListener("click", () => stepper.show(k[2]));
+ el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); stepper.show(k[2]); } });
+});
+
+// ---------- Tables and lists ----------
+Scene.rows("words", [
+ ["32", "“criminals”", "<i>kakourgoi</i>", `“Evil-doers.” Matthew and Mark say “robbers.” <a class="cite" data-src="rwp" data-line="12323" data-k="Malefactors">Robertson</a>`],
+ ["34", "“Jesus said”", "<i>elegen</i>", `“Was saying,” while they crucified him. <a class="cite" data-src="plummer" data-line="38762" data-k="The dé and the imperf.">Plummer</a>`],
+ ["35", "“scoffed”", "<i>exemyktērizon</i>", `To turn up the nose. The word comes from Psalm 22:7 in Greek. <a class="cite" data-src="rwp" data-line="12358" data-k="Scoffed">Robertson</a>`],
+ ["36", "“mocked”", "<i>enepaixan</i>", `“Acted like boys in their jeers.” The same verb as Jesus' own prediction in 18:32. <a class="cite" data-src="rwp" data-line="12369" data-k="Mocked">Robertson</a>`],
+ ["36", "“vinegar”", "<i>oxos</i>", `Sour wine, “the common drink of the Roman soldiers.” <a class="cite" data-src="easton" data-line="4127" data-k="The spongeful of vinegar">Easton</a>`],
+ ["39", "“insulted”", "<i>eblasphēmei</i>", `He kept it up. The Greek word gives us “blaspheme.” <a class="cite" data-src="rwp" data-line="12396" data-k="Railed">Robertson</a>`],
+ ["41", "“nothing wrong”", "<i>ouden atopon</i>", `Literally “nothing out of place.” “The broadest possible acquittal.” <a class="cite" data-src="rwp" data-line="12412" data-k="Nothing amiss">Robertson</a> · <a class="cite" data-src="farrar" data-line="21407" data-k="entire  innocence">Farrar</a>`],
+ ["42", "“Lord, remember me”", "<i>mnēsthēti mou</i>", `The oldest copies read “Jesus, remember me.” <a class="cite" data-src="plummer" data-line="38968" data-k="Jesus, remember me">Plummer</a>`],
+ ["42", "“into your Kingdom”", "<i>en tēi basileiai sou</i>", `“In” points to his return as king; “into” (some copies) could mean now, through death. Robertson sees “Probably no difference.” <a class="cite" data-src="plummer" data-line="38990" data-k="in the glory and power">Plummer</a> · <a class="cite" data-src="rwp" data-line="12418" data-k="In thy kingdom">Robertson</a>`],
+ ["43", "“Paradise”", "<i>paradeisos</i>", `A Persian word for an enclosed park. <a class="cite" data-src="rwp" data-line="12426" data-k="Paradise">Robertson</a>`]
+]);
+Scene.rows("jos", [
+ ["4 BC", `About two thousand, by Varus, after the revolts at Herod's death. <a class="cite" data-src="war" data-line="5331" data-k="most guilty he crucified"><i>War</i> 2.5.2</a>`],
+ ["Under Felix, AD 50s", `Robbers, “a multitude not to be enumerated.” <a class="cite" data-src="war" data-line="6306" data-k="number of the robbers whom"><i>War</i> 2.13.2</a>`],
+ ["Under Florus, AD 66", `Many “of the quiet people,” flogged and then crucified. <a class="cite" data-src="war" data-line="6583" data-k="whom he first chastised"><i>War</i> 2.14.9</a>`],
+ ["AD 70", `Captives outside the walls, five hundred or more a day. <a class="cite" data-src="war" data-line="10761" data-k="and were then crucified"><i>War</i> 5.11.1</a>`]
+]);
+Scene.rows("man2", [
+ ["“Don’t you even fear God?”", `Both will soon stand before God. The other man is adding to his sins. <a class="cite" data-src="rwp" data-line="12406" data-k="not even fear God">Robertson</a>`],
+ ["“We indeed justly”", `He owns his guilt and makes no excuse. <a class="cite" data-src="calvin3" data-line="12127" data-k="the robber gave a proof">Calvin</a>`],
+ ["“This man has done nothing wrong”", `Pilate said it three times (<a class="cite" data-src="web" data-line="1116">23:4</a>; <a class="cite" data-src="web" data-line="1126">23:14</a>; <a class="cite" data-src="web" data-line="1134">23:22</a>). A centurion will say it next (<a class="cite" data-src="web" data-line="1159">23:47</a>).`],
+ ["“Remember me”", `A humble request. Joseph asked the same of a fellow prisoner, who forgot him (Genesis 40). “Christ remembered this thief.” <a class="cite" data-src="henry" data-line="3080" data-k="the chief butler forgot Joseph">Henry</a>`],
+ ["“When you come into your Kingdom”", `He believes a man dying on a cross will reign. <a class="cite" data-src="plummer" data-line="38996" data-k="He believes that">Plummer</a>`]
+]);
+Scene.cards("where", [
+ ["The happy part of Hades", `The unseen world where the righteous wait for the resurrection. Plummer, Farrar, Godet; Edersheim says the man would have understood it so. <span class="src"><a class="cite" data-src="plummer" data-line="39039" data-k="Abraham">Plummer</a> · <a class="cite" data-src="farrar" data-line="21431" data-k="for  that  region  of  Hades">Farrar</a> · <a class="cite" data-src="godet2" data-line="15924" data-k="It  is  paradise  as">Godet</a> · <a class="cite" data-src="elt" data-line="67806" data-k="when Christ">Edersheim</a></span>`],
+ ["Heaven itself", `Robertson: “not for any supposed intermediate state, but the very bliss of heaven itself.” Paul and Revelation use the word that way (2 Corinthians 12:4; Revelation 2:7). <span class="src"><a class="cite" data-src="rwp" data-line="12430" data-k="death with Christ in Paradise">Robertson</a></span>`],
+ ["With Christ: don't press further", `Calvin warns against “curious and subtle arguments about the place of paradise.” Barnes notes that Christ doesn't say where it is. <span class="src"><a class="cite" data-src="calvin3" data-line="12260" data-k="We ought not to enter into">Calvin</a> · <a class="cite" data-src="barnes" data-line="7622" data-k="says nothing about the">Barnes</a></span>`],
+ ["A first share, with more to come", `Theophylact: the saints are in Paradise but “have not obtained all the promises.” The body still waits to be raised. <span class="src"><a class="cite" data-src="catena" data-line="8159" data-k="although they have not obtained all the promises">Theophylact, in the Catena</a></span>`]
+]);
+Scene.rows("places", [
+ [`<b>The Church of the Holy Sepulchre</b>`, `The traditional site since the 4th century. It is inside today's walls, but “it might not have been so then.” <a class="cite" data-src="godet2" data-line="15746" data-k="Though  this  place  is  now">Godet</a> Later digging showed that it was outside the wall in AD 33, and most scholars now lean toward it. <span class="flag">Not from the archive</span>`],
+ [`<b>The knoll north of the Damascus Gate</b>, often called Gordon's Calvary`, `It looks like a skull and stands by the north road. Edersheim and Easton preferred it. <a class="cite" data-src="elt" data-line="66319" data-k="Close by, then, must have been">Edersheim</a> · <a class="cite" data-src="easton" data-line="7398" data-k="The hillock">Easton</a>`],
+ [`<b>Unknown</b>`, `Plummer, writing in the 1890s: “still a matter of controversy.” <a class="cite" data-src="plummer" data-line="38697" data-k="The precise place">Plummer</a>`]
+]);
+Scene.points("theo", [
+ ["He does what he taught.", `“Love your enemies” is easy to say. He said “Father, forgive them” on the cross. Stephen would follow him (Acts 7:60).`],
+ ["The innocent one takes a guilty man's place.", `Calvin: Christ was ranked with robbers “that he might free us from condemnation” (<a class="cite" data-src="calvin3" data-line="11824" data-k="In order that he might free us">Calvin</a>).`],
+ ["He saves others by not saving himself.", `Athanasius: he wanted to be known as Savior by saving his creatures, not by rescuing himself (<a class="cite" data-src="catena" data-line="8127" data-k="wished not by saving Himself">Catena</a>).`],
+ ["It is never too late, and that is no reason to wait.", `Henry: “true repentance is never too late,” but “late repentance is seldom true” (<a class="cite" data-src="henry" data-line="3074" data-k="late repentance is seldom true">Henry</a>). Barnes: one was saved so “that no one should despair”; only one, “that none should be presumptuous” (<a class="cite" data-src="barnes" data-line="7610" data-k="no one should despair on a dying bed">Barnes</a>).`],
+ ["Nobody can use this scene to hate Jewish people.", `Roman soldiers carry out a Roman sentence. Luke separates the people, who watch, from the rulers, who scoff (<a class="cite" data-src="bruce" data-line="26202" data-k="they alone, the rulers">Bruce</a>). Jesus, his friends and probably both criminals are Jews. And he prays for those responsible. <span class="flag">My caution</span>`]
+]);
+Scene.cards("saved", [
+ ["Chrysostom, 4th century", `“By a mere word and by faith alone he entered into Paradise, that no one after his sins might despair of entrance.” <span class="src"><a class="cite" data-src="catena" data-line="8155" data-k="by faith alone he entered into Paradise">Catena</a></span>`],
+ ["Calvin, Reformed", `“Christ is satisfied with repentance and faith.” He uses the passage against purgatory. <span class="src"><a class="cite" data-src="calvin3" data-line="12239" data-k="We ought likewise to observe">Calvin</a> · <a class="cite" data-src="calvin3" data-line="12237" data-k="the fire of purgatory">Calvin</a></span>`],
+ ["Catholic and Orthodox", `Baptism is the normal way, but God isn't limited by it. The man wanted Christ, and did what he still could: he confessed, rebuked evil and accepted his punishment. <span class="flag">Not from the archive</span>`],
+ ["Churches that require baptism", `They often answer that he died before Jesus commanded baptism in his name (Matthew 28:19). <span class="flag">Not from the archive</span>`]
+]);
+Scene.qa("qa", [
+ ["Why didn't he just save himself?", `Because he was saving others. If he had come down, he could not have done what he came for.`, `<a class="cite" data-src="rwp" data-line="12377" data-k="But both soldiers and rulers">Robertson</a>; <a class="cite" data-src="catena" data-line="8127" data-k="neither is a physician by healing himself">Athanasius</a>`],
+ ["Why do some Bibles put brackets around “Father, forgive them”?", `Some very old copies of Luke don't have it, and many others do. The commentators in our archive still think Jesus said it.`, `<a class="cite" data-src="plummer" data-line="39625" data-k="would be very difficult to explain">Plummer</a>; <a class="cite" data-src="rwp" data-line="12340" data-k="oldest and best documents">Robertson</a>`],
+ ["Was the prayer answered?", `Henry and Calvin think so. Weeks later many people in Jerusalem believed when Peter preached.`, `<a class="cite" data-src="henry" data-line="3068" data-k="This prayer of Christ was answered">Henry</a>; <a class="cite" data-src="calvin3" data-line="11792" data-k="this prayer was heard">Calvin</a>`],
+ ["What had the two men done?", `Luke says “criminals,” others say “robbers.” They may have been rebels. One of them says they deserved it.`, `<a class="cite" data-src="farrar" data-line="21143" data-k="followers  of  the  released  Barabbas">Farrar</a>`],
+ ["How did the criminal know Jesus was a king?", `The sign said so and the crowd was joking about it. He had watched how Jesus suffered. He may also have heard him teach.`, `<a class="cite" data-src="elt" data-line="66777" data-k="the title' over">Edersheim</a>; <a class="cite" data-src="barnes" data-line="7610" data-k="might have heard him preach">Barnes</a>`],
+ ["How could he be saved if he never did anything good?", `Jesus promised it because he asked. He had nothing to offer, and Jesus didn't ask for anything.`, `<a class="cite" data-src="catena" data-line="8155" data-k="by faith alone he entered into Paradise">Chrysostom</a>; <a class="cite" data-src="calvin3" data-line="12239" data-k="We ought likewise to observe">Calvin</a>`],
+ ["What about the other man?", `Luke records no promise to him. He says nothing more.`, `<a class="cite" data-src="barnes" data-line="7628" data-k="promise was made to but one">Barnes</a>`],
+ ["Can you visit the place?", `You can visit two possible places. Neither can be proved.`, `<a class="cite" data-src="godet2" data-line="15730" data-k="Is  the  spot  where  Jesus">Godet</a>; <a class="cite" data-src="plummer" data-line="38697" data-k="The precise place">Plummer</a>`]
+]);
+Scene.rows("callbacks", [
+ ["23:32–33", `Isaiah 53:12<br><span class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah</a></span>`, `Counted with transgressors. <a class="cite" data-src="calvin3" data-line="11820" data-k="Mark applies to him the prediction">Calvin</a>`, "Explicit fulfillment (22:37)"],
+ ["23:34", `Isaiah 53:12<br><span class="src"><a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah</a></span>`, `Prays for transgressors. This follows the Hebrew; the Greek Isaiah reads differently. <a class="cite" data-src="clarke" data-line="5628" data-k="made intercession for the transgressors">Clarke</a> · <a class="cite" data-src="isa" data-line="3897" data-k="delivered because of their iniquities">Greek</a>`, "Fulfillment, messianic"],
+ ["23:34", `Psalm 22:18<br><span class="src"><a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalms</a></span>`, `Garments divided, lots cast.`, "Fulfillment, messianic"],
+ ["23:35", `Psalm 22:7–8<br><span class="src"><a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalms</a></span>`, `“He trusts in Yahweh. Let him deliver him.” The rulers: “Let him save himself.” <a class="cite" data-src="rwp" data-line="12361" data-k="comes from Psalm 22:7">Robertson</a>`, "Fulfillment, messianic"],
+ ["23:35", `Psalm 22:17<br><span class="src"><a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalms</a></span>`, `The people stand and stare. <a class="cite" data-src="farrar" data-line="21225" data-k="gazed  as  at  a  solemn">Farrar</a>`, "Allusion, messianic"],
+ ["23:36", `Psalm 69:21<br><span class="src"><a class="cite" data-src="ps" data-line="2172" data-k="Psalm 69:21">Psalms</a></span>`, `Vinegar for his thirst. <a class="cite" data-src="ps" data-line="2243" data-k="described by figure what Christ found">JFB</a>`, "Fulfillment, messianic"],
+ ["23:43", `Genesis 2:8–9<br><span class="src"><a class="cite" data-src="gen" data-line="116" data-k="Genesis 2:7-9">Genesis</a></span>`, `Paradise, the Greek name for Eden's garden. <a class="cite" data-src="easton" data-line="13383" data-k="Gen. 2:8 the LXX">Easton</a>`, "Allusion"],
+ ["23:42", "Genesis 40:14", `Joseph to the cupbearer: remember me. Joseph, too, was innocent, between two prisoners, one restored and one lost. <a class="cite" data-src="plummer" data-line="38977" data-k="Gen. xl. 14">Plummer</a> <span class="flag">The second half is my observation</span>`, "Echo (not indexed)"],
+ ["23:35", `Isaiah 42:1<br><span class="src"><a class="cite" data-src="isa" data-line="3021" data-k="Isaiah 42:1">Isaiah</a></span>`, `“My chosen.” The rulers throw the Servant's title at him. <a class="cite" data-src="tsk" data-line="2203" data-k="Isa 42:1">TSK</a>`, "Allusion (indexed at 9:35)"],
+ ["23:33", `Deuteronomy 21:22–23<br><span class="src"><a class="cite" data-src="deut" data-line="832" data-k="Deuteronomy 21:22-23">Deuteronomy</a></span>`, `The curse on one who is hanged on a tree. <a class="cite" data-src="tsk" data-line="2199" data-k="De 21:23">TSK</a>`, "Law (indexed at 23:53)"],
+ ["23:33", `Psalm 22:16<br><span class="src"><a class="cite" data-src="ps" data-line="620" data-k="Psalm 22:1-23:5">Psalms</a></span>`, `“They have pierced my hands and feet.” Luke doesn't point to it. <a class="cite" data-src="tsk" data-line="2199" data-k="Ps 22:16">TSK</a>`, "Parallel (not indexed)"]
+]);
+Scene.cards("ideas", [
+ ["The prophecy scroll", "Isaiah 53 and Psalms 22 and 69 were collected earlier. Each line lights up as it happens."],
+ ["“Save yourself”", "The wilderness voice from Scene 13 returns under each taunt."],
+ ["Two voices", "Let the player hear both criminals. What did one of them see that the other didn't?"],
+ ["“Remember”", "A quiet ending: the request, the answer, and a glimpse of green."],
+ ["Handle with care", "Crosses in outline or at a distance. No blood, no hammer. Stay with the faces and the words."]
+]);
+Scene.sources("srcs", {web:"Bible text", kjv:"Bible text", grc:"Greek text", rwp:"Greek words; verse 34; Paradise as heaven", plummer:"Exegesis only: text questions, taunts, Paradise", godet2:"Exegesis only: site, prayer, title", farrar:"Exegesis only: title, languages, the cross", bruce:"Verse 34; people and rulers; “today”", calvin3:"Psalm 22; the robber; Paradise", henry:"The prayer; late repentance; Joseph", clarke:"The comma; Paradise", barnes:"Ignorance; the two men; Paradise", catena:"Chrysostom, Ambrose, Athanasius, Bede, Theophylact", tsk:"Cross-references", elt:"Crucifixion, site, title, taunts, Paradise", war:"Roman crucifixions in Judea", easton:"Paradise, Golgotha, vinegar, crucifixion", isa:"The Servant", ps:"Psalms 22 and 69", gen:"The garden", deut:"Hanged on a tree"});
+Scene.done();
+}
+</script>
+</body>
+</html>

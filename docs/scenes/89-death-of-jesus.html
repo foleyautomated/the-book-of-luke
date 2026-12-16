@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 89 breakdown: Death of Jesus</title>
+<meta name="description" content="Luke 23:44–49: darkness from noon to three, the Temple veil torn, and a last prayer from Psalm 31. Step through the hours on the hill and in the Temple, with the words written centuries before beside each moment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the hill above, the Temple plan below, and "written / happened" at the foot. */
+#pic text{font-size:12px}
+#pic .hd{font-weight:700}
+#pic .sm{font-size:11.5px}
+#pic .mid{text-anchor:middle}
+#pic .sky{fill:light-dark(#d3e2ec,#4a6477);transition:fill 1.6s}
+#pic.dark .sky{fill:light-dark(#4a4452,#0d0a10)}
+#pic .hill{fill:light-dark(#d9c9a3,#3a3022)}
+#pic .cr{stroke:light-dark(#3b2e17,#e8d9b6);stroke-width:4;stroke-linecap:round;transition:stroke 1.6s}
+#pic.dark .cr{stroke:#e8d9b6}
+#pic .cr.o{stroke-width:2.5;opacity:.6}
+#pic .who{transition:opacity .6s,transform .9s;opacity:.4}
+#pic .who circle{fill:light-dark(#6b5a35,#c9b48a)}
+#pic .who.on{opacity:1}
+#pic .who.on circle{fill:var(--red)}
+#pic .who.on text{font-weight:700}
+#pic #crowd.gone{transform:translateX(-26px)}
+#pic .tick{stroke:currentColor;stroke-width:1.5;opacity:.5}
+#pic .run{stroke:var(--red);stroke-width:5;stroke-linecap:round;transition:opacity .6s}
+#pic .now{fill:var(--red);transition:cx .9s}
+#pic .veilp{stroke:light-dark(#7a2f80,#d58bdb);stroke-width:6;transition:transform 1.1s}
+#pic.torn #va{transform:translate(-3px,-19px)}
+#pic.torn #vb{transform:translate(-3px,19px)}
+#pic .way{stroke:var(--red);stroke-width:2.5;stroke-dasharray:5 4;opacity:0;transition:opacity 1.2s}
+#pic.torn .way{opacity:1}
+#pic .rm{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:2}
+#pic .ho{fill:light-dark(#3b2e17,#0c0907);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:2}
+#pic .inv{fill:#efe2c2}
+#pic .bx{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5}
+#pic .say{font:italic 14.5px "EB Garamond",Georgia,serif}
+.gnav{flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 6 · Scene 89 of 94</p>
+   <h1>The sun goes dark, the veil is torn, and Jesus dies with a psalm on his lips</h1>
+   <p class="lede">For three hours there is darkness over the land. In the Temple, the curtain that keeps people out of God's presence is torn. Jesus calls out, “Father, into your hands I commit my spirit,” and breathes his last. A Roman officer, the crowds and the women from Galilee have seen it.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 23:44–49 (parallels Matthew 27:45–56; Mark 15:33–41; John 19:28–30)</dd>
+    <dt>Setting</dt><dd>The place called “The Skull,” and the Temple across the city</dd>
+    <dt>People</dt><dd>Jesus; the centurion; the crowds; his friends and the women from Galilee</dd>
+    <dt>When</dt><dd>Friday of Passover week, noon to about 3 p.m., AD 33</dd>
+    <dt>Fulfills</dt><dd>Psalm 31:5 (quoted); Amos 8:9; Psalm 38:11</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The hill and the Temple from noon to three o'clock">
+    <svg id="pic" viewBox="0 0 400 452" role="img" aria-label="Three parts. Top: a simple outline of a hill with three crosses under a sky that darkens, with dots for the crowd, the centurion and the friends at a distance. Middle: a floor plan of the Temple sanctuary with the veil between the Holy Place and the Most Holy Place, which parts when it is torn. Bottom: two boxes, what was written in the Old Testament and what happened in Luke.">
+     <line class="tick" x1="60" y1="20" x2="340" y2="20"/>
+     <line class="run" id="run" x1="60" y1="20" x2="340" y2="20"/>
+     <circle class="now" id="now" cx="60" cy="20" r="8"/>
+     <text class="sm mid" x="60" y="44">sixth hour (noon)</text><text class="sm mid" x="330" y="44">ninth hour (3 p.m.)</text>
+     <rect class="sky" x="4" y="54" width="392" height="132" rx="5"/>
+     <path class="hill" d="M4 186 V168 Q110 150 200 146 Q290 150 396 170 V222 H4 Z"/>
+     <g class="cr o"><path d="M150 151 V104 M136 116 H164" fill="none"/><path d="M250 151 V104 M236 116 H264" fill="none"/></g>
+     <path class="cr" d="M200 148 V82 M180 100 H220" fill="none"/>
+     <g class="who" id="cent"><circle cx="222" cy="164" r="6"/><text class="mid sm" x="222" y="186">centurion</text></g>
+     <g class="who" id="crowd"><g id="dots"></g><text class="mid sm" x="92" y="212">crowds</text></g>
+     <g class="who" id="friends"><circle cx="334" cy="180" r="5"/><circle cx="346" cy="185" r="5"/><circle cx="358" cy="179" r="5"/><circle cx="370" cy="186" r="5"/><circle cx="382" cy="181" r="5"/><text class="sm" x="392" y="212" text-anchor="end">friends, at a distance</text></g>
+
+     <text class="hd" x="4" y="244">The Temple, seen from above</text>
+     <rect class="ho" x="4" y="254" width="84" height="84"/>
+     <text class="mid sm inv" x="46" y="284">Most Holy</text><text class="mid sm inv" x="46" y="299">Place</text>
+     <rect class="rm" x="88" y="254" width="172" height="84"/>
+     <text class="mid sm" x="188" y="276">Holy Place</text>
+     <text class="mid sm" x="192" y="328">(priests on duty)</text>
+     <rect class="rm" x="260" y="268" width="26" height="56"/>
+     <text class="sm" x="298" y="300">courts, people</text>
+     <line class="way" x1="292" y1="308" x2="26" y2="308"/>
+     <line class="veilp" id="va" x1="88" y1="256" x2="88" y2="297"/><line class="veilp" id="vb" x1="88" y1="295" x2="88" y2="336"/>
+     <text class="sm hd" x="98" y="300">veil</text>
+
+     <rect class="bx" x="4" y="350" width="392" height="46" rx="5"/><text class="sm hd" id="wr" x="12" y="367"></text><text class="say" id="wt" x="12" y="387"></text>
+     <rect class="bx" x="4" y="402" width="392" height="46" rx="5"/><text class="sm hd" id="hr" x="12" y="419"></text><text class="say" id="ht" x="12" y="439"></text>
+    </svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">The darkness</a><a href="#hours">The hours</a><a href="#culture">The veil</a><a href="#words7">Seven words</a><a href="#geography">Places</a><a href="#theology">Theology</a><a href="#why">Why he died</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>Six verses: two signs, one prayer, three groups of witnesses</h2>
+ <p>Only Luke has this prayer, which Plummer counts “among the most precious details in the history of the Passion” (<a class="cite" data-src="plummer" data-line="39060" data-k="the words recorded in ver. 46">Plummer</a>). Only Luke has the crowds beating their chests.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>44</b>It was now about the sixth hour, and darkness came over the whole land until the ninth hour. <b>45</b>The sun was darkened, and the veil of the temple was torn in two. <b>46</b>Jesus, crying with a loud voice, said, “Father, into your hands I commit my spirit!” Having said this, he breathed his last. <b>47</b>When the centurion saw what was done, he glorified God, saying, “Certainly this was a righteous man.” <b>48</b>All the multitudes that came together to see this, when they saw the things that were done, returned home beating their chests. <b>49</b>All his acquaintances and the women who followed with him from Galilee stood at a distance, watching these things.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="1156-L1161">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>44</b>And it was about the sixth hour, and there was a darkness over all the earth until the ninth hour. <b>45</b>And the sun was darkened, and the veil of the temple was rent in the midst. <b>46</b>And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost. <b>47</b>Now when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man. <b>48</b>And all the people that came together to that sight, beholding the things which were done, smote their breasts, and returned. <b>49</b>And all his acquaintance, and the women that followed him from Galilee, stood afar off, beholding these things.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="1156-L1161">Source text</a> · <a class="cite" data-src="grc" data-line="1156-L1161">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in three moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 44–45</div><h3>Two signs</h3><p>The sky goes dark at noon. The Temple veil is torn. One sign is for everyone; the other is seen only by priests.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verse 46</div><h3>One prayer</h3><p>A loud voice, a line from Psalm 31, and the word “Father.” Then he breathes his last.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 47–49</div><h3>Three witnesses</h3><p>The Roman officer praises God. The crowds go home beating their chests. His friends and the women stay.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Darkness at a full moon: whatever it was, it was not an eclipse</h2>
+ <div class="two">
+  <div><h3>Why it cannot have been</h3>
+   <p>The moon can cover the sun only at new moon. Passover “is always celebrated at the full moon.” Augustine pointed this out some sixteen hundred years ago (<a class="cite" data-src="catena" data-line="8177" data-k="always celebrated at the full moon">Augustine, in the Catena</a>), and the later sources agree (<a class="cite" data-src="elt" data-line="66953" data-k="could not have been an eclipse">Edersheim</a>; <a class="cite" data-src="godet2" data-line="15943" data-k="cannot  have  been  an  eclipse">Godet</a>).</p>
+   <h3>Luke's word</h3>
+   <p>Some of the oldest copies have <i>ekleipontos</i>, from the verb behind our word “eclipse.” It is an old verb meaning “to leave out, omit, pass by, to fail, to die” (<a class="cite" data-src="rwp" data-line="12446" data-k="light failing">Robertson</a>). Plummer thinks Luke means simply that the sun “failed,” and that copyists changed it to “was darkened” to avoid the idea of an eclipse (<a class="cite" data-src="plummer" data-line="39105" data-k="The sun failing">Plummer</a>). Farrar thinks “eclipsing” is the copyist's mistake (<a class="cite" data-src="farrar" data-line="21473" data-k="some  MSS">Farrar</a>).</p>
+   <p>So what was it? Robertson: “Leave the darkness unexplained” (<a class="cite" data-src="rwp" data-line="12456" data-k="Leave the">Robertson</a>).</p></div>
+  <div><h3>Did anyone else write about it?</h3>
+   <p><b>Thallus.</b> About AD 220 a Christian writer, Julius Africanus, argued against him for calling this darkness an eclipse (<a class="cite" data-src="plummer" data-line="39129" data-k="Julius Africanus">Plummer</a>).</p>
+   <p><b>Phlegon,</b> a freedman of the emperor Hadrian, is cited for a very great eclipse and an earthquake in Bithynia. Plummer: “It is impossible to determine” whether these were the same events (<a class="cite" data-src="plummer" data-line="39135" data-k="Phlegon">Plummer</a>). Edersheim gives his testimony no weight (<a class="cite" data-src="elt" data-line="67883" data-k="testimony of Phlegon">Edersheim</a>).</p>
+   <p>Neither book survives <span class="flag">Not from the archive</span>. Farrar says their testimony “is too vague to be relied on” (<a class="cite" data-src="farrar" data-line="21469" data-k="Phlegon  and  Thallus">Farrar</a>). They are interesting, but Luke's account does not rest on them.</p>
+   <h3>How far did it reach?</h3>
+   <p>The Greek word means “land” or “earth.” Plummer, Farrar, Bruce and Calvin think of the land of Israel. Edersheim and Godet think it spread into neighbouring countries (<a class="cite" data-src="plummer" data-line="39077" data-k="Over the whole">Plummer</a>; <a class="cite" data-src="calvin3" data-line="12424" data-k="every quarter of the world">Calvin</a>; <a class="cite" data-src="elt" data-line="66964" data-k="not be pressed">Edersheim</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="hours" class="band"><div class="wrap">
+ <h2>Three Gospels say noon to three. How does John's “sixth hour” fit?</h2>
+ <p>Mark says Jesus was crucified at the third hour, about nine. Matthew, Mark and Luke put the darkness from the sixth hour to the ninth. John 19:14 has Pilate still in court at “about the sixth hour.” The sources offer four answers.</p>
+ <div class="cards" id="hrs"></div>
+ <p>The first two need the fewest assumptions, and both suit the word “about.” <span class="flag">My weighing</span> Nothing in Luke depends on the answer.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>The veil said “no further.” It was torn at about the hour of sacrifice</h2>
+ <div class="two">
+  <div><h3>Which veil?</h3>
+   <p>The sanctuary had a curtain at each of two doorways. The outer one hung at the door of the Holy Place: Babylonian work in blue, linen, scarlet and purple, embroidered with “all that was mystical in the heavens” (<a class="cite" data-src="war" data-line="9660" data-k="veil of equal largeness">Josephus, <i>War</i> 5.5.4</a>). The inner one hid the Most Holy Place (<a class="cite" data-src="easton" data-line="17826" data-k="the veil of the tabernacle and the">Easton</a>).</p>
+   <p>Luke does not say which. The sources in the archive choose the inner veil: the Greek word belongs to it most strictly, and only that curtain had a meaning as a sign (<a class="cite" data-src="plummer" data-line="39145" data-k="Between the Holy Place">Plummer</a>; <a class="cite" data-src="godet2" data-line="15960" data-k="the  veil  referred  to">Godet</a>). The case for the outer one is that people outside could have seen it. <span class="flag">Not from the archive</span></p>
+   <h3>How big?</h3>
+   <div class="odds">
+    <div style="--k:var(--c1)"><div class="big">60 × 30 ft</div><p>The rabbis' figure for the inner veils</p></div>
+    <div style="--k:var(--c2)"><div class="big">A palm</div><p>The thickness of the cloth</p></div>
+   </div>
+   <p class="src"><a class="cite" data-src="elt" data-line="67181" data-k="The Veils before the Most">Edersheim</a>. He adds that no “mere earthquake” could have torn such a veil (<a class="cite" data-src="elt" data-line="67186" data-k="If the Veil was at all such">Edersheim</a>).</p></div>
+  <div><h3>The ninth hour</h3>
+   <p>Josephus says sacrifice was offered “twice a-day, in the morning and about the ninth hour” (<a class="cite" data-src="jos" data-line="362" data-k="twice a-day"><i>Antiquities</i> 14.4.3</a>). It was also “the hour of prayer” (Acts 3:1) (<a class="cite" data-src="etemple" data-line="3669" data-k="the evening sacrifice certainly commenced">Edersheim, <i>The Temple</i></a>). Jesus dies praying at the hour when Israel prayed.</p>
+   <p>On the eve of Passover the sacrifice was moved earlier (<a class="cite" data-src="etemple" data-line="5708" data-k="on the eve of the">Edersheim, <i>The Temple</i></a>). Some hold that Friday was that eve, and that Jesus died as the Passover lambs were being killed (<a class="cite" data-src="godet2" data-line="15950" data-k="Paschal">Godet</a>). Scene 79 sets out the two calendars.</p>
+   <h3>The same room as Scene 2</h3>
+   <p>Edersheim thinks of the priests on duty in the Holy Place. They saw not “the Angel Gabriel,” as Zechariah had, but the torn veil (<a class="cite" data-src="elt" data-line="67196" data-k="To see before them">Edersheim</a>). “A great company” of priests later believed (Acts 6:7). Plummer and Edersheim both mention it here (<a class="cite" data-src="plummer" data-line="39162" data-k="would be well">Plummer</a>; <a class="cite" data-src="elt" data-line="68064" data-k="early conversion of so many">Edersheim</a>).</p>
+   <h3>Beating the chest</h3>
+   <p>A sign of grief and guilt. The tax collector did it in the parable: “God, be merciful to me, a sinner!” (<a class="cite" data-src="web" data-line="863">18:13</a>; <a class="cite" data-src="henry" data-line="3103" data-k="as the publican">Henry</a>).</p></div>
+ </div>
+</div></section>
+
+<section id="words7" class="band"><div class="wrap">
+ <h2>Seven sayings from the cross; Luke has the first, the second and the last</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Order</th><th>Saying</th><th>Where</th></tr></thead>
+  <tbody id="seven"></tbody>
+ </table></div>
+ <p class="src"><a class="cite" data-src="farrar" data-line="21177" data-k="The  seven  words  are">Farrar's list</a>. The order is the usual harmony; no single Gospel gives it.</p>
+ <p>The first and the last both begin “Father” (<a class="cite" data-src="farrar" data-line="21176" data-k="also  began  with  the  word">Farrar</a>). Luke does not give “My God, my God, why have you forsaken me?” Bruce thinks Luke or his first readers “could not bear the thought of it” (<a class="cite" data-src="bruce" data-line="26391" data-k="must not be inferred">Bruce</a>). That is a guess. Others read a sequence: the darkness has passed, and “My God” becomes “Father” again (<a class="cite" data-src="godet2" data-line="16046" data-k="recovered  full  serenity">Godet</a>; <a class="cite" data-src="henry" data-line="3097" data-k="agony of his soul was now over">Henry</a>).</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 31:5 · David, c. 1000 BC</span><q>Into your hand I commend my spirit. You redeem me, Yahweh, God of truth.</q></div>
+  <div class="mid"><div class="arrow">→</div>Jesus adds one word that is not in the psalm: “Father”</div>
+  <div class="end"><span class="r">Luke 23:46</span><q>Father, into your hands I commit my spirit!</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="ps" data-line="1409" data-k="Psalm 31:5">Psalm 31:5</a> · <a class="cite" data-src="elt" data-line="67118" data-k="peculiarities of His last Utterance">Edersheim</a> · The verb means “to deposit, to commit for safe keeping” (<a class="cite" data-src="elt" data-line="67125" data-k="not merely commending">Edersheim</a>)</p>
+ <p>It became the prayer of dying Christians: Polycarp, Bernard, Huss, Luther, Melanchthon (<a class="cite" data-src="elt" data-line="67131" data-k="thousands have pillowed">Edersheim</a>).</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>Luke looks in two places at once: the hill outside the wall and the room behind the veil</h2>
+ <div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>What does the torn veil mean?</h3>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">The way in is open</div><div class="s">“Now we may come boldly to the throne of grace.”</div><p><a class="cite" data-src="henry" data-line="3095" data-k="rending of the veil of the temple">Henry</a>. Calvin: Christ “opened up for us by his blood the way to the heavenly sanctuary” (<a class="cite" data-src="calvin3" data-line="12618" data-k="everlasting Priest">Calvin</a>). Hebrews 10:19–20 says the same.</p></div>
+  <div style="--k:var(--c2)"><div class="lbl">The old Temple's time is over</div><div class="s">“The temple was no longer His dwelling-place.”</div><p><a class="cite" data-src="godet2" data-line="15987" data-k="symbolic  event">Godet</a>. Farrar: “the departure of the Shechinah or Presence of God” (<a class="cite" data-src="farrar" data-line="21482" data-k="obvious  significance">Farrar</a>). Jesus had foretold its fall (21:6).</p></div>
+ </div>
+ <p>The two can stand together. Luke himself explains nothing, and at the end of his Gospel the disciples are “continually in the temple, praising and blessing God” (<a class="cite" data-src="web" data-line="1224">24:53</a>).</p>
+ <p><b>Why before the death?</b> Matthew and Mark tell of the veil just after Jesus dies. Bede: Luke joins “miracle to miracle” and tells it “by anticipation” (<a class="cite" data-src="catena" data-line="8185" data-k="join miracle to miracle">Bede, in the Catena</a>; <a class="cite" data-src="calvin3" data-line="12613" data-k="blends the">Calvin</a>). So the signs come first, and the last thing we hear is the prayer.</p>
+</div></section>
+
+<section id="why" class="band"><div class="wrap">
+ <h2>Why did he die? Luke lets Jesus answer, before and after</h2>
+ <div class="steps" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">At the table, 22:19–20</div><h3>For you</h3><p>“My body which is given for you.” “The new covenant in my blood, which is poured out for you.” <a class="cite" data-src="web" data-line="1057-L1058">Luke</a></p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">That night, 22:37</div><h3>Among the guilty</h3><p>“He was counted with transgressors,” from Isaiah 53. <a class="cite" data-src="web" data-line="1075">Luke</a></p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">At Easter, 24:46–47</div><h3>For forgiveness</h3><p>“Repentance and remission of sins should be preached in his name to all the nations.” <a class="cite" data-src="web" data-line="1217-L1218">Luke</a></p></div>
+ </div>
+ <h3>How Christians have put it</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Emphasis</th><th>A voice for it</th></tr></thead>
+  <tbody id="atone"></tbody>
+ </table></div>
+ <p>They are not rivals, though Christians differ on which belongs at the centre. <span class="flag">Not from the archive</span></p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>A psalm on his lips, and a prophet's darkness overhead</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Amos 8:9 · 8th century BC</span><q>I will cause the sun to go down at noon, and I will darken the earth in the clear day.</q></div>
+  <div class="mid"><div class="arrow">→</div>Amos goes on to “the mourning of an only son”</div>
+  <div class="end"><span class="r">Luke 23:44–45</span><q>It was now about the sixth hour, and darkness came over the whole land... The sun was darkened.</q></div>
+ </div>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 38:11 · David</span><q>My lovers and my friends stand aloof from my plague. My kinsmen stand far away.</q></div>
+  <div class="mid"><div class="arrow">→</div>The same picture, and in Greek nearly the same words</div>
+  <div class="end"><span class="r">Luke 23:49</span><q>All his acquaintances and the women... stood at a distance.</q></div>
+ </div>
+ <p class="src"><a class="cite" data-src="amos" data-line="84" data-k="Amos 8:9">Amos 8:9</a> · <a class="cite" data-src="amos" data-line="141" data-k="Lu 23:44">TSK links it</a> · <a class="cite" data-src="ps" data-line="1488" data-k="Psalm 38:11">Psalm 38:11</a> · <a class="cite" data-src="plummer" data-line="39295" data-k="this fact">Plummer</a> · <a class="cite" data-src="farrar" data-line="21562" data-k="sad  allusion">Farrar</a></p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Predictions fulfilled here</h3>
+ <ul>
+  <li><b>9:22 and 18:33:</b> he will be killed.</li>
+  <li><b>2:35:</b> Simeon's sword through Mary's soul. The predictions index marks it as implied at 23:49. Luke does not name Mary here; John 19:25 does. Henry hears the rest of Simeon's words: “the thoughts of many hearts” revealed (<a class="cite" data-src="henry" data-line="3105" data-k="as Simeon foretold">Henry</a>).</li>
+ </ul>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Darkness covered the land from noon to three. It was not an eclipse.</li>
+  <li>The curtain that kept people out of God's presence was torn. The way in is open, and the old Temple's time is running out.</li>
+  <li>Jesus died praying a psalm, and he called God “Father.”</li>
+  <li>He was not simply overcome. He handed over his life.</li>
+  <li>The officer in charge said he was innocent. The crowd that came for a show went home in grief.</li>
+  <li>The women from Galilee stayed and watched. They will matter in the next two scenes.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <p>Also used, not in the archive: Evidence Unseen, <a href="https://evidenceunseen.com/new-testament/john/difficulties/was-jesus-crucified-on-the-third-hour-or-the-sixth-hour">Was Jesus crucified on the third hour or the sixth hour?</a></p>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 23:44–49, especially which veil and what Luke means by it; the word for the sun's failing; modern work on Thallus and Phlegon; the hours in Mark and John; “righteous” or “innocent”; and how Luke explains the cross.</li>
+  <li><b>From my own knowledge, not the archive:</b> the contents of Matthew, Mark, John, Acts and Hebrews beyond what the commentators quote; that the books of Thallus and Phlegon are lost; the argument for the outer curtain; that no one on the hill could see the inner veil; the weighing of the answers on the hours; the dates of David and Amos; the remark on the centre of the atonement; the caution on blame; the suggestion of Isaiah 53:12.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="89-death-of-jesus.md">Scene 89 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 89. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const $ = Scene.$;
+
+// ---------- Centerpiece ----------
+$("dots").innerHTML = [[60,178],[74,184],[88,177],[102,183],[116,176],[67,192],[95,193],[110,190],[82,194],[126,186]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4.5"/>`).join("");
+// x = time marker; dark, torn = picture state; who = group lit; w, h = [reference, words] for the two boxes
+const S = [
+ {x:60,  dark:1, w:["Written: Amos 8:9", "“I will cause the sun to go down at noon”"], h:["Luke 23:44", "“About the sixth hour... darkness came”"]},
+ {x:200, dark:1, w:["Written: Exodus 10:22", "“Thick darkness in all the land of Egypt”"], h:["Luke 23:44", "“Over the whole land until the ninth hour”"]},
+ {x:340, dark:1, torn:1, w:["Written: Exodus 26:33", "“The veil shall separate the holy place...”"], h:["Luke 23:45", "“The veil of the temple was torn in two”"]},
+ {x:340, dark:1, torn:1, w:["Written: Psalm 31:5", "“Into your hand I commend my spirit”"], h:["Luke 23:46", "“Father, into your hands I commit my spirit!”"]},
+ {x:340, torn:1, who:"cent", w:["Written: Isaiah 53:11", "“My righteous servant will justify many”"], h:["Luke 23:47", "“Certainly this was a righteous man”"]},
+ {x:340, torn:1, who:"crowd", gone:1, w:["Written: Zechariah 12:10", "“They shall mourn for him”"], h:["Luke 23:48", "“Returned home beating their chests”"]},
+ {x:340, torn:1, who:"friends", gone:1, w:["Written: Psalm 38:11", "“My kinsmen stand far away”"], h:["Luke 23:49", "“Stood at a distance, watching these things”"]}
+];
+Scene.stepper("steps", [
+ {t:"About noon", h:"The light goes", p:`The sun should be at its highest. Instead it goes dark. The prophet Amos had spoken of a day when God would “darken the earth in the clear day.” At his arrest Jesus had said, “This is your hour, and the power of darkness.”`, s:`<a class="cite" data-src="web" data-line="1156">Luke</a> · <a class="cite" data-src="amos" data-line="84" data-k="Amos 8:9">Amos 8:9</a> · <a class="cite" data-src="web" data-line="1091">22:53</a>`},
+ {t:"Noon to three", h:"Three hours without a word", p:`The jeering has stopped, and Luke records nothing at all. Before the first Passover, Egypt had three days of darkness. Henry compares them: “three hours, not three days.” It was not an eclipse: Passover comes at full moon.`, s:`<a class="cite" data-src="farrar" data-line="21461" data-k="three  hours'  darkness">Farrar</a> · <a class="cite" data-src="exod" data-line="297" data-k="Exodus 10:21-23">Exodus 10:21–23</a> · <a class="cite" data-src="henry" data-line="3095" data-k="three days">Henry</a> · <a class="cite" data-src="catena" data-line="8177" data-k="always celebrated at the full moon">Augustine</a>`},
+ {t:"In the Temple", h:"The veil is torn", p:`Across the city hangs the curtain in front of the Most Holy Place. One man passed it, on one day a year. Now it is torn down the middle. Henry: “now we may come boldly to the throne of grace.” Godet: God has left the old Temple behind.`, s:`<a class="cite" data-src="web" data-line="1157">Luke</a> · <a class="cite" data-src="lev" data-line="808" data-k="Leviticus 16:2">Leviticus 16:2</a> · <a class="cite" data-src="henry" data-line="3095" data-k="rending of the veil of the temple">Henry</a> · <a class="cite" data-src="godet2" data-line="15987" data-k="symbolic  event">Godet</a>`},
+ {t:"About three", h:"“Father, into your hands”", p:`He cries out with a loud voice, not like a man worn out. The words are David's. “Father” is his own. Then he breathes out. Augustine: “because He willed, when He willed, how He willed.”`, s:`<a class="cite" data-src="web" data-line="1158">Luke</a> · <a class="cite" data-src="ps" data-line="1409" data-k="Psalm 31:5">Psalm 31:5</a> · <a class="cite" data-src="plummer" data-line="39167" data-k="All three mention this loud voice">Plummer</a> · <a class="cite" data-src="farrar" data-line="21529" data-k="that  He  gave  up">Farrar quotes Augustine</a>`},
+ {t:"The centurion", h:"The officer in charge calls him innocent", p:`He has seen executions before, but none like this. He praises God and says, “Certainly this was a righteous man.” Pilate, Herod and one of the criminals have already said that Jesus did nothing to deserve this. Matthew and Mark report that he also said “Son of God.”`, s:`<a class="cite" data-src="web" data-line="1159">Luke</a> · <a class="cite" data-src="bruce" data-line="26474" data-k="careful to accumulate">Bruce</a> · <a class="cite" data-src="elt" data-line="67220" data-k="scene of horror">Edersheim</a> · <a class="cite" data-src="catena" data-line="8221" data-k="both these were said">Augustine</a>`},
+ {t:"The crowds", h:"They came for a spectacle and go home in grief", p:`They beat their chests, as the tax collector did in Jesus' parable. Robertson: “See them slowly wending their way back to the city.” Bruce thinks Luke has Zechariah's words in mind.`, s:`<a class="cite" data-src="web" data-line="1160">Luke</a> · <a class="cite" data-src="rwp" data-line="12485" data-k="Returned">Robertson</a> · <a class="cite" data-src="web" data-line="863">18:13</a> · <a class="cite" data-src="bruce" data-line="26486" data-k="Lk. has in mind">Bruce</a>`},
+ {t:"At a distance", h:"The women from Galilee stay", p:`The crowd leaves. “The faithful few remained.” They stand far off and look. These are the women who have followed and provided for him since chapter 8. They will see where he is buried, and they will come back.`, s:`<a class="cite" data-src="web" data-line="1161">Luke</a> · <a class="cite" data-src="plummer" data-line="39292" data-k="in contrast to the crowds">Plummer</a> · <a class="cite" data-src="web" data-line="379-L380">8:2–3</a> · <a class="cite" data-src="ps" data-line="1488" data-k="Psalm 38:11">Psalm 38:11</a>`}
+], i => {
+ const s = S[i], p = $("pic");
+ p.classList.toggle("dark", !!s.dark);
+ p.classList.toggle("torn", !!s.torn);
+ $("now").setAttribute("cx", s.x); $("run").setAttribute("x2", s.x);
+ for (const k of ["cent", "crowd", "friends"]) $(k).classList.toggle("on", s.who === k);
+ $("crowd").classList.toggle("gone", !!s.gone);
+ $("wr").textContent = s.w[0]; $("wt").textContent = s.w[1];
+ $("hr").textContent = "Happened: " + s.h[0]; $("ht").textContent = s.h[1];
+}, {unit:"Moment", next:"Next moment"});
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["44", "“about the sixth hour”", "<i>hōsei hōra hektē</i>", `About noon. Luke's first note of the hour that day. “About” is a favourite word of his. <a class="cite" data-src="plummer" data-line="39065" data-k="first note as to the time">Plummer</a>`],
+ ["45", "“The sun was darkened”", "<i>tou hēliou ekleipontos</i>", `In some of the oldest copies, “the sun's light failing.” <a class="cite" data-src="rwp" data-line="12446" data-k="light failing">Robertson</a>`],
+ ["45", "“torn in two”", "<i>meson</i>", `Literally “in the middle.” <a class="cite" data-src="rwp" data-line="12457" data-k="In the midst">Robertson</a>`],
+ ["46", "“I commit”", "<i>paratithemai</i>", `To hand over for safe keeping. The same verb as 12:48, “to whom much was entrusted.” <a class="cite" data-src="elt" data-line="67125" data-k="not merely commending">Edersheim</a> · <a class="cite" data-src="web" data-line="651">12:48</a>`],
+ ["46", "“he breathed his last”", "<i>exepneusen</i>", `“To breathe out.” None of the four Gospels simply says “he died.” <a class="cite" data-src="rwp" data-line="12461" data-k="Gave up the ghost">Robertson</a> · <a class="cite" data-src="plummer" data-line="39188" data-k="None of the four says">Plummer</a>`],
+ ["47", "“he glorified God”", "<i>edoxazen</i>", `What people do in Luke after a mighty work (5:25; 7:16; 13:13; 17:15; 18:43). <a class="cite" data-src="farrar" data-line="21539" data-k="characteristic  of  St  Luke">Farrar</a>`],
+ ["47", "“righteous”", "<i>dikaios</i>", `Both “righteous” and “innocent.” <a class="cite" data-src="bruce" data-line="26472" data-k="innocent">Bruce</a>`],
+ ["48", "“to see this”", "<i>theōria</i>", `A “spectacle.” In the New Testament only Luke uses it. <a class="cite" data-src="rwp" data-line="12484" data-k="To this sight">Robertson</a> · <a class="cite" data-src="hobart" data-line="11335" data-k="peculiar to St. Luke">Hobart</a>`],
+ ["49", "“watching”", "<i>horōsai</i>", `Not the crowd's word. They do not gaze “as at a spectacle.” <a class="cite" data-src="plummer" data-line="39305" data-k="gaze as at a spectacle">Plummer</a>`]
+]);
+
+// ---------- Hours ----------
+Scene.cards("hrs", [
+ ["The times are rough", `No one had a clock, and the day was dark. Plummer allows a “very large margin for inaccuracy” in the word “about.” He is speaking of Luke, but John has the same word. <a class="cite" data-src="plummer" data-line="39067" data-k="In days in which there were no">Plummer</a>`],
+ ["Quarters of the day", `Calvin: people named each quarter by its first hour, so “the third hour” lasted until noon. Mark means its end, and John means that noon was near. <a class="cite" data-src="calvin3" data-line="11721" data-k="the third hour">Calvin</a>`],
+ ["Two ways of counting", `John may count from midnight, as we do. Farrar calls this “very precarious.” Evidence Unseen develops it most fully of the four. <a class="cite" data-src="farrar" data-line="21457" data-k="different  way  of  reckoning">Farrar</a>`],
+ ["A copying slip", `In Greek the signs for 3 and 6 look alike. Farrar thinks “sixth” in John was misread for “third.” <a class="cite" data-src="farrar" data-line="21444" data-k="early  misreading">Farrar</a>`]
+]);
+
+// ---------- Seven sayings ----------
+Scene.rows("seven", [
+ ["1", "“Father, forgive them”", "<b>Luke 23:34</b>"],
+ ["2", "“Today you will be with me in Paradise”", "<b>Luke 23:43</b>"],
+ ["3", "“Woman, behold your son... Behold your mother”", "John 19:26–27"],
+ ["4", "“My God, my God, why have you forsaken me?”", "Matthew 27:46; Mark 15:34"],
+ ["5", "“I thirst”", "John 19:28"],
+ ["6", "“It is finished”", "John 19:30"],
+ ["7", "“Father, into your hands I commit my spirit”", "<b>Luke 23:46</b>"]
+]);
+
+// ---------- Places ----------
+Scene.rows("places", [
+ ["<b>The Skull</b>", `Outside the city wall. Scene 88 gives the evidence for the site. The friends stand “at a distance” from it. <a class="cite" data-src="elt" data-line="66306" data-k="that Golgotha was outside">Edersheim</a>`],
+ ["<b>The sanctuary of the Temple</b>", `Inside the city. No one on the hill could have seen the inner veil, so Luke is telling us something the people at the cross did not know yet. <span class="flag">My observation</span>`],
+ ["<b>Galilee</b>", `Where the women began. They have come the whole way. <a class="cite" data-src="web" data-line="379-L380">8:2–3</a>`]
+]);
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["The dark says something.", `Calvin hears judgment: God “did not spare even his only begotten Son.” Cyril hears mourning: creation “bewailed its rightful Master.” <a class="cite" data-src="calvin3" data-line="12403" data-k="astonishing display">Calvin</a> · <a class="cite" data-src="catena" data-line="8173" data-k="bewailed its rightful Master">Cyril, in the Catena</a>`],
+ ["Jesus dies trusting his Father.", `Calvin: his faith “always kept its ground unvanquished.” <a class="cite" data-src="calvin3" data-line="12552" data-k="into thy hands I commit">Calvin</a>`],
+ ["He gives his life; it is not simply taken.", `Ambrose: “what a man sends forth is voluntary, what he loses, compulsory.” <a class="cite" data-src="catena" data-line="8213" data-k="did not lose it as one unwilling">Catena</a>`],
+ ["He is innocent, and even Rome's officer says so.", `If he was righteous, then what he said about himself was true, and he is the Son of God. That is how Henry and Godet join the two reports. <a class="cite" data-src="henry" data-line="3101" data-k="amounts to the same">Henry</a> · <a class="cite" data-src="godet2" data-line="16106" data-k="something  more">Godet</a>`],
+ ["Scripture can carry you at the end.", `Henry: “Christ died with scripture in his mouth.” <a class="cite" data-src="henry" data-line="3097" data-k="scripture in his mouth">Henry</a>`]
+]);
+
+// ---------- Why he died ----------
+Scene.rows("atone", [
+ ["<b>He bore our sins and paid the price</b>", `Henry: “to make his soul an offering for our sin.” Edersheim: “vicarious, expiatory, and redemptive.” <a class="cite" data-src="henry" data-line="3097" data-k="offering for our sin">Henry</a> · <a class="cite" data-src="elt" data-line="67021" data-k="This sacrifice">Edersheim</a>`],
+ ["<b>He defeated death</b>", `Gregory of Nyssa: “He vanquished the power of death.” <a class="cite" data-src="catena" data-line="8207" data-k="vanquished the power of death">Catena</a>`],
+ ["<b>He carries us with him to the Father</b>", `Athanasius: “He commends to His Father through Himself all mankind quickened in Him.” <a class="cite" data-src="catena" data-line="8201" data-k="commends to His Father">Catena</a>`],
+ ["<b>He shows us how to die</b>", `Henry: he “has hereby left us an example.” <a class="cite" data-src="henry" data-line="3097" data-k="left us an example">Henry</a>`]
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["Was it an eclipse?", "No. Passover is at full moon, and an eclipse of the sun can only happen at new moon.", `<a class="cite" data-src="catena" data-line="8177" data-k="new moon">Augustine</a>; <a class="cite" data-src="rwp" data-line="12449" data-k="impossible at this time">Robertson</a>`],
+ ["Who tore the veil?", "Luke says it “was torn” and names no one. The sources say God did.", `<a class="cite" data-src="elt" data-line="67191" data-k="the rent of the Temple-Veil">Edersheim</a>; <a class="cite" data-src="godet2" data-line="15992" data-k="God  rends">Godet</a>`],
+ ["How did anyone know about it?", "Luke doesn't say. Priests were on duty inside, and many priests later became believers (Acts 6:7).", `<a class="cite" data-src="plummer" data-line="39162" data-k="would be well">Plummer</a>; <a class="cite" data-src="elt" data-line="67200" data-k="terrible portent">Edersheim</a>`],
+ ["Why doesn't Luke have “My God, why have you forsaken me”?", "We don't know. Matthew and Mark have it. Luke gives the words of the last cry, which they leave out.", `<a class="cite" data-src="calvin3" data-line="12549" data-k="makes no mention of the former">Calvin</a>; <a class="cite" data-src="bruce" data-line="26386" data-k="My God, My God">Bruce</a>`],
+ ["Why did he die so quickly?", "Crucified men often lasted for days. The sources point to his loud voice: he was not simply worn out. Some doctors have suggested a broken heart; Edersheim calls that “scientifically doubtful.” Luke, a physician, gives no medical cause.", `<a class="cite" data-src="plummer" data-line="39167" data-k="All three mention this loud voice">Plummer</a>; <a class="cite" data-src="elt" data-line="67317" data-k="physical cause">Edersheim</a>; <a class="cite" data-src="elt" data-line="67236" data-k="often lasted not only">Edersheim</a>`],
+ ["Did the centurion become a believer?", "Luke doesn't say. Calvin thinks it was a passing impulse. Edersheim thinks he was one step from faith. The name Longinus comes from legend.", `<a class="cite" data-src="calvin3" data-line="12758" data-k="fully repented">Calvin</a>; <a class="cite" data-src="elt" data-line="67226" data-k="only a step">Edersheim</a>; <a class="cite" data-src="plummer" data-line="39235" data-k="Longinus">Plummer</a>`],
+ ["Were the crowds sorry?", "They were shaken. Henry fears it soon wore off, but he also thinks of Pentecost, when hearers were “pricked to the heart.” Plummer remembers that many had never called for his death.", `<a class="cite" data-src="henry" data-line="3103" data-k="happy step">Henry</a>; <a class="cite" data-src="plummer" data-line="39275" data-k="had had no share">Plummer</a>`],
+ ["Where were the disciples?", "“All his acquaintances” were there, far off. That may include some of the Twelve.", `<a class="cite" data-src="godet2" data-line="16121" data-k="acquaintance  of  Jesus">Godet</a>; <a class="cite" data-src="plummer" data-line="39294" data-k="the Apostles perhaps">Plummer</a>`]
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["23:46", `<a class="cite" data-src="ps" data-line="1409" data-k="Psalm 31:5">Psalm 31:5</a>`, `JFB: Jesus used the words as “expressive of His unshaken confidence in God.” <a class="cite" data-src="ps" data-line="1474" data-k="Our Saviour used the words">JFB on Psalm 31</a>`, "Quotation; type"],
+ ["23:44", `<a class="cite" data-src="amos" data-line="84" data-k="Amos 8:9">Amos 8:9</a>`, `Amos was warning people who cheated the poor. Clarke thinks first of an earthquake or an eclipse in Amos's own time. <a class="cite" data-src="amos" data-line="137" data-k="feast of tabernacles">Clarke on Amos</a>`, "Fulfillment"],
+ ["23:47", `<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:11</a>`, "“My righteous servant will justify many.” The centurion says more than he knows. From the index; the commentaries on Luke do not make the link.", "Fulfillment"],
+ ["23:49", `<a class="cite" data-src="ps" data-line="1488" data-k="Psalm 38:11">Psalm 38:11</a>`, `Friends stand far off. <a class="cite" data-src="plummer" data-line="39295" data-k="this fact">Plummer</a>`, "Fulfillment"],
+ ["23:44", `<a class="cite" data-src="exod" data-line="297" data-k="Exodus 10:21-23">Exodus 10:21–23</a>`, `Three days of darkness before the first Passover; three hours at this one. <a class="cite" data-src="henry" data-line="3095" data-k="three days">Henry</a>`, "Pattern"],
+ ["23:45", `<a class="cite" data-src="exod" data-line="3388" data-k="Exodus 26:31-33">Exodus 26:31–33</a>`, `God's own plan for the veil. Henry on Exodus already points to its tearing. <a class="cite" data-src="exod" data-line="3414" data-k="rending of this veil">Henry on Exodus</a>`, "Law"],
+ ["23:45", `<a class="cite" data-src="lev" data-line="808" data-k="Leviticus 16:2">Leviticus 16:2</a>`, `Aaron may not come “at just any time” behind the veil, “lest he die.” <a class="cite" data-src="lev" data-line="833" data-k="blessed change">Henry on Leviticus</a>`, "Law"],
+ ["23:48", `<a class="cite" data-src="zech" data-line="281" data-k="Zechariah 12:10">Zechariah 12:10</a>`, `“They shall mourn for him as one mourns for his only son.” John applies the verse to the spear. <a class="cite" data-src="bruce" data-line="26486" data-k="Lk. has in mind">Bruce</a>`, "Allusion"],
+ ["23:49", `<a class="cite" data-src="ps" data-line="2327" data-k="Psalm 88:8">Psalm 88:8</a>`, `“You have taken my friends from me.” <a class="cite" data-src="catena" data-line="8229" data-k="neighbor and friend">Bede, in the Catena</a>`, "Allusion"],
+ ["23:45", "Joel 2:31", `The sun “turned into darkness,” quoted at Pentecost. <a class="cite" data-src="tsk" data-line="2221" data-k="Joe 2:31">TSK</a> · <a class="cite" data-src="farrar" data-line="21463" data-k="turned  into  darkness">Farrar</a>`, "Allusion (not yet in the index)"],
+ ["23:46", `<a class="cite" data-src="isa" data-line="3840" data-k="Isaiah 52:13-54:1">Isaiah 53:12</a>`, "“He poured out his soul to death.” <span class='flag'>My suggestion</span>", "Fulfillment (not yet in the index here)"]
+]);
+
+// ---------- Ideas ----------
+Scene.cards("ideas", [
+ ["Three hours", "The light goes, the crowd falls silent, and the taunts stop. Let the player simply wait for a short while."],
+ ["The same room", "Return for a moment to the Holy Place from Scene 2: same lampstand, same altar, same curtain, now torn. No angel, no words."],
+ ["Finish the psalm", "The player collected Psalm 31 earlier. The line appears as Jesus says it, with “Father” added."],
+ ["Witness ledger", "Pilate, Herod, the criminal, the centurion: each “innocent” is entered in turn."],
+ ["Stay or go", "The crowd turns for home. The player may go with them or stand with the women."],
+ ["Handle with care", "Outlines and distance. No blood, no choices that affect what Jesus does, and no blame put on Jewish people. In Luke, Jewish crowds mourn and Jewish women stay."]
+]);
+
+Scene.sources("srcs", {web:"The passage; links within Luke", kjv:"The passage", grc:"The passage", rwp:"Greek words; the darkness", plummer:"Hours, veil, the prayer, Thallus and Phlegon (exegesis only)", godet2:"The veil; the centurion (exegesis only)", farrar:"Hours; the seven words; the veil (exegesis only)", bruce:"Innocence; Zechariah", calvin3:"Hours; darkness; veil; the crowds", henry:"Meaning of the signs; the prayer", catena:"Augustine, Cyril, Bede, Ambrose, Gregory, Athanasius", tsk:"Cross-references", elt:"Veil; last words; centurion", etemple:"The evening sacrifice", jos:"The ninth hour", war:"The outer curtain", easton:"The veil", hobart:"The word for “spectacle”", ps:"Psalms 31, 38, 88", amos:"Amos 8:9", exod:"Darkness; the veil", lev:"Behind the veil", isa:"Isaiah 53", zech:"Zechariah 12:10"});
+Scene.done();
+}
+</script>
+</body>
+</html>
