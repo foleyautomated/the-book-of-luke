@@ -115,7 +115,7 @@ Luke's "Travel Narrative" fills about ten chapters. It is mostly material only L
 | 71 | 20:1–8 | Question about authority | Temple | — | Chief priests, scribes, elders (the Sanhedrin) |
 | 72 | 20:9–19 | Parable of the wicked tenants | Temple | **Isa 5:1–7**; **Ps 118:22** (rejected stone) | Absentee landlords; Galilean tenant farming |
 | 73 | 20:20–26 | Taxes to Caesar | Temple | Gen 1:27 (image of God, implied) | Denarius of Tiberius and its inscription; Zealots; poll tax |
-| 74 | 20:27–40 | Sadducees and the resurrection | Temple | **Deut 25:5–6** (levirate marriage); **Exod 3:6** (God of Abraham) | Sadducees accept only the Torah as authoritative |
+| 74 | 20:27–40 | Sadducees and the resurrection | Temple | **Deut 25:5–6** (levirate marriage); **Exod 3:6** (God of Abraham) | Sadducees put the books of Moses first and denied the resurrection |
 | 75 | 20:41–47 | David's son and Lord; beware the scribes | Temple | **Ps 110:1** | Scribal robes and seats of honor |
 | 76 | 21:1–4 | The widow's offering | Temple treasury | — | Lepton coins; trumpet-shaped offering boxes |
 | 77 | 21:5–38 | Destruction of the Temple and the end of the age | Temple (daily teaching, nights on the Mount of Olives) | **Dan 7:13**; Isa 13:10; Joel 2:30–31; Hos 9:7 ("days of vengeance"); Dan 8:13 (trampled) | Herod's Temple stones; AD 70 destruction; "times of the Gentiles" |

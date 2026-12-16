@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 74 breakdown: Sadducees and the resurrection</title>
+<meta name="description" content="Luke 20:27–40: the Sadducees try to laugh the resurrection out of court with a bride and seven brothers. Step through their puzzle and Jesus' two-part answer, from this age and that age to the burning bush.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: the seven brothers and two ages, then the bush and the three patriarchs. */
+#pic .box{fill:light-dark(#fffaf0,#2c251b);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5;transition:opacity .4s}
+#pic .cap{font-weight:700;font-size:11.5px;letter-spacing:.05em}
+#pic .sm{font-size:11.5px}
+#pic .man{stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+#pic .head{fill:currentColor}
+#pic .per{transition:opacity .4s}
+#pic .per.dead{opacity:.28}
+#pic .wed{stroke:var(--c1);stroke-width:2;opacity:0;transition:opacity .4s}
+#pic .wed.on{opacity:.9}
+#pic .wed.past{opacity:.3;stroke-dasharray:3 4}
+#pic .q{font:700 64px "EB Garamond",Georgia,serif;fill:var(--red)}
+#pic .off{display:none}
+#pic .new{fill:var(--c3);font-weight:700;font-size:12.5px}
+#pic .flame{fill:var(--c2)}
+#pic .flame.in{fill:var(--c4)}
+#pic .twig{stroke:var(--c3);stroke-width:3;fill:none;stroke-linecap:round}
+#pic .tie{stroke:var(--c4);stroke-width:2.5;opacity:.15;transition:opacity .4s}
+#pic .pat{opacity:.5;transition:opacity .4s}
+#pic .pat text{font-size:13px}
+#pic .pat .nm{font-weight:700}
+#pic.lit .pat{opacity:1}
+#pic.lit .tie{opacity:.95}
+#pic.lit .pat rect{stroke:var(--c4);stroke-width:2.5}
+@media (prefers-reduced-motion:reduce){#pic *{transition:none}}
+.logic{counter-reset:l;list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;max-width:820px}
+.logic li{counter-increment:l;background:var(--panel);border-left:6px solid var(--c4);border-radius:6px;padding:12px 16px}
+.logic li::before{content:counter(l) ". ";font:700 20px "EB Garamond",serif;color:var(--red)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 5 · Scene 74 of 94</p>
+   <h1>They tell a joke about death. Jesus answers with a living God</h1>
+   <p class="lede">The Sadducees do not believe the dead will rise. They bring a story about one bride and seven brothers to make the idea look foolish. Jesus says they have the wrong picture of the life to come, and then proves his point from Moses, the authority they trust most.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 20:27–40</dd>
+    <dt>Setting</dt><dd>The Temple in Jerusalem</dd>
+    <dt>People</dt><dd>Jesus; some Sadducees; some scribes; the crowd. In the story, a woman and seven brothers</dd>
+    <dt>When</dt><dd>The last week before the crucifixion, spring of AD 33 on this project's dating</dd>
+    <dt>OT callbacks</dt><dd>Deuteronomy 25:5–6 and Genesis 38:8 (a brother's widow); Exodus 3:6 (the God of Abraham)</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="The Sadducees' puzzle and Jesus' answer in eight steps">
+    <svg id="pic" viewBox="0 0 360 250" role="img" aria-label="A diagram that changes with each step: first a woman and seven brothers in this age, with that age beside it; then the burning bush and the names of Abraham, Isaac and Jacob."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#canon">Their Scriptures</a><a href="#culture">Culture</a><a href="#bush">The argument</a><a href="#ages">That age</a><a href="#geography">Geography</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Old Testament</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>The text in two translations</h2>
+ <p>The KJV's “world” in verses 34–35 is the Greek <i>aiōn</i>, “which properly means ‘age’” (<a class="cite" data-src="farrar" data-line="18748" data-k="rendered">Farrar</a>). Its “equal unto the angels” is closer to the Greek than the WEB's “like the angels.” Matthew 22:23–33 and Mark 12:18–27 tell the same story.</p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>27</b>Some of the Sadducees came to him, those who deny that there is a resurrection. <b>28</b>They asked him, “Teacher, Moses wrote to us that if a man’s brother dies having a wife, and he is childless, his brother should take the wife and raise up children for his brother. <b>29</b>There were therefore seven brothers. The first took a wife, and died childless. <b>30</b>The second took her as wife, and he died childless. <b>31</b>The third took her, and likewise the seven all left no children, and died. <b>32</b>Afterward the woman also died. <b>33</b>Therefore in the resurrection whose wife of them will she be? For the seven had her as a wife.” <b>34</b>Jesus said to them, “The children of this age marry and are given in marriage. <b>35</b>But those who are considered worthy to attain to that age and the resurrection from the dead neither marry nor are given in marriage. <b>36</b>For they can’t die any more, for they are like the angels and are children of God, being children of the resurrection. <b>37</b>But that the dead are raised, even Moses showed at the bush, when he called the Lord ‘The God of Abraham, the God of Isaac, and the God of Jacob.’ <b>38</b>Now he is not the God of the dead, but of the living, for all are alive to him.” <b>39</b>Some of the scribes answered, “Teacher, you speak well.” <b>40</b>They didn’t dare to ask him any more questions.</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="974-L987">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>27</b>Then came to him certain of the Sadducees, which deny that there is any resurrection; and they asked him, <b>28</b>Saying, Master, Moses wrote unto us, If any man’s brother die, having a wife, and he die without children, that his brother should take his wife, and raise up seed unto his brother. <b>29</b>There were therefore seven brethren: and the first took a wife, and died without children. <b>30</b>And the second took her to wife, and he died childless. <b>31</b>And the third took her; and in like manner the seven also: and they left no children, and died. <b>32</b>Last of all the woman died also. <b>33</b>Therefore in the resurrection whose wife of them is she? for seven had her to wife. <b>34</b>And Jesus answering said unto them, The children of this world marry, and are given in marriage: <b>35</b>But they which shall be accounted worthy to obtain that world, and the resurrection from the dead, neither marry, nor are given in marriage: <b>36</b>Neither can they die any more: for they are equal unto the angels; and are the children of God, being the children of the resurrection. <b>37</b>Now that the dead are raised, even Moses shewed at the bush, when he calleth the Lord the God of Abraham, and the God of Isaac, and the God of Jacob. <b>38</b>For he is not a God of the dead, but of the living: for all live unto him. <b>39</b>Then certain of the scribes answering said, Master, thou hast well said. <b>40</b>And after that they durst not ask him any question at all.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="974-L987">Source text</a> · <a class="cite" data-src="grc" data-line="974-L987">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>What only Luke has</h3>
+ <ul>
+  <li>The contrast of “this age” with people “considered worthy to attain to that age” (<a class="cite" data-src="plummer" data-line="34854" data-k="that the question is futile">Plummer</a>).</li>
+  <li>“They can't die any more,” the reason there is no marriage there (<a class="cite" data-src="calvin3" data-line="1841" data-k="Luke expresses more clearly">Calvin</a>).</li>
+  <li>“Equal to the angels,” one Greek word, <i>isangeloi</i>, found nowhere else in the New Testament (<a class="cite" data-src="rwp" data-line="11024" data-k="Equal unto the angels">Robertson</a>).</li>
+  <li>“For all are alive to him” (<a class="cite" data-src="henry" data-line="2730" data-k="Luke here adds">Henry</a>).</li>
+ </ul>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in five moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 27–28</div><h3>The law</h3><p>Sadducees quote Moses: a man should marry his childless brother's widow.</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 29–33</div><h3>The puzzle</h3><p>Seven brothers marry her in turn. All die. “In the resurrection whose wife of them will she be?”</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 34–36</div><h3>Wrong picture</h3><p>People marry in this age. In that age nobody dies, and nobody marries.</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 37–38</div><h3>Moses speaks</h3><p>At the bush God is still “the God of Abraham.” He is God of the living.</p></div>
+  <div class="step" style="--k:var(--red)"><div class="v">Verses 39–40</div><h3>Silence</h3><p>Some scribes approve. Nobody dares to ask anything more.</p></div>
+ </div>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>A small, powerful party that thought death was the end</h2>
+ <div class="two">
+  <div><h3>Who they were</h3>
+   <p>Josephus says their teaching “is received but by a few, yet by those still of the greatest dignity” (<a class="cite" data-src="jos" data-line="10038" data-k="this doctrine">Josephus</a>). The high-priestly families belonged to the party (<a class="cite" data-src="elt" data-line="18035" data-k="High-Priestly">Edersheim</a>; <a class="cite" data-src="farrar" data-line="18702" data-k="leading  families">Farrar</a>). They were not popular. In office they had to follow Pharisee practice, “because the multitude would not otherwise bear them” (<a class="cite" data-src="jos" data-line="10040" data-k="able to do almost nothing">Josephus</a>).</p>
+   <p>After Jerusalem fell in AD 70 they no longer appear as a separate sect (<a class="cite" data-src="easton" data-line="15443" data-k="do not appear as a separate sect">Easton</a>). Most of what we know comes from people who disagreed with them.</p></div>
+  <div><h3>Why they come now</h3>
+   <p>The Pharisees had been Jesus' “daily opponents” (<a class="cite" data-src="farrar" data-line="18702" data-k="daily  opponents">Farrar</a>). But now he is teaching in the Temple and the people are listening, and the Sadducees need “to guard their position” (<a class="cite" data-src="elt" data-line="56775" data-k="such a position in the Temple">Edersheim</a>). The question about authority was meant to make the crowd distrust him, and the one about taxes to make them angry. This one is meant “to excite their ridicule” (<a class="cite" data-src="plummer" data-line="34745" data-k="inspiring them with distrust">Plummer</a>).</p>
+   <p>It was an old favorite: “They had a stock conundrum with which they had often gotten a laugh on the Pharisees” (<a class="cite" data-src="rwp" data-line="11008" data-k="stock conundrum">Robertson</a>). Leading rabbis had an answer ready: she would be the first husband's wife (<a class="cite" data-src="farrar" data-line="18735" data-k="often  been  discussed">Farrar</a>).</p></div>
+ </div>
+ <h3>What the two parties believed</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Question</th><th>Pharisees</th><th>Sadducees</th></tr></thead>
+  <tbody id="parties"></tbody>
+ </table></div>
+ <div class="card" style="margin-top:18px"><h3>It happened to a real woman, in a dream</h3>
+  <p>Glaphyra, a princess, married Herod's son Alexander. After his death she married King Juba, and then Alexander's brother Archelaus, the ruler of Judea from Scene 67. Josephus says she dreamed that her first husband reproached her for the others and promised to “cause thee to be mine again, as thou once wast.” She died a few days later (<a class="cite" data-src="jos" data-line="9699" data-k="befell Glaphyra">Josephus</a>; <a class="cite" data-src="jos" data-line="9717" data-k="forget thy former kind">Josephus</a>). She already had children, so this was not the custom in our scene; Josephus calls it “detestable among the Jews” (<a class="cite" data-src="jos" data-line="9659" data-k="detestable among the Jews">Josephus</a>). <span class="flag">Linking her to the Sadducees' question is my observation</span></p></div>
+</div></section>
+
+<section id="canon" class="band"><div class="wrap">
+ <h2>Did they accept only the books of Moses? Probably not only, but Moses came first</h2>
+ <p>This is often said of the Sadducees. The sources are divided.</p>
+ <div class="pair">
+  <div style="--k:var(--c2)"><div class="lbl">Only the five books</div><div class="s">They “received only the five books of Moses, rejecting the oracles of the Prophets.”</div><p class="src"><a class="cite" data-src="catena" data-line="7127" data-k="received only the five books">Bede, in the Catena</a>. Plummer lists Tertullian, Origen, Hippolytus and Jerome as saying the same.</p></div>
+  <div style="--k:var(--c3)"><div class="lbl">That is a mistake</div><div class="s">Perhaps it “arises from confusion with the Samaritans.”</div><p class="src"><a class="cite" data-src="plummer" data-line="34773" data-k="Hippolytus">Plummer</a>. Godet agrees: otherwise how could they have sat in the Sanhedrin and served as priests? (<a class="cite" data-src="godet2" data-line="11721" data-k="rejected  either">Godet</a>)</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Moses ranked highest</div><div class="s">To the other books “they only attached a subordinate importance.”</div><p class="src"><a class="cite" data-src="farrar" data-line="18695" data-k="subordinate  importance">Farrar</a>; also <a class="cite" data-src="elt" data-line="56817" data-k="attached less">Edersheim</a> and <a class="cite" data-src="calvin3" data-line="1879" data-k="dealing with the Sadducees">Calvin</a></p></div>
+ </div>
+ <p style="margin-top:16px">Josephus says only that they kept to “what the law enjoins them” (<a class="cite" data-src="jos" data-line="10036" data-k="observation of any thing besides">Josephus</a>). Either way, Jesus' choice makes sense. They had quoted Moses, so he did too (<a class="cite" data-src="plummer" data-line="34938" data-k="Jesus quotes Moses because">Plummer</a>).</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>A law to keep a dead man's name alive</h2>
+ <div class="two">
+  <div><h3>Marrying a brother's widow</h3>
+   <p>If a man died without a son, his brother was to marry the widow. Their first son “shall succeed in the name of his brother who is dead, that his name not be blotted out of Israel” (<a class="cite" data-src="deut" data-line="1072" data-k="Deuteronomy 25:5-6">Deuteronomy 25:5–6</a>). It also kept the family's property together (<a class="cite" data-src="deut" data-line="1107" data-k="preservation of property">JFB</a>). It is called levirate marriage, from the Latin for a husband's brother <span class="flag">Not from the archive</span>.</p>
+   <p>The custom was older than Moses: Judah told his son Onan to do it for Tamar (<a class="cite" data-src="gen" data-line="3503" data-k="Genesis 38:8">Genesis 38:8</a>). A man could refuse, but at the town gate the widow loosed his shoe and spat (<a class="cite" data-src="deut" data-line="1107" data-k="loose the thong">JFB</a>). Boaz married Ruth “to raise up the name of the dead” (<a class="cite" data-src="ruth" data-line="119" data-k="raise up the name of the dead">Ruth 4:10, in Henry</a>), and King David came from that family.</p></div>
+  <div><h3>Fading by Jesus' day</h3>
+   <p>The practice “had more and more fallen into discredit” (<a class="cite" data-src="elt" data-line="56915" data-k="ancient">Edersheim</a>), and the Mishnah recommends against it (<a class="cite" data-src="plummer" data-line="34829" data-k="Mishna recommends">Plummer</a>). Some, probably Sadducees, said it applied only to a betrothed woman (<a class="cite" data-src="elt" data-line="56928" data-k="Sadducees, held the opinion">Edersheim</a>). If so, their story mocks two Pharisee beliefs at once.</p>
+   <p>Could one woman lose seven husbands this way? By law, yes (<a class="cite" data-src="elt" data-line="56933" data-k="successively been married">Edersheim</a>). Matthew's wording sounds like a real case (<a class="cite" data-src="farrar" data-line="18731" data-k="alluding to an actual case">Farrar</a>). Bede calls it “a base fable” (<a class="cite" data-src="catena" data-line="7107" data-k="base fable">Catena</a>).</p></div>
+ </div>
+ <h3>Why the story could get a laugh</h3>
+ <p>Many people pictured the resurrection as this life over again. Rabbis debated whether the dead would rise in their clothes, or with their old illnesses, or would roll through tunnels to rise in the Holy Land (<a class="cite" data-src="elt" data-line="56861" data-k="rise in his clothes">Edersheim</a>; <a class="cite" data-src="elt" data-line="56870" data-k="apparition of Samuel">Edersheim</a>; <a class="cite" data-src="elt" data-line="56876" data-k="more strange was the contention">Edersheim</a>). Some of these sayings are later than Jesus. On that picture, seven husbands are a real problem. Jesus agrees with the Pharisees that the dead rise, but not with the picture.</p>
+</div></section>
+
+<section id="bush" class="band"><div class="wrap">
+ <h2>The argument from the bush, one step at a time</h2>
+ <ol class="logic">
+  <li><b>You quoted Moses.</b> So will I: “even Moses.” <a class="cite" data-src="jfb" data-line="2298" data-k="they had just quoted">JFB</a></li>
+  <li><b>At the bush God names himself</b> “the God of Abraham, the God of Isaac, and the God of Jacob.” <a class="cite" data-src="exod" data-line="92" data-k="Exodus 3:6">Exodus 3:6</a></li>
+  <li><b>All three had been dead for generations.</b> <a class="cite" data-src="godet2" data-line="11820" data-k="many  generations">Godet</a></li>
+  <li><b>Nobody can be the God of someone who does not exist.</b> “Dead things may have a Creator, a Possessor, a Ruler: only living beings can have a God.” <a class="cite" data-src="plummer" data-line="34984" data-k="Dead things may have">Plummer</a></li>
+  <li><b>So they are alive to God.</b> <a class="cite" data-src="plummer" data-line="34986" data-k="had ceased to exist">Plummer</a></li>
+  <li><b>And he will finish what he promised them.</b> He “cannot leave them dead.” <a class="cite" data-src="elt" data-line="56993" data-k="cannot leave them dead">Edersheim</a></li>
+ </ol>
+ <h3>Does that prove that bodies rise, or only that souls live on?</h3>
+ <p>Plummer sees the gap. The argument “has less force” against someone who thinks the soul lives on for ever without a body, though that was not the Sadducees' error (<a class="cite" data-src="plummer" data-line="34976" data-k="has less force">Plummer</a>). The sources fill it with step 6:</p>
+ <div class="cards">
+  <div class="card"><h3>The promise was bigger</h3><p>God “never did that for them in this world which would answer the true intent and full extent of that great undertaking” (<a class="cite" data-src="henry" data-line="2730" data-k="true intent">Henry</a>).</p></div>
+  <div class="card"><h3>“Your God” means rescue</h3><p>The argument rests on “the promise which is contained in these words” (<a class="cite" data-src="calvin3" data-line="1905" data-k="argument, however, is drawn">Calvin</a>).</p></div>
+  <div class="card"><h3>A person is soul and body</h3><p>“To make his soul completely happy, his body must live again in due time” (<a class="cite" data-src="exod" data-line="129" data-k="completely happy">Henry on Exodus</a>).</p></div>
+ </div>
+ <p style="margin-top:16px">“At the bush” probably means the part of Scripture known by that name, the way we might say “in the David and Goliath story” (<a class="cite" data-src="plummer" data-line="34947" data-k="In the Bush">Plummer</a>; <a class="cite" data-src="easton" data-line="2790" data-k="in the bush">Easton</a>).</p>
+</div></section>
+
+<section id="ages" class="band"><div class="wrap">
+ <h2>That age is not this age over again</h2>
+ <div class="then">
+  <div><div class="lbl">This age</div><div class="s">People are born, marry and die.</div><p>“Marriage, birth, death, go together, form one system of things” (<a class="cite" data-src="bruce" data-line="22803" data-k="marriage, birth, death">Bruce</a>).</p></div>
+  <div><div class="lbl">That age</div><div class="s">Nobody dies, so nobody needs replacing.</div><p>“Where then there is no death, there are no marriages” (<a class="cite" data-src="catena" data-line="7115" data-k="for the sake of children">Augustine, in the Catena</a>).</p></div>
+ </div>
+ <h3>What does this mean for the people we love?</h3>
+ <p>Jesus says people do not marry there. He does not say that love ends, or that people will be strangers. Two voices from the sources:</p>
+ <div class="pair">
+  <div style="--k:var(--c3)"><div class="lbl">The good in our ties lasts</div><div class="s">They “will endure, as all that is of God and good; only what in them is earthly will cease.”</div><p class="src"><a class="cite" data-src="elt" data-line="56971" data-k="perpetuity of those relations">Edersheim</a>, who adds that we shall “recognise each other”</p></div>
+  <div style="--k:var(--c4)"><div class="lbl">Joy in God is greater still</div><div class="s">They “need not the joy of the bridegroom in his bride.”</div><p class="src"><a class="cite" data-src="henry" data-line="2728" data-k="joy of the bridegroom">Henry</a></p></div>
+ </div>
+ <p style="margin-top:16px">The text leaves the rest unsaid.</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>A question in the Temple, a grave at Hebron, a bush at Horeb</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jerusalem, Hebron and the traditional site of Horeb, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No coastline or terrain is drawn. <span class="flag">Coordinates are not from the archive</span></p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Moses at the bush, and other Old Testament hopes</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Exodus 3:6 · Moses, c. 1446 BC</span><q>I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.</q></div>
+  <div class="mid"><div class="arrow">→</div>Quoted, and its meaning drawn out</div>
+  <div class="end"><span class="r">Luke 20:37–38</span><q>Now he is not the God of the dead, but of the living, for all are alive to him.</q></div>
+ </div>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <h3>Where else does the Old Testament speak of resurrection?</h3>
+ <p>Jesus picked the passage these men would find hardest to set aside. These others are not yet in the callback index for this scene. The sources differ on how clear the older Scriptures are: “plainly revealed” (<a class="cite" data-src="henry" data-line="2716" data-k="plainly revealed">Henry</a>), or “far from clear” until Christ rose (<a class="cite" data-src="elt" data-line="56810" data-k="utterances of the Old Testament">Edersheim</a>).</p>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Passage</th><th>What it says</th><th>Why it belongs here</th></tr></thead>
+  <tbody id="hopes"></tbody>
+ </table></div>
+ <p class="src">Outside the Bible: 2 Maccabees 7 tells of a mother and her sons who brave death “while confessing the resurrection” (<a class="cite" data-src="dan" data-line="1176" data-k="Maccabean mother">JFB on Daniel</a>). Tobit 3 has a bride whose seven husbands died <span class="flag">Not from the archive</span>. No source here says whether the Sadducees had either in mind.</p>
+ <p>No prediction from this scene is in the predictions index. Verses 35–36 wait for the last day. Within the week Jesus himself will rise (<a class="cite" data-src="web" data-line="1176-L1177">24:5–6</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>The Sadducees were powerful men of the Temple who did not believe the dead would rise.</li>
+  <li>Their story of one bride and seven brothers used a real law, meant to keep a dead man's name alive and care for his widow, to make the resurrection look foolish.</li>
+  <li>Jesus said they had the wrong picture. The life to come is not this life again. There is no death there, so there is no marrying to fill empty places.</li>
+  <li>People do not become angels. They will be like them in never dying, and they will be God's children.</li>
+  <li>Then he used Moses, their own authority. Long after Abraham died, God still called himself Abraham's God.</li>
+  <li>God does not lose his people to death. “All are alive to him.”</li>
+  <li>Even some scribes said, “Teacher, you speak well.” Nobody dared to ask another question.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 20:27–40, especially the Sadducees' Scriptures, how common levirate marriage was in the first century, whether Tobit 3 lies behind the seven husbands, and the logic of verses 37–38.</li>
+  <li><b>From my own knowledge, not the archive:</b> the Latin <i>levir</i>; the traditional site of Horeb and all map coordinates; Tobit 3; the content of Job 19:25–27; the link with Glaphyra's dream.</li>
+  <li><b>Questioned:</b> the scene list says the Sadducees accepted “only the Torah.” “Moses first” is safer wording.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="74-sadducees-and-the-resurrection.md">Scene 74 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 74. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+// ---------- Centerpiece ----------
+const pic = Scene.$("pic");
+const bx = i => 26 + i * 31;
+const person = (x, y, cls, id) => `<g class="per ${cls}" id="${id}"><circle class="head" cx="${x}" cy="${y}" r="6"/><path class="man" d="M${x} ${y + 8} v20 M${x - 7} ${y + 15} h14 M${x} ${y + 28} l-6 12 M${x} ${y + 28} l6 12"/></g>`;
+const seven = [0, 1, 2, 3, 4, 5, 6];
+pic.innerHTML =
+ `<g id="family"><rect class="box" x="4" y="22" width="230" height="222" rx="6"/><rect class="box" id="thatbox" x="242" y="22" width="114" height="222" rx="6"/>` +
+ `<text class="cap" x="12" y="15">THIS AGE</text><text class="cap" x="248" y="15">THAT AGE</text>` +
+ seven.map(i => `<line class="wed" id="wed${i}" x1="119" y1="94" x2="${bx(i)}" y2="158"/>`).join("") +
+ person(119, 44, "", "bride") + `<text class="sm" x="134" y="58">the bride</text>` +
+ seven.map(i => person(bx(i), 170, "", "bro" + i) + `<text class="sm" x="${bx(i)}" y="230" text-anchor="middle">${i + 1}</text>`).join("") +
+ `<g id="puzzle" class="off"><text class="q" x="299" y="138" text-anchor="middle">?</text><text class="sm" x="299" y="168" text-anchor="middle">Whose wife?</text></g>` +
+ `<g id="answer" class="off"><text class="new" x="299" y="74" text-anchor="middle">No death</text><text class="new" x="299" y="104" text-anchor="middle">No marrying</text><text class="new" x="299" y="134" text-anchor="middle">Equal to angels</text><text class="new" x="299" y="164" text-anchor="middle">Children of God</text><text class="sm" x="299" y="194" text-anchor="middle">“children of the</text><text class="sm" x="299" y="209" text-anchor="middle">resurrection”</text></g></g>` +
+ `<g id="bushpic" class="off"><text class="cap" x="8" y="15">MOSES AT THE BUSH · EXODUS 3</text>` +
+ [0, 1, 2].map(i => `<line class="tie" x1="92" y1="128" x2="186" y2="${64 + i * 66}"/>`).join("") +
+ `<path class="flame" d="M66 84 C92 108 112 130 100 164 C92 188 40 188 32 164 C20 130 46 118 66 84z"/><path class="flame in" d="M66 118 C82 134 92 148 84 166 C78 180 54 180 48 166 C40 148 56 138 66 118z"/>` +
+ `<path class="twig" d="M66 206 V150 M66 186 L38 156 M66 186 L94 156 M66 170 L50 140 M66 170 L82 140"/><text class="sm" x="66" y="226" text-anchor="middle">burning, not burned up</text>` +
+ [["Abraham", "buried at Machpelah"], ["Isaac", "died long before"], ["Jacob", "died long before"]].map((p, i) => `<g class="pat"><rect class="box" x="186" y="${38 + i * 66}" width="168" height="52" rx="6"/><text class="nm" x="198" y="${60 + i * 66}">the God of ${p[0]}</text><text class="sm pst" x="198" y="${78 + i * 66}">${p[1]}</text></g>`).join("") + `</g>`;
+
+const moments = [
+ {t:"Verse 28", h:"They begin with a real law", p:"“Moses wrote to us.” If a man dies childless, his brother marries the widow and raises a family in the dead man's name. Calvin: “They cunningly employ the name of Moses.”", s:`<a class="cite" data-src="deut" data-line="1072" data-k="Deuteronomy 25:5-6">Deuteronomy 25:5–6</a> · <a class="cite" data-src="calvin3" data-line="1794" data-k="cunningly employ">Calvin</a>`},
+ {t:"Verses 29–30", h:"The first brother dies, and the second", p:"The first marries and dies childless. The second marries her and dies childless. So far, the law is doing what it was made for.", s:`<a class="cite" data-src="web" data-line="976-L977">Luke 20:29–30</a> · <a class="cite" data-src="plummer" data-line="34810" data-k="appears to indicate">Plummer</a>`},
+ {t:"Verses 31–32", h:"Then all seven, and the woman", p:"Nobody in the story leaves a child, and the puzzle depends on it. Bruce: that seven in a row should be childless “was marvellous.”", s:`<a class="cite" data-src="web" data-line="978-L979">Luke 20:31–32</a> · <a class="cite" data-src="bruce" data-line="22740" data-k="seven in">Bruce</a>`},
+ {t:"Verse 33", h:"“Whose wife of them will she be?”", p:"The laugh is meant to come here. If the dead rise, she has seven husbands at once, so the dead must not rise. It only works if the next life is this life over again.", s:`<a class="cite" data-src="plummer" data-line="34843" data-k="rough common sense">Plummer</a> · <a class="cite" data-src="elt" data-line="56936" data-k="assumption of the">Edersheim</a>`},
+ {t:"Verses 34–36", h:"Jesus changes the picture", p:"People marry in this age because people die in it. In that age “they can't die any more.” The raised are like the angels in this, and they are children of God.", s:`<a class="cite" data-src="plummer" data-line="34892" data-k="abolition of">Plummer</a> · <a class="cite" data-src="godet2" data-line="11783" data-k="two  different  natures">Godet</a> · <a class="cite" data-src="web" data-line="981-L983">Luke 20:34–36</a>`},
+ {t:"Verse 37", h:"Then he opens Moses, at the bush", p:"The real question is whether Moses teaches resurrection. Jesus goes to the burning bush. God calls himself the God of Abraham, Isaac and Jacob, and by then all three had been in their graves for generations.", s:`<a class="cite" data-src="exod" data-line="92" data-k="Exodus 3:6">Exodus 3:6</a> · <a class="cite" data-src="godet2" data-line="11820" data-k="many  generations">Godet</a> · <a class="cite" data-src="henry" data-line="2730" data-k="cave of Machpelah">Henry</a>`},
+ {t:"Verse 38", h:"“Not the God of the dead, but of the living”", p:"God does not call himself the God of someone who no longer exists. To us they are gone. “All are alive to him.” And he “cannot leave them dead.”", s:`<a class="cite" data-src="plummer" data-line="34984" data-k="Dead things may have">Plummer</a> · <a class="cite" data-src="godet2" data-line="11828" data-k="implies  a  contrast">Godet</a> · <a class="cite" data-src="elt" data-line="56993" data-k="cannot leave them dead">Edersheim</a>`},
+ {t:"Verses 39–40", h:"“Teacher, you speak well”", p:"Some of the scribes approve. They believed in the resurrection and had looked for a proof like this in Moses. After this nobody dares to ask him anything more.", s:`<a class="cite" data-src="rwp" data-line="11038" data-k="greatly enjoyed">Robertson</a> · <a class="cite" data-src="godet2" data-line="11834" data-k="filled  with  admiration">Godet</a>`},
+];
+const lived = ["buried at Hebron", "died long before", "died long before"];
+Scene.stepper("steps", moments, i => {
+ const fam = i < 5, dead = [0, 1, 7, 7, 7][i] ?? 0;
+ Scene.$("family").classList.toggle("off", !fam);
+ Scene.$("bushpic").classList.toggle("off", fam);
+ Scene.$("puzzle").classList.toggle("off", i !== 3);
+ Scene.$("answer").classList.toggle("off", i !== 4);
+ Scene.$("thatbox").style.opacity = i >= 3 ? 1 : .35;
+ seven.forEach(b => {
+  Scene.$("bro" + b).classList.toggle("dead", b < dead);
+  const w = Scene.$("wed" + b);
+  w.classList.toggle("past", b < dead);
+  w.classList.toggle("on", b === dead && dead < 7);
+ });
+ Scene.$("bride").classList.toggle("dead", i >= 2);
+ pic.classList.toggle("lit", i >= 6);
+ pic.querySelectorAll(".pst").forEach((t, k) => { t.textContent = i >= 6 ? "alive to him" : lived[k]; });
+}, {unit:"Step", next:"Next"});
+
+// ---------- Parties ----------
+Scene.rows("parties", [
+ ["<b>Will the dead rise?</b>", `Yes. The good “shall have power to revive and live again” (<a class="cite" data-src="jos" data-line="10027" data-k="power to revive">Josephus</a>)`, `No. The New Testament, Josephus and the rabbis all say so (<a class="cite" data-src="elt" data-line="17814" data-k="denial of the resurrection of the">Edersheim</a>)`],
+ ["<b>Does the soul live on?</b>", `Yes, with reward or punishment (<a class="cite" data-src="jos" data-line="10024" data-k="under the earth">Josephus</a>)`, `“Souls die with the bodies” (<a class="cite" data-src="jos" data-line="10035" data-k="souls die with the">Josephus</a>). Edersheim doubts that this report is fair (<a class="cite" data-src="elt" data-line="17804" data-k="may be dismissed">Edersheim</a>)`],
+ ["<b>Are there angels?</b>", "Yes", `No (Acts 23:8; <a class="cite" data-src="jfb" data-line="2284" data-k="nor angel nor spirit">JFB</a>)`],
+ ["<b>Who decides what happens?</b>", "God's ordering stressed", `Human choice stressed (<a class="cite" data-src="war" data-line="5806" data-k="take away fate entirely">Josephus</a>)`],
+ ["<b>Are traditions binding?</b>", `Yes, as much as the written Law (<a class="cite" data-src="plummer" data-line="34762" data-k="oral tradition was binding">Plummer</a>)`, `No, only “what the law enjoins them” (<a class="cite" data-src="jos" data-line="10036" data-k="observation of any thing besides">Josephus</a>)`],
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Jerusalem", lon:35.235, lat:31.778, r:`The Temple courts, with covered colonnades and benches “for prayer or for conference” (<a class="cite" data-src="elt" data-line="14252" data-k="double colonnades">Edersheim</a>). Luke does not say where in them Jesus stood.`, o:[10,-6,"start"]},
+ {n:"Hebron", lon:35.10, lat:31.53, r:`The cave of Machpelah, which Abraham bought as a grave and where he was buried (<a class="cite" data-src="easton" data-line="431" data-k="needful possession of a burying-place">Easton</a>; <a class="cite" data-src="easton" data-line="443" data-k="buried in the old">Easton</a>). Henry adds that Isaac and Jacob lay there too (<a class="cite" data-src="henry" data-line="2730" data-k="cave of Machpelah">Henry</a>).`, o:[-10,14,"end"]},
+ {n:"Horeb?", lon:33.975, lat:28.54, r:`Moses was keeping sheep near the mountain when he saw the bush (<a class="cite" data-src="exod" data-line="117" data-k="near mount Horeb">Henry on Exodus</a>). <b>Uncertain.</b> The dot is Jebel Musa, the traditional site <span class="flag">Not from the archive</span>`, o:[10,4,"start"]},
+], {}, "places");
+
+// ---------- Theology ----------
+Scene.points("theo", [
+ ["God keeps hold of his people when they die.", `Revelation “means a living relationship,” and death does not end it. <a class="cite" data-src="elt" data-line="56994" data-k="not merely a fact of the past">Edersheim</a>`],
+ ["The life to come is new, not a repeat.", `“Not a mere re-awakening, but a transformation.” <a class="cite" data-src="elt" data-line="56952" data-k="not a mere re-awakening">Edersheim</a>`],
+ ["“Equal to the angels” is about never dying.", `Jesus gives the reason himself. Calvin: the likeness is that they will be “free from every infirmity of the present life.” In passing Jesus affirms the angels his questioners denied. <a class="cite" data-src="calvin3" data-line="1837" data-k="does not mean that the">Calvin</a> · <a class="cite" data-src="plummer" data-line="34914" data-k="incidentally corrects">Plummer</a>`],
+ ["Children of God, children of the resurrection.", `Believers are God's children now. On that day it will be plain to see, and complete: “till the body is redeemed from the grave the adoption is not completed.” <a class="cite" data-src="calvin3" data-line="1846" data-k="question arises">Calvin</a> · <a class="cite" data-src="henry" data-line="2728" data-k="adoption is not completed">Henry</a>`],
+ ["“Considered worthy” is not the same as earning it.", `Henry: “not a legal worthiness, upon account of any thing in them or done by them.” It rests on what Christ paid. <a class="cite" data-src="henry" data-line="2726" data-k="legal worthiness">Henry</a>`],
+ ["Everyone will rise; Jesus speaks here of the blessed.", `Bede: “all sinners also shall rise again,” but Jesus mentions only the elect, to make his hearers look toward that glory. Plummer and Godet find the same limit in the words “from the dead.” <a class="cite" data-src="catena" data-line="7117" data-k="all sinners also">Catena</a> · <a class="cite" data-src="plummer" data-line="34875" data-k="rather implies">Plummer</a> · <a class="cite" data-src="godet2" data-line="11770" data-k="special  privilege">Godet</a>`],
+ ["He answers gently.", `Luke records no rebuke. What comes next for the scribes is far sharper. Farrar: “how incomparably less severe is the condemnation of religious and intellectual error, than the burning rebuke against Pharisaic lovelessness!” <a class="cite" data-src="farrar" data-line="18825" data-k="incomparably  less">Farrar</a>`],
+]);
+
+// ---------- Questions ----------
+Scene.qa("qa", [
+ ["So whose wife is she?", "Nobody's. Marriage belongs to this age, where people die and families must go on. It is not carried over into an age without death.", `<a class="cite" data-src="web" data-line="981-L983">20:34–36</a> · <a class="cite" data-src="henry" data-line="2718" data-k="not to be resumed">Henry</a>`],
+ ["Won't I be married to my husband or wife in heaven?", "Jesus says people will not marry there. He does not say they will stop loving or knowing each other.", `<a class="cite" data-src="elt" data-line="56975" data-k="recognise each other">Edersheim</a> · <a class="cite" data-src="henry" data-line="2728" data-k="love in that world">Henry</a>`],
+ ["Do people turn into angels when they die?", "No. “Angels and men are of two different natures.” The raised will be like angels in that they cannot die.", `<a class="cite" data-src="godet2" data-line="11783" data-k="two  different  natures">Godet</a> · <a class="cite" data-src="plummer" data-line="34923" data-k="immortality of the Angels">Plummer</a>`],
+ ["Why would a man marry his brother's widow?", "To give his dead brother an heir, keep the family's land together and look after her. It was in the Law of Moses.", `<a class="cite" data-src="deut" data-line="1072" data-k="Deuteronomy 25:5-6">Deuteronomy 25:5–6</a> · <a class="cite" data-src="deut" data-line="1097" data-k="out of respect to her">Henry</a>`],
+ ["Did this really happen to seven brothers?", "We don't know. Matthew's wording sounds as if they claimed so. Most of our sources treat it as a known puzzle.", `<a class="cite" data-src="farrar" data-line="18731" data-k="alluding to an actual case">Farrar</a> · <a class="cite" data-src="rwp" data-line="11008" data-k="stock conundrum">Robertson</a>`],
+ ["Why didn't Jesus quote Daniel or Isaiah?", "They speak of resurrection more plainly. But the Sadducees had quoted Moses and gave the prophets less weight, so he answered from the book they put first.", `<a class="cite" data-src="farrar" data-line="18801" data-k="quote  them">Farrar</a> · <a class="cite" data-src="calvin3" data-line="1882" data-k="brought forward">Calvin</a>`],
+ ["How does “the God of Abraham” prove anything?", "God said it long after Abraham died. He does not call himself the God of someone who no longer exists, and he keeps his promises to him.", `<a class="cite" data-src="plummer" data-line="34985" data-k="only living beings">Plummer</a> · <a class="cite" data-src="elt" data-line="56993" data-k="cannot leave them dead">Edersheim</a>`],
+ ["Why did the scribes approve?", "They were on the Pharisees' side of this argument and had looked for such a proof. Some were honestly moved. Bruce thinks they were mostly glad to see rivals put down.", `<a class="cite" data-src="godet2" data-line="11834" data-k="filled  with  admiration">Godet</a> · <a class="cite" data-src="bruce" data-line="22852" data-k="half sincere">Bruce</a>`],
+]);
+
+// ---------- Callbacks ----------
+Scene.rows("callbacks", [
+ ["20:28", `<a class="cite" data-src="deut" data-line="1072" data-k="Deuteronomy 25:5-6">Deuteronomy 25:5–6</a>`, `The law the puzzle is built on. They give “the substance rather than the wording” (<a class="cite" data-src="plummer" data-line="34805" data-k="gives the substance">Plummer</a>)`, "Law; quotation"],
+ ["20:28", `<a class="cite" data-src="gen" data-line="3503" data-k="Genesis 38:8">Genesis 38:8</a>`, "Judah to Onan about Tamar: “Raise up offspring for your brother”", "Earlier example"],
+ ["20:37", `<a class="cite" data-src="exod" data-line="92" data-k="Exodus 3:6">Exodus 3:6</a>`, "God names himself to Moses as the God of Abraham, Isaac and Jacob", "Quotation"],
+]);
+Scene.rows("hopes", [
+ [`<a class="cite" data-src="dan" data-line="1113" data-k="Daniel 12:1-2">Daniel 12:2</a>`, "“Many of those who sleep in the dust of the earth will awake, some to everlasting life”", `Listed at 20:35 (<a class="cite" data-src="tsk" data-line="1885" data-k="Da 12:2">TSK</a>). “Here only in the Old Testament is ‘everlasting life’ mentioned” (<a class="cite" data-src="dan" data-line="1176" data-k="Here only in the Old Testament">JFB</a>)`],
+ [`<a class="cite" data-src="isa" data-line="2141" data-k="Isaiah 26:19">Isaiah 26:19</a>`, "“Your dead shall live. Their dead bodies shall arise”", `The Sadducees would answer that it “must be understood spiritually” (<a class="cite" data-src="elt" data-line="56826" data-k="quotation of Isaiah">Edersheim</a>)`],
+ [`<a class="cite" data-src="isa" data-line="1979" data-k="Isaiah 25:6-9">Isaiah 25:8</a>`, "“He has swallowed up death forever!”", `“They can't die any more” (<a class="cite" data-src="tsk" data-line="1887" data-k="Isa 25:8">TSK</a>)`],
+ [`<a class="cite" data-src="ps" data-line="439" data-k="Psalm 16:8-11">Psalm 16:8–11</a>`, "“You will not leave my soul in Sheol”", `Listed at 20:38 (<a class="cite" data-src="tsk" data-line="1891" data-k="Ps 16:5-11">TSK</a>). Peter preaches it of Jesus in Acts 2 (<a class="cite" data-src="ps" data-line="478" data-k="quoted by St. Peter">Henry</a>)`],
+ ["Job 19:25–27", "Job expects to see God after his skin is destroyed <span class='flag'>Text not in the archive</span>", `Grouped with Daniel 12:2 (<a class="cite" data-src="dan" data-line="1202" data-k="Job 19:25-27">TSK</a>)`],
+ [`<a class="cite" data-src="job" data-line="20" data-k="Job 1:6-12">Job 1:6</a>`, "“God's sons came to present themselves before Yahweh”", `Angels are called sons of God, which may explain the step from “angels” to “children of God” (<a class="cite" data-src="godet2" data-line="11796" data-k="resembles  that  of  the  angels">Godet</a>)`],
+ [`<a class="cite" data-src="ruth" data-line="98" data-k="Ruth 4:11">Ruth 4</a>`, "Boaz marries Ruth “to raise up the name of the dead”", "The custom behind the puzzle, and part of Jesus' own family line (Scene 12)"],
+]);
+
+// ---------- Game ideas ----------
+Scene.cards("ideas", [
+ ["Find the proof", "The player holds four scrolls: Moses, Isaiah, Daniel, Psalms. Each has a resurrection verse. The Sadducees wave away all but one. Which will they have to face?"],
+ ["Fix the picture", "The Sadducees' heaven is drawn as a copy of earth. The player removes what doesn't belong to “that age”: first graves, then cradles, then weddings."],
+ ["The bush again", "Replay the line “the God of Abraham” and ask: where is Abraham now?"],
+ ["Family-law card", "A quick puzzle using Ruth and Boaz, so the law is understood before it is made fun of."],
+ ["Collectible thread: Alive to him", "Moses and Elijah on the mountain, Abraham in the story of Lazarus, the thief in Paradise, the empty tomb."],
+ ["Handle with care", "Players may be grieving, or may have a widowed parent. Let “will I know them?” be a question someone in the scene can ask kindly."],
+]);
+
+Scene.sources("srcs", {
+ web:"The text", kjv:"The text", grc:"The Greek text", farrar:"Exegesis only: “age,” the party, the puzzle", plummer:"Exegesis only: the party, levirate marriage, the argument", calvin3:"The promise; adoption", rwp:"Greek words; the stock joke; the scribes", henry:"The two worlds; the covenant argument", jos:"The sects; Glaphyra", elt:"The scene; the party; rabbinic debates; the Temple porches", easton:"Sadducees, Bush, Abraham", catena:"Augustine and Bede", godet2:"Exegesis only: their Scriptures; angels; “to him”", deut:"Levirate marriage", gen:"Judah, Onan and Tamar", ruth:"Boaz and Ruth", jfb:"Moses turned back on them; angels", exod:"The burning bush", bruce:"“One system of things”; the scribes", war:"Fate and free will", tsk:"Resurrection cross-references", dan:"Daniel 12:2", isa:"Isaiah 25:8; 26:19", ps:"Psalm 16", job:"Sons of God"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>

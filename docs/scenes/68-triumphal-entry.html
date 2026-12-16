@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke scene 68 breakdown: The triumphal entry</title>
+<meta name="description" content="Luke 19:28–40: Jesus rides a borrowed colt over the Mount of Olives while his disciples call him King. Walk the road from Bethany to the first sight of Jerusalem and see which Old Testament scene each moment echoes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scene.css">
+<style>
+/* Centerpiece: a side view of the road over the Mount of Olives. */
+#pic text{font-size:12px}
+#pic .b{font-weight:700}
+#pic .mut{opacity:.78}
+#pic .hill{fill:light-dark(#ded0ad,#3a3020);stroke:light-dark(#b49c6b,#6d5c3d);stroke-width:1.5;stroke-linejoin:round}
+#pic .road{fill:none;stroke:light-dark(#8a7a5a,#a8946a);stroke-width:3;stroke-linejoin:round;stroke-dasharray:5 4}
+#pic .bld{fill:light-dark(#fffaf0,#564830);stroke:light-dark(#8a7a5a,#a8946a);stroke-width:1.2}
+#pic .city{opacity:.35;transition:opacity .5s}
+#pic .city.seen{opacity:1}
+#pic .city.seen .bld{stroke:var(--red);stroke-width:2}
+#pic .temple{opacity:.35}
+#pic .tree{fill:light-dark(#7d8f5a,#8fa36a)}
+#pic .sight{stroke:var(--red);stroke-width:1.5;stroke-dasharray:3 4;opacity:0;transition:opacity .5s}
+#pic .sight.on{opacity:1}
+#pic .crowd{fill:light-dark(#8a7a5a,#cdb98a)}
+#pic .two{fill:var(--c1)}
+#pic .phar{fill:var(--c3)}
+#pic .lord{fill:light-dark(#fff,#221c14);stroke:var(--red);stroke-width:3}
+#pic .colt{fill:light-dark(#6b5420,#c9a24a);stroke:light-dark(#6b5420,#c9a24a);stroke-width:2;stroke-linecap:round}
+#pic .cloak{stroke-width:6;stroke-linecap:round}
+#pic .stone{fill:light-dark(#a89c86,#7d725e);stroke:light-dark(#6b604a,#b8ab90);stroke-width:1;transition:fill .5s}
+#pic .stone.on{fill:var(--red);stroke:var(--red)}
+#pic .ray{stroke:var(--red);stroke-width:1.6;stroke-linecap:round}
+.stage .chips button{min-height:36px;font-size:13px;padding:0 11px}
+.views .card{border-top:6px solid var(--k,var(--rule))}
+.songs td:first-child{font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <p class="kicker">The Book of Luke · Arc 5 · Scene 68 of 94</p>
+   <h1>The King rides in on a borrowed colt</h1>
+   <p class="lede">The long road to Jerusalem reaches the last hill. Jesus sends for a colt no one has ridden and lets his disciples call him King. They sing a pilgrim psalm as the city comes into view. Some Pharisees want it stopped. If these were silent, he says, the stones would cry out.</p>
+   <dl class="facts">
+    <dt>Passage</dt><dd>Luke 19:28–40</dd>
+    <dt>Setting</dt><dd>Bethphage and Bethany; over the Mount of Olives to the road down toward Jerusalem</dd>
+    <dt>People</dt><dd>Jesus; two disciples; the colt's owners; a multitude of disciples; some Pharisees</dd>
+    <dt>When</dt><dd>The week of the last Passover, traditionally Palm Sunday; spring AD 33 on this project's dating</dd>
+    <dt>Fulfills</dt><dd>Zechariah 9:9, the king on a donkey's colt. Quotes Psalm 118:26, "Blessed is he who comes"</dd>
+   </dl>
+  </div>
+  <div>
+   <div class="stage" aria-label="Side view of the road from Bethany over the Mount of Olives toward Jerusalem, in nine moments">
+    <div class="chips" id="chips" role="group" aria-label="Jump to an echo"></div>
+    <svg id="pic" viewBox="0 0 460 292" role="img" aria-label="A side view, looking north. On the left, Jerusalem and the Temple; then the Kidron valley; in the middle, the Mount of Olives; on the right, Bethphage and Bethany and the road down to Jericho. Jesus moves from right to left as you step through."></svg>
+    <div id="steps"></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#text">The text</a><a href="#moves">The scene in moves</a><a href="#history">History</a><a href="#day">What day?</a><a href="#culture">Culture</a><a href="#geography">Geography</a><a href="#songs">Two songs</a><a href="#theology">Theology</a><a href="#questions">Questions</a><a href="#prophecy">Prophecy</a><a href="#takeaways">Takeaways</a><a href="#game">Game ideas</a><a href="#sources">Sources</a>
+</nav>
+
+<main>
+
+<section id="text" class="band"><div class="wrap">
+ <h2>For once, Jesus arranges his own welcome</h2>
+ <p>Until now he had avoided public honor. Here he sends for the animal, accepts the praise and refuses to stop it. Godet: "once at least He wished to show Himself as King Messiah to His people" (<a class="cite" data-src="godet2" data-line="10891" data-k="once at least">Godet</a>). Seven of the thirteen verses are about fetching and preparing the colt. <span class="flag">My count</span></p>
+ <div class="two">
+  <div><h3>World English Bible</h3>
+   <p class="quote"><b>28</b>Having said these things, he went on ahead, going up to Jerusalem. <b>29</b>When he came near to Bethsphage and Bethany, at the mountain that is called Olivet, he sent two of his disciples, <b>30</b>saying, “Go your way into the village on the other side, in which, as you enter, you will find a colt tied, which no man has ever sat upon. Untie it and bring it. <b>31</b>If anyone asks you, ‘Why are you untying it?’ say to him: ‘The Lord needs it.’” <b>32</b>Those who were sent went away and found things just as he had told them. <b>33</b>As they were untying the colt, its owners said to them, “Why are you untying the colt?” <b>34</b>They said, “The Lord needs it.” <b>35</b>Then they brought it to Jesus. They threw their cloaks on the colt and sat Jesus on them. <b>36</b>As he went, they spread their cloaks on the road. <b>37</b>As he was now getting near, at the descent of the Mount of Olives, the whole multitude of the disciples began to rejoice and praise God with a loud voice for all the mighty works which they had seen, <b>38</b>saying, “Blessed is the King who comes in the name of the Lord! Peace in heaven, and glory in the highest!” <b>39</b>Some of the Pharisees from the multitude said to him, “Teacher, rebuke your disciples!” <b>40</b>He answered them, “I tell you that if these were silent, the stones would cry out.”</p>
+   <p class="textlinks"><a class="cite" data-src="web" data-line="924-L936">Source text</a></p></div>
+  <div><h3>King James Version</h3>
+   <p class="quote"><b>28</b>And when he had thus spoken, he went before, ascending up to Jerusalem. <b>29</b>And it came to pass, when he was come nigh to Bethphage and Bethany, at the mount called the mount of Olives, he sent two of his disciples, <b>30</b>Saying, Go ye into the village over against you; in the which at your entering ye shall find a colt tied, whereon yet never man sat: loose him, and bring him hither. <b>31</b>And if any man ask you, Why do ye loose him? thus shall ye say unto him, Because the Lord hath need of him. <b>32</b>And they that were sent went their way, and found even as he had said unto them. <b>33</b>And as they were loosing the colt, the owners thereof said unto them, Why loose ye the colt? <b>34</b>And they said, The Lord hath need of him. <b>35</b>And they brought him to Jesus: and they cast their garments upon the colt, and they set Jesus thereon. <b>36</b>And as he went, they spread their clothes in the way. <b>37</b>And when he was come nigh, even now at the descent of the mount of Olives, the whole multitude of the disciples began to rejoice and praise God with a loud voice for all the mighty works that they had seen; <b>38</b>Saying, Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest. <b>39</b>And some of the Pharisees from among the multitude said unto him, Master, rebuke thy disciples. <b>40</b>And he answered and said unto them, I tell you that, if these should hold their peace, the stones would immediately cry out.</p>
+   <p class="textlinks"><a class="cite" data-src="kjv" data-line="924-L936">Source text</a> · <a class="cite" data-src="grc" data-line="924-L936">Greek (Majority Text)</a></p></div>
+ </div>
+ <h3>What Luke keeps, and what he leaves out</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Detail</th><th>Matthew 21</th><th>Mark 11</th><th>Luke 19</th><th>John 12</th></tr></thead>
+  <tbody>
+   <tr><td><b>The animal</b></td><td>Donkey and colt</td><td>Colt never ridden</td><td>Colt never ridden</td><td>A young donkey</td></tr>
+   <tr><td><b>Quotes Zechariah 9:9</b></td><td>Yes</td><td>No</td><td>No</td><td>Yes</td></tr>
+   <tr><td><b>On the road</b></td><td>Cloaks, branches</td><td>Cloaks, branches</td><td>Cloaks only</td><td>Palms, carried from the city</td></tr>
+   <tr><td><b>"Hosanna"</b></td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td></tr>
+   <tr><td><b>The title shouted</b></td><td>Son of David</td><td>The kingdom of our father David</td><td><b>The King</b></td><td>The King of Israel</td></tr>
+   <tr><td><b>Who objects</b></td><td>Chief priests and scribes</td><td>No one</td><td><b>Pharisees in the crowd</b></td><td>Pharisees, to each other</td></tr>
+  </tbody>
+ </table></div>
+ <p class="src">Sources: <a class="cite" data-src="calvin2" data-line="18215" data-k="And when they approached Jerusalem">the three accounts in Calvin</a>; <a class="cite" data-src="plummer" data-line="33536" data-k="All three omit the multitude">Plummer on the palms</a>; <a class="cite" data-src="plummer" data-line="33588" data-k="all four agree">Plummer on the cries</a>; <a class="cite" data-src="farrar" data-line="18080" data-k="Chief Priests and scribes">Farrar</a>; <a class="cite" data-src="rwp" data-line="10693" data-k="John 12:19">Robertson</a>. John's own text is not in the archive. Only Luke has "peace in heaven," the disciples lifting Jesus onto the colt, and the stones (<a class="cite" data-src="plummer" data-line="33593" data-k="are in Lk. alone">Plummer</a>; <a class="cite" data-src="plummer" data-line="33521" data-k="Lk. alone tells us">Plummer</a>; <a class="cite" data-src="godet2" data-line="10995" data-k="belongs to Luke alone">Godet</a>).</p>
+ <h3>Words worth knowing</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Verse</th><th>Phrase</th><th>Greek</th><th>What it tells us</th></tr></thead>
+  <tbody id="words"></tbody>
+ </table></div>
+ <h3>The Lord and the lords</h3>
+ <p>The colt's "owners" (v. 33) are its <i>kyrioi</i>. "The Lord" who needs it (vv. 31, 34) is the <i>kyrios</i>. It is the same Greek word, used also for the Roman emperor and, in the Greek Old Testament, for God (<a class="cite" data-src="rwp" data-line="10635" data-k="The same word">Robertson</a>; <a class="cite" data-src="rwp" data-line="10640" data-k="The word in common use">Robertson</a>). The colt's lords give it up to its Lord. Origen: once the Savior needed it, "there ceased to be any other" master (<a class="cite" data-src="catena" data-line="6853" data-k="many masters of this colt">Origen</a>).</p>
+</div></section>
+
+<section id="moves" class="band"><div class="wrap">
+ <h2>The scene in four moves</h2>
+ <div class="steps" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="step" style="--k:var(--c1)"><div class="v">Verses 28–34</div><h3>The colt</h3><p>Near Bethphage and Bethany he sends two disciples. They find the colt, and the owners let it go for "the Lord."</p></div>
+  <div class="step" style="--k:var(--c2)"><div class="v">Verses 35–36</div><h3>The cloaks</h3><p>Cloaks become a saddle, then a carpet. Jesus rides.</p></div>
+  <div class="step" style="--k:var(--c3)"><div class="v">Verses 37–38</div><h3>The song</h3><p>At the descent, with the city in view, the disciples praise God aloud: "Blessed is the King!"</p></div>
+  <div class="step" style="--k:var(--c4)"><div class="v">Verses 39–40</div><h3>The stones</h3><p>Pharisees want silence. He will not give the order.</p></div>
+ </div>
+ <p class="src" style="margin-top:14px">Luke stops here, on the slope, before any gate. The next verse, where Jesus weeps over the city, is Scene 69.</p>
+</div></section>
+
+<section id="history" class="band"><div class="wrap">
+ <h2>Calling a man "King" above a Roman garrison, in a city packed for Passover</h2>
+ <div class="two">
+  <div><h3>The crowds</h3>
+   <p>Josephus says the governor Cestius had the priests count the Passover sacrifices in the 60s AD. At ten people to each, he gives 2,700,200 people (<a class="cite" data-src="war" data-line="13369" data-k="two hundred and fifty-six thousand">Josephus, <i>War</i> 6.9.3</a>). His sum is off: ten times 256,500 is 2,565,000, and Edersheim gives both figures (<a class="cite" data-src="etemple" data-line="5803" data-k="256,500">Edersheim</a>). Edersheim trusts the records behind the count, and reports a scholar who did not (<a class="cite" data-src="etemple" data-line="6157" data-k="derived from official documents">Edersheim</a>; <a class="cite" data-src="etemple" data-line="689" data-k="Fergusson">Edersheim</a>). Many modern scholars put the crowd far lower. <span class="flag">Not from the archive</span> Either way the city overflowed, and many "must have camped outside the city walls" (<a class="cite" data-src="etemple" data-line="5810" data-k="camped outside the city">Edersheim</a>).</p>
+   <h3>The danger</h3>
+   <p>A "hated Roman garrison" in the Antonia fortress looked down on the Temple (<a class="cite" data-src="etemple" data-line="461" data-k="Antonia was occupied">Edersheim</a>). The Pharisees "feared a tumult which might cause trouble with Pilate" (<a class="cite" data-src="plummer" data-line="33639" data-k="they feared a">Plummer</a>). They had reason. Some twenty years later a man from Egypt who said he was a prophet led a crowd to this same Mount of Olives, promising that Jerusalem's walls would fall. Roman soldiers killed four hundred of them (<a class="cite" data-src="jos" data-line="13145" data-k="there came out of Egypt">Josephus, <i>Ant.</i> 20.8.6</a>; <a class="cite" data-src="war" data-line="6339" data-k="Egyptian false prophet"><i>War</i> 2.13.5</a>).</p></div>
+  <div><h3>A wanted man</h3>
+   <p>The Sanhedrin, the Jewish high council, had ordered anyone who knew where Jesus was to report it (John 11:57). "And yet here are His disciples bringing Him in triumph into Jerusalem" (<a class="cite" data-src="plummer" data-line="33614" data-k="yet here are His disciples">Plummer</a>). By the end of the week "King" is the charge against him (<a class="cite" data-src="web" data-line="1114">23:2</a>) and the notice over his head (<a class="cite" data-src="web" data-line="1150">23:38</a>).</p>
+   <h3>After the parable of the king</h3>
+   <p>Jesus had just told of a nobleman whose citizens said, "We don't want this man to reign over us" (<a class="cite" data-src="web" data-line="910">19:14</a>). In the very next story his disciples shout "King," and some in the crowd object. <span class="flag">My observation</span></p></div>
+ </div>
+ <h3>Two parades</h3>
+ <div class="then">
+  <div><div class="lbl">Rome: Vespasian and Titus, after Jerusalem fell</div>
+   <p>Silver, gold and ivory went by "running along like a river." Captives walked in fine clothes. Tall moving stages showed burning cities and "entire squadrons of enemies slain" (<a class="cite" data-src="war" data-line="14304" data-k="running along like a river">Josephus, <i>War</i> 7.5.5</a>; <a class="cite" data-src="war" data-line="14333" data-k="happy country laid waste">Josephus</a>). A captured enemy general, Simon son of Gioras, was put to death at the end (<a class="cite" data-src="war" data-line="14372" data-k="led in this triumph">Josephus</a>).</p></div>
+  <div><div class="lbl">The Mount of Olives: Jesus</div>
+   <p>A borrowed colt, cloaks for a saddle, cloaks for a carpet. No prisoners. The one who will be put to death is the king. Edersheim: "not in the proud triumph of war-conquests, but in the 'meek' rule of peace" (<a class="cite" data-src="elt" data-line="55199" data-k="proud triumph of war-conquests">Edersheim</a>). "Triumphal entry" is our name for it, not Luke's. <span class="flag">The comparison is mine</span></p></div>
+ </div>
+</div></section>
+
+<section id="day" class="band"><div class="wrap">
+ <h2>What day was it? Palm Sunday, the day of the lambs, and Daniel's count</h2>
+ <div class="two">
+  <div><h3>The week</h3>
+   <p>Plummer and Farrar have Jesus reach Bethany on Friday, "six days before the Passover" (John 12:1), rest on the Sabbath, and ride "on the next morning (Palm Sunday)" (<a class="cite" data-src="plummer" data-line="33392" data-k="six days before the Passover">Plummer</a>; <a class="cite" data-src="farrar" data-line="18005" data-k="Palm Sunday">Farrar</a>). Plummer warns that the order of these last days "is uncertain" (<a class="cite" data-src="plummer" data-line="33398" data-k="the chronology of">Plummer</a>). These writers use AD 29 or 30. This project uses AD 33.</p></div>
+  <div><h3>The day of the lamb</h3>
+   <p>The Law said to choose the Passover lamb "on the tenth day of this month" (<a class="cite" data-src="exod" data-line="385" data-k="On the tenth day">Exodus 12:3</a>). The <i>Treasury of Scripture Knowledge</i> sets the days of this arrival and entry (John 12:1, 12) beside that verse (<a class="cite" data-src="exod" data-line="1894" data-k="Joh 12:1,12">TSK</a>). Counting back from a Friday Passover on the 14th of Nisan, the Jewish month, Sunday is the 9th and Monday the 10th. Luke does not mention it. <span class="flag">The count is mine</span></p></div>
+ </div>
+ <h3>Daniel's timetable: one conservative view</h3>
+ <p>Daniel 9:25 counts "seven weeks and sixty-two weeks" from a command to rebuild Jerusalem "to the Anointed One, the prince" (<a class="cite" data-src="dan" data-line="788" data-k="Daniel 9:21-27">Daniel 9</a>). Each "week" is seven years (<a class="cite" data-src="dan" data-line="903" data-k="Seventy sevens">JFB</a>), so 69 weeks are 483 years. These readers agree that it points to Jesus. They count differently.</p>
+ <div class="cards views" id="daniel"></div>
+ <p style="margin-top:1em"><b>What can be said.</b> Luke does not cite Daniel here. The AD 33 count is the view this project follows for the year of the cross. It depends on which decree starts the count, how long a "year" is, and whether the count ends at the entry or at the cross a few days later.</p>
+</div></section>
+
+<section id="culture" class="band"><div class="wrap">
+ <h2>An unused colt and a carpet of cloaks: the signs said "king"</h2>
+ <div class="two">
+  <div><h3>An animal nobody had used</h3>
+   <p>Animals set apart for God were to be unused. The red heifer must be one "which was never yoked" (<a class="cite" data-src="num" data-line="705" data-k="Numbers 19:2">Numbers 19:2</a>). Plummer: the colt told the disciples that this was "no ordinary journey... but a royal progress." He compares the birth from a virgin and "the burial in a new tomb" (<a class="cite" data-src="plummer" data-line="33465" data-k="no ordinary journey">Plummer</a>). Luke describes that tomb in much the same way: "where no one had ever been laid" (<a class="cite" data-src="web" data-line="1165">23:53</a>).</p>
+   <h3>Cloaks on the road</h3>
+   <p>When Jehu was made king, his officers put their cloaks under him and said, "Jehu is king" (<a class="cite" data-src="kgs2" data-line="1137" data-k="2 Kings 9:13">2 Kings 9:13</a>). Clarke: "As we put our garments under his feet, so we place every thing under his authority" (<a class="cite" data-src="kgs2" data-line="1181" data-k="As we put our garments">Clarke</a>). It was still done in 1834, for a British consul visiting Jerusalem (<a class="cite" data-src="farrar" data-line="18066" data-k="consul at">Farrar</a>).</p></div>
+  <div><h3>The pilgrims' song</h3>
+   <p>Psalms 113–118, the Hallel ("praise"), were sung at Passover and the other great feasts. At the Temple the people joined in on "Save now," "send now prosperity," and "Blessed be He that cometh in the name of Jehovah" (<a class="cite" data-src="etemple" data-line="6048" data-k="till they came to Psalm 118">Edersheim</a>). By Jewish tradition Jerusalem also sang these verses to greet arriving pilgrims (<a class="cite" data-src="elt" data-line="55388" data-k="chanted antiphonally">Edersheim</a>). Any pilgrim might hear it. Now it was "offered to Christ alone" (<a class="cite" data-src="elt" data-line="55538" data-k="as being offered to">Edersheim</a>), and in Luke it has a new word: <i>King</i>.</p>
+   <h3>No Hosanna, no palms</h3>
+   <p><i>Hosanna</i> is Hebrew for "save now" (<a class="cite" data-src="ps" data-line="3995" data-k="save now">Psalm 118:25</a>). Godet: "his readers of Gentile origin would not have understood" it (<a class="cite" data-src="godet2" data-line="10992" data-k="readers of Gentile origin">Godet</a>). Plummer: Luke gives "glory" instead, "more intelligible to Gentiles" (<a class="cite" data-src="plummer" data-line="33590" data-k="more intelligible to Gentiles">Plummer</a>). The palms are in John. No source here gives a firm reason why Luke leaves the branches out; Bruce guesses he thought they would get in the way (<a class="cite" data-src="bruce" data-line="21723" data-k="no mention">Bruce</a>).</p></div>
+ </div>
+ <h3>Was a donkey humble or royal?</h3>
+ <div class="cards views" id="donkey"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> Zechariah says both: he is "your King," and he is "lowly." The next verse takes away the war horse and the battle bow (<a class="cite" data-src="zech" data-line="118" data-k="I will cut off the chariot">Zechariah 9:10, in Henry</a>). A donkey was respectable, but it was not what a conqueror rode.</p>
+</div></section>
+
+<section id="geography" class="band"><div class="wrap">
+ <h2>From the east, Jerusalem hides until the last hill</h2>
+ <div class="two">
+  <div><svg class="map" id="map" role="img" aria-label="Map of Jericho, Bethany, the Mount of Olives and Jerusalem, plotted by latitude and longitude"></svg>
+   <p class="src">Places are plotted to scale by latitude and longitude. No terrain is drawn, and the dashed line only joins the stops. Coordinates are modern map values. <span class="flag">Not from the archive</span> Bethphage is not plotted: "The site is not identified" (<a class="cite" data-src="farrar" data-line="17991" data-k="The site is not identified">Farrar</a>).</p></div>
+  <div><div class="scrollx"><table class="stack"><thead><tr><th>Place</th><th>Role in the scene</th></tr></thead><tbody id="places"></tbody></table></div></div>
+ </div>
+ <div class="two" style="margin-top:20px">
+  <div><h3>The sudden view</h3>
+   <p>From the west, north or south, a pilgrim saw the city slowly grow nearer. "It was far otherwise from the east." A turn in the road, and it "would burst upon them suddenly" (<a class="cite" data-src="etemple" data-line="370" data-k="far otherwise from the east">Edersheim</a>). That is where Luke puts the shout (<a class="cite" data-src="farrar" data-line="18069" data-k="at the spot where">Farrar</a>).</p></div>
+  <div><h3>What could they see?</h3>
+   <p>Plummer and Edersheim: only the southeast corner, the "City of David," with the Temple still hidden by the slope (<a class="cite" data-src="plummer" data-line="33545" data-k="at the top of this descent">Plummer</a>; <a class="cite" data-src="elt" data-line="55351" data-k="the first view is caught of">Edersheim</a>). Godet thinks they saw the Temple itself (<a class="cite" data-src="godet2" data-line="10953" data-k="especially of the temple">Godet</a>). Then the road dips, and the whole city opens from a rocky ledge farther on (<a class="cite" data-src="elt" data-line="55418" data-k="a ledge of smooth rock">Edersheim</a>). That is Scene 69.</p></div>
+ </div>
+</div></section>
+
+<section id="songs" class="band"><div class="wrap">
+ <h2>Angels sang of peace on earth; now earth sings of peace in heaven</h2>
+ <div class="scrollx"><table class="stack songs">
+  <thead><tr><th></th><th>The angels, 2:13–14</th><th>The disciples, 19:37–38</th></tr></thead>
+  <tbody>
+   <tr><td>Who sings</td><td>"a multitude of the heavenly army"</td><td>"the whole multitude of the disciples"</td></tr>
+   <tr><td>What they do</td><td>"praising God"</td><td>"praise God with a loud voice"</td></tr>
+   <tr><td>Glory</td><td>"in the highest"</td><td>"in the highest"</td></tr>
+   <tr><td>Peace</td><td><mark class="ot">"on earth"</mark></td><td><mark class="ot">"in heaven"</mark></td></tr>
+   <tr><td>When</td><td>He has come into the world</td><td>He is about to leave it</td></tr>
+  </tbody>
+ </table></div>
+ <p class="src"><a class="cite" data-src="web" data-line="100-L101">Luke 2:13–14</a> · <a class="cite" data-src="web" data-line="933-L934">Luke 19:37–38</a>. The likeness is noted by <a class="cite" data-src="rwp" data-line="10685" data-k="This language">Robertson</a>, <a class="cite" data-src="bruce" data-line="21817" data-k="recall the">Bruce</a> and <a class="cite" data-src="barnes" data-line="6521" data-k="peace in heaven">Barnes</a>. The table is mine.</p>
+ <p>Bede: "When He is born into the world, the heavenly hosts sing; when He is about to return to heaven, men send back their note of praise" (<a class="cite" data-src="catena" data-line="6879" data-k="the heavenly hosts sing">Bede</a>).</p>
+ <h3>Why peace <i>in heaven</i>?</h3>
+ <div class="cards" id="peace"></div>
+</div></section>
+
+<section id="theology" class="band"><div class="wrap">
+ <h2>What the scene teaches</h2>
+ <ol class="big" id="theo"></ol>
+ <h3>How did he know about the colt?</h3>
+ <div class="cards views" id="knew"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> Luke stresses that all was "just as he had told them," and repeats the pattern with the upper room (<a class="cite" data-src="web" data-line="1051">22:13</a>). He tells it as a sign, whatever the means.</p>
+ <h3>What are the crying stones?</h3>
+ <div class="cards views" id="stones"></div>
+ <p style="margin-top:1em"><b>Which the evidence favors.</b> The proverb is the plain sense: this praise is so fitting that it must come from somewhere. The others are applications.</p>
+</div></section>
+
+<section id="questions" class="band"><div class="wrap">
+ <h2>Questions a player might ask</h2>
+ <div id="qa"></div>
+</div></section>
+
+<section id="prophecy" class="band"><div class="wrap">
+ <h2>Zechariah's king arrives, and a psalm finds the one it was waiting for</h2>
+ <div class="ledger">
+  <div class="end"><span class="r">Zechariah 9:9 · about 520–480 BC</span><q>Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey.</q></div>
+  <div class="mid"><div class="arrow">→</div>Luke shows it without quoting it. Matthew and John quote it.</div>
+  <div class="end"><span class="r">Luke 19:35, 38</span><q>They threw their cloaks on the colt and sat Jesus on them." ... "Blessed is the King who comes!</q></div>
+ </div>
+ <p><a class="cite" data-src="zech" data-line="96" data-k="Zechariah 9:9">Zechariah 9:9</a>; <a class="cite" data-src="plummer" data-line="33490" data-k="as writing for">Plummer</a>. "With singular unanimity the Talmud and the ancient Rabbinic authorities have applied this prophecy to the Christ" (<a class="cite" data-src="elt" data-line="55480" data-k="with singular unanimity">Edersheim</a>).</p>
+ <div class="ledger">
+  <div class="end"><span class="r">Psalm 118:26</span><q>Blessed is he who comes in Yahweh's name!</q></div>
+  <div class="mid"><div class="arrow">→</div>The pilgrims' welcome, with one word added</div>
+  <div class="end"><span class="r">Luke 19:38</span><q>Blessed is <mark class="ot">the King</mark> who comes in the name of the Lord!</q></div>
+ </div>
+ <p><a class="cite" data-src="ps" data-line="3956" data-k="Psalm 118:26">Psalm 118:26</a>. Godet says people already applied this line to the Messiah (<a class="cite" data-src="godet2" data-line="10982" data-k="The people were accustomed">Godet</a>). Four verses earlier the same psalm has "the stone which the builders rejected," which Jesus will quote in the Temple (<a class="cite" data-src="web" data-line="964">20:17</a>).</p>
+ <h3>Is the promise of 13:35 now kept?</h3>
+ <p>Jesus had told Jerusalem, "you will not see me until you say, 'Blessed is he who comes in the name of the Lord!'" (<a class="cite" data-src="web" data-line="700">13:35</a>). Scene 52 called this only partly fulfilled at the entry.</p>
+ <div class="cards views" id="kept"></div>
+ <p style="margin-top:1em"><b>What the text supports: partly.</b> The words are said, as he comes. But "the whole multitude of the disciples" says them, outside the walls. The Pharisees ask for silence, and Jesus then tells the city, "you didn't know the time of your visitation" (<a class="cite" data-src="web" data-line="940">19:44</a>). The "you" of 13:35 was Jerusalem, and Jerusalem has not said it yet. <span class="flag">The argument is mine</span></p>
+ <h3>All the Old Testament connections</h3>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Luke</th><th>Old Testament</th><th>Link</th><th>Kind</th></tr></thead>
+  <tbody id="callbacks"></tbody>
+ </table></div>
+ <p class="src">Predictions made here: the colt will be found tied, never ridden, and one answer will release it (<a class="cite" data-src="web" data-line="926-L927">19:30–31</a>); fulfilled at once (<a class="cite" data-src="web" data-line="928-L930">19:32–34</a>).</p>
+</div></section>
+
+<section id="takeaways" class="band"><div class="wrap">
+ <h2>What the player should come away with</h2>
+ <ol class="big">
+  <li>Jesus planned this. He sent for the colt and accepted the title King, after long avoiding public honor.</li>
+  <li>Zechariah had written that the king would come "lowly, and riding on a donkey." Luke shows it and leaves us to notice.</li>
+  <li>The details speak the language of kings: an animal no one had used, cloaks on the ground, a ride like Solomon's.</li>
+  <li>It was not a conqueror's parade. The king of peace rode a borrowed colt toward his own death.</li>
+  <li>The disciples sang a Passover pilgrim song, Psalm 118, and added one word: King.</li>
+  <li>At his birth angels sang of peace on earth. Here people on earth sing of peace in heaven.</li>
+  <li>Some Pharisees wanted silence. Jesus said the stones would shout if the people did not.</li>
+  <li>The welcome is real but incomplete. His disciples say "Blessed"; the city has yet to say it.</li>
+ </ol>
+</div></section>
+
+<section id="game" class="band"><div class="wrap">
+ <h2>Ideas for the game</h2>
+ <p>These are only seeds; no design decisions are made here.</p>
+ <div class="cards" id="ideas"></div>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+ <h2>Sources</h2>
+ <div class="scrollx"><table class="stack">
+  <thead><tr><th>Source</th><th>Archive file</th><th>Used for</th></tr></thead>
+  <tbody id="srcs"></tbody>
+ </table></div>
+ <h3>Still to check</h3>
+ <ul>
+  <li><b>Check against IVP:</b> Bock and Keener on Luke 19:28–40, especially the custom of requisitioning animals (which I did not find in the archive); a ruler's formal arrival at a city; how messianic the entry looked to onlookers; the site of Bethphage; the size of Passover crowds; Sunday or Monday; the stones saying.</li>
+  <li><b>From my own knowledge, not the archive:</b> Hoehner's day-count, its dates and weekday; the low modern estimates for Passover crowds; John's title "King of Israel"; the years of Cestius and the Egyptian; the map coordinates and the side view of the road; the observations flagged as mine.</li>
+  <li><b>Not verified:</b> Evidence Unseen's verse-by-verse commentaries on Luke and Daniel are for members only and could not be read. The pages I could read date the Messiah's death, not the entry, and do not show the arithmetic.</li>
+ </ul>
+ <p>Full research notes, with every claim linked to its source: <a href="68-triumphal-entry.md">Scene 68 notes</a>.</p>
+</div></section>
+
+</main>
+
+<footer class="band"><div class="wrap">The Book of Luke: scene study 68. The Bible text is the World English Bible and the King James Version, both public domain.</div></footer>
+
+<script src="assets/scene.js"></script>
+<script>
+{
+const c = Scene.cite;
+const $ = Scene.$;
+
+// ---------- Centerpiece: a side view of the road (schematic, not to scale; west is left) ----------
+const pts = s => s.split(" ").map(p => p.split(",").map(Number));
+const GROUND = "0,156 94,156 96,148 126,148 129,158 146,232 178,180 198,190 278,104 326,136 372,164 460,240";
+const G = pts(GROUND);
+const gy = x => { for (let i = 1; i < G.length; i++) if (x <= G[i][0]) { const a = G[i - 1], b = G[i]; return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); } return 240; };
+const STONES = [182, 192, 206, 218, 230, 242, 255];
+const CLOAKS = [318, 306, 294, 284, 270, 260, 246];
+// Per moment: Jesus' x, riding?, where the two disciples are, crowd size, cloaks shown, note
+const M = [
+ {x:424, ride:0, two:0, n:5, cl:0, note:"The climb from Jericho"},
+ {x:372, ride:0, two:348, n:6, cl:0, note:"Near Bethany: two are sent ahead"},
+ {x:372, ride:0, two:334, n:6, cl:0, note:"The village opposite, perhaps Bethphage"},
+ {x:346, ride:1, two:0, n:7, cl:0, note:"The colt is brought to him"},
+ {x:306, ride:1, two:0, n:10, cl:3, note:"Up the last slope, over the cloaks"},
+ {x:262, ride:1, two:0, n:14, cl:6, note:"Over the ridge: the first sight of the city"},
+ {x:248, ride:1, two:0, n:15, cl:7, note:"The descent of the Mount of Olives"},
+ {x:240, ride:1, two:0, n:15, cl:7, note:"A complaint from inside the crowd"},
+ {x:240, ride:1, two:0, n:15, cl:7, note:"The slope is full of stones"}
+];
+let h = `<text class="mut" x="452" y="14" text-anchor="end">Side view, looking north; not to scale</text>`;
+h += `<path class="hill" d="M${G.map(p => p.join(",")).join(" L")} L460,270 L0,270 Z"/>`;
+h += `<g class="city" id="city">` + pts("8,26 24,34 40,22 54,40 70,28 83,20").map((b, i) => `<rect class="bld" x="${b[0]}" y="${156 - b[1]}" width="13" height="${b[1]}"/>`).join("") + `</g>`;
+h += `<g class="temple"><rect class="bld" x="102" y="120" width="18" height="28"/><rect class="bld" x="97" y="138" width="28" height="10"/></g>`;
+h += `<text class="b" x="50" y="108" text-anchor="middle">Jerusalem</text><text x="111" y="92" text-anchor="middle">Temple</text><line x1="111" y1="96" x2="111" y2="116" stroke="currentColor" opacity=".4"/>`;
+h += `<text x="146" y="250" text-anchor="middle">Kidron</text>`;
+h += pts("289,0 299,0 338,0 347,0 384,0").map(t => `<circle class="tree" cx="${t[0]}" cy="${gy(t[0]) - 8}" r="6"/>`).join("");
+h += `<text class="b" x="278" y="54" text-anchor="middle">Mount of Olives</text>`;
+h += `<text x="310" y="175" text-anchor="middle">Bethphage?</text><text x="362" y="204" text-anchor="middle">Bethany</text><text x="454" y="262" text-anchor="end">Jericho →</text>`;
+h += `<text class="mut" x="172" y="176" text-anchor="end">ledge</text>`;
+h += `<path class="road" d="M460,240 L372,164 L326,136 L278,104 L198,190 L178,180"/>`;
+h += `<line class="sight" id="sight" x1="256" y1="100" x2="90" y2="140"/>`;
+h += STONES.map((x, i) => `<polygon class="stone" points="${x - 5},${gy(x) + 14} ${x - 2},${gy(x) + 7} ${x + 4},${gy(x) + 8} ${x + 6},${gy(x) + 14}"/>`).join("");
+h += `<g id="move"></g><text class="b" id="note" x="10" y="286"></text>`;
+$("pic").innerHTML = h;
+
+function draw(i) {
+ const m = M[i]; let s = "";
+ CLOAKS.slice(0, m.cl).forEach((x, j) => { s += `<line class="cloak" x1="${x - 3}" y1="${gy(x - 3)}" x2="${x + 3}" y2="${gy(x + 3)}" stroke="var(--c${j % 4 + 1})"/>`; });
+ for (let k = 0; k < m.n; k++) { const x = m.x + 15 + k * 7; if (x < 458) s += `<circle class="crowd" cx="${x}" cy="${gy(x) - 5 - (k % 2) * 6}" r="3.4"/>`; }
+ if (m.two) s += `<circle class="two" cx="${m.two}" cy="${gy(m.two) - 6}" r="4.2"/><circle class="two" cx="${m.two + 9}" cy="${gy(m.two + 9) - 6}" r="4.2"/>`;
+ if (i === 2) s += colt(320);
+ if (i >= 7) s += [262, 272, 283].map(x => `<circle class="phar" cx="${x}" cy="${gy(x) - 20}" r="4.4"/>`).join("");
+ if (m.ride) s += colt(m.x);
+ s += `<circle class="lord" cx="${m.x}" cy="${gy(m.x) - (m.ride ? 21 : 8)}" r="6"/>`;
+ if (i === 5 || i === 6) s += pts("-14,-34 -5,-39 5,-39 14,-34").map(r => `<line class="ray" x1="${m.x + r[0]}" y1="${gy(m.x) + r[1]}" x2="${m.x + r[0] * 1.5}" y2="${gy(m.x) + r[1] - 7}"/>`).join("");
+ if (i === 8) s += STONES.map(x => `<line class="ray" x1="${x - 3}" y1="${gy(x) + 3}" x2="${x - 6}" y2="${gy(x) - 5}"/><line class="ray" x1="${x + 1}" y1="${gy(x) + 2}" x2="${x + 1}" y2="${gy(x) - 7}"/>`).join("");
+ $("move").innerHTML = s;
+ $("note").textContent = m.note;
+ $("city").classList.toggle("seen", i >= 5);
+ $("sight").classList.toggle("on", i === 5);
+ document.querySelectorAll("#pic .stone").forEach(e => e.classList.toggle("on", i === 8));
+ document.querySelectorAll("#chips button").forEach(b => { const on = +b.dataset.s === i; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+}
+function colt(x) { const y = gy(x); return `<g class="colt"><ellipse cx="${x}" cy="${y - 10}" rx="9" ry="4"/><line x1="${x - 6}" y1="${y - 8}" x2="${x - 6}" y2="${y - 1}"/><line x1="${x + 6}" y1="${y - 8}" x2="${x + 6}" y2="${y - 1}"/><line x1="${x - 8}" y1="${y - 11}" x2="${x - 13}" y2="${y - 18}"/></g>`; }
+
+$("chips").innerHTML = [
+ ["Never used: Num 19:2", 1], ["The king's colt: Zech 9:9", 3], ["Cloaks for a king: 2 Kgs 9:13", 4], ["He who comes: Ps 118:26", 5], ["The angels' song: Luke 2:14", 6], ["Stones: Hab 2:11", 8]
+].map(v => `<button type="button" data-s="${v[1]}">${v[0]}</button>`).join("");
+
+const steps = Scene.stepper("steps", [
+ {t:"Verse 28", h:"“He went on ahead”", p:"The last climb, up the desert road from Jericho. Jesus walks in front, on the road to his own death. Henry: “He was the foremost of the company, as if he longed to be upon the spot.”", s:"" + c("Henry","henry","2617","foremost of the company") + " · " + c("Smith on the road","smith","12028","more hot and heavy") + ""},
+ {t:"Verses 29–31", h:"Two are sent for a colt “which no man has ever sat upon”", p:"He tells them where it is, what they will be asked and what to say. The red heifer of the Law also had to be “never yoked.” An unused animal is for sacred use, and for this royal ride.", s:"" + c("Numbers 19:2","num","705","Numbers 19:2") + " · " + c("Plummer","plummer","33465","no ordinary journey") + " · " + c("Farrar","farrar","18018","adapted for a sacred use") + ""},
+ {t:"Verses 32–34", h:"“The Lord needs it”", p:"They find it “just as he had told them.” The owners ask the expected question and get the answer they were given. In Greek, “owners” and “Lord” are the same word.", s:"" + c("Robertson","rwp","10635","The same word") + " · " + c("Luke 19:32","web","928","") + ""},
+ {t:"Verse 35", h:"They set Jesus on the colt", p:"Their own cloaks are the saddle. Zechariah had said the king would come “lowly, and riding on a donkey, even on a colt.” A thousand years before, David had his son Solomon set on the royal mule and led to be crowned.", s:"" + c("Zechariah 9:9","zech","96","Zechariah 9:9") + " · " + c("1 Kings 1","kgs1","15","1 Kings 1:33-40") + " · " + c("Plummer","plummer","33521","Lk. alone tells us") + ""},
+ {t:"Verse 36", h:"Cloaks on the road", p:"They keep spreading them as he rides. Jehu's officers did the same when they made him king. It says: we put ourselves under your rule.", s:"" + c("2 Kings 9:13","kgs2","1137","2 Kings 9:13") + " · " + c("Clarke","kgs2","1181","As we put our garments") + " · " + c("Robertson","rwp","10650","continued spreading") + ""},
+ {t:"Verses 37–38", h:"“Blessed is the King who comes!”", p:"The road tops the ridge, and the corner of the city called the City of David comes into view. The whole crowd of disciples breaks into Psalm 118, the pilgrims' welcome, with “the King” added.", s:"" + c("Psalm 118:26","ps","3956","Psalm 118:26") + " · " + c("Plummer","plummer","33545","at the top of this descent") + " · " + c("Edersheim","elt","55351","the first view is caught of") + ""},
+ {t:"Verse 38", h:"“Peace in heaven, and glory in the highest!”", p:"At his birth a multitude of angels sang of glory in the highest and peace on earth. Now a multitude on earth answers with peace in heaven. Only Luke has this line.", s:"" + c("Luke 2:14","web","101","") + " · " + c("Bede","catena","6879","the heavenly hosts sing") + " · " + c("Robertson","rwp","10685","This language") + ""},
+ {t:"Verse 39", h:"“Teacher, rebuke your disciples!”", p:"Some Pharisees in the crowd want it stopped. The disciples say King; they say Teacher. They fear trouble with Rome, and cannot quiet the crowd themselves.", s:"" + c("Plummer","plummer","33639","they feared a") + " · " + c("Plummer","plummer","33643","no more than a") + ""},
+ {t:"Verse 40", h:"“The stones would cry out”", p:"A proverb: this welcome cannot be held back. It may also echo Habakkuk, where the stones of a house built by robbery cry out against its owner. Here they would cry out in praise.", s:"" + c("Habakkuk 2:11","hab","16","Habakkuk 2:11") + " · " + c("Robertson","rwp","10712","A proverb for the impossible") + " · " + c("Farrar","farrar","18084","There seems to be an") + ""}
+], i => draw(i), {unit:"Moment", next:"Next moment"});
+document.querySelectorAll("#chips button").forEach(b => b.addEventListener("click", () => steps.show(+b.dataset.s)));
+
+// ---------- Words ----------
+Scene.rows("words", [
+ ["28", "“he went on ahead”", "<i>eporeueto emprosthen</i>", "Probably “in front of the disciples,” as in Mark 10:32. " + c("Plummer","plummer","33358","in front of the") + ". Bruce reads “forwards.” " + c("Bruce","bruce","21676","not before them") + ""],
+ ["29", "“Bethphage”", "<i>Bēthphagē</i>", "Probably “House of unripe figs.” The WEB spells it “Bethsphage,” as the Majority Text does. " + c("Plummer","plummer","33408","House of unripe figs") + ""],
+ ["30", "“a colt”", "<i>pōlon</i>", "A young animal. Luke does not say what kind; Matthew and John show it is a donkey. " + c("Plummer","plummer","33491","Zech. ix. 9") + ""],
+ ["35", "“sat Jesus on”", "<i>epebibasan</i>", "“To cause to mount.” Luke also uses it of the Good Samaritan and the wounded man (10:34). " + c("Robertson","rwp","10645","to cause to mount") + ""],
+ ["36", "“they spread”", "<i>hypestrōnnyon</i>", "They kept on spreading as he rode. Only here in the New Testament. " + c("Robertson","rwp","10650","continued spreading") + ""],
+ ["37", "“the whole multitude of the disciples”", "<i>hapan to plēthos tōn mathētōn</i>", "Not only the Twelve, “but abundance more.” " + c("Henry","henry","2629","abundance more") + ""],
+ ["37", "“mighty works”", "<i>dynameōn</i>", "Miracles: the blind man near Jericho and Lazarus above all. " + c("Plummer","plummer","33579","The healing of Bartim") + ""],
+ ["38", "“the King who comes”", "<i>ho erchomenos basileus</i>", "“The coming king” was a way of speaking of the Messiah. " + c("Robertson","rwp","10681","expressed the hope") + ""],
+ ["39", "“Teacher”", "<i>didaskale</i>", "Perhaps “no more than a teacher.” " + c("Plummer","plummer","33643","no more than a") + ""],
+ ["40", "“the stones would cry out”", "<i>hoi lithoi kekraxontai</i>", "“A proverb for the impossible happening.” " + c("Robertson","rwp","10712","A proverb for the impossible") + ""]
+]);
+
+// ---------- Views ----------
+const views = (id, list) => { $(id).innerHTML = list.map(v => `<div class="card" style="--k:${v[0]}"><span class="tag">${v[1]}</span><h3>${v[2]}</h3><p>${v[3]}</p><p class="src">${v[4]}</p></div>`).join(""); };
+views("daniel", [
+ ["var(--c1)", "Evidence Unseen; Hoehner", "444 BC to AD 33", "Evidence Unseen starts from the decree given to Nehemiah in 444 BC and says Daniel predicted that the Messiah would be killed in AD 33. It lists Hoehner for further reading. He uses 360-day years and reaches 30 March AD 33, a Monday, as the day of the entry, with the cross that Friday. <span class='flag'>Hoehner's figures are from my own knowledge</span>", "<a href='https://evidenceunseen.com/apologetics/predictive-prophecy/jesus-and-messianic-prophecy' target='_blank' rel='noopener'>Evidence Unseen on prophecy</a> · <a href='https://evidenceunseen.com/bible-difficulties-2/ot-difficulties/ezra-job/introduction-to-ezra-and-nehemiah' target='_blank' rel='noopener'>on Nehemiah's decree</a>"],
+ ["var(--c2)", "Tregelles, reported by JFB", "“The Prince” is this ride", "The title “the Prince” in Daniel 9:25 refers “to the time of His entering Jerusalem on an ass's colt, His only appearance as a king.”", "" + c("JFB on Daniel","dan","933","entering Jerusalem on an ass") + ""],
+ ["var(--c3)", "Clarke", "From Ezra's commission to the cross", "He counts all 490 years, from Artaxerxes' commission to Ezra to the Passover when Jesus died.", "" + c("Clarke on Daniel","dan","999","Most learned men agree") + ""],
+ ["var(--c4)", "Henry", "From Cyrus, without pressing the sum", "He leans to Cyrus's decree. Even where the sum is doubtful, people “were directed about what time to expect him.”", "" + c("Henry on Daniel","dan","853","edict of Cyrus") + " · " + c("Henry on Daniel","dan","855","about what time to expect him") + ""]
+]);
+views("donkey", [
+ ["var(--c2)", "Henry; Calvin", "Humble, even poor", "“Not upon a stately horse, or in a chariot, as great men used to ride.” The borrowed animal and makeshift saddle were a “mark of mean and disgraceful poverty.”", "" + c("Henry","zech","124","not upon a stately horse") + " · " + c("Calvin","calvin2","18289","want of a saddle") + ""],
+ ["var(--c1)", "JFB; Farrar; Godet", "Respectable, and a sign of peace", "“Not a despised animal, as with us... princes in the East rode on asses.” The horse “is the emblem of war.”", "" + c("JFB","zech","144","not a despised animal") + " · " + c("Farrar","farrar","18050","The ass in the East") + " · " + c("Godet","godet2","10916","peaceful beast") + ""],
+ ["var(--c3)", "Clarke", "Obedient", "God had told Israel's kings not to multiply horses. This king keeps the Law.", "" + c("Clarke","zech","166","not to multiply horses") + ""]
+]);
+views("knew", [
+ ["var(--c1)", "Calvin; Chrysostom; Titus of Bostra", "He knew as God knows", "“Both to know absent matters, and to bend the hearts of men to compliance, belonged to God alone.”", "" + c("Calvin","calvin2","18351","he proved his Divinity") + " · " + c("Chrysostom","catena","6831","He foretold to them") + ""],
+ ["var(--c3)", "Plummer", "Perhaps arranged, more likely foreseen", "A plan made beforehand “is possible.” But “the impression produced by the narratives is that the knowledge is supernatural.”", "" + c("Plummer","plummer","33477","previously arranged") + " · " + c("Plummer","plummer","33479","impression produced") + ""],
+ ["var(--c4)", "Edersheim; Godet", "The owners' consent needs no miracle", "News of Jesus had spread, and the owners understood what was happening. Godet thinks Jesus probably knew them, and still calls the foresight supernatural.", "" + c("Edersheim","elt","55268","In explanation of this") + " · " + c("Godet","godet2","10932","It is probable") + ""]
+]);
+views("stones", [
+ ["var(--c1)", "Barnes; Robertson; Plummer; Godet; Bruce", "A proverb", "“The impossible will happen rather than the Messianic kingdom fail of recognition.”", "" + c("Bruce","bruce","21849","the impossible will happen") + " · " + c("Barnes","barnes","6525","strong proverbial language") + ""],
+ ["var(--c2)", "Henry; Bede", "It came true at the cross", "When the disciples fell silent, “the earth did quake and the rocks rent” (Matthew 27:51).", "" + c("Henry","henry","2633","literally fulfilled") + " · " + c("Bede","catena","6889","the stones and rocks sang forth") + ""],
+ ["var(--c3)", "Edersheim", "It came true in the ruins", "“The very stones of Jerusalem's ruin and desolateness have cried out.” Godet calls this reading “far-fetched.”", "" + c("Edersheim","elt","55410","the very") + " · " + c("Godet","godet2","11019","far-fetched") + ""],
+ ["var(--c4)", "Origen; Ambrose", "Living stones", "God can raise up children to Abraham from stones (3:8). When some fall silent, others will speak.", "" + c("Origen","catena","6893","the stones cry out") + " · " + c("Ambrose","catena","6891","the living stones") + ""]
+]);
+views("kept", [
+ ["var(--c1)", "The project's index; Cyril; Paulus and Wieseler", "Yes, here", "The crowd says the very words as he comes.", "" + c("Cyril","catena","5469","Osanna to the Son of David") + " · " + c("Godet's report","godet2","6398","Paulus") + ""],
+ ["var(--c3)", "JFB; Edersheim", "Begun here, completed later", "The nation “shall then universally” say “what some of them said then.” Edersheim looks for “a better Hosanna.”", "" + c("JFB on Zechariah","zech","148","what some of them said then") + " · " + c("Edersheim","elt","57461","better Hosanna") + ""],
+ ["var(--c4)", "Plummer; Godet; Farrar", "Not here", "The entry as the fulfillment “is quite inadequate.” They look to Israel's future turning to Christ.", "" + c("Plummer","plummer","27796","quite inadequate") + " · " + c("Godet","godet2","6416","cry of penitent") + " · " + c("Farrar","farrar","14694","final penitence of Israel") + ""]
+]);
+
+Scene.cards("peace", [
+ ["God is reconciled to us", "Calvin: wretched souls find rest only “by God reconciling himself to them out of heaven.” Theophylact: “the ancient warfare, wherein we were at enmity against God, has ceased.” " + c("Calvin","calvin2","18468","peace in heaven") + " · " + c("Theophylact","catena","6881","the ancient warfare") + " · " + c("Godet","godet2","10990","that of the reconciliation") + ""],
+ ["Heaven and earth share the joy", "Henry: as the angels “rejoice in the peace on earth, so we rejoice in the peace in heaven.” " + c("Henry","henry","2629","rejoice in the peace in heaven") + ""],
+ ["Peace made ready", "Plummer's second choice: “peace is now prepared for man in the heavenly Kingdom.” " + c("Plummer","plummer","33596","peace is now prepared") + ""]
+]);
+
+// ---------- Map ----------
+Scene.map("map", [
+ {n:"Jericho", lon:35.435, lat:31.852, r:"Where the climb began. Pilgrims from Galilee and Perea used this road; Smith calls it the path Jesus took “when He set His face steadfastly towards Jerusalem.” " + c("Smith","smith","12022","usual pilgrim route") + "", o:[-10,-10,"end"]},
+ {n:"Bethany", lon:35.256, lat:31.771, r:"On the southeast slope, “about 2 miles east of Jerusalem.” Home of Lazarus. Luke's Gospel ends near here, with the Ascension (24:50–51). " + c("Easton","easton","2227","south-eastern slope") + " · " + c("24:50","web","1221","") + "", o:[10,14,"start"]},
+ {n:"Mount of Olives", lon:35.245, lat:31.778, r:"The ridge between the city and the desert, “about 200 feet above the level of the city.” From its top the road drops toward the Kidron valley. " + c("Easton","easton","13200","about 200 feet") + " · " + c("Josephus","war","9085","six furlongs") + "", o:[-8,-16,"start"]},
+ {n:"Jerusalem", lon:35.2345, lat:31.778, r:"The goal since 9:51, seen here for the first time on this journey. " + c("9:51","web","487","") + "", o:[-2,26,"middle"]}
+], {route:["Jericho","Bethany","Mount of Olives","Jerusalem"]}, "places");
+$("places").insertAdjacentHTML("beforeend", "<tr><td><b>Bethphage</b> (site unknown)</td><td>A village, or a whole district counted as part of Jerusalem for the feasts, or both. The Talmud praised it and Bethany for “their hospitality towards the festive pilgrims.” " + c("Plummer","plummer","33411","not a village, but a whole district") + " · " + c("Edersheim","elt","55229","Perhaps the") + " · " + c("Edersheim","esocial","1311","Bethphage and Bethany") + "</td></tr>");
+
+// ---------- Theology, questions, callbacks ----------
+Scene.points("theo", [
+ ["He is King, and he says so.", "Why only now? Calvin: “because he is not far from the end of his course” (" + c("Calvin","calvin2","18279","for why did he hitherto refrain") + "). Edersheim: it was “not only a public assertion of His Messiahship, but a claim to its national acknowledgment” (" + c("Edersheim","elt","55459","a public assertion") + ")."],
+ ["He chooses what kind of king.", "Bede: not “as one who exacts tribute, or arms His forces with the sword” (" + c("Bede","catena","6879","one who exacts tribute") + "). Edersheim: he came in this manner “because He was such a King” (" + c("Edersheim","elt","55216","because He was a King") + ")."],
+ ["He goes willingly.", "He leads the way to his own death. Henry: “Was he so forward to suffer and die for us, and shall we draw back from any service we are capable of doing for him?” (" + c("Henry","henry","2617","so forward to suffer") + ")."],
+ ["True praise can outrun understanding.", "Robertson: their hopes were “now all ablaze with expectation of immediate realization” (" + c("Robertson","rwp","10676","now all ablaze") + "). They praised the mighty works they had seen. Even his own disciples did not understand this day until after the Resurrection (" + c("Edersheim","elt","55542","not till after His") + ")."],
+ ["He will not silence them.", "Earlier he stopped demons from naming him, and told the disciples to tell no one he was the Christ (" + c("4:41","web","224","") + "; " + c("9:21","web","457","") + "). Now, asked to rebuke his disciples, he refuses. Cyril: “the Lord forbade not them that glorified Him as God” (" + c("Cyril","catena","6885","forbade not them") + ")."]
+]);
+
+Scene.qa("qa", [
+ ["Were the disciples stealing the colt?", "No. They asked openly, gave the reason, and the owners let it go. Henry adds that Christ's claim on everything comes before any owner's.", "" + c("Henry","henry","2621","prior and superior") + "; " + c("Edersheim","elt","55294","owners of the ass and colt would") + ""],
+ ["One animal or two?", "Luke, Mark and John mention one, the colt he rode. Matthew mentions its mother too. Augustine: there is no conflict when one tells more than another. Godet: with its mother along, an unbroken colt would go more quietly.", "" + c("Augustine","catena","6839","there is no variance") + "; " + c("Godet","godet2","10905","Accompanied by") + ""],
+ ["Why not a horse?", "The horse stood for war. Zechariah's king comes in peace and takes the war horses away.", "" + c("JFB on Zechariah","zech","144","emblem of war") + "; " + c("Godet","godet2","10916","peaceful beast") + ""],
+ ["Why doesn't Luke say this fulfills Zechariah?", "Plummer: Luke and Mark wrote for Gentiles. Matthew and John do quote it.", "" + c("Plummer","plummer","33490","as writing for") + ""],
+ ["Were these the same people who shouted “Crucify him”?", "Luke says the singers were disciples. Many others were visitors to the feast, not residents. Some may have turned, but Luke does not say so.", "" + c("Edersheim","elt","55283","not of citizens") + "; " + c("19:37","web","933","") + ""],
+ ["Why did the Pharisees want them quiet?", "They thought the praise was wrong, and feared it would cause trouble with Rome.", "" + c("Plummer","plummer","33639","they feared a") + "; " + c("Theophylact","catena","6881","imputing the name of King to sedition") + ""],
+ ["Did people mix up Passover with the Feast of Tabernacles?", "Some critics said palms and Hosannas belong to the autumn feast. But the same psalms were sung at Passover, and waving palms “was the welcome of visitors or kings.”", "" + c("Edersheim","elt","55531","waving of the palm-branches") + "; " + c("Plummer","plummer","33604","The supposition that") + ""],
+ ["Did Daniel predict the very day?", "Some conservative scholars think so, counting from 444 BC to AD 33. Others count differently. Luke does not mention it here.", "" + c("Daniel 9","dan","788","Daniel 9:21-27") + "; " + c("JFB","dan","933","entering Jerusalem on an ass") + ""],
+ ["What did the old church writers see in the colt?", "Ambrose and Cyril saw the Gentile nations, untamed until the apostles untied them for Christ. Calvin rejected a form of this reading. It is an application, not something Luke says.", "" + c("Ambrose","catena","6851","whereon yet never man sat") + "; " + c("Cyril","catena","6861","among the Gentile nations") + "; " + c("Calvin","calvin2","18329","Not a whit more admissible") + ""]
+]);
+
+Scene.rows("callbacks", [
+ ["19:30, 35, 38", "Zech 9:9<br><span class='src'>" + c("Zechariah","zech","96","Zechariah 9:9") + "</span>", "The king comes on a donkey's colt. The <i>Treasury</i> links it to 19:34 and 19:38. " + c("TSK","tsk","1793","Zec 9:9") + "", "Fulfillment"],
+ ["19:38", "Ps 118:26<br><span class='src'>" + c("Psalms","ps","3956","Psalm 118:26") + "</span>", "The disciples sing it and add “the King.”", "Quotation; 13:35 partly fulfilled"],
+ ["19:35–38", "1 Kgs 1:33–40<br><span class='src'>" + c("1 Kings","kgs1","15","1 Kings 1:33-40") + "</span>", "Solomon is set on King David's mule and led to his anointing, with joy “so that the earth shook.” It was “a public declaration in his favor as the future king.” Solomon went up to a throne that day; Jesus goes to a cross first. " + c("JFB","kgs1","78","a public declaration") + " · " + c("TSK","kgs1","172","Lu 19:37") + "", "Pattern, type"],
+ ["19:36", "2 Kgs 9:13<br><span class='src'>" + c("2 Kings","kgs2","1137","2 Kings 9:13") + "</span>", "Cloaks spread for King Jehu. " + c("Barnes","barnes","6515","2Kgs 9:13") + " · " + c("Godet","godet2","10936","2 Kings") + "", "Pattern"],
+ ["19:30", "Num 19:2; also Deut 21:3 and 1 Sam 6:7<br><span class='src'>" + c("Numbers","num","705","Numbers 19:2") + "</span>", "Never used, so fit for sacred use. " + c("Plummer","plummer","33466","Deut. xxi. 3") + " · " + c("Farrar","farrar","18019","Num. xix. 2") + "", "Law"],
+ ["19:30", "Gen 49:11<br><span class='src'>" + c("Genesis","gen","3829","Genesis 49:11") + "</span>", "Judah's ruler ties “his donkey's colt to the choice vine.” Justin Martyr made the link in the second century. Luke mentions no vine. " + c("Plummer","plummer","33495","Justin") + "", "Possible allusion"],
+ ["19:29, 37", "Zech 14:4<br><span class='src'>" + c("Zechariah","zech","362","Zechariah 14:4") + "</span>", "“His feet will stand in that day on the Mount of Olives.” JFB: the place of his entry, his agony, his Ascension and his return. The entry itself is not “that day.” " + c("JFB","zech","407","The place of His departure") + " · " + c("TSK","tsk","1775","Zec 14:4") + "", "Allusion"],
+ ["19:40", "Hab 2:11<br><span class='src'>" + c("Habakkuk","hab","16","Habakkuk 2:11") + "</span>", "“The stone will cry out of the wall.” In Habakkuk it accuses; in Luke it would praise. " + c("JFB","hab","59","testify against thee") + " · " + c("Farrar","farrar","18084","There seems to be an") + "", "Allusion"],
+ ["19:37", "2 Sam 15:30<br><span class='src'>" + c("2 Samuel","sam2","286","2 Samuel 15:30-31") + "</span>", "David went up this hill weeping, driven from his city. The Son of David comes down it as king, and weeps. <span class='flag'>My observation</span>", "Pattern; not in the index for this scene"],
+ ["19:37", "Ezek 11:23; 43:2", "The glory of the Lord left the city by the mountain on its east, and came back from the east. JFB sets this beside Zech 14:4 and the entry. " + c("JFB","zech","407","Eze 11:23") + "", "Background; not in the index"],
+ ["19:28–40", "Dan 9:25<br><span class='src'>" + c("Daniel","dan","788","Daniel 9:21-27") + "</span>", "“To the Anointed One, the prince.” One conservative view; see <a href='#day'>What day?</a>", "Indexed at 19:44"]
+]);
+
+Scene.cards("ideas", [
+ ["The last signpost", "The road from Scene 38 ends here. The player crests the ridge and the city appears for the first time."],
+ ["Two sent ahead", "The player is one of the two unnamed disciples and must remember the exact words: “The Lord needs it.”"],
+ ["Lay down your cloak", "The player gives up an item carried all game, to put on the road."],
+ ["Echoes on the slope", "As each thing happens, a faded Old Testament scene shows behind it: Solomon's mule, Jehu's officers, Zechariah writing."],
+ ["Two songs", "The melody from the shepherds' field returns with “earth” and “heaven” exchanged."],
+ ["The welcome song, verse two", "Scene 52's unfinished song gains the disciples' voices. Jerusalem's part stays silent."],
+ ["Silence the crowd", "A Pharisee asks the player to be quiet. If the player stops singing, the stones on the slope begin to hum."]
+]);
+
+Scene.sources("srcs", {
+ web:"The text", kjv:"The text", grc:"The text", rwp:"Greek words; kyrios; the angels' song; the proverb", plummer:"The colt; Luke beside the other Gospels; the first view; the Pharisees",
+ godet2:"The king's intention; Hosanna; Bethphage; the donkey", farrar:"The week; sacred use; cloaks; Bethphage", bruce:"The missing branches; the proverb", calvin2:"Kingship and poverty; foreknowledge; peace in heaven",
+ henry:"Willingness; the two songs; the stones", barnes:"The proverb; cross-references", catena:"Ambrose, Augustine, Bede, Chrysostom, Cyril, Origen, Theophylact", tsk:"Cross-references",
+ elt:"The road, the view, the crowd, the meaning", etemple:"The sudden view; the Hallel; Passover numbers", esocial:"Pilgrim lodging at Bethphage and Bethany", war:"Passover crowds; the Egyptian; Titus's triumph; the Mount of Olives", jos:"The Egyptian on the Mount of Olives",
+ easton:"Bethany; the Mount of Olives", smith:"The road from Jericho", zech:"Zech 9:9; 14:4", ps:"Ps 118:25–26", kgs1:"Solomon's ride", kgs2:"Jehu's cloaks", num:"The red heifer", gen:"Judah's colt", hab:"The stone in the wall", dan:"The seventy weeks", exod:"The tenth day", sam2:"David on the Mount of Olives"
+});
+Scene.done();
+}
+</script>
+</body>
+</html>
