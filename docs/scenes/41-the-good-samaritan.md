@@ -256,6 +256,13 @@ Also cited but not in the archive's Old Testament files: Job 31 and Proverbs 25:
 
 None in this scene, and none in `data/luke-predictions.tsv` for 10:25–37.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 10:28, Lev 18:5: now **allusion** (was quotation).
+- 10:33–35, 2 Chr 28:15: now **possible echo** (was pattern).
+
 ## 6. What the player should come away with
 
 1. An expert in the Law of Moses tested Jesus: "What shall I do to inherit eternal life?" Jesus sent him back to the Law, and he quoted the two great commandments: love God with everything (Deuteronomy 6:5) and your neighbor as yourself (Leviticus 19:18).

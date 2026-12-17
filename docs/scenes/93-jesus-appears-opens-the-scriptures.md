@@ -213,6 +213,20 @@ In the Hebrew order Daniel stands with the Writings, not the Prophets ([Clarke](
 | *Fulfilled here* | 9:22 and 18:31–33: "the third day" | Jesus stands among them |
 | *Fulfilled here* | 22:32: Peter will turn back | Peter's meeting with the Lord ([24:34](../../archive/luke/text/web.md#L1205)) |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 24:44, Ps 22:1–31: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:44, Ps 16:8–11: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:44, Ps 110:1–4: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:46, Hos 6:2: now **allusion, messianic** (was fulfillment, explicit).
+- 24:46, Isa 53:10–11: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:47, Isa 49:6: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:47, Isa 2:3: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:47, Gen 12:3: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:49, Joel 2:28–29: now **fulfillment, messianic** (was fulfillment, explicit).
+
 ## 6. What the player should come away with
 
 1. Jesus rose with a real body. The disciples saw his wounds, were invited to touch him, and watched him eat.

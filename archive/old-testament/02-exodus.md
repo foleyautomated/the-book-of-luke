@@ -18,14 +18,14 @@
 | 22:22-24 | 18:3 | Law or custom |
 | 23:4-5 | 6:27 | Allusion |
 | 23:15 | 2:41 | Law or custom |
-| 23:20 | 7:27 | Quotation |
+| 23:20 | 7:27 | Allusion |
 | 24:8 | 22:20 | Allusion |
 | 24:15-18 | 9:34 | Narrative pattern |
 | 26:31-33 | 23:45 | Law or custom |
 | 30:7-8 | 1:9 | Law or custom |
 | 31:18 | 11:20 | Allusion |
 | 32:32 | 10:20 | Allusion |
-| 34:6 | 6:36 | Allusion |
+| 34:6 | 6:36 | Possible echo |
 | 34:21 | 6:2 | Law or custom |
 | 34:28-35 | 4:2, 9:29 | Narrative pattern |
 | 40:34-35 | 1:35 | Allusion |
@@ -3201,7 +3201,7 @@ Sacred Feasts. (b. c. 1491.)
 
 **Used in Luke:**
 
-- **Luke 7:27** (Exod 23:20; Quotation): I send an angel before you
+- **Luke 7:27** (Exod 23:20; Allusion): Source of the words "before your face" inside the Malachi quotation
 
 ### World English Bible
 
@@ -3632,7 +3632,7 @@ Verse 32
 
 **Used in Luke:**
 
-- **Luke 6:36** (Exod 34:6; Allusion): The LORD, merciful and gracious
+- **Luke 6:36** (Exod 34:6; Possible echo): The LORD, merciful and gracious
 
 ### World English Bible
 

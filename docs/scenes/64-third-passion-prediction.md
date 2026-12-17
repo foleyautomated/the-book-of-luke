@@ -189,6 +189,15 @@ Pilate's word *paideuō* properly means to train a child. Plummer: "He uses a li
 
 The angels at the tomb quote Jesus' words back: "delivered up into the hands of sinful men and be crucified, and the third day rise again" (24:7). Plummer notes that "the third day" is promised both at 9:22 and at 18:33 ([24:7](../../archive/luke/text/web.md#L1178); [Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L39894 "on the third day")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 18:31, Isa 53:3–12: now **fulfillment, messianic** (was fulfillment, explicit).
+- 18:31, Ps 22:1–18: now **fulfillment, messianic** (was fulfillment, explicit).
+- 18:32, Isa 50:6: now **fulfillment, messianic** (was fulfillment, explicit).
+- 18:33, Hos 6:2: now **allusion, messianic** (was fulfillment, explicit).
+
 ## 6. What the player should come away with
 
 1. Jesus knew exactly what was waiting in Jerusalem, and he kept walking.

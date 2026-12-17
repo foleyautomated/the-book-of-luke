@@ -197,6 +197,15 @@ Links the sources make at these verses that have no row for 3:21–22 in `data/l
 - **Genesis 22:2** is in the index as an allusion, and the check file lists no commentary support. I found none at Luke 3:22 either. The verbal link is real (the Greek Old Testament's "the beloved one"), and Athanasius and Clarke make nearby comparisons, but the commentators in the archive explain "beloved" from Psalm 2 (Edersheim's Targum) or from the sense "only" son ([Athanasius in the Catena](../../archive/luke/commentary/catena-aurea-aquinas.md#L1523 "Only begotten"); [Godet](../../archive/luke/commentary/godet-luke-vol1.txt#L9156 "tenderly beloved")). Keep it, marked "possible."
 - **Psalm 2:7 and Isaiah 42:1 as "quote."** Neither is a formal quotation; Luke gives no "as it is written." They are allusions inside the voice's own words. Edersheim denies the words are a blend of the two, while agreeing both are fulfilled. "Allusion, fulfilled" would describe them better than "quote."
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 3:22, Ps 2:7: now **allusion, messianic** (was quotation, messianic).
+- 3:22, Isa 42:1: now **allusion, messianic** (was quotation, messianic).
+- 3:22, Gen 22:2: now **possible echo** (was allusion, type).
+- 3:22, Isa 11:2: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. Jesus was baptized along with the people John was baptizing. He had no sin to confess; he did it because it was right and to stand with those he came to save.

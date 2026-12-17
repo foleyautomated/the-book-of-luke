@@ -234,6 +234,12 @@ Cyril notes that the man came to Jesus "since medical art seemed to fail," "carr
 
 **Predictions made in this scene:** none. (The charge of blasphemy returns at Jesus' trial: Easton and TSK point to Matt 26:65 ([Easton](../../archive/context/eastons-bible-dictionary-luke.md#L2405 "accused of blasphemy"); [TSK](../../archive/luke/commentary/treasury-of-scripture-knowledge.md#L485 "26:65")). Luke's own trial before the council is 22:63–71, Scene 84.)
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 5:17–26, Isa 35:6: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. The Pharisees and teachers of the law appear in Luke for the first time here, gathered from all over the land to judge Jesus.

@@ -221,6 +221,12 @@ Plummer: the question "will probably never be determined or cease to be discusse
 
 **Earlier threads picked up.** The devil who "departed from him until another time" after the temptation (4:13, Scene 13; [4:13](../../archive/luke/text/web.md#L196)) now appears snatching the word; and the rocky ground believes "for a while" (*pros kairon*) and falls "in time (*kairos*) of temptation." That verbal echo of 4:13 (*achri kairou*) is my observation. Plummer: "The repetition of *kairos* is impressive" ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L19777 "repetition of")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 8:5–8, Isa 55:10–11: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. With huge crowds and hardening opposition, Jesus begins teaching in full parables: stories from daily life laid beside a truth, which open it to the willing and hide it from the careless.

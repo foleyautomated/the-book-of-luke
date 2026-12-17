@@ -277,6 +277,13 @@ Looked for and not found in the archive's treatment of this passage: Ecclesiaste
 
 None. The promises of vv. 31–32 (all these things added; the kingdom given) point beyond the Gospel; Luke shows the first disciples sharing their goods after Pentecost (Acts 2:44–45), which Farrar notes "was taken very literally by the early Church" ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L13811 "very literally")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 12:19, Isa 22:13: now **possible echo** (was allusion).
+- 12:32, Dan 7:18: now **possible echo** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. A man in the crowd tried to use Jesus to win a family land dispute. Jesus refused to act as judge, as Moses had once been asked "Who made you a judge?", because his work was not civil law and his kingdom was not that kind.

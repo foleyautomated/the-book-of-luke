@@ -253,6 +253,12 @@ No predictions here, and none in `data/luke-predictions.tsv` for chapter 15.
 - **Scene 7:** joy in heaven over a birth; now over one who repents. Henry makes the link ([Henry](../../archive/luke/commentary/matthew-henry.md#L2124 "Glory to God in the highest")).
 - **Ahead:** "wasted" in 16:1 is the same verb as 15:13 ([Edersheim](../../archive/context/edersheim-life-and-times.txt#L50277 "just as the prodigal")); the Pharisee and the tax collector (18:9–14) are the two sons in the Temple (my comparison); Zacchaeus (19:1–10) brings back the grumble and the word "lost."
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 15:4, Ps 23:1–4: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus told these stories because religious leaders grumbled, "This man welcomes sinners, and eats with them."

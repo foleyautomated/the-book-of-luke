@@ -5,8 +5,8 @@
 | Passage | Luke | How |
 |---|---|---|
 | 5:4 | 3:23 | Narrative pattern |
-| 6:9 | 1:43 | Narrative pattern |
-| 6:11 | 1:56 | Narrative pattern |
+| 6:9 | 1:43 | Possible echo |
+| 6:11 | 1:56 | Possible echo |
 | 7:12-16 | 1:32-33, 18:38 | Fulfillment |
 | 12:6 | 19:8 | Allusion |
 | 15:30-31 | 22:39 | Narrative pattern |
@@ -49,7 +49,7 @@ David King over All Israel. (b. c. 1048.)
 
 **Used in Luke:**
 
-- **Luke 1:43** (2Sam 6:9; Narrative pattern, type / foreshadowing): How can the ark of the LORD come to me?
+- **Luke 1:43** (2Sam 6:9; Possible echo): How can the ark of the LORD come to me?
 
 ### World English Bible
 
@@ -90,7 +90,7 @@ Uzzah Slain for Touching the Ark; The Ark in the House of Obed-edom. (b. c. 1045
 
 **Used in Luke:**
 
-- **Luke 1:56** (2Sam 6:11; Narrative pattern, type / foreshadowing): The ark stays three months in the hill country
+- **Luke 1:56** (2Sam 6:11; Possible echo): The ark stays three months in the hill country
 
 ### World English Bible
 

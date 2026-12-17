@@ -239,6 +239,12 @@ None is made in so many words. "Bear his own cross and come after me" looks ahea
 - **Scene 63:** the rich ruler told to sell all, and Peter's "we have left everything" (18:22, 18:28) ([text](../../archive/luke/text/web.md#L872); [text](../../archive/luke/text/web.md#L878)).
 - **Scene 67:** the only other use of *presbeia*, the citizens' embassy in the parable of the minas (19:14) ([Robertson](../../archive/luke/commentary/robertson-word-pictures-luke.txt#L8884 "Luke 19:14")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 14:34, Lev 2:13: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. A big crowd is following Jesus toward Jerusalem, many expecting glory. Jesus turns around and tells them what following him costs.

@@ -245,6 +245,12 @@ Neither is in `data/luke-predictions.tsv`. The 13:3, 5 prediction (fulfilled AD 
 - **Micah 7:1** is indexed at 13:6 with no TSK or commentary support (see the check file). Micah's point is that no good men are left, using the image of a picked-over vineyard. It is a fair echo, but weaker than Isaiah 5, Hosea 9:10 and Jeremiah 8:13; I would keep it as an allusion and add Hosea 9:10.
 - **Isaiah 5:1–7** is indexed at 13:6–9 and at 20:9–16. Both are right; the scene list names it for this scene.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 13:6, Mic 7:1: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. **Disasters are not verdicts.** The Galileans at the altar and the eighteen under the tower were not worse than anyone else. "I tell you, no."

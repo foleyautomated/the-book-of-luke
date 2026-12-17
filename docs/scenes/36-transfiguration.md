@@ -236,6 +236,14 @@ Links the sources make at these verses that have no row for 9:28–36 in `data/l
 - **Deuteronomy 18:15 as "quote, explicit."** "Listen to him" is the very wording of the promise (Greek Old Testament "him shall ye hear"), so the link is strong; but Luke does not say "as it is written." I would keep it as the scene's main fulfilment and label it "allusion, fulfilled."
 - **Exodus 24:15–18 and 34:29–35** are patterns (Moses on the mountain, the cloud, the shining face), not prophecies. The sources support them well; I agree with the index's "type."
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 9:35, Ps 2:7: now **allusion, messianic** (was quotation, messianic).
+- 9:35, Isa 42:1: now **allusion, messianic** (was quotation, messianic).
+- 9:35, Deut 18:15: now **fulfillment, messianic** (was quotation, explicit).
+
 ## 6. What the player should come away with
 
 1. About a week after Jesus first said he must die, he took Peter, John and James up a mountain to pray. While he prayed, his face changed and his clothes flashed white like lightning.

@@ -282,6 +282,12 @@ No prophecy is quoted or fulfilled. The links are laws, echoes and patterns. The
 
 The predictions file lists nothing for 18:1–14. Verse 8 could be added: God "will avenge them quickly," and "the Son of Man comes." How it is fulfilled depends on the reading: his final return (most), or first the fall of Jerusalem in AD 70 (Clarke, Barnes). It restates 17:22–37 (Scene 60).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 18:13, Lev 16:15–16: now **allusion** (was allusion, type).
+
 ## 6. What the player should come away with
 
 1. Jesus told two stories about prayer, one with a woman at the center and one with a man. Only Luke has them.

@@ -50,7 +50,7 @@ TSK = SwordCommentary(str(RAW / "sword" / "TSK.zip"))
 
 KIND_LABEL = {
     "quote": "Quotation", "fulfil": "Fulfillment", "allusion": "Allusion", "figure": "Person or event named",
-    "law": "Law or custom", "pattern": "Narrative pattern",
+    "law": "Law or custom", "pattern": "Narrative pattern", "echo": "Possible echo",
 }
 PROPHECY_LABEL = {
     "explicit": "Explicit fulfillment", "messianic": "Messianic prophecy", "type": "Type / foreshadowing",
@@ -460,6 +460,9 @@ def build_docs(rows, preds, passages):
             for r in csv.DictReader(f, delimiter="\t"):
                 check[(r["luke"], r["ot"])] = r
 
+    # Sources found while writing the scene studies, which the automatic check does not see.
+    found = {(r["luke"], r["ot"]): r["sources"] for r in load_tsv("luke-ot-references.sources.tsv")}
+
     def support(r):
         c = check.get((r["luke"], r["ot"]))
         if not c:
@@ -469,6 +472,8 @@ def build_docs(rows, preds, passages):
             bits.append("TSK")
         if c["commentaries"]:
             bits.append(c["commentaries"].replace(",", ", "))
+        if (r["luke"], r["ot"]) in found:
+            bits.append(found[(r["luke"], r["ot"])])
         return "; ".join(bits) if bits else "not yet sourced"
 
     out = ["# Prophecies Luke Fulfills", "",
@@ -476,21 +481,27 @@ def build_docs(rows, preds, passages):
            "[data/luke-predictions.tsv](../data/luke-predictions.tsv). To change it, edit the data files and "
            "run `python tools/archive/build.py`.", "",
            "**Tiers**", "",
-           "- **Explicit fulfillment**: Luke, Jesus or an angel says outright that Scripture is being, or must be, fulfilled.",
-           "- **Messianic prophecy**: an Old Testament promise about the Messiah that Luke's story fulfills, even where Luke does not cite it. Many are cited explicitly elsewhere in the New Testament.",
+           "- **Explicit fulfillment**: Luke, Jesus or an angel says outright that Scripture is being, or must be, fulfilled, and the passage can be identified.",
+           "- **Messianic prophecy**: an Old Testament promise about the Messiah that Luke's story takes up, even where Luke does not cite it. Many are cited explicitly elsewhere in the New Testament. \"Fulfillment\" in the How column means the story shows it happening; \"Allusion\" means the link is looser, or the promise is still to come in full.",
            "- **Type / foreshadowing**: an Old Testament person, event or institution that prefigures Jesus (Elijah, the Passover lamb, the ark).",
            "- **Judgment prophecy**: Old Testament warnings about Jerusalem that Jesus applies to the destruction of AD 70.",
            "",
            "The **Support** column says which archive sources make the same link: **TSK** is the "
            "*Treasury of Scripture Knowledge*; the others are the commentaries (MHC = Matthew Henry). "
-           "\"Not yet sourced\" means none of these 19th-century sources makes the link. Those links come from "
-           "modern scholarship or from this project, and should be checked against IVP sources before use.", ""]
+           "Names with no abbreviation were found while writing the scene studies.", "",
+           "**Possible echoes** are listed last, outside the tiers. The wording or theme is similar, but no "
+           "commentator in the archive firmly ties the passage to Luke's verse (some have only a bare "
+           "cross-reference), or the sources doubt the link. Do not teach them as prophecy "
+           "or as Luke's meaning.", ""]
     for tier in ("explicit", "messianic", "type", "judgment"):
         tier_rows = sorted((r for r in rows if r["prophecy"] == tier), key=lambda r: luke_key(r["luke"]))
         out += [f"## {PROPHECY_LABEL[tier]} ({len(tier_rows)})", "", "| Luke | Old Testament | How | What is fulfilled | Support |", "|---|---|---|---|---|"]
         for r in tier_rows:
             out.append(f"| {r['luke']} | {r['ot']} | {KIND_LABEL[r['kind']]} | {r['note']} | {support(r)} |")
         out.append("")
+    echoes = sorted((r for r in rows if r["kind"] == "echo"), key=lambda r: luke_key(r["luke"]))
+    out += [f"## Possible echoes ({len(echoes)})", "", "| Luke | Old Testament | Similarity |", "|---|---|---|"]
+    out += [f"| {r['luke']} | {r['ot']} | {r['note']} |" for r in echoes] + [""]
     where_label = {"luke": "Fulfilled within Luke", "acts": "Fulfilled in Acts", "history": "Fulfilled in later history",
                    "future": "Still future, or beyond history"}
     out += ["## Predictions made inside Luke", "",

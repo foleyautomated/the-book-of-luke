@@ -244,6 +244,12 @@ The four-step table is my own arrangement of the two texts. The archive supports
 
 The commission is renewed after Peter's fall, at the second catch in John 21. Plummer: "of which he was reminded at the second miraculous draught of fishes, when the commission given to him now was restored to him after his fall" ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L15240 "second miraculous draught")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 5:10, Jer 16:16: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Luke calls it the lake of Gennesaret, the accurate word: a freshwater lake about 13 miles long, 680 feet below sea level, ringed in Jesus' day with fishing towns. The other Gospels follow the Hebrew habit of calling it a sea.

@@ -5,12 +5,12 @@
 | Passage | Luke | How |
 |---|---|---|
 | 1:4 | 3:17 | Allusion |
-| 2:1-2 | 9:20, 23:1-12 | Fulfillment |
-| 2:7 | 3:22, 9:35 | Quotation |
+| 2:1-2 | 9:20, 23:1-12 | Allusion, Fulfillment |
+| 2:7 | 3:22, 9:35 | Allusion |
 | 6:8 | 13:27 | Quotation |
 | 8:2 | 10:21 | Allusion |
 | 16:8-11 | 24:7, 24:44 | Fulfillment |
-| 22:1-23:5 | 7:46, 15:4, 18:31, 23:11, 23:34, 23:35, 24:44 | Allusion, Fulfillment |
+| 22:1-23:5 | 7:46, 15:4, 18:31, 23:11, 23:34, 23:35, 24:44 | Allusion, Fulfillment, Law or custom, Possible echo |
 | 31:5 | 23:46 | Quotation |
 | 38:11 | 23:49 | Fulfillment |
 | 39:6 | 12:20 | Allusion |
@@ -115,7 +115,7 @@ Verse 4
 **Used in Luke:**
 
 - **Luke 23:1-12** (Ps 2:1-2; Fulfillment, messianic prophecy): Rulers band together against the LORD's Anointed (explicit in Acts 4:25-27)
-- **Luke 9:20** (Ps 2:2; Fulfillment, messianic prophecy): The LORD's Anointed (Christ)
+- **Luke 9:20** (Ps 2:2; Allusion, messianic prophecy): The LORD's Anointed (Christ)
 
 ### World English Bible
 
@@ -228,8 +228,8 @@ Verse 2
 
 **Used in Luke:**
 
-- **Luke 3:22** (Ps 2:7; Quotation, messianic prophecy): You are my Son
-- **Luke 9:35** (Ps 2:7; Quotation, messianic prophecy): This is my Son
+- **Luke 3:22** (Ps 2:7; Allusion, messianic prophecy): You are my Son
+- **Luke 9:35** (Ps 2:7; Allusion, messianic prophecy): This is my Son
 
 ### World English Bible
 
@@ -440,7 +440,7 @@ Verse 2
 
 **Used in Luke:**
 
-- **Luke 24:44** (Ps 16:8-11; Fulfillment, explicit fulfillment): Everything written... in the Psalms
+- **Luke 24:44** (Ps 16:8-11; Fulfillment, messianic prophecy): Everything written... in the Psalms
 - **Luke 24:7** (Ps 16:10; Fulfillment, messianic prophecy): Not abandoned to the grave (explicit in Acts 2:27-31)
 
 ### World English Bible
@@ -621,14 +621,14 @@ Verse 11
 
 **Used in Luke:**
 
-- **Luke 18:31** (Ps 22:1-18; Fulfillment, explicit fulfillment): The suffering foretold in the Psalms
-- **Luke 24:44** (Ps 22:1-31; Fulfillment, explicit fulfillment): Everything written... in the Psalms
+- **Luke 18:31** (Ps 22:1-18; Fulfillment, messianic prophecy): The suffering foretold in the Psalms
+- **Luke 24:44** (Ps 22:1-31; Fulfillment, messianic prophecy): Everything written... in the Psalms
 - **Luke 23:11** (Ps 22:6-7; Fulfillment, messianic prophecy): Scorned and mocked
 - **Luke 23:35** (Ps 22:7-8; Fulfillment, messianic prophecy): He saved others; let him save himself
 - **Luke 23:35** (Ps 22:17; Allusion, messianic prophecy): The people stood watching
 - **Luke 23:34** (Ps 22:18; Fulfillment, messianic prophecy): Garments divided by lot
-- **Luke 15:4** (Ps 23:1-4; Allusion): The LORD my shepherd
-- **Luke 7:46** (Ps 23:5; Allusion): Anointing the head with oil
+- **Luke 15:4** (Ps 23:1-4; Possible echo): The LORD my shepherd
+- **Luke 7:46** (Ps 23:5; Law or custom): Anointing the head with oil
 
 ### World English Bible
 
@@ -1660,7 +1660,7 @@ Verse 6
 
 **Used in Luke:**
 
-- **Luke 22:21** (Ps 41:9; Fulfillment, messianic prophecy): Betrayed by a friend who shared his bread
+- **Luke 22:21** (Ps 41:9; Fulfillment, messianic prophecy): Betrayed by a friend who shared his bread (the fulfillment is stated in John 13:18, not by Luke)
 
 ### World English Bible
 
@@ -3533,7 +3533,7 @@ Verse 30
 - **Luke 20:42-43** (Ps 110:1; Quotation, explicit fulfillment): The Lord said to my Lord
 - **Luke 22:69** (Ps 110:1; Allusion, explicit fulfillment): Seated at the right hand of God
 - **Luke 24:51** (Ps 110:1; Fulfillment, messianic prophecy): Exalted to God's right hand
-- **Luke 24:44** (Ps 110:1-4; Fulfillment, explicit fulfillment): Everything written... in the Psalms
+- **Luke 24:44** (Ps 110:1-4; Fulfillment, messianic prophecy): Everything written... in the Psalms
 
 ### World English Bible
 
@@ -3957,7 +3957,7 @@ Verse 22 , Psa 118:23
 
 **Used in Luke:**
 
-- **Luke 13:35** (Ps 118:26; Quotation, explicit fulfillment): Blessed is he who comes: fulfilled at 19:38
+- **Luke 13:35** (Ps 118:26; Quotation, messianic prophecy): Blessed is he who comes: said by the disciples at 19:38; Jerusalem's own welcome still awaited
 - **Luke 19:38** (Ps 118:26; Quotation, explicit fulfillment): Blessed is the King who comes
 
 ### World English Bible

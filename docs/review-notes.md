@@ -10,7 +10,7 @@ All 94 scenes are written and published. Checks run over the whole book:
 - the Evidence Unseen pages cited were opened live and the claims and quotes compared with them;
 - all links resolve; all pages run at phone width without errors; centerpiece labels checked for overlap at every step.
 
-**Your decisions:** the index and prediction changes below. Nothing in `data/` has been changed. Each scene's notes also list proposed additions under "Not yet in the index".
+**Your decisions:** the additions below. The index labels were settled on 17 December 2026; the predictions file has not been changed. Each scene's notes also list proposed additions under "Not yet in the index".
 
 **Still open in every scene:** the "Check against IVP" list (Bock, Keener). Those books are not in the archive, so nothing has been checked against them.
 
@@ -25,50 +25,16 @@ All 94 scenes are written and published. Checks run over the whole book:
 
 - **Capernaum.** Scenes 15, 16, 24 flag Tell Hum as the modern consensus; G. A. Smith favored Khan Minyeh.
 
-## Index entries questioned (consider downgrading or relabeling)
+## Index labels settled (17 December 2026)
 
-| Luke | Old Testament | Issue | Scene |
-|---|---|---|---|
-| 1:43, 1:56 | 2 Sam 6:9, 11 (ark) | No commentary in the archive supports it | 4 |
-| 2:7 | Isa 1:3 | No commentary support; later Christian association | 6 |
-| 2:8 | Mic 4:8 | In Micah the tower is Zion; background, not allusion | 7 |
-| 2:22 | Mal 3:1 | Luke doesn't quote it; devotional only | 8 |
-| 3:22 | Gen 22:2 | No commentary support; "possible allusion" | 11 |
-| 3:22 | Ps 2:7, Isa 42:1 | "allusion, fulfilled" fits better than "quote" | 11, 36 |
-| 4:34 | 1 Kgs 17:18 | Common idiom; possible echo only | 15 |
-| 4:40 | Isa 53:4 | Matthew draws the link, not Luke | 16 |
-| 5:10 | Jer 16:16 | In Jeremiah the fishers bring judgment; a reversal | 17 |
-| 7:16 | Deut 18:15 | Crowd says "a great prophet"; fulfillment is 9:35 | 25 |
-| 8:44 | Mal 4:2 | Only Henry reports "some" apply it; no Luke commentator | 32 |
-| 9:22 | Isa 53:3 ("rejected") | The verb comes from Ps 118:22; Isaiah gives the pattern | 35 |
-| 9:51 | Isa 50:7 | Shared idiom; "allusion (messianic)" more exact | 38 |
-| 10:19 | Gen 3:15 | Sources call it a foretaste; "allusion" or "pattern" fits better than fulfillment | 40 |
-| 10:28 | Lev 18:5 | An echo in Jesus' own words; "allusion", not "quote" | 41 |
-| 12:32 | Dan 7:18 | Listed as fulfillment; no source links them; a promise, so "echo" | 47 |
-| 12:19 | Isa 22:13 | Only TSK; Farrar reads it as a contrast | 47 |
-| 12:49 | Isa 66:15–16 | No source links it; Edersheim says the fire is not judgment | 48 |
-| 11:50–51 | Gen 4:8–10; 2 Chr 24:20–22 | "person or event named" fits better than "figure" | 45 |
-| 11:29–30 | Jonah 1:17 | In Luke the sign is Jonah himself; Jonah 1:17–2:10 with 3:1–4 fits better | 44 |
-| 13:6 | Mic 7:1 | No commentary or TSK support | 49 |
-| 13:15 | Deut 22:4 | A fallen animal fits 14:5 better | 50 |
-| 13:29 | Isa 25:6 | The feast is still to come: "promise", not "fulfilled" | 52 |
-| 13:34 | Jer 26:20–23 | Luke doesn't name Uriah; "pattern", not "person named" | 52 |
-| 13:35 | Ps 118:26 | Only partly fulfilled at 19:38; most sources look beyond the entry | 52 |
-| 14:13, 21 | Lev 21:17–23 | Bars disabled priests from altar service only; "once excluded" overstates it | 53 |
-| 14:34 | Lev 2:13 | Only TSK links it; light allusion | 54 |
-| 16:18 | Mal 2:16 | The note "I hate divorce" doesn't match the WEB wording | 56 |
-| 18:13 | Lev 16:15–16 | Support is Clarke, not JFB or Robertson as the check file says | 61 |
-| 18:31–33 | Dan 7; Zech 12:10 | Not among the items Jesus lists | 64 |
-| 20:25 | Dan 2, 6 | No source links them here | 73 |
-| 21:4 | Deut 16:17 | Weak link | 76 |
-| 21:8–9 | Deut 18; Jer 14:14; Dan 2:28 | No Luke commentator found | 77 |
-| 22:21 | Ps 41:9 | John 13:18 states the fulfillment, not Luke | 79 |
-| 22:30 | Isa 25:6 | Keep as "allusion" | 79 |
-| 23:29 | Isa 54:1 | No commentary support; sources point to Hos 9:11–16 | 87 |
-| 23:47 | Isa 53:11 | Thinly supported | 89 |
-| 24:5 | Isa 8:19 | Only Plummer's "possibly" | 91 |
-| 24:25–27 | Gen 3:15; Deut 18:15; Isa 53 | Marked "explicit", but Luke names no passages | 92 |
-| 24:31 | Gen 3:7 | No source says "reversing the Fall" | 92 |
+You asked for the thin connections to be downgraded until what is left can be trusted. 80 labels changed. Each affected scene's research notes list the old and new label. No link was deleted.
+
+- **Possible echo** (new, 37 links): no commentator in the archive firmly ties the passage to Luke's verse, or the sources doubt it. These are outside the prophecy tiers. Examples: the ark of the covenant (1:43, 1:56), Mal 4:2 (8:44), Dan 7:18 (12:32), Isa 54:1 (23:29), Gen 3:7 (24:31).
+- **Explicit fulfillment** went from 37 links to 18. It now needs a passage that can be identified. Where Jesus says "all that is written" without naming a text (18:31–33; 24:25–27, 44–49), the links are messianic prophecy instead.
+- **Fulfillment or quotation lowered to allusion** where the promise is still to come, or Luke does not quote it (for example 3:22, 9:22, 9:51, 10:19, 13:29).
+- **Label kept:** Isa 53:4 (4:40) and Ps 41:9 (22:21). Matthew 8:17 and John 13:18 say outright that these were fulfilled; the notes now say it is not Luke who says so.
+- **Not in the index, so nothing to change:** Isa 66 (12:49), Dan 7 and Zech 12 (18:31–33), Dan 2 and 6 (20:25), Deut 16:17 (21:4), Isa 8:19 (24:5).
+- **Every link left in the prophecy tiers has a named source** in the archive. For some that is only the Treasury's cross-reference, shown in the Support column. None of this is a check against IVP, which is still to be done.
 
 ## Predictions to add
 

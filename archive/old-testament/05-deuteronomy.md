@@ -12,13 +12,13 @@
 | 10:18 | 18:3 | Allusion |
 | 14:22 | 11:42 | Law or custom |
 | 14:29 | 14:13 | Law or custom |
-| 15:7-11 | 16:29 | Allusion |
+| 15:7-11 | 16:29 | Possible echo |
 | 16:1-6 | 2:41, 22:7 | Law or custom |
-| 18:15 | 7:16, 9:35, 24:25-27 | Fulfillment, Quotation |
-| 18:20-22 | 21:8 | Allusion |
+| 18:15 | 7:16, 9:35, 24:25-27 | Allusion, Fulfillment |
+| 18:20-22 | 21:8 | Possible echo |
 | 21:15-17 | 15:12 | Law or custom |
 | 21:22-23 | 23:53 | Law or custom |
-| 22:4 | 13:15, 14:5 | Law or custom |
+| 22:4 | 13:15, 14:5 | Law or custom, Possible echo |
 | 23:25-24:5 | 6:1, 14:20, 16:18 | Law or custom |
 | 25:5-6 | 20:28 | Quotation |
 | 28:1-68 | 6:20-26, 21:24 | Fulfillment, Narrative pattern |
@@ -438,7 +438,7 @@ Verse 29
 
 **Used in Luke:**
 
-- **Luke 16:29** (Deut 15:7-11; Allusion): Moses: open your hand to the poor
+- **Luke 16:29** (Deut 15:7-11; Possible echo): Moses: open your hand to the poor
 
 ### World English Bible
 
@@ -645,9 +645,9 @@ Verse 3
 
 **Used in Luke:**
 
-- **Luke 7:16** (Deut 18:15; Fulfillment, messianic prophecy): A great prophet has arisen among us
-- **Luke 9:35** (Deut 18:15; Quotation, explicit fulfillment): Listen to him: the prophet like Moses
-- **Luke 24:25-27** (Deut 18:15; Fulfillment, explicit fulfillment): Beginning with Moses: the prophet like Moses
+- **Luke 7:16** (Deut 18:15; Allusion): A great prophet has arisen among us (an anticipation; the clear use is 9:35)
+- **Luke 9:35** (Deut 18:15; Fulfillment, messianic prophecy): Listen to him: the wording of the promise of a prophet like Moses
+- **Luke 24:25-27** (Deut 18:15; Fulfillment, messianic prophecy): Beginning with Moses: the prophet like Moses
 
 ### World English Bible
 
@@ -708,7 +708,7 @@ Verse 15
 
 **Used in Luke:**
 
-- **Luke 21:8** (Deut 18:20-22; Allusion): False prophets
+- **Luke 21:8** (Deut 18:20-22; Possible echo): False prophets
 
 ### World English Bible
 
@@ -894,7 +894,7 @@ Verse 23
 
 **Used in Luke:**
 
-- **Luke 13:15** (Deut 22:4; Law or custom): Help a fallen animal
+- **Luke 13:15** (Deut 22:4; Possible echo): Help a fallen animal (background; fits 14:5 better)
 - **Luke 14:5** (Deut 22:4; Law or custom): Help a fallen animal
 
 ### World English Bible

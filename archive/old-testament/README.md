@@ -13,7 +13,7 @@ One file per Old Testament book that Luke quotes, alludes to or draws on. Each f
 | [Exodus](02-exodus.md) | 25 | 35 | 0 |
 | [Leviticus](03-leviticus.md) | 21 | 27 | 0 |
 | [Numbers](04-numbers.md) | 10 | 12 | 1 |
-| [Deuteronomy](05-deuteronomy.md) | 24 | 33 | 3 |
+| [Deuteronomy](05-deuteronomy.md) | 24 | 33 | 2 |
 | [Judges](07-judges.md) | 2 | 2 | 0 |
 | [Ruth](08-ruth.md) | 3 | 3 | 0 |
 | [1 Samuel](09-1-samuel.md) | 10 | 12 | 0 |
@@ -27,16 +27,16 @@ One file per Old Testament book that Luke quotes, alludes to or draws on. Each f
 | [Psalms](19-psalms.md) | 39 | 58 | 26 |
 | [Proverbs](20-proverbs.md) | 7 | 7 | 0 |
 | [Ecclesiastes](21-ecclesiastes.md) | 1 | 1 | 0 |
-| [Isaiah](23-isaiah.md) | 53 | 94 | 61 |
-| [Jeremiah](24-jeremiah.md) | 17 | 17 | 2 |
+| [Isaiah](23-isaiah.md) | 53 | 94 | 58 |
+| [Jeremiah](24-jeremiah.md) | 17 | 17 | 1 |
 | [Ezekiel](26-ezekiel.md) | 10 | 11 | 3 |
-| [Daniel](27-daniel.md) | 11 | 18 | 11 |
+| [Daniel](27-daniel.md) | 11 | 18 | 10 |
 | [Hosea](28-hosea.md) | 4 | 7 | 4 |
 | [Joel](29-joel.md) | 2 | 4 | 3 |
 | [Amos](30-amos.md) | 3 | 3 | 1 |
 | [Jonah](32-jonah.md) | 2 | 5 | 0 |
-| [Micah](33-micah.md) | 7 | 7 | 2 |
+| [Micah](33-micah.md) | 7 | 7 | 1 |
 | [Habakkuk](35-habakkuk.md) | 2 | 2 | 0 |
 | [Haggai](37-haggai.md) | 1 | 1 | 1 |
-| [Zechariah](38-zechariah.md) | 7 | 8 | 6 |
-| [Malachi](39-malachi.md) | 6 | 17 | 9 |
+| [Zechariah](38-zechariah.md) | 7 | 8 | 4 |
+| [Malachi](39-malachi.md) | 6 | 17 | 7 |

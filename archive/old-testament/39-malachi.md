@@ -7,8 +7,8 @@
 | 1:6 | 6:46 | Allusion |
 | 2:7-8 | 11:52 | Allusion |
 | 2:14-16 | 16:18 | Allusion |
-| 3:1-3 | 1:17, 1:76, 2:22, 3:16, 7:27, 9:52, 19:45, 21:36 | Allusion, Fulfillment, Quotation |
-| 4:1-2 | 1:78, 3:9, 3:17, 8:44 | Allusion |
+| 3:1-3 | 1:17, 1:76, 2:22, 3:16, 7:27, 9:52, 19:45, 21:36 | Allusion, Fulfillment, Possible echo, Quotation |
+| 4:1-2 | 1:78, 3:9, 3:17, 8:44 | Allusion, Possible echo |
 | 4:5-6 | 1:17, 9:8 | Allusion, Fulfillment |
 
 ## Introductions to the book
@@ -153,7 +153,7 @@ Verse 8
 
 **Used in Luke:**
 
-- **Luke 16:18** (Mal 2:14-16; Allusion): I hate divorce
+- **Luke 16:18** (Mal 2:14-16; Allusion): God against divorce (translations of 2:16 differ)
 
 ### World English Bible
 
@@ -254,7 +254,7 @@ Verse 16
 
 - **Luke 1:17** (Mal 3:1; Fulfillment, explicit fulfillment): John goes before the Lord
 - **Luke 1:76** (Mal 3:1; Fulfillment, explicit fulfillment): Go before the Lord
-- **Luke 2:22** (Mal 3:1; Fulfillment, messianic prophecy): The Lord comes suddenly to his temple
+- **Luke 2:22** (Mal 3:1; Possible echo): The Lord comes to his temple (a devotional link, not Luke's)
 - **Luke 7:27** (Mal 3:1; Quotation, explicit fulfillment): Behold, I send my messenger before your face
 - **Luke 9:52** (Mal 3:1; Allusion): Messengers sent before his face
 - **Luke 3:16** (Mal 3:1-3; Allusion, messianic prophecy): The mightier one comes; refiner's fire
@@ -389,7 +389,7 @@ Verse 3
 - **Luke 3:9** (Mal 4:1; Allusion): Neither root nor branch left
 - **Luke 3:17** (Mal 4:1; Allusion): The chaff burned
 - **Luke 1:78** (Mal 4:2; Allusion, messianic prophecy): The sun of righteousness rising
-- **Luke 8:44** (Mal 4:2; Allusion, messianic prophecy): Healing in his wings (kanaph, also "corner/tassel"; a popular link, not certain)
+- **Luke 8:44** (Mal 4:2; Possible echo): Healing in his wings (kanaph, also "corner/tassel"): a later Christian reading
 
 ### World English Bible
 

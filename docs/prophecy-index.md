@@ -4,14 +4,16 @@ Generated from [data/luke-ot-references.tsv](../data/luke-ot-references.tsv) and
 
 **Tiers**
 
-- **Explicit fulfillment**: Luke, Jesus or an angel says outright that Scripture is being, or must be, fulfilled.
-- **Messianic prophecy**: an Old Testament promise about the Messiah that Luke's story fulfills, even where Luke does not cite it. Many are cited explicitly elsewhere in the New Testament.
+- **Explicit fulfillment**: Luke, Jesus or an angel says outright that Scripture is being, or must be, fulfilled, and the passage can be identified.
+- **Messianic prophecy**: an Old Testament promise about the Messiah that Luke's story takes up, even where Luke does not cite it. Many are cited explicitly elsewhere in the New Testament. "Fulfillment" in the How column means the story shows it happening; "Allusion" means the link is looser, or the promise is still to come in full.
 - **Type / foreshadowing**: an Old Testament person, event or institution that prefigures Jesus (Elijah, the Passover lamb, the ark).
 - **Judgment prophecy**: Old Testament warnings about Jerusalem that Jesus applies to the destruction of AD 70.
 
-The **Support** column says which archive sources make the same link: **TSK** is the *Treasury of Scripture Knowledge*; the others are the commentaries (MHC = Matthew Henry). "Not yet sourced" means none of these 19th-century sources makes the link. Those links come from modern scholarship or from this project, and should be checked against IVP sources before use.
+The **Support** column says which archive sources make the same link: **TSK** is the *Treasury of Scripture Knowledge*; the others are the commentaries (MHC = Matthew Henry). Names with no abbreviation were found while writing the scene studies.
 
-## Explicit fulfillment (37)
+**Possible echoes** are listed last, outside the tiers. The wording or theme is similar, but no commentator in the archive firmly ties the passage to Luke's verse (some have only a bare cross-reference), or the sources doubt the link. Do not teach them as prophecy or as Luke's meaning.
+
+## Explicit fulfillment (18)
 
 | Luke | Old Testament | How | What is fulfilled | Support |
 |---|---|---|---|---|
@@ -24,12 +26,6 @@ The **Support** column says which archive sources make the same link: **TSK** is
 | 4:18 | Isa 58:6 | Quotation | To set free those who are oppressed | MHC, Barnes, RWP |
 | 7:27 | Mal 3:1 | Quotation | Behold, I send my messenger before your face | TSK; MHC, Barnes |
 | 8:10 | Isa 6:9-10 | Quotation | Seeing they may not see: Jesus applies it to his hearers | TSK; Barnes |
-| 9:35 | Deut 18:15 | Quotation | Listen to him: the prophet like Moses | TSK; Barnes |
-| 13:35 | Ps 118:26 | Quotation | Blessed is he who comes: fulfilled at 19:38 | TSK |
-| 18:31 | Isa 53:3-12 | Fulfillment | Everything written by the prophets about the Son of Man will be accomplished | TSK; Barnes |
-| 18:31 | Ps 22:1-18 | Fulfillment | The suffering foretold in the Psalms | TSK |
-| 18:32 | Isa 50:6 | Fulfillment | Spit upon, flogged | TSK; MHC |
-| 18:33 | Hos 6:2 | Fulfillment | He will rise on the third day | Clarke |
 | 19:38 | Ps 118:26 | Quotation | Blessed is the King who comes | TSK; Barnes |
 | 20:17 | Ps 118:22 | Quotation | The stone the builders rejected | TSK; JFB, Barnes, RWP |
 | 20:42-43 | Ps 110:1 | Quotation | The Lord said to my Lord | TSK; MHC, Barnes, RWP |
@@ -39,21 +35,8 @@ The **Support** column says which archive sources make the same link: **TSK** is
 | 22:69 | Ps 110:1 | Allusion | Seated at the right hand of God | TSK |
 | 22:69 | Dan 7:13 | Allusion | The Son of Man | TSK; MHC |
 | 23:32-33 | Isa 53:12 | Fulfillment | Numbered with the transgressors (foretold at 22:37) | TSK; MHC, Barnes |
-| 24:7 | Hos 6:2 | Fulfillment | On the third day rise again | not yet sourced |
-| 24:25-27 | Gen 3:15 | Fulfillment | Beginning with Moses: the first promise | TSK; Barnes |
-| 24:25-27 | Deut 18:15 | Fulfillment | Beginning with Moses: the prophet like Moses | TSK; Barnes |
-| 24:26 | Isa 52:13-53:12 | Fulfillment | The Christ must suffer, then enter his glory | TSK |
-| 24:44 | Ps 22:1-31 | Fulfillment | Everything written... in the Psalms | TSK; Barnes |
-| 24:44 | Ps 16:8-11 | Fulfillment | Everything written... in the Psalms | TSK; Barnes |
-| 24:44 | Ps 110:1-4 | Fulfillment | Everything written... in the Psalms | TSK |
-| 24:46 | Hos 6:2 | Fulfillment | Suffer and rise on the third day | not yet sourced |
-| 24:46 | Isa 53:10-11 | Fulfillment | After suffering, he will see and live | TSK; Barnes |
-| 24:47 | Isa 49:6 | Fulfillment | Salvation to the ends of the earth | TSK |
-| 24:47 | Isa 2:3 | Fulfillment | The word goes out from Jerusalem | TSK; MHC |
-| 24:47 | Gen 12:3 | Fulfillment | All nations blessed | TSK |
-| 24:49 | Joel 2:28-29 | Fulfillment | The promise of my Father (fulfilled Acts 2:16-21) | TSK; MHC, Barnes |
 
-## Messianic prophecy (104)
+## Messianic prophecy (112)
 
 | Luke | Old Testament | How | What is fulfilled | Support |
 |---|---|---|---|---|
@@ -68,80 +51,75 @@ The **Support** column says which archive sources make the same link: **TSK** is
 | 1:73 | Gen 22:16-18 | Fulfillment | The oath sworn to Abraham | TSK; Barnes, RWP |
 | 1:78 | Num 24:17 | Allusion | A star rising out of Jacob | TSK |
 | 1:78 | Mal 4:2 | Allusion | The sun of righteousness rising | TSK; MHC |
-| 1:78 | Jer 23:5 | Allusion | Dayspring (anatolē) is the LXX word for the Branch | TSK; RWP |
-| 1:78 | Zech 6:12 | Allusion | The Branch (anatolē in LXX) | TSK; RWP |
 | 1:79 | Isa 9:2 | Fulfillment | Light dawning on those in darkness | TSK; Barnes, RWP |
 | 1:79 | Isa 42:7 | Allusion | Those who sit in darkness | TSK |
 | 2:4-7 | Mic 5:2 | Fulfillment | Ruler born in Bethlehem | TSK; MHC, Clarke |
-| 2:8 | Mic 4:8 | Allusion | Migdal Eder, the "tower of the flock" near Bethlehem | not yet sourced |
 | 2:10 | Isa 52:7 | Allusion | Bringing good news | TSK |
 | 2:11 | Isa 9:6 | Fulfillment | To us a child is born | TSK; MHC, JFB |
 | 2:14 | Isa 9:6-7 | Allusion | Prince of Peace | TSK; MHC, JFB, Barnes |
-| 2:22 | Mal 3:1 | Fulfillment | The Lord comes suddenly to his temple | TSK |
 | 2:25 | Isa 40:1 | Allusion | The "consolation of Israel" | TSK; Barnes |
 | 2:30-31 | Isa 52:10 | Fulfillment | All the ends of the earth see God's salvation | Barnes |
 | 2:32 | Isa 42:6 | Fulfillment | A light to the Gentiles | TSK; Barnes |
 | 2:32 | Isa 49:6 | Fulfillment | A light to the nations | TSK; MHC, Barnes, RWP |
 | 2:34 | Isa 8:14-15 | Fulfillment | The stone of stumbling: "the fall and rising of many" | TSK; MHC, Clarke, Barnes, RWP |
-| 2:38 | Isa 52:9 | Allusion | The redemption of Jerusalem | not yet sourced |
 | 3:16 | Mal 3:1-3 | Allusion | The mightier one comes; refiner's fire | TSK; MHC |
 | 3:16 | Joel 2:28-29 | Fulfillment | Baptizing with the Holy Spirit (fulfilled in Acts 2) | TSK |
-| 3:22 | Ps 2:7 | Quotation | You are my Son | TSK |
-| 3:22 | Isa 42:1 | Quotation | In you I delight; the Spirit put on him | TSK; MHC |
-| 3:22 | Isa 11:2 | Fulfillment | The Spirit rests on the Branch | not yet sourced |
-| 4:40 | Isa 53:4 | Fulfillment | He bore our sicknesses (explicit in Matt 8:17) | not yet sourced |
-| 4:43 | Isa 52:7 | Allusion | Good news of God's reign | not yet sourced |
-| 5:17-26 | Isa 35:6 | Fulfillment | The lame leap like a deer | not yet sourced |
+| 3:22 | Ps 2:7 | Allusion | You are my Son | TSK |
+| 3:22 | Isa 42:1 | Allusion | In you I delight; the Spirit put on him | TSK; MHC |
+| 3:22 | Isa 11:2 | Allusion | The Spirit rests on the Branch | Henry, JFB on Isaiah |
+| 4:40 | Isa 53:4 | Fulfillment | He bore our sicknesses (the fulfillment is stated in Matt 8:17, not by Luke) | Farrar, Edersheim (from Matt 8:17) |
+| 5:17-26 | Isa 35:6 | Allusion | The lame leap like a deer (Jesus applies this passage at 7:22) | JFB, Henry on Isaiah |
 | 5:24 | Dan 7:13-14 | Allusion | The Son of Man given authority | TSK |
-| 5:35 | Isa 53:8 | Allusion | The bridegroom "taken away" | not yet sourced |
 | 6:20-21 | Isa 61:1-3 | Allusion | Good news to the poor, comfort for mourners | TSK; Barnes |
-| 7:16 | Deut 18:15 | Fulfillment | A great prophet has arisen among us | not yet sourced |
 | 7:22 | Isa 35:5-6 | Fulfillment | The blind see, the lame walk, the deaf hear | TSK; Barnes |
 | 7:22 | Isa 61:1 | Fulfillment | Good news preached to the poor | TSK; MHC |
-| 7:22 | Isa 26:19 | Fulfillment | The dead are raised | not yet sourced |
+| 7:22 | Isa 26:19 | Allusion | The dead are raised (rests on the wording; weaker than Isa 35 and 61) | JFB on Isaiah |
 | 7:22 | Isa 29:18-19 | Fulfillment | The deaf hear, the blind see | TSK |
-| 8:44 | Mal 4:2 | Allusion | Healing in his wings (kanaph, also "corner/tassel"; a popular link, not certain) | TSK |
-| 9:20 | Ps 2:2 | Fulfillment | The LORD's Anointed (Christ) | not yet sourced |
-| 9:22 | Isa 53:3 | Fulfillment | Despised and rejected | TSK |
-| 9:22 | Ps 118:22 | Allusion | Rejected (apodokimazō, as in Ps 118:22 LXX) | not yet sourced |
-| 9:22 | Hos 6:2 | Fulfillment | Raised on the third day | not yet sourced |
+| 9:20 | Ps 2:2 | Allusion | The LORD's Anointed (Christ) | Henry on Ps 2 |
+| 9:22 | Isa 53:3 | Allusion | Despised and rejected (the word is from Ps 118:22; the pattern is Isaiah's) | TSK |
+| 9:22 | Ps 118:22 | Allusion | Rejected (apodokimazō, as in Ps 118:22 LXX) | Plummer |
+| 9:22 | Hos 6:2 | Allusion | Raised on the third day | Henry, JFB, Clarke on Hosea |
 | 9:26 | Dan 7:13-14 | Fulfillment | The Son of Man coming in glory | TSK |
-| 9:35 | Ps 2:7 | Quotation | This is my Son | MHC |
-| 9:35 | Isa 42:1 | Quotation | My Chosen One | not yet sourced |
-| 9:51 | Isa 50:7 | Fulfillment | I have set my face like flint | TSK; MHC, JFB |
-| 10:19 | Gen 3:15 | Fulfillment | The serpent crushed under foot | TSK; MHC |
+| 9:35 | Ps 2:7 | Allusion | This is my Son | MHC |
+| 9:35 | Isa 42:1 | Allusion | My Chosen One | Farrar |
+| 9:35 | Deut 18:15 | Fulfillment | Listen to him: the wording of the promise of a prophet like Moses | TSK; Barnes |
+| 9:51 | Isa 50:7 | Allusion | I have set my face like flint | TSK; MHC, JFB |
+| 10:19 | Gen 3:15 | Allusion | The serpent crushed under foot (a foretaste) | TSK; MHC |
 | 11:21-22 | Isa 49:24-25 | Allusion | Prey taken from the mighty | TSK |
 | 11:22 | Isa 53:12 | Allusion | He divides the spoil | TSK; MHC, Barnes |
-| 12:32 | Dan 7:18 | Fulfillment | The kingdom given to the saints | not yet sourced |
 | 13:19 | Ezek 17:22-24 | Allusion | A planted shoot shelters every bird | TSK |
-| 13:29 | Isa 25:6 | Fulfillment | A feast for all peoples | not yet sourced |
+| 13:29 | Isa 25:6 | Allusion | A feast for all peoples (promised here, not yet held) | Edersheim |
 | 13:29 | Isa 49:12 | Allusion | They come from afar, north and west | TSK |
+| 13:35 | Ps 118:26 | Quotation | Blessed is he who comes: said by the disciples at 19:38; Jerusalem's own welcome still awaited | TSK |
 | 14:15-24 | Isa 25:6-9 | Allusion | The messianic banquet | TSK; MHC, Barnes |
 | 15:4-7 | Ezek 34:11-16 | Allusion | God himself seeks his lost sheep | TSK |
-| 15:4 | Isa 40:11 | Allusion | He carries the lambs | not yet sourced |
-| 17:25 | Isa 53:3 | Fulfillment | He must suffer and be rejected | TSK |
-| 18:38 | 2Sam 7:12-16 | Fulfillment | Son of David | not yet sourced |
-| 18:42 | Isa 35:5 | Fulfillment | The eyes of the blind opened | not yet sourced |
+| 15:4 | Isa 40:11 | Allusion | He carries the lambs | Plummer; TSK |
+| 17:25 | Isa 53:3 | Allusion | He must suffer and be rejected | TSK |
+| 18:31 | Isa 53:3-12 | Fulfillment | Everything written by the prophets about the Son of Man will be accomplished | TSK; Barnes |
+| 18:31 | Ps 22:1-18 | Fulfillment | The suffering foretold in the Psalms | TSK |
+| 18:32 | Isa 50:6 | Fulfillment | Spit upon, flogged | TSK; MHC |
+| 18:33 | Hos 6:2 | Allusion | He will rise on the third day | Clarke |
+| 18:38 | 2Sam 7:12-16 | Fulfillment | Son of David | Henry on 2 Samuel; Calvin |
+| 18:42 | Isa 35:5 | Fulfillment | The eyes of the blind opened | Henry on Isaiah; TSK |
 | 18:43 | Isa 42:7 | Fulfillment | Opening blind eyes | TSK |
 | 19:10 | Ezek 34:16 | Allusion | I will seek the lost | TSK |
 | 19:30 | Zech 9:9 | Fulfillment | The king comes on a colt | TSK |
-| 19:30 | Gen 49:11 | Allusion | Judah's ruler tethers his donkey's colt | not yet sourced |
-| 19:37 | Zech 14:4 | Allusion | The LORD's feet on the Mount of Olives | not yet sourced |
+| 19:30 | Gen 49:11 | Allusion | Judah's ruler tethers his donkey's colt | Justin Martyr (in Plummer) |
+| 19:37 | Zech 14:4 | Allusion | The LORD's feet on the Mount of Olives | TSK; JFB, Henry on Zechariah |
 | 19:38 | Zech 9:9 | Fulfillment | Your king is coming to you | TSK |
 | 19:44 | Dan 9:24-26 | Fulfillment | The time of your visitation: Daniel's timetable for Messiah (Evidence Unseen: AD 33) | TSK |
 | 19:45 | Mal 3:1-3 | Fulfillment | The Lord comes to his temple and purifies it | TSK |
-| 19:45 | Zech 14:21 | Allusion | No more traders in the LORD's house | not yet sourced |
 | 20:18 | Isa 8:14-15 | Allusion | The stone of stumbling | TSK; JFB |
 | 20:18 | Dan 2:34-35 | Allusion | The stone that crushes the kingdoms | TSK; JFB, Barnes |
 | 20:18 | Dan 2:44-45 | Allusion | The stone that crushes the kingdoms | TSK; JFB, Barnes |
 | 21:20 | Dan 9:26-27 | Fulfillment | After Messiah is cut off, the city and sanctuary are destroyed | TSK; JFB |
 | 21:25 | Isa 13:10 | Allusion | Sun and moon darkened | TSK |
 | 21:25 | Joel 2:10 | Allusion | Cosmic signs | TSK |
-| 21:26 | Isa 34:4 | Allusion | The host of heaven dissolved | not yet sourced |
+| 21:26 | Isa 34:4 | Allusion | The host of heaven dissolved | Plummer |
 | 21:26 | Hag 2:6 | Allusion | I will shake the heavens | TSK |
 | 22:16 | Isa 25:6 | Allusion | The kingdom feast | TSK |
-| 22:21 | Ps 41:9 | Fulfillment | Betrayed by a friend who shared his bread | TSK; Barnes |
-| 22:29-30 | Dan 7:22 | Fulfillment | The saints receive the kingdom | TSK |
+| 22:21 | Ps 41:9 | Fulfillment | Betrayed by a friend who shared his bread (the fulfillment is stated in John 13:18, not by Luke) | TSK; Barnes |
+| 22:29-30 | Dan 7:22 | Allusion | The saints receive the kingdom (promised; still to come in full) | TSK |
 | 22:63-64 | Isa 50:6 | Fulfillment | Struck and mocked | TSK |
 | 23:1-12 | Ps 2:1-2 | Fulfillment | Rulers band together against the LORD's Anointed (explicit in Acts 4:25-27) | TSK; MHC |
 | 23:9 | Isa 53:7 | Fulfillment | Silent before his accusers | TSK; Barnes |
@@ -154,46 +132,54 @@ The **Support** column says which archive sources make the same link: **TSK** is
 | 23:35 | Ps 22:17 | Allusion | The people stood watching | TSK; RWP |
 | 23:36 | Ps 69:21 | Fulfillment | Sour wine offered | TSK |
 | 23:44 | Amos 8:9 | Fulfillment | The sun goes down at noon | TSK |
-| 23:47 | Isa 53:11 | Fulfillment | The righteous one | MHC |
-| 23:48 | Zech 12:10 | Allusion | Mourning for the one they pierced | not yet sourced |
+| 23:47 | Isa 53:11 | Allusion | The righteous one | MHC |
+| 23:48 | Zech 12:10 | Allusion | Mourning for the one they pierced | Bruce, Godet |
 | 23:49 | Ps 38:11 | Fulfillment | Friends stand far off | TSK; Barnes |
 | 23:50-53 | Isa 53:9 | Fulfillment | His grave with the rich | TSK; MHC, Barnes |
-| 24:7 | Ps 16:10 | Fulfillment | Not abandoned to the grave (explicit in Acts 2:27-31) | not yet sourced |
-| 24:51 | Ps 110:1 | Fulfillment | Exalted to God's right hand | not yet sourced |
+| 24:7 | Hos 6:2 | Allusion | On the third day rise again | Henry, JFB, Clarke on Hosea |
+| 24:7 | Ps 16:10 | Fulfillment | Not abandoned to the grave (explicit in Acts 2:27-31) | Henry on Ps 16; Acts 2:25-31 |
+| 24:25-27 | Gen 3:15 | Fulfillment | Beginning with Moses: the first promise | TSK; Barnes |
+| 24:25-27 | Deut 18:15 | Fulfillment | Beginning with Moses: the prophet like Moses | TSK; Barnes |
+| 24:26 | Isa 52:13-53:12 | Fulfillment | The Christ must suffer, then enter his glory | TSK |
+| 24:44 | Ps 22:1-31 | Fulfillment | Everything written... in the Psalms | TSK; Barnes |
+| 24:44 | Ps 16:8-11 | Fulfillment | Everything written... in the Psalms | TSK; Barnes |
+| 24:44 | Ps 110:1-4 | Fulfillment | Everything written... in the Psalms | TSK |
+| 24:46 | Hos 6:2 | Allusion | Suffer and rise on the third day | Henry, JFB, Clarke on Hosea |
+| 24:46 | Isa 53:10-11 | Fulfillment | After suffering, he will see and live | TSK; Barnes |
+| 24:47 | Isa 49:6 | Fulfillment | Salvation to the ends of the earth | TSK |
+| 24:47 | Isa 2:3 | Fulfillment | The word goes out from Jerusalem | TSK; MHC |
+| 24:47 | Gen 12:3 | Fulfillment | All nations blessed | TSK |
+| 24:49 | Joel 2:28-29 | Fulfillment | The promise of my Father (fulfilled Acts 2:16-21) | TSK; MHC, Barnes |
+| 24:51 | Ps 110:1 | Fulfillment | Exalted to God's right hand | Calvin |
 | 24:51 | Ps 68:18 | Fulfillment | You ascended on high (Eph 4:8) | TSK |
 
-## Type / foreshadowing (30)
+## Type / foreshadowing (25)
 
 | Luke | Old Testament | How | What is fulfilled | Support |
 |---|---|---|---|---|
 | 1:7 | Gen 18:11 | Narrative pattern | Old and barren, like Abraham and Sarah | TSK; Clarke |
 | 1:35 | Exod 40:34-35 | Allusion | The cloud "overshadows" the tabernacle | RWP |
-| 1:43 | 2Sam 6:9 | Narrative pattern | How can the ark of the LORD come to me? | not yet sourced |
-| 1:56 | 2Sam 6:11 | Narrative pattern | The ark stays three months in the hill country | not yet sourced |
-| 3:22 | Gen 22:2 | Allusion | Beloved son (Isaac) | not yet sourced |
 | 4:1-2 | Deut 8:2 | Narrative pattern | Israel tested 40 years in the wilderness; Jesus 40 days | MHC, RWP |
 | 4:19 | Lev 25:10 | Allusion | The Year of Jubilee: liberty proclaimed | TSK; Clarke, Barnes, RWP |
 | 7:11-17 | 1Kgs 17:17-24 | Narrative pattern | Elijah raises a widow's son; "gave him to his mother" (7:15 = 1 Kgs 17:23 LXX) | TSK; JFB |
 | 7:11-17 | 2Kgs 4:8-37 | Narrative pattern | Elisha raises a son at Shunem, a few miles from Nain | TSK; JFB, Barnes |
 | 8:24 | Ps 107:23-30 | Narrative pattern | God stills the storm and brings sailors to haven | TSK; MHC |
-| 9:12-17 | Exod 16:1-36 | Narrative pattern | Manna in the wilderness | not yet sourced |
+| 9:12-17 | Exod 16:1-36 | Narrative pattern | Manna in the wilderness | Gregory of Nyssa (Catena); Edersheim |
 | 9:12-17 | 2Kgs 4:42-44 | Narrative pattern | Elisha feeds a crowd with leftovers | TSK |
 | 9:29 | Exod 34:29-35 | Narrative pattern | Moses' shining face | TSK; JFB |
-| 9:31 | Exod 12:1-14:31 | Narrative pattern | His "exodus" to be accomplished at Jerusalem | not yet sourced |
-| 9:34 | Exod 24:15-18 | Narrative pattern | The cloud covers the mountain | not yet sourced |
+| 9:31 | Exod 12:1-14:31 | Narrative pattern | His "exodus" to be accomplished at Jerusalem | Robertson, Barnes, Henry, Edersheim |
+| 9:34 | Exod 24:15-18 | Narrative pattern | The cloud covers the mountain | Chrysostom (Catena); TSK on Exodus |
 | 9:51 | 2Kgs 2:1-11 | Narrative pattern | Elijah "taken up" (analēmpsis) | TSK |
 | 11:3 | Exod 16:4 | Allusion | Bread for each day | TSK |
-| 11:29-30 | Jonah 1:17 | Person or event named | The sign of Jonah | TSK; Barnes |
+| 11:29-30 | Jonah 1:17 | Person or event named | The sign of Jonah (in Luke, Jonah himself; Matt 12:40 adds the three days) | TSK; Barnes |
 | 12:35 | Exod 12:11 | Allusion | Loins girded, ready to leave | TSK |
 | 17:15-18 | 2Kgs 5:14-15 | Narrative pattern | A foreigner healed of leprosy returns to give thanks (Naaman) | TSK; Barnes |
-| 18:13 | Lev 16:15-16 | Allusion | Be merciful (hilasthēti): atonement at the mercy seat | JFB, RWP |
 | 19:35-36 | 1Kgs 1:33-40 | Narrative pattern | Solomon rides David's mule to his coronation | TSK |
-| 20:13 | Gen 22:2 | Allusion | My beloved son | not yet sourced |
 | 22:15 | Exod 12:21-27 | Narrative pattern | The Passover lamb | TSK; JFB |
 | 22:20 | Exod 24:8 | Allusion | The blood of the covenant | TSK |
 | 22:39 | 2Sam 15:30-31 | Narrative pattern | David, betrayed by a counselor, weeps on the Mount of Olives | TSK |
 | 23:46 | Ps 31:5 | Quotation | Into your hands I commit my spirit | TSK; MHC, Barnes, RWP |
-| 24:7 | Jonah 1:17 | Narrative pattern | Three days | not yet sourced |
+| 24:7 | Jonah 1:17 | Narrative pattern | Three days | JFB on Jonah |
 | 24:50 | Lev 9:22 | Narrative pattern | A priest lifts his hands and blesses | TSK; MHC |
 | 24:51 | 2Kgs 2:11 | Narrative pattern | Elijah taken up into heaven | TSK |
 
@@ -204,16 +190,58 @@ The **Support** column says which archive sources make the same link: **TSK** is
 | 19:43 | Isa 29:3 | Allusion | Siege works against Jerusalem | TSK; Barnes |
 | 19:43 | Jer 6:6 | Allusion | Siege ramps against Jerusalem | TSK; Barnes |
 | 19:43 | Ezek 4:2 | Allusion | Siege works | TSK |
-| 19:44 | Ps 137:9 | Allusion | Children dashed against the stones | not yet sourced |
+| 19:44 | Ps 137:9 | Allusion | Children dashed against the stones | Plummer |
 | 21:6 | Mic 3:12 | Allusion | Zion plowed like a field | TSK |
 | 21:6 | Jer 26:18 | Allusion | Micah's prophecy remembered | TSK |
 | 21:22 | Hos 9:7 | Allusion | The days of punishment have come | TSK; RWP |
 | 21:22 | Deut 32:35 | Allusion | Vengeance is mine | TSK |
 | 21:22 | Jer 46:10 | Allusion | A day of vengeance | TSK |
 | 21:24 | Deut 28:64 | Fulfillment | Scattered among all nations (the covenant curse fulfilled in AD 70) | TSK; Barnes, RWP |
-| 21:24 | Zech 12:3 | Allusion | Jerusalem trampled (Zech 12:3 LXX) | not yet sourced |
+| 21:24 | Zech 12:3 | Allusion | Jerusalem trampled (Zech 12:3 LXX) | Plummer |
 | 21:24 | Dan 8:13 | Allusion | The sanctuary trampled | TSK |
 | 21:24 | Isa 63:18 | Allusion | Adversaries trampled the sanctuary | TSK |
+
+## Possible echoes (37)
+
+| Luke | Old Testament | Similarity |
+|---|---|---|
+| 1:43 | 2Sam 6:9 | How can the ark of the LORD come to me? |
+| 1:56 | 2Sam 6:11 | The ark stays three months in the hill country |
+| 1:78 | Jer 23:5 | Same Greek word (anatolē) as the LXX's Branch; most commentators reject that sense here |
+| 1:78 | Zech 6:12 | Same Greek word (anatolē) as the LXX's Branch; most commentators reject that sense here |
+| 2:7 | Isa 1:3 | The donkey knows its master's manger (phatnē, LXX) |
+| 2:8 | Mic 4:8 | Migdal Eder, the "tower of the flock": Jewish background; in Micah the tower is Zion |
+| 2:22 | Mal 3:1 | The Lord comes to his temple (a devotional link, not Luke's) |
+| 2:38 | Isa 52:9 | The redemption of Jerusalem (the commentators cite Isa 40:2) |
+| 3:17 | Isa 41:15-16 | Threshing and winnowing |
+| 3:22 | Gen 22:2 | Beloved son (Isaac) |
+| 4:34 | 1Kgs 17:18 | What have I to do with you? (a common idiom; also the widow to Elijah) |
+| 4:43 | Isa 52:7 | Good news of God's reign (Isa 61:1 is closer to Luke's wording) |
+| 5:10 | Jer 16:16 | I will send for many fishermen (there for judgment; here reversed) |
+| 5:32 | Ezek 33:11 | God desires the wicked to turn and live |
+| 5:35 | Isa 53:8 | The bridegroom "taken away" |
+| 6:36 | Exod 34:6 | The LORD, merciful and gracious |
+| 6:47-49 | Ezek 13:10-14 | Walls that fall in the storm |
+| 7:16 | Ruth 1:6 | God has visited his people |
+| 8:5-8 | Isa 55:10-11 | God's word like seed |
+| 8:44 | Mal 4:2 | Healing in his wings (kanaph, also "corner/tassel"): a later Christian reading |
+| 10:33-35 | 2Chr 28:15 | Samaritans clothe, anoint and bring wounded Judeans to Jericho on donkeys |
+| 12:19 | Isa 22:13 | Let us eat and drink (a contrast: the fool expects many years) |
+| 12:32 | Dan 7:18 | The kingdom given to the saints |
+| 13:6 | Mic 7:1 | No first-ripe fig |
+| 13:15 | Deut 22:4 | Help a fallen animal (background; fits 14:5 better) |
+| 14:21 | Lev 21:17-23 | The disabled, once barred from serving at the altar, now invited |
+| 14:34 | Lev 2:13 | The salt of the covenant |
+| 15:4 | Ps 23:1-4 | The LORD my shepherd |
+| 16:29 | Deut 15:7-11 | Moses: open your hand to the poor |
+| 16:29 | Isa 58:6-7 | The prophets: share bread with the hungry |
+| 20:13 | Gen 22:2 | My beloved son |
+| 21:8 | Deut 18:20-22 | False prophets |
+| 21:8 | Jer 14:14 | Prophets speaking lies in my name |
+| 21:9 | Dan 2:28 | What must take place |
+| 23:29 | Isa 54:1 | The barren blessed (reversed) |
+| 24:21 | Isa 41:14 | The Redeemer of Israel |
+| 24:31 | Gen 3:7 | Eyes opened after eating |
 
 ## Predictions made inside Luke
 

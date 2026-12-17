@@ -203,6 +203,13 @@ Easton notes that Hannah's song "contains the first designation of the Messiah u
 
 **Earlier predictions fulfilled here:** John "filled with the Holy Spirit, even from his mother's womb" (1:15; [Clarke](../../archive/luke/commentary/adam-clarke.md#L348 "accomplishment of the promise")), and the sign Gabriel gave Mary, Elizabeth's pregnancy (1:36; [Godet](../../archive/luke/commentary/godet-luke-vol1.txt#L4824 "first glance")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 1:43, 2 Sam 6:9: now **possible echo** (was pattern, type).
+- 1:56, 2 Sam 6:11: now **possible echo** (was pattern, type).
+
 ## 6. What the player should come away with
 
 1. Mary went at once to the one person who could understand, and found Gabriel's sign true.

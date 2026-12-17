@@ -5,10 +5,10 @@
 | Passage | Luke | How |
 |---|---|---|
 | 3:12 | 21:6 | Allusion |
-| 4:8 | 2:8 | Allusion |
+| 4:8 | 2:8 | Possible echo |
 | 5:2 | 2:4-7 | Fulfillment |
 | 6:8 | 11:42 | Allusion |
-| 7:1 | 13:6 | Allusion |
+| 7:1 | 13:6 | Possible echo |
 | 7:6 | 12:53 | Quotation |
 | 7:20 | 1:55 | Allusion |
 
@@ -97,7 +97,7 @@ Verse 12
 
 **Used in Luke:**
 
-- **Luke 2:8** (Mic 4:8; Allusion, messianic prophecy): Migdal Eder, the "tower of the flock" near Bethlehem
+- **Luke 2:8** (Mic 4:8; Possible echo): Migdal Eder, the "tower of the flock": Jewish background; in Micah the tower is Zion
 
 ### World English Bible
 
@@ -316,7 +316,7 @@ Verse 8
 
 **Used in Luke:**
 
-- **Luke 13:6** (Mic 7:1; Allusion): No first-ripe fig
+- **Luke 13:6** (Mic 7:1; Possible echo): No first-ripe fig
 
 ### World English Bible
 

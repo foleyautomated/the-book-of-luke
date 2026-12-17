@@ -271,6 +271,12 @@ No Old Testament text is quoted. The links are patterns (the number), figures (S
 
 None of these is in `data/luke-predictions.tsv`; 10:15 is the strongest candidate to add.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 10:19, Gen 3:15: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. After sending the Twelve, Jesus sent a larger group, seventy (some manuscripts say seventy-two), in pairs ahead of him into the towns on his road. Only Luke tells this.

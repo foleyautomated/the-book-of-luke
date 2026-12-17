@@ -265,6 +265,16 @@ The last column says who names the passage for 24:27 itself, or for 24:26 or 24:
 
 None made. **Fulfilled here:** that he would rise on the third day (9:22, 18:33); Cleopas says "it is now the third day" without seeing what that means. And 22:32, that Peter would turn back: 24:34 is where it begins, as `data/luke-predictions.tsv` has it.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 24:21, Isa 41:14: now **possible echo** (was allusion).
+- 24:25–27, Gen 3:15: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:25–27, Deut 18:15: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:26, Isa 52:13–53:12: now **fulfillment, messianic** (was fulfillment, explicit).
+- 24:31, Gen 3:7: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. On the first Easter Sunday two disciples, one named Cleopas, walked away from Jerusalem with their hopes gone. Jesus joined them, and they did not know him.

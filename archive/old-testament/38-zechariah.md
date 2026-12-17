@@ -4,7 +4,7 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 6:12 | 1:78 | Allusion |
+| 6:12 | 1:78 | Possible echo |
 | 9:9 | 19:30, 19:38 | Fulfillment |
 | 9:11 | 22:20 | Allusion |
 | 12:3 | 21:24 | Allusion |
@@ -22,7 +22,7 @@ THE BOOK OF ZECHARIAH
 
 **Used in Luke:**
 
-- **Luke 1:78** (Zech 6:12; Allusion, messianic prophecy): The Branch (anatolē in LXX)
+- **Luke 1:78** (Zech 6:12; Possible echo): Same Greek word (anatolē) as the LXX's Branch; most commentators reject that sense here
 
 ### World English Bible
 
@@ -426,7 +426,7 @@ Verse 4
 
 **Used in Luke:**
 
-- **Luke 19:45** (Zech 14:21; Allusion, messianic prophecy): No more traders in the LORD's house
+- **Luke 19:45** (Zech 14:21; Allusion): No more traders in the LORD's house (some read "Canaanite" as "merchant"; disputed)
 
 ### World English Bible
 

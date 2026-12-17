@@ -267,6 +267,13 @@ Matthew, Mark and Luke all quote it in this same changed form. Plummer concludes
 
 None in so many words. But the praise is close to a eulogy: John is beheaded before Herod's question at 9:9 ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L18776 "funeral oration")). Edersheim places John's death weeks after the messengers returned ([Edersheim](../../archive/context/edersheim-life-and-times.txt#L35607 "again at Machærus")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 7:22, Isa 26:19: now **allusion, messianic** (was fulfillment, messianic).
+- 7:27, Exod 23:20: now **allusion** (was quotation).
+
 ## 6. What the player should come away with
 
 1. **Even John had a hard question, and he took it to Jesus.** The greatest of the prophets, alone in Herod's dungeon, asked "Are you the one?" The Gospel does not hide it. The right thing to do with doubt is what John did: bring it to Christ.

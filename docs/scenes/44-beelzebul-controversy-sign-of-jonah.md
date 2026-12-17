@@ -245,6 +245,12 @@ Every source name below links to the line in the archive it comes from. Old Test
 - "The Queen of the South will rise up in the judgment ... The men of Nineveh will stand up in the judgment" (11:31–32). The last judgment; not yet.
 - "The last state of that man becomes worse than the first" (11:26): a warning, not a dated prediction. Farrar and Chrysostom see it come true for the nation in the war with Rome ([Catena, Chrysostom](../../archive/luke/commentary/catena-aurea-aquinas.md#L4559 "Vespasian and Titus")); Farrar cites Josephus ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L12932 "letter-worship")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 11:29–30, Jonah 1:17: label kept (person or event named, type); the index note is now more exact.
+
 ## 6. What the player should come away with
 
 1. Jesus freed a man from a demon that had made him mute. No one denied it happened; the question was by what power.

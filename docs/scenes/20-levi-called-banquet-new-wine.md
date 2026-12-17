@@ -283,6 +283,13 @@ Matthew's account of this meal adds: "Go and learn what this means: 'I desire me
 |---|---|---|---|
 | 5:35 | Jesus | "The days will come when the bridegroom will be taken away from them. Then they will fast in those days." | The bridegroom is "taken away" at the crucifixion ([23:33](../../archive/luke/text/web.md#L1145)). Jesus' followers fast in Acts 13:2–3 and 14:23 ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L7233 "Acts xiii. 2, 3"); [Godet](../../archive/luke/commentary/godet-luke-vol1.txt#L13385 "Acts xiii. 2, 3"); [Henry](../../archive/luke/commentary/matthew-henry.md#L824 "Acts xiii. 2")). The Treasury also points to the ascension (Acts 1:9) ([TSK](../../archive/luke/commentary/treasury-of-scripture-knowledge.md#L511 "Ac 1:9")). **Not yet in `data/luke-predictions.tsv`.** It is the first of Jesus' predictions of his death in Luke, before 9:22. |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 5:32, Ezek 33:11: now **possible echo** (was allusion).
+- 5:35, Isa 53:8: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. Levi is Matthew, the later apostle and Gospel writer. He was a customs officer at Capernaum, collecting tolls for Herod Antipas on the great trade road from Damascus to the sea.

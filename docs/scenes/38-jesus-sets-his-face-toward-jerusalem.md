@@ -223,6 +223,12 @@ The table is built from the WEB text; the third column is my summary.
 - **Made in this scene.** None in words. Verse 51 is Luke's narrator looking ahead: the "taking up" happens at 24:51 and Acts 1:9–11, and Jerusalem is reached at 19:28. The predictions file has no row for this scene.
 - **Earlier predictions this scene sets in motion.** "The Son of Man must suffer many things... and be killed, and the third day be raised up" (9:22) and "the Son of Man will be delivered up into the hands of men" (9:44). The journey that begins here ends in their fulfillment (Luke 22–24) ([9:22](../../archive/luke/text/web.md#L458); [9:44](../../archive/luke/text/web.md#L480)). Also the "departure" Moses and Elijah spoke of, "which he was about to accomplish at Jerusalem" (9:31) ([9:31](../../archive/luke/text/web.md#L467)).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 9:51, Isa 50:7: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. Verse 51 turns the Gospel. From here to 19:27 Jesus is on the road to Jerusalem, and Luke keeps reminding us of it.

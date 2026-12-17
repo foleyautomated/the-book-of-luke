@@ -280,6 +280,14 @@ Four rows that the index check file leaves unsourced have a source in Plummer: I
 | 21:24: trampled "until" | From AD 70; the end of it is disputed |
 | 21:27: the Son of Man coming in a cloud | Still future in the index; see section 3 |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 21:8, Deut 18:20–22: now **possible echo** (was allusion).
+- 21:8, Jer 14:14: now **possible echo** (was allusion).
+- 21:9, Dan 2:28: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus foretold the fall of the Temple, and it fell in AD 70, within the lifetime of people who heard him.

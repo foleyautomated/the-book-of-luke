@@ -257,6 +257,13 @@ Also cited by the sources but not in the archive's Old Testament files: Gen 19:2
 
 None in this scene, and none in `data/luke-predictions.tsv` for 7:36–50.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 7:44, Gen 18:4: now **law or custom** (was allusion).
+- 7:46, Ps 23:5: now **law or custom** (was allusion).
+
 ## 6. What the player should come away with
 
 1. A Pharisee named Simon invited Jesus to dinner. Guests lay on couches with their feet stretched out behind them, so a woman could come up to Jesus' feet from behind.

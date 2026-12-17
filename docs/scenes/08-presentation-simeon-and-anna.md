@@ -269,6 +269,13 @@ The evidence favors **A**. It is the majority view, it explains the house in Bet
 - **Gen 49:18** ("I have waited for your salvation, Yahweh") for Simeon's waiting: [Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L4083 "Gen. xlix") and Plummer. **Gen 15:15** ("you will go to your fathers in peace"): [Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L10567 "Gen. xv. 15"). **Gen 32:30** (Peniel) for Phanuel. **Zech 13:7** ("Awake, O sword, against my shepherd"), where the Greek Old Testament uses the same word for sword: [Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L4203 "Awake, O sword"); [Bruce](../../archive/luke/commentary/bruce-expositors-greek-testament-luke.txt#L2701 "Zech. xiii. 7"). Not in the archive's Old Testament files.
 - **1 Sam 1–2 (Hannah and Samuel)** as a pattern for the whole scene: a child brought to the sanctuary and given to the Lord, an old man who blesses the parents, a woman named Hannah who prays there. Henry makes the Samuel link ([Henry](../../archive/luke/commentary/matthew-henry.md#L378 "not left in the temple as Samuel was")) and Farrar notes that Anna is "the same name as Hannah" ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L4236 "same name as Hannah")). The fuller comparison (Eli and Simeon) is my observation.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 2:22, Mal 3:1: now **possible echo** (was fulfillment, messianic).
+- 2:38, Isa 52:9: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. Jesus was born under the law of Moses and his parents kept it exactly: circumcised and named on day 8, his mother purified and he presented as a firstborn about day 40.

@@ -7,7 +7,7 @@
 | 1:33-40 | 19:35-36 | Narrative pattern |
 | 10:1-13 | 11:31, 12:27 | Person or event named |
 | 17:1 | 4:25-26 | Person or event named |
-| 17:8-18:1 | 4:25, 4:25-26, 4:34, 7:11-17, 8:52-55 | Allusion, Narrative pattern, Person or event named |
+| 17:8-18:1 | 4:25, 4:25-26, 4:34, 7:11-17, 8:52-55 | Narrative pattern, Person or event named, Possible echo |
 | 18:44 | 12:54 | Allusion |
 | 19:8 | 4:2 | Narrative pattern |
 | 19:19-21 | 9:61-62 | Narrative pattern |
@@ -514,7 +514,7 @@ Introduction
 
 - **Luke 4:25-26** (1Kgs 17:8-16; Person or event named): Elijah and the widow of Zarephath
 - **Luke 7:11-17** (1Kgs 17:17-24; Narrative pattern, type / foreshadowing): Elijah raises a widow's son; "gave him to his mother" (7:15 = 1 Kgs 17:23 LXX)
-- **Luke 4:34** (1Kgs 17:18; Allusion): What have I to do with you? (the widow to Elijah)
+- **Luke 4:34** (1Kgs 17:18; Possible echo): What have I to do with you? (a common idiom; also the widow to Elijah)
 - **Luke 8:52-55** (1Kgs 17:21-22; Narrative pattern): Elijah raises the dead
 - **Luke 4:25** (1Kgs 18:1; Person or event named): The famine of three years
 

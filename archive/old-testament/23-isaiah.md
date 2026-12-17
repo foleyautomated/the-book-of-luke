@@ -4,7 +4,7 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 1:3 | 2:7 | Allusion |
+| 1:3 | 2:7 | Possible echo |
 | 2:3 | 24:47 | Fulfillment |
 | 4:4 | 3:16 | Allusion |
 | 5:1-7 | 13:6-9, 20:9-16 | Allusion |
@@ -15,43 +15,43 @@
 | 9:2 | 1:79 | Fulfillment |
 | 9:6-7 | 1:32-33, 2:11, 2:14 | Allusion, Fulfillment |
 | 10:1-2 | 20:47 | Allusion |
-| 11:2 | 3:22 | Fulfillment |
+| 11:2 | 3:22 | Allusion |
 | 13:10 | 21:25 | Allusion |
 | 14:12-15 | 10:15, 10:18 | Allusion |
 | 19:2 | 21:10 | Allusion |
-| 22:13 | 12:19 | Allusion |
+| 22:13 | 12:19 | Possible echo |
 | 23:1-18 | 10:13-14 | Person or event named |
 | 24:17-18 | 21:34-35 | Allusion |
-| 25:6-9 | 13:29, 14:15-24, 22:16 | Allusion, Fulfillment |
-| 26:19 | 7:22 | Fulfillment |
+| 25:6-9 | 13:29, 14:15-24, 22:16 | Allusion |
+| 26:19 | 7:22 | Allusion |
 | 29:3 | 19:43 | Allusion |
 | 29:18-19 | 7:22 | Fulfillment |
 | 32:15 | 24:49 | Allusion |
 | 34:4 | 21:26 | Allusion |
-| 35:5-6 | 5:17-26, 7:22, 18:42 | Fulfillment |
+| 35:5-6 | 5:17-26, 7:22, 18:42 | Allusion, Fulfillment |
 | 40:1 | 2:25 | Allusion |
 | 40:3-8 | 1:76, 3:4-6, 12:28, 16:17 | Allusion, Fulfillment, Quotation |
 | 40:11 | 15:4 | Allusion |
 | 41:8-9 | 1:54 | Allusion |
-| 41:14-16 | 3:17, 24:21 | Allusion |
-| 42:1 | 3:22, 9:35 | Quotation |
+| 41:14-16 | 3:17, 24:21 | Possible echo |
+| 42:1 | 3:22, 9:35 | Allusion |
 | 42:6-7 | 1:79, 2:32, 18:43 | Allusion, Fulfillment |
 | 43:25 | 5:21 | Allusion |
 | 46:13 | 2:32 | Allusion |
 | 49:6 | 2:32, 24:47 | Fulfillment |
 | 49:12 | 13:29 | Allusion |
 | 49:24-25 | 11:21-22 | Allusion |
-| 50:6-7 | 9:51, 18:32, 22:63-64 | Fulfillment |
+| 50:6-7 | 9:51, 18:32, 22:63-64 | Allusion, Fulfillment |
 | 51:2 | 3:8 | Allusion |
 | 51:6 | 21:33 | Allusion |
 | 51:17 | 22:42 | Allusion |
-| 52:7 | 2:10, 4:43 | Allusion |
-| 52:9-10 | 2:30-31, 2:38 | Allusion, Fulfillment |
-| 52:13-54:1 | 4:40, 5:35, 9:22, 11:22, 17:25, 18:31, 22:37, 23:9, 23:14-15, 23:18-25, 23:29, 23:32-33, 23:34, 23:47, 23:50-53, 24:26, 24:46 | Allusion, Fulfillment, Quotation |
-| 55:10-11 | 8:5-8 | Allusion |
+| 52:7 | 2:10, 4:43 | Allusion, Possible echo |
+| 52:9-10 | 2:30-31, 2:38 | Fulfillment, Possible echo |
+| 52:13-54:1 | 4:40, 5:35, 9:22, 11:22, 17:25, 18:31, 22:37, 23:9, 23:14-15, 23:18-25, 23:29, 23:32-33, 23:34, 23:47, 23:50-53, 24:26, 24:46 | Allusion, Fulfillment, Possible echo, Quotation |
+| 55:10-11 | 8:5-8 | Possible echo |
 | 56:7 | 19:46 | Quotation |
 | 57:15 | 18:14 | Allusion |
-| 58:6-7 | 4:18, 16:29 | Allusion, Quotation |
+| 58:6-7 | 4:18, 16:29 | Possible echo, Quotation |
 | 61:1-3 | 4:18-19, 6:20-21, 7:22 | Allusion, Fulfillment, Quotation |
 | 62:5 | 5:34-35 | Allusion |
 | 63:16 | 11:2 | Allusion |
@@ -68,7 +68,7 @@ THE BOOK OF THE PROPHET ISAIAH.
 
 **Used in Luke:**
 
-- **Luke 2:7** (Isa 1:3; Allusion): The donkey knows its master's manger (phatnē, LXX)
+- **Luke 2:7** (Isa 1:3; Possible echo): The donkey knows its master's manger (phatnē, LXX)
 
 ### World English Bible
 
@@ -153,7 +153,7 @@ Verse 3
 
 **Used in Luke:**
 
-- **Luke 24:47** (Isa 2:3; Fulfillment, explicit fulfillment): The word goes out from Jerusalem
+- **Luke 24:47** (Isa 2:3; Fulfillment, messianic prophecy): The word goes out from Jerusalem
 
 ### World English Bible
 
@@ -1088,7 +1088,7 @@ Verse 2
 
 **Used in Luke:**
 
-- **Luke 3:22** (Isa 11:2; Fulfillment, messianic prophecy): The Spirit rests on the Branch
+- **Luke 3:22** (Isa 11:2; Allusion, messianic prophecy): The Spirit rests on the Branch
 
 ### World English Bible
 
@@ -1387,7 +1387,7 @@ kingdom against kingdom--The Septuagint has "nome against nome"; Egypt was divid
 
 **Used in Luke:**
 
-- **Luke 12:19** (Isa 22:13; Allusion): Let us eat and drink
+- **Luke 12:19** (Isa 22:13; Possible echo): Let us eat and drink (a contrast: the fool expects many years)
 
 ### World English Bible
 
@@ -1980,7 +1980,7 @@ Verse 18
 
 **Used in Luke:**
 
-- **Luke 13:29** (Isa 25:6; Fulfillment, messianic prophecy): A feast for all peoples
+- **Luke 13:29** (Isa 25:6; Allusion, messianic prophecy): A feast for all peoples (promised here, not yet held)
 - **Luke 22:16** (Isa 25:6; Allusion, messianic prophecy): The kingdom feast
 - **Luke 14:15-24** (Isa 25:6-9; Allusion, messianic prophecy): The messianic banquet
 
@@ -2142,7 +2142,7 @@ Verse 9
 
 **Used in Luke:**
 
-- **Luke 7:22** (Isa 26:19; Fulfillment, messianic prophecy): The dead are raised
+- **Luke 7:22** (Isa 26:19; Allusion, messianic prophecy): The dead are raised (rests on the wording; weaker than Isa 35 and 61)
 
 ### World English Bible
 
@@ -2471,7 +2471,7 @@ Verse 4
 
 - **Luke 18:42** (Isa 35:5; Fulfillment, messianic prophecy): The eyes of the blind opened
 - **Luke 7:22** (Isa 35:5-6; Fulfillment, messianic prophecy): The blind see, the lame walk, the deaf hear
-- **Luke 5:17-26** (Isa 35:6; Fulfillment, messianic prophecy): The lame leap like a deer
+- **Luke 5:17-26** (Isa 35:6; Allusion, messianic prophecy): The lame leap like a deer (Jesus applies this passage at 7:22)
 
 ### World English Bible
 
@@ -2928,8 +2928,8 @@ Verse 9
 
 **Used in Luke:**
 
-- **Luke 24:21** (Isa 41:14; Allusion): The Redeemer of Israel
-- **Luke 3:17** (Isa 41:15-16; Allusion): Threshing and winnowing
+- **Luke 24:21** (Isa 41:14; Possible echo): The Redeemer of Israel
+- **Luke 3:17** (Isa 41:15-16; Possible echo): Threshing and winnowing
 
 ### World English Bible
 
@@ -3022,8 +3022,8 @@ Verse 15
 
 **Used in Luke:**
 
-- **Luke 3:22** (Isa 42:1; Quotation, messianic prophecy): In you I delight; the Spirit put on him
-- **Luke 9:35** (Isa 42:1; Quotation, messianic prophecy): My Chosen One
+- **Luke 3:22** (Isa 42:1; Allusion, messianic prophecy): In you I delight; the Spirit put on him
+- **Luke 9:35** (Isa 42:1; Allusion, messianic prophecy): My Chosen One
 
 ### World English Bible
 
@@ -3303,7 +3303,7 @@ Zion ... my glory--rather, "I will give salvation in Zion; to Israel (I will giv
 **Used in Luke:**
 
 - **Luke 2:32** (Isa 49:6; Fulfillment, messianic prophecy): A light to the nations
-- **Luke 24:47** (Isa 49:6; Fulfillment, explicit fulfillment): Salvation to the ends of the earth
+- **Luke 24:47** (Isa 49:6; Fulfillment, messianic prophecy): Salvation to the ends of the earth
 
 ### World English Bible
 
@@ -3484,9 +3484,9 @@ Verse 24
 
 **Used in Luke:**
 
-- **Luke 18:32** (Isa 50:6; Fulfillment, explicit fulfillment): Spit upon, flogged
+- **Luke 18:32** (Isa 50:6; Fulfillment, messianic prophecy): Spit upon, flogged
 - **Luke 22:63-64** (Isa 50:6; Fulfillment, messianic prophecy): Struck and mocked
-- **Luke 9:51** (Isa 50:7; Fulfillment, messianic prophecy): I have set my face like flint
+- **Luke 9:51** (Isa 50:7; Allusion, messianic prophecy): I have set my face like flint
 
 ### World English Bible
 
@@ -3723,7 +3723,7 @@ Verse 17
 **Used in Luke:**
 
 - **Luke 2:10** (Isa 52:7; Allusion, messianic prophecy): Bringing good news
-- **Luke 4:43** (Isa 52:7; Allusion, messianic prophecy): Good news of God's reign
+- **Luke 4:43** (Isa 52:7; Possible echo): Good news of God's reign (Isa 61:1 is closer to Luke's wording)
 
 ### World English Bible
 
@@ -3788,7 +3788,7 @@ Verse 7
 
 **Used in Luke:**
 
-- **Luke 2:38** (Isa 52:9; Allusion, messianic prophecy): The redemption of Jerusalem
+- **Luke 2:38** (Isa 52:9; Possible echo): The redemption of Jerusalem (the commentators cite Isa 40:2)
 - **Luke 2:30-31** (Isa 52:10; Fulfillment, messianic prophecy): All the ends of the earth see God's salvation
 
 ### World English Bible
@@ -3841,23 +3841,23 @@ Verse 9
 
 **Used in Luke:**
 
-- **Luke 24:26** (Isa 52:13-53:12; Fulfillment, explicit fulfillment): The Christ must suffer, then enter his glory
-- **Luke 9:22** (Isa 53:3; Fulfillment, messianic prophecy): Despised and rejected
-- **Luke 17:25** (Isa 53:3; Fulfillment, messianic prophecy): He must suffer and be rejected
-- **Luke 18:31** (Isa 53:3-12; Fulfillment, explicit fulfillment): Everything written by the prophets about the Son of Man will be accomplished
-- **Luke 4:40** (Isa 53:4; Fulfillment, messianic prophecy): He bore our sicknesses (explicit in Matt 8:17)
+- **Luke 24:26** (Isa 52:13-53:12; Fulfillment, messianic prophecy): The Christ must suffer, then enter his glory
+- **Luke 9:22** (Isa 53:3; Allusion, messianic prophecy): Despised and rejected (the word is from Ps 118:22; the pattern is Isaiah's)
+- **Luke 17:25** (Isa 53:3; Allusion, messianic prophecy): He must suffer and be rejected
+- **Luke 18:31** (Isa 53:3-12; Fulfillment, messianic prophecy): Everything written by the prophets about the Son of Man will be accomplished
+- **Luke 4:40** (Isa 53:4; Fulfillment, messianic prophecy): He bore our sicknesses (the fulfillment is stated in Matt 8:17, not by Luke)
 - **Luke 23:9** (Isa 53:7; Fulfillment, messianic prophecy): Silent before his accusers
-- **Luke 5:35** (Isa 53:8; Allusion, messianic prophecy): The bridegroom "taken away"
+- **Luke 5:35** (Isa 53:8; Possible echo): The bridegroom "taken away"
 - **Luke 23:18-25** (Isa 53:8; Fulfillment, messianic prophecy): By oppression and judgment he was taken away
 - **Luke 23:14-15** (Isa 53:9; Fulfillment, messianic prophecy): Innocent: no violence or deceit found in him
 - **Luke 23:50-53** (Isa 53:9; Fulfillment, messianic prophecy): His grave with the rich
-- **Luke 24:46** (Isa 53:10-11; Fulfillment, explicit fulfillment): After suffering, he will see and live
-- **Luke 23:47** (Isa 53:11; Fulfillment, messianic prophecy): The righteous one
+- **Luke 24:46** (Isa 53:10-11; Fulfillment, messianic prophecy): After suffering, he will see and live
+- **Luke 23:47** (Isa 53:11; Allusion, messianic prophecy): The righteous one
 - **Luke 11:22** (Isa 53:12; Allusion, messianic prophecy): He divides the spoil
 - **Luke 22:37** (Isa 53:12; Quotation, explicit fulfillment): He was numbered with the transgressors: "this must be fulfilled in me"
 - **Luke 23:32-33** (Isa 53:12; Fulfillment, explicit fulfillment): Numbered with the transgressors (foretold at 22:37)
 - **Luke 23:34** (Isa 53:12; Fulfillment, messianic prophecy): He makes intercession for the transgressors
-- **Luke 23:29** (Isa 54:1; Allusion): The barren blessed (reversed)
+- **Luke 23:29** (Isa 54:1; Possible echo): The barren blessed (reversed)
 
 ### World English Bible
 
@@ -4508,7 +4508,7 @@ Introduction
 
 **Used in Luke:**
 
-- **Luke 8:5-8** (Isa 55:10-11; Allusion): God's word like seed
+- **Luke 8:5-8** (Isa 55:10-11; Possible echo): God's word like seed
 
 ### World English Bible
 
@@ -4712,7 +4712,7 @@ Verse 15
 **Used in Luke:**
 
 - **Luke 4:18** (Isa 58:6; Quotation, explicit fulfillment): To set free those who are oppressed
-- **Luke 16:29** (Isa 58:6-7; Allusion): The prophets: share bread with the hungry
+- **Luke 16:29** (Isa 58:6-7; Possible echo): The prophets: share bread with the hungry
 
 ### World English Bible
 

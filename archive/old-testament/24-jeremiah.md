@@ -10,13 +10,13 @@
 | 7:11 | 19:46 | Quotation |
 | 8:13 | 13:6 | Allusion |
 | 9:1 | 19:41 | Allusion |
-| 14:14 | 21:8 | Allusion |
-| 16:16 | 5:10 | Allusion |
+| 14:14 | 21:8 | Possible echo |
+| 16:16 | 5:10 | Possible echo |
 | 22:5 | 13:35 | Allusion |
-| 23:5 | 1:78 | Allusion |
+| 23:5 | 1:78 | Possible echo |
 | 25:15 | 22:42 | Allusion |
 | 26:18 | 21:6 | Allusion |
-| 26:20-23 | 13:33-34 | Person or event named |
+| 26:20-23 | 13:33-34 | Narrative pattern |
 | 31:31-34 | 22:20 | Fulfillment |
 | 32:17 | 18:27 | Allusion |
 | 38:15 | 22:67-68 | Allusion |
@@ -470,7 +470,7 @@ Introduction
 
 **Used in Luke:**
 
-- **Luke 21:8** (Jer 14:14; Allusion): Prophets speaking lies in my name
+- **Luke 21:8** (Jer 14:14; Possible echo): Prophets speaking lies in my name
 
 ### World English Bible
 
@@ -519,7 +519,7 @@ Verse 14
 
 **Used in Luke:**
 
-- **Luke 5:10** (Jer 16:16; Allusion): I will send for many fishermen
+- **Luke 5:10** (Jer 16:16; Possible echo): I will send for many fishermen (there for judgment; here reversed)
 
 ### World English Bible
 
@@ -625,7 +625,7 @@ this house--the king's, where Jeremiah spake (Jr 22:4).
 
 **Used in Luke:**
 
-- **Luke 1:78** (Jer 23:5; Allusion, messianic prophecy): Dayspring (anatolē) is the LXX word for the Branch
+- **Luke 1:78** (Jer 23:5; Possible echo): Same Greek word (anatolē) as the LXX's Branch; most commentators reject that sense here
 
 ### World English Bible
 
@@ -838,7 +838,7 @@ Verse 18
 
 **Used in Luke:**
 
-- **Luke 13:33-34** (Jer 26:20-23; Person or event named): Prophets killed (Uriah)
+- **Luke 13:33-34** (Jer 26:20-23; Narrative pattern): Prophets killed (Uriah; Luke does not name him)
 
 ### World English Bible
 

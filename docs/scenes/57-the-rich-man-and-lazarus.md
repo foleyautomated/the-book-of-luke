@@ -254,6 +254,13 @@ The index's cross-check table shows no outside source for either link. They are 
 
 **Predictions made here, and where they are fulfilled.** None is recorded in the prediction table. Verse 31 works like one: Jesus rises (24:6–7), and opponents try to explain it away ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L16425 "most  remarkably  exemplified"); [Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L30499 "when they saw Lazarus come forth")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 16:29, Deut 15:7–11: now **possible echo** (was allusion).
+- 16:29, Isa 58:6–7: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus told this story to people who loved money and had just laughed at him.

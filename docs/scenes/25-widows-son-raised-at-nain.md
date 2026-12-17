@@ -190,6 +190,13 @@ The index marks Deuteronomy 18:15 as fulfilled at 7:16. See "Questioned": the cr
 - **Ruth 1:6 ("Yahweh had visited his people in giving them bread").** The same phrase in the Greek Old Testament ([Ruth 1:6](../../archive/old-testament/08-ruth.md#L11 "Ruth 1:6")), but no commentator in the archive connects it to 7:16; the sources point instead to Luke 1:68, 78 (Plummer, Bruce, Farrar, Barnes, Edersheim) and TSK to Exodus 4:31. Keep it as a verbal echo of a common Old Testament phrase, and make Luke 1:68 the main link.
 - **The scene list** says "gave him to his mother" matches the Greek Old Testament "word for word." The archive supports the identical English of Brenton's Greek Old Testament and Plummer's and TSK's reference; the identity of the Greek itself needs checking (see above).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 7:16, Deut 18:15: now **allusion** (was fulfillment, messianic).
+- 7:16, Ruth 1:6: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus walks a day from Capernaum to Nain, a small town on a hill facing Mount Tabor, with his disciples and a large crowd.

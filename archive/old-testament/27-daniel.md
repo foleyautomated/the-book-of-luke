@@ -4,13 +4,13 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 2:28 | 21:9 | Allusion |
+| 2:28 | 21:9 | Possible echo |
 | 2:34-35 | 20:18 | Allusion |
 | 2:44-45 | 20:18 | Allusion |
 | 4:12 | 13:19 | Allusion |
 | 7:13-14 | 1:33, 5:24, 9:26, 21:27, 22:69 | Allusion, Fulfillment, Quotation |
-| 7:18 | 12:32 | Fulfillment |
-| 7:22 | 22:29-30 | Fulfillment |
+| 7:18 | 12:32 | Possible echo |
+| 7:22 | 22:29-30 | Allusion |
 | 8:13 | 21:24 | Allusion |
 | 8:16 | 1:19 | Person or event named |
 | 9:21-27 | 1:19, 19:44, 21:20 | Fulfillment, Person or event named |
@@ -26,7 +26,7 @@ THE BOOK OF DANIEL.
 
 **Used in Luke:**
 
-- **Luke 21:9** (Dan 2:28; Allusion): What must take place
+- **Luke 21:9** (Dan 2:28; Possible echo): What must take place
 
 ### World English Bible
 
@@ -572,7 +572,7 @@ Verse 14
 
 **Used in Luke:**
 
-- **Luke 12:32** (Dan 7:18; Fulfillment, messianic prophecy): The kingdom given to the saints
+- **Luke 12:32** (Dan 7:18; Possible echo): The kingdom given to the saints
 
 ### World English Bible
 
@@ -627,7 +627,7 @@ Verse 18
 
 **Used in Luke:**
 
-- **Luke 22:29-30** (Dan 7:22; Fulfillment, messianic prophecy): The saints receive the kingdom
+- **Luke 22:29-30** (Dan 7:22; Allusion, messianic prophecy): The saints receive the kingdom (promised; still to come in full)
 
 ### World English Bible
 

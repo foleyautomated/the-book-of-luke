@@ -5,7 +5,7 @@
 | Passage | Luke | How |
 |---|---|---|
 | 2:19-20 | 5:34-35 | Allusion |
-| 6:2 | 9:22, 18:33, 24:7, 24:46 | Fulfillment |
+| 6:2 | 9:22, 18:33, 24:7, 24:46 | Allusion |
 | 9:7 | 21:22 | Allusion |
 | 10:8 | 23:28-31 | Quotation |
 
@@ -118,10 +118,10 @@ Verse 20
 
 **Used in Luke:**
 
-- **Luke 9:22** (Hos 6:2; Fulfillment, messianic prophecy): Raised on the third day
-- **Luke 18:33** (Hos 6:2; Fulfillment, explicit fulfillment): He will rise on the third day
-- **Luke 24:7** (Hos 6:2; Fulfillment, explicit fulfillment): On the third day rise again
-- **Luke 24:46** (Hos 6:2; Fulfillment, explicit fulfillment): Suffer and rise on the third day
+- **Luke 9:22** (Hos 6:2; Allusion, messianic prophecy): Raised on the third day
+- **Luke 18:33** (Hos 6:2; Allusion, messianic prophecy): He will rise on the third day
+- **Luke 24:7** (Hos 6:2; Allusion, messianic prophecy): On the third day rise again
+- **Luke 24:46** (Hos 6:2; Allusion, messianic prophecy): Suffer and rise on the third day
 
 ### World English Bible
 

@@ -238,6 +238,12 @@ Henry holds two of these in one paragraph. They are not rivals, though Christian
 
 **Links to other scenes:** Zechariah in front of the same veil at the hour of incense (Scene 2); the boy in his Father's house (Scene 9); the women of Galilee (Scene 28); the tax collector beating his chest (Scene 61); the Temple's fall foretold (Scene 77); "this is your hour" (Scene 82). Edersheim makes the Zechariah link himself: the priests saw not "the Angel Gabriel," as he had, but the torn veil ([Edersheim](../../archive/context/edersheim-life-and-times.txt#L67196 "To see before them")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 23:47, Isa 53:11: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. Darkness covered the land from noon to three. It was not an eclipse.

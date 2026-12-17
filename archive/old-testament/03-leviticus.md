@@ -4,7 +4,7 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 2:13 | 14:34 | Allusion |
+| 2:13 | 14:34 | Possible echo |
 | 9:22 | 24:50 | Narrative pattern |
 | 11:7 | 15:15 | Law or custom |
 | 12:2-6 | 1:59, 2:21, 2:22 | Law or custom |
@@ -15,10 +15,10 @@
 | 16:2 | 23:45 | Law or custom |
 | 16:15-16 | 18:13 | Allusion |
 | 16:29-31 | 18:12 | Law or custom |
-| 18:5 | 10:28 | Quotation |
+| 18:5 | 10:28 | Allusion |
 | 19:17-18 | 6:31, 10:27, 17:3 | Allusion, Law or custom, Quotation |
 | 21:1-3 | 10:31-32 | Law or custom |
-| 21:17-23 | 14:21 | Allusion |
+| 21:17-23 | 14:21 | Possible echo |
 | 23:34-43 | 9:33 | Law or custom |
 | 24:5-9 | 6:4 | Law or custom |
 | 25:10 | 4:19 | Allusion |
@@ -30,7 +30,7 @@
 
 **Used in Luke:**
 
-- **Luke 14:34** (Lev 2:13; Allusion): The salt of the covenant
+- **Luke 14:34** (Lev 2:13; Possible echo): The salt of the covenant
 
 ### World English Bible
 
@@ -860,7 +860,7 @@ Verse 2
 
 **Used in Luke:**
 
-- **Luke 18:13** (Lev 16:15-16; Allusion, type / foreshadowing): Be merciful (hilasthēti): atonement at the mercy seat
+- **Luke 18:13** (Lev 16:15-16; Allusion): Be merciful (hilasthēti): atonement at the mercy seat
 
 ### World English Bible
 
@@ -984,7 +984,7 @@ Verse 29
 
 **Used in Luke:**
 
-- **Luke 10:28** (Lev 18:5; Quotation): Do this and live
+- **Luke 10:28** (Lev 18:5; Allusion): Do this and live
 
 ### World English Bible
 
@@ -1160,7 +1160,7 @@ Introduction
 
 **Used in Luke:**
 
-- **Luke 14:21** (Lev 21:17-23; Allusion): The disabled, once excluded, now invited
+- **Luke 14:21** (Lev 21:17-23; Possible echo): The disabled, once barred from serving at the altar, now invited
 
 ### World English Bible
 

@@ -262,6 +262,12 @@ The angel does not quote Isaiah, but the wording follows it: a birth, "to us" / 
 | 2:12 | The angel | "You will find a baby wrapped in strips of cloth, lying in a feeding trough." | 2:16, the same night: they "found both Mary and Joseph, and the baby was lying in the feeding trough." Verse 20 confirms it: "just as it was told them." This is the row in `data/luke-predictions.tsv`. |
 | 2:10 | The angel | "Great joy which will be to all the people." | Not in the predictions file, and wider than one event. Luke returns to it: 24:52 ("with great joy"), Acts 8:8, 13:48. Listing it as a prediction is my suggestion. |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 2:8, Mic 4:8: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. The first people told of Jesus' birth were shepherds on night watch near Bethlehem: working men of no rank, in the fields where David once kept sheep.

@@ -252,6 +252,12 @@ The archive records the other use. Augustine, quoted in the Catena, applied the 
 - **"You will be repaid in the resurrection of the righteous" (14:14).** A promise for the end of the age, not fulfilled within Luke. Not in `data/luke-predictions.tsv`.
 - **"None of those men who were invited will taste of my supper" (14:24)**, with the call of the outsiders (14:21–23). The sources read it of the Jewish leaders' refusal and the Gentile mission: Godet makes the two waves "the text" of the two halves of Acts ([Godet](../../archive/luke/commentary/godet-luke-vol2.txt#L6651 "first  part  of  Acts")); Farrar cites Paul at Pisidian Antioch, "lo, we turn to the Gentiles" (Acts 13:46) ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L15182 "turn")). Within Luke, the risen Jesus sends the apostles to preach "to all the nations, beginning at Jerusalem" ([24:47](../../archive/luke/text/web.md#L1218)). Not in `data/luke-predictions.tsv`.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 14:21, Lev 21:17–23: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. On a Sabbath Jesus ate with a leading Pharisee's guests, knowing they were watching him. A swollen man with dropsy stood in front of him.

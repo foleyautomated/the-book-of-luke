@@ -157,6 +157,12 @@ Calvin sums up the excuse: it "relieved the people from trouble, that they might
 
 **Links to other scenes:** the boy in his Father's house (Scene 9); Simeon's "light ... to the nations" (Scene 8); the tears on the hill (Scene 69); the question "by what authority?" (Scene 71); the Temple's fall (21:5–6); "When I was with you in the temple daily, you didn't stretch out your hands against me" ([22:53](../../archive/luke/text/web.md#L1091)); and the last line of the Gospel, disciples "continually in the temple, praising and blessing God" ([24:53](../../archive/luke/text/web.md#L1224)).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 19:45, Zech 14:21: now **allusion** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. Jesus walked into the Temple as if it were his own house. At twelve he had called it his Father's.

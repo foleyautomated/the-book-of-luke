@@ -218,6 +218,12 @@ In fairness: no argument here compels belief. Schaff says that none will avail w
 
 No new prediction is made. Peter's turning back (22:32) is fulfilled later.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 24:7, Hos 6:2: now **allusion, messianic** (was fulfillment, explicit).
+
 ## 6. What the player should come away with
 
 1. On Sunday at first light, women who had followed Jesus from Galilee came to finish burying him. The stone was moved and the body was gone.

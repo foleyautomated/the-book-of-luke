@@ -221,6 +221,13 @@ The evidence favors the sunrise. The picture is of light, and the nearest Old Te
 - **Ps 106:45 and Exod 2:24** ("he remembered his covenant"), from Plummer's table ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L8819 "Ps. cvi. 45")); **Exod 3:12** ("you shall serve God on this mountain") for v. 74 ([Henry](../../archive/luke/commentary/matthew-henry.md#L281 "serve God upon this mountain")). Not in the archive's Old Testament files.
 - **Ezek 3:27** (the prophet's mouth opened by God) and **Exod 4:24–26** (Moses in danger until his son is circumcised), both linked to v. 64 by Henry, the second from Lightfoot ([Henry](../../archive/luke/commentary/matthew-henry.md#L246 "Infidelity closed his mouth")). Commentators' links, not Luke's.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 1:78, Jer 23:5: now **possible echo** (was allusion, messianic).
+- 1:78, Zech 6:12: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. Everything Gabriel said in the Temple came true on schedule: a son, the name John, joy, and the end of Zechariah's silence.

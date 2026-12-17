@@ -5,13 +5,13 @@
 | Passage | Luke | How |
 |---|---|---|
 | 4:2 | 19:43 | Allusion |
-| 13:10-14 | 6:47-49 | Allusion |
+| 13:10-14 | 6:47-49 | Possible echo |
 | 17:22-24 | 13:19 | Allusion |
 | 20:47 | 23:31 | Allusion |
 | 21:2 | 9:51 | Allusion |
 | 21:26 | 14:11 | Allusion |
 | 28:1-26 | 10:13-14 | Person or event named |
-| 33:11 | 5:32 | Allusion |
+| 33:11 | 5:32 | Possible echo |
 | 34:11-16 | 15:4-7, 19:10 | Allusion |
 | 36:23 | 11:2 | Allusion |
 
@@ -80,7 +80,7 @@ Verse 2
 
 **Used in Luke:**
 
-- **Luke 6:47-49** (Ezek 13:10-14; Allusion): Walls that fall in the storm
+- **Luke 6:47-49** (Ezek 13:10-14; Possible echo): Walls that fall in the storm
 
 ### World English Bible
 
@@ -962,7 +962,7 @@ Verse 25
 
 **Used in Luke:**
 
-- **Luke 5:32** (Ezek 33:11; Allusion): God desires the wicked to turn and live
+- **Luke 5:32** (Ezek 33:11; Possible echo): God desires the wicked to turn and live
 
 ### World English Bible
 

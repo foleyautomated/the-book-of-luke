@@ -241,6 +241,14 @@ The archive's predictions index lists 9:22 as fulfilled at "Luke 22:54-23:46; 24
 | 9:26: the Son of Man will come in his glory, and the Father's, and the holy angels' | Still future (21:27) |
 | 9:27: some standing here will see the kingdom of God before they die | The transfiguration (9:28–36) first; on other views, the resurrection, Pentecost, or AD 70 |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 9:20, Ps 2:2: now **allusion, messianic** (was fulfillment, messianic).
+- 9:22, Isa 53:3: now **allusion, messianic** (was fulfillment, messianic).
+- 9:22, Hos 6:2: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. **Everyone has an opinion about Jesus, and he asks for yours.** The crowds said John, Elijah, a prophet: respectful, and wrong. Jesus' real question is "But who do *you* say that I am?"

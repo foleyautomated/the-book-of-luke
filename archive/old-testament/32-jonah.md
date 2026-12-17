@@ -18,7 +18,7 @@ THE BOOK OF JONAH
 **Used in Luke:**
 
 - **Luke 8:24** (Jonah 1:4-16; Narrative pattern): The storm at sea; a sleeping prophet
-- **Luke 11:29-30** (Jonah 1:17; Person or event named, type / foreshadowing): The sign of Jonah
+- **Luke 11:29-30** (Jonah 1:17; Person or event named, type / foreshadowing): The sign of Jonah (in Luke, Jonah himself; Matt 12:40 adds the three days)
 - **Luke 24:7** (Jonah 1:17; Narrative pattern, type / foreshadowing): Three days
 
 ### World English Bible

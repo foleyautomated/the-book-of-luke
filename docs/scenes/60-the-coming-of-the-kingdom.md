@@ -206,6 +206,12 @@ A third, older reading stands between them: "in your power," within your reach. 
 
 Only 17:25 is in `data/luke-predictions.tsv`. The revealing of the Son of Man (17:24, 30) is the one most worth adding, marked future.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 17:25, Isa 53:3: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. **The kingdom had already arrived, and the experts missed it.** They asked "when?" with the King standing in front of them.

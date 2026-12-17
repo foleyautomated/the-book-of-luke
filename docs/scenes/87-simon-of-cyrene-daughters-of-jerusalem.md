@@ -160,6 +160,12 @@ Farrar admits that the meaning "is not clear" ([Farrar](../../archive/luke/comme
 
 **Links to other scenes:** the tears on the Mount of Olives (Scene 69); woe to the pregnant and nursing (21:23, Scene 77); the first lament (13:34, Scene 52); "bear his own cross" (14:27, Scene 54); Elizabeth's reproach taken away (Scene 2); the women who watch at the cross (23:49, Scene 89). John the Baptist had warned of trees cut down and thrown into the fire (3:9, Scene 10); Henry hears that too ([Henry](../../archive/luke/commentary/matthew-henry.md#L3051 "hewn down and cast into the fire")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 23:29, Isa 54:1: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. A stranger from North Africa was forced to carry Jesus' cross, and Luke shows him walking where a disciple walks: behind Jesus.

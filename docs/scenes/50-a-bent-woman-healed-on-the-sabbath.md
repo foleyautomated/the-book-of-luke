@@ -215,6 +215,12 @@ Luke does not mark a fulfillment here. Two of the commentators use the word:
 - **Deuteronomy 22:4 at 13:15, marked "law."** The check file shows no supporting source, and I found none in the Luke commentaries. The Law's care for a neighbor's animal is real background, but Deut 22:4 is about lifting an animal that has fallen, which matches 14:5 (an ox in a well), where the index also has it. At 13:15 the case is untying and watering, and the rule behind it is the rabbis', not Moses' ([Edersheim](../../archive/context/edersheim-life-and-times.txt#L48139 "expressly allowed this")). Keep it at 14:5; at 13:15, show it as background only. The better Old Testament anchors for 13:15 are Exodus 20:10, whose Sabbath rest includes "thine ox" and "thine ass," and Exodus 23:12.
 - **The scene list** has no Old Testament callback for Scene 50. The index rows (Exod 20:9–10; Deut 22:4) are covered above, and Deuteronomy 5:15 and Psalm 146:8 should be added.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 13:15, Deut 22:4: now **possible echo** (was law or custom).
+
 ## 6. What the player should come away with
 
 1. On a Sabbath in a synagogue, the last synagogue scene in Luke, Jesus saw a woman who had been bent double for eighteen years and could not straighten up at all. She had not asked him for anything.

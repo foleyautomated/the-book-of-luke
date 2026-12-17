@@ -6,8 +6,8 @@
 |---|---|---|
 | 1:26-27 | 3:38, 20:24 | Allusion, Person or event named |
 | 2:7-9 | 3:38, 23:43 | Allusion, Person or event named |
-| 3:7 | 24:31 | Allusion |
-| 3:15 | 10:19, 24:25-27 | Fulfillment |
+| 3:7 | 24:31 | Possible echo |
+| 3:15 | 10:19, 24:25-27 | Allusion, Fulfillment |
 | 4:8-10 | 11:51 | Person or event named |
 | 5:1-32 | 3:23-38 | Person or event named |
 | 6:5-7:23 | 17:26-27 | Person or event named |
@@ -20,12 +20,12 @@
 | 16:11 | 1:31 | Narrative pattern |
 | 17:12 | 1:59 | Law or custom |
 | 17:19 | 1:13 | Narrative pattern |
-| 18:4 | 7:44 | Allusion |
+| 18:4 | 7:44 | Law or custom |
 | 18:6 | 13:21 | Allusion |
 | 18:11 | 1:7 | Narrative pattern |
 | 18:14 | 1:37 | Quotation |
 | 19:1-29 | 10:12, 17:28-29, 17:32 | Person or event named |
-| 22:2 | 3:22, 20:13 | Allusion |
+| 22:2 | 3:22, 20:13 | Possible echo |
 | 22:16-18 | 1:55, 1:73 | Fulfillment |
 | 25:22 | 1:41 | Allusion |
 | 30:23 | 1:25 | Allusion |
@@ -244,7 +244,7 @@ Verse 9
 
 **Used in Luke:**
 
-- **Luke 24:31** (Gen 3:7; Allusion): Eyes opened after eating (reversing the Fall)
+- **Luke 24:31** (Gen 3:7; Possible echo): Eyes opened after eating
 
 ### World English Bible
 
@@ -321,8 +321,8 @@ Verse 7
 
 **Used in Luke:**
 
-- **Luke 10:19** (Gen 3:15; Fulfillment, messianic prophecy): The serpent crushed under foot
-- **Luke 24:25-27** (Gen 3:15; Fulfillment, explicit fulfillment): Beginning with Moses: the first promise
+- **Luke 10:19** (Gen 3:15; Allusion, messianic prophecy): The serpent crushed under foot (a foretaste)
+- **Luke 24:25-27** (Gen 3:15; Fulfillment, messianic prophecy): Beginning with Moses: the first promise
 
 ### World English Bible
 
@@ -2214,7 +2214,7 @@ The Generations of Terah. (b. c. 1921.)
 
 **Used in Luke:**
 
-- **Luke 24:47** (Gen 12:3; Fulfillment, explicit fulfillment): All nations blessed
+- **Luke 24:47** (Gen 12:3; Fulfillment, messianic prophecy): All nations blessed
 
 ### World English Bible
 
@@ -2545,7 +2545,7 @@ Verse 12
 
 **Used in Luke:**
 
-- **Luke 7:44** (Gen 18:4; Allusion): Water to wash a guest's feet
+- **Luke 7:44** (Gen 18:4; Law or custom): Water to wash a guest's feet
 
 ### World English Bible
 
@@ -3230,8 +3230,8 @@ Verse 29
 
 **Used in Luke:**
 
-- **Luke 3:22** (Gen 22:2; Allusion, type / foreshadowing): Beloved son (Isaac)
-- **Luke 20:13** (Gen 22:2; Allusion, type / foreshadowing): My beloved son
+- **Luke 3:22** (Gen 22:2; Possible echo): Beloved son (Isaac)
+- **Luke 20:13** (Gen 22:2; Possible echo): My beloved son
 
 ### World English Bible
 

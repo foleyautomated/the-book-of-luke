@@ -77,7 +77,7 @@ Verse 10
 **Used in Luke:**
 
 - **Luke 3:16** (Joel 2:28-29; Fulfillment, messianic prophecy): Baptizing with the Holy Spirit (fulfilled in Acts 2)
-- **Luke 24:49** (Joel 2:28-29; Fulfillment, explicit fulfillment): The promise of my Father (fulfilled Acts 2:16-21)
+- **Luke 24:49** (Joel 2:28-29; Fulfillment, messianic prophecy): The promise of my Father (fulfilled Acts 2:16-21)
 - **Luke 21:11** (Joel 2:30; Allusion): Signs in heaven and earth
 
 ### World English Bible

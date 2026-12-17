@@ -4,7 +4,7 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 1:6 | 7:16 | Allusion |
+| 1:6 | 7:16 | Possible echo |
 | 4:11 | 2:4 | Person or event named |
 | 4:18-22 | 3:31-34 | Person or event named |
 
@@ -12,7 +12,7 @@
 
 **Used in Luke:**
 
-- **Luke 7:16** (Ruth 1:6; Allusion): God has visited his people
+- **Luke 7:16** (Ruth 1:6; Possible echo): God has visited his people
 
 ### World English Bible
 

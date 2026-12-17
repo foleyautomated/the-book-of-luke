@@ -271,6 +271,12 @@ None of these is in the prediction index. I suggest adding them.
 | 20:16 | The vineyard is given to others | From Acts onward; how to read it is debated (above) |
 | 20:17 | The rejected stone becomes the cornerstone | The resurrection: 24:6–7; Acts 4:11 |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 20:13, Gen 22:2: now **possible echo** (was allusion, type).
+
 ## 6. What the player should come away with
 
 1. The council asked who sent Jesus. This story answers: the owner sent his beloved son.

@@ -175,6 +175,12 @@ Cyril offers a fifth: Jesus speaks past the disciples to the Jews of the coming 
 
 The promise of table and thrones (22:30) is not in the predictions file. Most sources look to the world to come ([Henry](../../archive/luke/commentary/matthew-henry.md#L2896 "in the other world"); [Godet](../../archive/luke/commentary/godet-luke-vol2.txt#L14196 "passes beyond this")). Robertson: "It is not clear how literally this imagery is to be taken" ([Robertson](../../archive/luke/commentary/robertson-word-pictures-luke.txt#L11695 "It is not clear")). Compare "it is your Father's good pleasure to give you the Kingdom" ([12:32](../../archive/luke/text/web.md#L635)).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 22:29–30, Dan 7:22: now **allusion, messianic** (was fulfillment, messianic).
+
 ## 6. What the player should come away with
 
 1. At the Last Supper the disciples argued about which of them was the greatest.

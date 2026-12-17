@@ -290,6 +290,12 @@ None in the predictions file and none to add. Verse 17's claim about the Law is 
 - **Scene 57** (16:19–31): the rich man who made no friend of the beggar at his gate. Bruce: "see what comes of neglecting to make friends of the poor" ([Bruce](../../archive/luke/commentary/bruce-expositors-greek-testament-luke.txt#L18689 "neglecting to make friends")).
 - **Scenes 61 and 66** (18:9–14): another Pharisee who trusts in his own righteousness, and a tax collector who goes home justified ([text](../../archive/luke/text/web.md#L864)); and Zacchaeus, who gives half and repays fourfold (19:8). Augustine: "See how he runs who runs to make friends of the mammon of unrighteousness" ([Augustine](../../archive/luke/commentary/catena-aurea-aquinas.md#L6005 "See how he runs")).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 16:18, Mal 2:14–16: label kept (allusion); the index note is now more exact.
+
 ## 6. What the player should come away with
 
 1. A manager about to be fired uses his last days in office to win friends who will take him in. He is dishonest, and he is clever.

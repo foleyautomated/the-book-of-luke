@@ -223,6 +223,12 @@ Micah wrote about 700 years before the event ([dating.md](../dating.md); Henry's
 
 No one makes a prediction in this scene. Two are fulfilled: Gabriel's word to Mary, "you will conceive in your womb and give birth to a son" (1:31), and Elizabeth's, "there will be a fulfillment of the things which have been spoken to her from the Lord" (1:45). Both are listed in `data/luke-predictions.tsv` as fulfilled at 2:6–7.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 2:7, Isa 1:3: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus was born at a real time and place: under Augustus, in Herod's last years (about 6–4 BC), in Bethlehem of Judea.

@@ -101,7 +101,7 @@ Passages that overlap are merged into one, so Isaiah 52:13–53:12 appears once 
 [data/luke-ot-references.tsv](../data/luke-ot-references.tsv) was compiled by hand. It contains Luke's explicit quotations, and allusions and patterns commonly noted by commentators. `tools/archive/check_refs.py` then tested each link against the *Treasury of Scripture Knowledge* and the Henry, JFB, Clarke, Barnes and Robertson notes on that verse. The results are in [data/luke-ot-references.check.tsv](../data/luke-ot-references.check.tsv).
 
 - **377 of 471** links are confirmed by at least one of those sources.
-- **94** links are not found in any of them. These are mostly allusions that modern scholars point out, such as Mary as the ark of the covenant (2 Samuel 6), the "Chosen One" of Isaiah 42:1 at the Transfiguration, and Hosea 6:2 behind "the third day." They are labelled "not yet sourced" in the prophecy index, and should be checked against IVP sources before the game presents them as settled.
+- **94** links are not found in any of them. The scene studies then checked the wider archive (Plummer, Godet, Farrar, Edersheim, the Catena and others). Sources found that way for prophecy links are in [data/luke-ot-references.sources.tsv](../data/luke-ot-references.sources.tsv). Links that still had no firm support, such as Mary as the ark of the covenant (2 Samuel 6), are labelled "possible echo" and kept out of the prophecy tiers.
 
 ## Trusted copyrighted sources (reference only, not archived)
 

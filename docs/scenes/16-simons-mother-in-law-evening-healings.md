@@ -222,6 +222,13 @@ Jesus himself had healed in the synagogue that very morning, on the Sabbath (4:3
 - **Isaiah 53:4 at Luke 4:40, marked "fulfil."** The fulfillment is stated by Matthew 8:17, not by Luke, and the check file shows no Luke commentary support. Keep the row but label it "fulfilled (stated in Matthew 8:17)" so the game does not attribute the quotation to Luke.
 - **Isaiah 52:7 at Luke 4:43, marked "allusion."** The check file lists no support and I found none in the Luke commentaries. The thematic match is real (good news plus God's reign), and JFB on Isaiah reads the verse of the gospel, but Isaiah 61:1, with its "sent" and "preach good news," is closer to Luke's wording and is the link the commentators point to. Keep 52:7 as "possible"; add 61:1.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 4:40, Isa 53:4: label kept (fulfillment, messianic); the index note is now more exact.
+- 4:43, Isa 52:7: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. On the Sabbath Jesus healed Simon's mother-in-law of a "great fever" with a word. She got up at once and served her guests: the cure was complete.

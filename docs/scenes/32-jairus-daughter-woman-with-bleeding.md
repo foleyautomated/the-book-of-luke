@@ -227,6 +227,12 @@ None. No prophecy is quoted or said to be fulfilled in 8:40–56. Malachi 4:2 is
 - **The 1 Kings 17 and 2 Kings 4 patterns** are well supported (TSK both ways, Farrar, the shut door, the soul returning), and the scene list does not mention them; recommend adding them to Scene 32's row in `scenes.md`, and adding Scene 32 to the Elijah and Elisha thread.
 - **The scene list's setting "Capernaum area"** fits the sources (Robertson, Edersheim, Easton), though Luke does not name the town.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 8:44, Mal 4:2: now **possible echo** (was allusion, messianic).
+
 ## 6. What the player should come away with
 
 1. Jesus crosses back to Capernaum, and a crowd that has been waiting gives him a warm welcome.

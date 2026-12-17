@@ -186,6 +186,12 @@ Links the sources make at these verses that have no row for 4:31–37 in `data/l
 
 - **1 Kings 17:18 as "allusion."** The index row is supported only by MHC in the check file. The words are a common Hebrew idiom: Plummer lists it with Judges 11:12, 2 Samuel 16:10, 2 Kings 3:13 and 2 Chronicles 35:21, and Farrar with 2 Samuel 16:10 and 19:22 and John 2:4. No Luke commentary in the archive says Luke is echoing the widow on purpose. What is real: the idiom is the same in the Greek Old Testament ("What have I to do with thee, O man of God?": [1 Kings 17:18, Greek](../../archive/old-testament/11-1-kings.md#L554 "What have I to do with thee")), both speakers fear the visitor has come to destroy, and Luke has just named this widow. Keep it, marked "shared idiom; possible echo." The irony (a widow calls Elijah "man of God"; a demon calls Jesus "Holy One of God") is my observation.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 4:34, 1 Kgs 17:18: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. After Nazareth rejects him, Jesus makes Capernaum, a busy lakeside town, his base. He "came down" from the hills to a lake far below sea level.

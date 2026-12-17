@@ -5,7 +5,7 @@
 | Passage | Luke | How |
 |---|---|---|
 | 24:20-22 | 11:51, 13:34 | Person or event named |
-| 28:15 | 10:33-35 | Narrative pattern |
+| 28:15 | 10:33-35 | Possible echo |
 | 36:15-16 | 6:23, 11:49-50 | Allusion |
 
 ## 2 Chronicles 24:20-22
@@ -108,7 +108,7 @@ Verse 22
 
 **Used in Luke:**
 
-- **Luke 10:33-35** (2Chr 28:15; Narrative pattern): Samaritans clothe, anoint and bring wounded Judeans to Jericho on donkeys
+- **Luke 10:33-35** (2Chr 28:15; Possible echo): Samaritans clothe, anoint and bring wounded Judeans to Jericho on donkeys
 
 ### World English Bible
 

@@ -264,6 +264,12 @@ What they say to one another:
 | 22:16, 18 | No more Passover or wine until the Kingdom | Read as the Lord's Supper, the final banquet, or both (section 3). The predictions file has only "still future" |
 | 22:21–22 | One at the table will betray him | That night ([22:48](../../archive/luke/text/web.md#L1086)) |
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 22:21, Ps 41:9: label kept (fulfillment, messianic); the index note is now more exact.
+
 ## 6. What the player should come away with
 
 1. Jesus knew what was coming, and he wanted to be at this table with his friends.

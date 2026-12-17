@@ -276,6 +276,14 @@ Coordinates on the page's map are modern map values, not from the archive. Luke 
   - Implied: guests from all nations at the kingdom feast (13:29); begun in Acts, not in the archive.
 - **Earlier predictions this scene carries forward.** 9:22 ("must suffer... be killed, and the third day be raised up") ([9:22](../../archive/luke/text/web.md#L458)); the "must" (*dei*) of 13:33 is the same word.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 13:29, Isa 25:6: now **allusion, messianic** (was fulfillment, messianic).
+- 13:33–34, Jer 26:20–23: now **pattern** (was person or event named).
+- 13:35, Ps 118:26: now **quotation, messianic** (was quotation, explicit).
+
 ## 6. What the player should come away with
 
 1. Luke reminds us again that Jesus is on the road to Jerusalem, teaching in every town and village as he goes.

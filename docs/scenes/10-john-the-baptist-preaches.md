@@ -285,6 +285,12 @@ The predictions file lists the first group as "1:15–17 → Luke 3:3–18; 7:28
 - **3:9, 17: the ax and the winnowing.** Judgment on fruitless Israel, first in AD 70 and finally at the last day ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L4908 "Destruction of Jerusalem")). Not in the predictions file.
 - **3:6: "All flesh will see God's salvation."** Isaiah's promise, renewed. Luke's second volume shows it happening, to the ends of the earth.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 3:17, Isa 41:15–16: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. John began to preach at a time Luke fixes by seven named officials: about AD 28–29 (or 26–27).

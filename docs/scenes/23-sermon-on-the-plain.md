@@ -244,6 +244,13 @@ Farrar, on John the Baptist's "two coats" (Scene 10): besides tunic, cloak and b
 
 **Earlier words fulfilled here.** Simeon said the child was set "for the falling and the rising of many in Israel" (2:34, Scene 8); Plummer, on the house that fell: "The κεῖται εἰς πτῶσιν (ii. 34) is fulfilled" ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L18159 "ii. 34")). Mary's song of reversal (1:51–53, Scene 4) is now preached as the law of the kingdom.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 6:36, Exod 34:6: now **possible echo** (was allusion).
+- 6:47–49, Ezek 13:10–14: now **possible echo** (was allusion).
+
 ## 6. What the player should come away with
 
 1. Jesus came down from a night of prayer and the choosing of the Twelve to a level place, healed a huge crowd that included Gentiles from Tyre and Sidon, and then taught.
