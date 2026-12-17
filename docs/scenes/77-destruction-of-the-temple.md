@@ -287,6 +287,10 @@ Where the text above describes or questions an earlier label, this list replaces
 - 21:8, Deut 18:20–22: now **possible echo** (was allusion).
 - 21:8, Jer 14:14: now **possible echo** (was allusion).
 - 21:9, Dan 2:28: now **possible echo** (was allusion).
+- 21:6, Jer 26:18: now **allusion** (was allusion, judgment). It only repeats Mic 3:12, which keeps the judgment label.
+- 21:22, Jer 46:10: now **possible echo** (was allusion, judgment). It is about Egypt.
+- 21:24, Dan 8:13: now **possible echo** (was allusion, judgment). JFB read it of Antiochus.
+- 21:24, Isa 63:18: now **possible echo** (was allusion, judgment). Henry says only that "some good interpreters" see the Romans in it. Zech 12:3 is the firm link.
 
 ## 6. What the player should come away with
 

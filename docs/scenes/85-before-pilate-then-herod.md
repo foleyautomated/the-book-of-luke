@@ -173,7 +173,7 @@ Godet leaves it open ([Godet](../../archive/luke/commentary/godet-luke-vol2.txt#
 |---|---|---|---|
 | 23:1–12 | [Psalm 2:1–2](../../archive/old-testament/19-psalms.md#L113 "## Psalm 2:1-2") (David, c. 1000 BC) | Fulfilled; stated in Acts 4:25–27 | "The kings of the earth take a stand, and the rulers take counsel together, against Yahweh, and against his Anointed." "Anointed" is Messiah in Hebrew and Christ in Greek ([JFB](../../archive/old-testament/19-psalms.md#L197 "anointed--Hebrew")), the very word in the charge at 23:2. In Acts the first believers pray this psalm and name the rulers: Herod and Pontius Pilate. Henry: God ordered the sending to Herod "for the more evident fulfilling of the scripture" ([Henry](../../archive/luke/commentary/matthew-henry.md#L3013 "for the more evident fulfilling of the scripture")). JFB: the psalm shows opposition to God "in its culminating aspect as seen in the events of Christ's great trial" ([JFB](../../archive/old-testament/19-psalms.md#L197 "he here depicts it in its culminating aspect")). |
 | 23:9 | [Isaiah 53:7](../../archive/old-testament/23-isaiah.md#L3840 "## Isaiah 52:13-54:1") (c. 700 BC) | Fulfilled (messianic) | "As a sheep that before its shearers is silent, so he didn't open his mouth." Calvin applies it to his silence before Pilate ([Calvin](../../archive/luke/commentary/calvin-harmony-vol3.txt#L10846 "thus was fulfilled the prediction of Isaiah")), Farrar to this verse ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L20790 "A murderer of the Prophets")). |
-| 23:11 | [Psalm 22:6–7](../../archive/old-testament/19-psalms.md#L620 "## Psalm 22:1-23:5") (David, c. 1000 BC) | Fulfilled (messianic) | "A reproach of men, and despised by the people. All those who see me mock me." TSK links them ([TSK](../../archive/luke/commentary/treasury-of-scripture-knowledge.md#L2155 "Ac 4:27,28; set.")). Farrar adds Isaiah 53:3 ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L20806 "He is despised and rejected of men")). |
+| 23:11 | [Psalm 22:6–7](../../archive/old-testament/19-psalms.md#L620 "## Psalm 22:1-23:5") (David, c. 1000 BC) | Allusion (messianic) | "A reproach of men, and despised by the people. All those who see me mock me." TSK links them ([TSK](../../archive/luke/commentary/treasury-of-scripture-knowledge.md#L2155 "Ac 4:27,28; set.")). Farrar adds Isaiah 53:3 ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L20806 "He is despised and rejected of men")). |
 
 **A fair question about Psalm 2.** The psalm's rulers rage. Pilate and Herod seem bored or amused, and neither finds a crime. Acts still counts them in, because between them they gave him up. "Rulers" in the psalm also fits the chief priests ([JFB](../../archive/old-testament/19-psalms.md#L197 "he here depicts it in its culminating aspect")).
 
@@ -191,6 +191,12 @@ Godet leaves it open ([Godet](../../archive/luke/commentary/godet-luke-vol2.txt#
 - **21:12.** Jesus told his followers they would be brought "before kings and governors" ([21:12](../../archive/luke/text/web.md#L1009)). He goes first: a governor, then a man popularly called king (my observation).
 
 **Links inside Luke.** Pilate and Herod stand together in the date line at 3:1. At the other end of the story they stand together at the trial. Herod wanted what others had asked for, "a sign" ([11:16](../../archive/luke/text/web.md#L562)), and got what they got ([11:29](../../archive/luke/text/web.md#L575)).
+
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 23:11, Ps 22:6–7: now **allusion, messianic** (was fulfillment, messianic). Henry and JFB see it fulfilled in the mockery at the cross, not before Herod.
 
 ## 6. What the player should come away with
 

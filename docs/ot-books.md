@@ -13,7 +13,7 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 | [Ruth](../archive/old-testament/08-ruth.md) | 3 | 0 | 0 | 4:11 → Luke 2:4; 4:18-22 → Luke 3:31-34; 1:6 → Luke 7:16 |
 | [1 Samuel](../archive/old-testament/09-1-samuel.md) | 12 | 0 | 0 | 1:17-20 → Luke 1:13; 1:11 → Luke 1:15; 2:1-10 → Luke 1:46-55 |
 | [2 Samuel](../archive/old-testament/10-2-samuel.md) | 8 | 0 | 2 | 7:12-16 → Luke 1:32-33; 7:12-16 → Luke 18:38; 15:30-31 → Luke 22:39 |
-| [1 Kings](../archive/old-testament/11-1-kings.md) | 12 | 0 | 0 | 17:17-24 → Luke 7:11-17; 1:33-40 → Luke 19:35-36; 19:8 → Luke 4:2 |
+| [1 Kings](../archive/old-testament/11-1-kings.md) | 12 | 0 | 0 | 17:17-24 → Luke 7:11-17; 19:8 → Luke 4:2; 17:1 → Luke 4:25-26 |
 | [2 Kings](../archive/old-testament/12-2-kings.md) | 12 | 0 | 0 | 4:8-37 → Luke 7:11-17; 4:42-44 → Luke 9:12-17; 2:1-11 → Luke 9:51 |
 | [1 Chronicles](../archive/old-testament/13-1-chronicles.md) | 2 | 0 | 0 | 24:10 → Luke 1:5; 2:1-15 → Luke 3:31-34 |
 | [2 Chronicles](../archive/old-testament/14-2-chronicles.md) | 5 | 0 | 0 | 36:16 → Luke 6:23; 28:15 → Luke 10:33-35; 36:15-16 → Luke 11:49-50 |
@@ -22,8 +22,8 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 | [Psalms](../archive/old-testament/19-psalms.md) | 58 | 7 | 26 | 118:26 → Luke 19:38; 118:22 → Luke 20:17; 110:1 → Luke 20:42-43 |
 | [Proverbs](../archive/old-testament/20-proverbs.md) | 7 | 0 | 0 | 3:4 → Luke 2:52; 25:21 → Luke 6:27; 10:25 → Luke 6:47-49 |
 | [Ecclesiastes](../archive/old-testament/21-ecclesiastes.md) | 1 | 0 | 0 | 2:18-23 → Luke 12:16-21 |
-| [Isaiah](../archive/old-testament/23-isaiah.md) | 94 | 6 | 58 | 40:3-5 → Luke 3:4-6; 58:6 → Luke 4:18; 61:1-2 → Luke 4:18-19 |
-| [Jeremiah](../archive/old-testament/24-jeremiah.md) | 17 | 1 | 1 | 31:31-34 → Luke 22:20; 6:6 → Luke 19:43; 26:18 → Luke 21:6 |
+| [Isaiah](../archive/old-testament/23-isaiah.md) | 94 | 6 | 57 | 40:3-5 → Luke 3:4-6; 58:6 → Luke 4:18; 61:1-2 → Luke 4:18-19 |
+| [Jeremiah](../archive/old-testament/24-jeremiah.md) | 17 | 1 | 1 | 31:31-34 → Luke 22:20; 6:6 → Luke 19:43; 7:11 → Luke 19:46 |
 | [Ezekiel](../archive/old-testament/26-ezekiel.md) | 11 | 0 | 3 | 17:22-24 → Luke 13:19; 34:11-16 → Luke 15:4-7; 34:16 → Luke 19:10 |
 | [Daniel](../archive/old-testament/27-daniel.md) | 18 | 1 | 10 | 7:13 → Luke 21:27; 7:13 → Luke 22:69; 7:14 → Luke 1:33 |
 | [Hosea](../archive/old-testament/28-hosea.md) | 7 | 1 | 4 | 6:2 → Luke 9:22; 6:2 → Luke 18:33; 6:2 → Luke 24:7 |
@@ -90,13 +90,13 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Exod 10:21-23** → Luke 23:44 (Narrative pattern): The plague of darkness
 - **Exod 12:1-20** → Luke 22:1 (Law or custom): Passover and Unleavened Bread
 - **Exod 12:1-14:31** → Luke 9:31 (Narrative pattern, type / foreshadowing): His "exodus" to be accomplished at Jerusalem
-- **Exod 12:11** → Luke 12:35 (Allusion, type / foreshadowing): Loins girded, ready to leave
+- **Exod 12:11** → Luke 12:35 (Allusion): Loins girded, ready to leave
 - **Exod 12:14** → Luke 22:19 (Allusion): A day of remembrance
 - **Exod 12:21-27** → Luke 22:15 (Narrative pattern, type / foreshadowing): The Passover lamb
 - **Exod 13:2** → Luke 2:23 (Quotation): Every firstborn male is holy to the Lord
 - **Exod 13:12** → Luke 2:23 (Quotation): Firstborn set apart
 - **Exod 16:1-36** → Luke 9:12-17 (Narrative pattern, type / foreshadowing): Manna in the wilderness
-- **Exod 16:4** → Luke 11:3 (Allusion, type / foreshadowing): Bread for each day
+- **Exod 16:4** → Luke 11:3 (Allusion): Bread for each day
 - **Exod 17:1-7** → Luke 4:12 (Person or event named): The testing at Massah
 - **Exod 20:9-10** → Luke 13:14 (Law or custom): Six days for work
 - **Exod 20:10** → Luke 23:56 (Law or custom): Sabbath rest
@@ -238,7 +238,7 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 
 ## 1 Kings
 
-- **1Kgs 1:33-40** → Luke 19:35-36 (Narrative pattern, type / foreshadowing): Solomon rides David's mule to his coronation
+- **1Kgs 1:33-40** → Luke 19:35-36 (Narrative pattern): Solomon rides David's mule to his coronation
 - **1Kgs 10:1-13** → Luke 11:31 (Person or event named): The Queen of Sheba
 - **1Kgs 10:4-7** → Luke 12:27 (Person or event named): Solomon in all his glory
 - **1Kgs 17:1** → Luke 4:25-26 (Person or event named): Elijah and the drought
@@ -305,7 +305,7 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Ps 16:10** → Luke 24:7 (Fulfillment, messianic prophecy): Not abandoned to the grave (explicit in Acts 2:27-31)
 - **Ps 22:1-18** → Luke 18:31 (Fulfillment, messianic prophecy): The suffering foretold in the Psalms
 - **Ps 22:1-31** → Luke 24:44 (Fulfillment, messianic prophecy): Everything written... in the Psalms
-- **Ps 22:6-7** → Luke 23:11 (Fulfillment, messianic prophecy): Scorned and mocked
+- **Ps 22:6-7** → Luke 23:11 (Allusion, messianic prophecy): Scorned and mocked (the sources see this fulfilled at the cross, 23:35)
 - **Ps 22:7-8** → Luke 23:35 (Fulfillment, messianic prophecy): He saved others; let him save himself
 - **Ps 22:17** → Luke 23:35 (Allusion, messianic prophecy): The people stood watching
 - **Ps 22:18** → Luke 23:34 (Fulfillment, messianic prophecy): Garments divided by lot
@@ -417,7 +417,7 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Isa 42:1** → Luke 9:35 (Allusion, messianic prophecy): My Chosen One
 - **Isa 42:6** → Luke 2:32 (Fulfillment, messianic prophecy): A light to the Gentiles
 - **Isa 42:7** → Luke 1:79 (Allusion, messianic prophecy): Those who sit in darkness
-- **Isa 42:7** → Luke 18:43 (Fulfillment, messianic prophecy): Opening blind eyes
+- **Isa 42:7** → Luke 18:43 (Possible echo): Opening blind eyes (Henry and JFB read it of spiritual blindness; Isa 35:5 is the firmer link)
 - **Isa 43:25** → Luke 5:21 (Allusion): Only God blots out sins
 - **Isa 46:13** → Luke 2:32 (Allusion): Salvation and glory for Israel
 - **Isa 49:6** → Luke 2:32 (Fulfillment, messianic prophecy): A light to the nations
@@ -461,7 +461,7 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Isa 61:1-3** → Luke 6:20-21 (Allusion, messianic prophecy): Good news to the poor, comfort for mourners
 - **Isa 62:5** → Luke 5:34-35 (Allusion): God rejoicing as a bridegroom
 - **Isa 63:16** → Luke 11:2 (Allusion): You, O LORD, are our Father
-- **Isa 63:18** → Luke 21:24 (Allusion, judgment prophecy): Adversaries trampled the sanctuary
+- **Isa 63:18** → Luke 21:24 (Possible echo): Adversaries trampled the sanctuary (Henry: only "some" read it of the Romans)
 - **Isa 65:3-4** → Luke 8:27 (Allusion): People who sit among tombs and eat pigs' flesh
 
 ## Jeremiah
@@ -477,16 +477,16 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Jer 22:5** → Luke 13:35 (Allusion): This house shall become a desolation
 - **Jer 23:5** → Luke 1:78 (Possible echo): Same Greek word (anatolē) as the LXX's Branch; most commentators reject that sense here
 - **Jer 25:15** → Luke 22:42 (Allusion): The cup of wrath
-- **Jer 26:18** → Luke 21:6 (Allusion, judgment prophecy): Micah's prophecy remembered
+- **Jer 26:18** → Luke 21:6 (Allusion): Micah's prophecy remembered (the prophecy itself is Mic 3:12)
 - **Jer 26:20-23** → Luke 13:33-34 (Narrative pattern): Prophets killed (Uriah; Luke does not name him)
 - **Jer 31:31-34** → Luke 22:20 (Fulfillment, explicit fulfillment): The new covenant in my blood
 - **Jer 32:17** → Luke 18:27 (Allusion): Nothing is too hard for you
 - **Jer 38:15** → Luke 22:67-68 (Allusion): If I tell you, will you not kill me?
-- **Jer 46:10** → Luke 21:22 (Allusion, judgment prophecy): A day of vengeance
+- **Jer 46:10** → Luke 21:22 (Possible echo): A day of vengeance, but on Egypt
 
 ## Ezekiel
 
-- **Ezek 4:2** → Luke 19:43 (Allusion, judgment prophecy): Siege works
+- **Ezek 4:2** → Luke 19:43 (Possible echo): Same Greek word for the siege rampart; Ezekiel acts out the Babylonian siege
 - **Ezek 13:10-14** → Luke 6:47-49 (Possible echo): Walls that fall in the storm
 - **Ezek 17:22-24** → Luke 13:19 (Allusion, messianic prophecy): A planted shoot shelters every bird
 - **Ezek 20:47** → Luke 23:31 (Allusion): The green and dry tree
@@ -511,10 +511,10 @@ This is the outline for the book-by-book study: every Old Testament book Luke dr
 - **Dan 7:14** → Luke 1:33 (Allusion, messianic prophecy): An everlasting kingdom
 - **Dan 7:18** → Luke 12:32 (Possible echo): The kingdom given to the saints
 - **Dan 7:22** → Luke 22:29-30 (Allusion, messianic prophecy): The saints receive the kingdom (promised; still to come in full)
-- **Dan 8:13** → Luke 21:24 (Allusion, judgment prophecy): The sanctuary trampled
+- **Dan 8:13** → Luke 21:24 (Possible echo): The sanctuary trampled (JFB: by Antiochus; they compare the Roman desolation)
 - **Dan 8:16** → Luke 1:19 (Person or event named): Gabriel, who stands before God
 - **Dan 9:21-23** → Luke 1:19 (Person or event named): Gabriel comes at the time of the evening offering
-- **Dan 9:24-26** → Luke 19:44 (Fulfillment, messianic prophecy): The time of your visitation: Daniel's timetable for Messiah (Evidence Unseen: AD 33)
+- **Dan 9:24-26** → Luke 19:44 (Allusion, messianic prophecy): The time of your visitation: Daniel's timetable for Messiah (one conservative view; Evidence Unseen: AD 33)
 - **Dan 9:26-27** → Luke 21:20 (Fulfillment, messianic prophecy): After Messiah is cut off, the city and sanctuary are destroyed
 - **Dan 12:1** → Luke 10:20 (Allusion): Names written in the book
 - **Dan 12:2** → Luke 14:14 (Allusion): The resurrection of the righteous

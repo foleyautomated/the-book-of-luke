@@ -272,6 +272,12 @@ A sadder note belongs to the next scene: peace is sung in heaven, but the things
 - **Earlier, now partly kept:** 13:35, at 19:37–38.
 - **Earlier, now in progress:** "we are going up to Jerusalem" ([18:31](../../archive/luke/text/web.md#L881)). Also Gabriel's promise of "the throne of his father David" ([1:32](../../archive/luke/text/web.md#L36)): the disciples greet him as King, but there is no throne yet.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 19:35–36, 1 Kgs 1:33–40: now **pattern** (was pattern, type). Plummer notes only the shared Greek verb (at 10:34); no source says the ride foreshadows this one.
+
 ## 6. What the player should come away with
 
 1. Jesus planned this. He sent for the colt and accepted the title King, after long avoiding public honor.

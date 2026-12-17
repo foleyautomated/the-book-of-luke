@@ -4,7 +4,7 @@
 
 | Passage | Luke | How |
 |---|---|---|
-| 4:2 | 19:43 | Allusion |
+| 4:2 | 19:43 | Possible echo |
 | 13:10-14 | 6:47-49 | Possible echo |
 | 17:22-24 | 13:19 | Allusion |
 | 20:47 | 23:31 | Allusion |
@@ -25,7 +25,7 @@ THE BOOK OF THE PROPHET EZEKIEL
 
 **Used in Luke:**
 
-- **Luke 19:43** (Ezek 4:2; Allusion, judgment prophecy): Siege works
+- **Luke 19:43** (Ezek 4:2; Possible echo): Same Greek word for the siege rampart; Ezekiel acts out the Babylonian siege
 
 ### World English Bible
 

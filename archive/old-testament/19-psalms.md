@@ -623,7 +623,7 @@ Verse 11
 
 - **Luke 18:31** (Ps 22:1-18; Fulfillment, messianic prophecy): The suffering foretold in the Psalms
 - **Luke 24:44** (Ps 22:1-31; Fulfillment, messianic prophecy): Everything written... in the Psalms
-- **Luke 23:11** (Ps 22:6-7; Fulfillment, messianic prophecy): Scorned and mocked
+- **Luke 23:11** (Ps 22:6-7; Allusion, messianic prophecy): Scorned and mocked (the sources see this fulfilled at the cross, 23:35)
 - **Luke 23:35** (Ps 22:7-8; Fulfillment, messianic prophecy): He saved others; let him save himself
 - **Luke 23:35** (Ps 22:17; Allusion, messianic prophecy): The people stood watching
 - **Luke 23:34** (Ps 22:18; Fulfillment, messianic prophecy): Garments divided by lot

@@ -6,7 +6,7 @@
 | **Setting** | The roadside as Jesus comes near Jericho, the last station on the pilgrim road before the climb to Jerusalem |
 | **Characters** | Jesus; a blind man, begging (Mark names him Bartimaeus); the people walking in front; the crowd; "all the people" |
 | **When** | Days before the Passover. Plummer: it "probably took place in the week preceding that of the Passion" ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L32450 "This miracle probably took place")). Farrar: the evening of Thursday, Nisan 7, or the morning of Friday, Nisan 8 ([Farrar](../../archive/luke/commentary/farrar-cambridge-luke.txt#L17578 "This  would  be  a  week")). On the project's dating ([dating.md](../dating.md)), spring AD 33 |
-| **Old Testament callbacks** | **2 Sam 7:12–16** ("Son of David," 18:38); **Isa 35:5** (the eyes of the blind opened, 18:42); **Isa 42:7** ("to open the blind eyes," 18:43). Also Isa 61:1 in the Greek, Isa 29:18, Isa 11:1 and 9:6–7, Jer 23:5 |
+| **Old Testament callbacks** | **2 Sam 7:12–16** ("Son of David," 18:38); **Isa 35:5** (the eyes of the blind opened, 18:42); Isa 42:7 ("to open the blind eyes," 18:43; possible echo only). Also Isa 61:1 in the Greek, Isa 29:18, Isa 11:1 and 9:6–7, Jer 23:5 |
 | **Predictions made** | None |
 
 Every source name below links to the line in the archive it comes from. Old Testament passages link to their section in the book files in [archive/old-testament](../../archive/old-testament/README.md). Gabriel's promise of David's throne is in [Scene 3](03-annunciation-to-mary.md); "sight to the blind" at Nazareth in [Scene 14](14-sermon-at-nazareth.md); Jesus' answer to John in [Scene 26](26-johns-question-from-prison.md); the road between Jericho and Jerusalem in [Scene 41](41-the-good-samaritan.md). These notes build on them.
@@ -199,6 +199,12 @@ What the man did next points to more than a cure: he followed, and gave God the 
 ### Predictions
 
 None made here. The scene stands between one just made, the third foretelling of the cross (18:31–33, Scene 64), and the entry into Jerusalem.
+
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 18:43, Isa 42:7: now **possible echo** (was fulfillment, messianic). Henry and JFB read it of spiritual blindness, and no commentator ties it to this healing. Isa 35:5 (18:42) is the firmer link.
 
 ## 6. What the player should come away with
 

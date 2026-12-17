@@ -16,7 +16,7 @@
 
 **Used in Luke:**
 
-- **Luke 19:35-36** (1Kgs 1:33-40; Narrative pattern, type / foreshadowing): Solomon rides David's mule to his coronation
+- **Luke 19:35-36** (1Kgs 1:33-40; Narrative pattern): Solomon rides David's mule to his coronation
 
 ### World English Bible
 

@@ -118,7 +118,7 @@ Luke's "Travel Narrative" fills about ten chapters. It is mostly material only L
 | 74 | 20:27–40 | Sadducees and the resurrection | Temple | **Deut 25:5–6** (levirate marriage); **Exod 3:6** (God of Abraham) | Sadducees put the books of Moses first and denied the resurrection |
 | 75 | 20:41–47 | David's son and Lord; beware the scribes | Temple | **Ps 110:1** | Scribal robes and seats of honor |
 | 76 | 21:1–4 | The widow's offering | Temple treasury | — | Lepton coins; trumpet-shaped offering boxes |
-| 77 | 21:5–38 | Destruction of the Temple and the end of the age | Temple (daily teaching, nights on the Mount of Olives) | **Dan 7:13**; Isa 13:10; Joel 2:30–31; Hos 9:7 ("days of vengeance"); Dan 8:13 (trampled) | Herod's Temple stones; AD 70 destruction; "times of the Gentiles" |
+| 77 | 21:5–38 | Destruction of the Temple and the end of the age | Temple (daily teaching, nights on the Mount of Olives) | **Dan 7:13**; Isa 13:10; Joel 2:30–31; Hos 9:7 ("days of vengeance"); Zech 12:3 (trampled) | Herod's Temple stones; AD 70 destruction; "times of the Gentiles" |
 
 ## Arc 6: The Passion (22:1–23:56)
 

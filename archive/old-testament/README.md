@@ -27,7 +27,7 @@ One file per Old Testament book that Luke quotes, alludes to or draws on. Each f
 | [Psalms](19-psalms.md) | 39 | 58 | 26 |
 | [Proverbs](20-proverbs.md) | 7 | 7 | 0 |
 | [Ecclesiastes](21-ecclesiastes.md) | 1 | 1 | 0 |
-| [Isaiah](23-isaiah.md) | 53 | 94 | 58 |
+| [Isaiah](23-isaiah.md) | 53 | 94 | 57 |
 | [Jeremiah](24-jeremiah.md) | 17 | 17 | 1 |
 | [Ezekiel](26-ezekiel.md) | 10 | 11 | 3 |
 | [Daniel](27-daniel.md) | 11 | 18 | 10 |

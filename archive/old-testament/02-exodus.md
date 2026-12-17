@@ -372,7 +372,7 @@ Verse 23
 
 - **Luke 22:1** (Exod 12:1-20; Law or custom): Passover and Unleavened Bread
 - **Luke 9:31** (Exod 12:1-14:31; Narrative pattern, type / foreshadowing): His "exodus" to be accomplished at Jerusalem
-- **Luke 12:35** (Exod 12:11; Allusion, type / foreshadowing): Loins girded, ready to leave
+- **Luke 12:35** (Exod 12:11; Allusion): Loins girded, ready to leave
 - **Luke 22:19** (Exod 12:14; Allusion): A day of remembrance
 - **Luke 22:15** (Exod 12:21-27; Narrative pattern, type / foreshadowing): The Passover lamb
 - **Luke 2:23** (Exod 13:2; Quotation): Every firstborn male is holy to the Lord
@@ -2100,7 +2100,7 @@ Verse 31
 **Used in Luke:**
 
 - **Luke 9:12-17** (Exod 16:1-36; Narrative pattern, type / foreshadowing): Manna in the wilderness
-- **Luke 11:3** (Exod 16:4; Allusion, type / foreshadowing): Bread for each day
+- **Luke 11:3** (Exod 16:4; Allusion): Bread for each day
 - **Luke 4:12** (Exod 17:1-7; Person or event named): The testing at Massah
 
 ### World English Bible

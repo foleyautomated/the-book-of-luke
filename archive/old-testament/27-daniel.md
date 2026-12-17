@@ -11,9 +11,9 @@
 | 7:13-14 | 1:33, 5:24, 9:26, 21:27, 22:69 | Allusion, Fulfillment, Quotation |
 | 7:18 | 12:32 | Possible echo |
 | 7:22 | 22:29-30 | Allusion |
-| 8:13 | 21:24 | Allusion |
+| 8:13 | 21:24 | Possible echo |
 | 8:16 | 1:19 | Person or event named |
-| 9:21-27 | 1:19, 19:44, 21:20 | Fulfillment, Person or event named |
+| 9:21-27 | 1:19, 19:44, 21:20 | Allusion, Fulfillment, Person or event named |
 | 12:1-2 | 10:20, 14:14 | Allusion |
 
 ## Introductions to the book
@@ -667,7 +667,7 @@ Verse 22
 
 **Used in Luke:**
 
-- **Luke 21:24** (Dan 8:13; Allusion, judgment prophecy): The sanctuary trampled
+- **Luke 21:24** (Dan 8:13; Possible echo): The sanctuary trampled (JFB: by Antiochus; they compare the Roman desolation)
 
 ### World English Bible
 
@@ -790,7 +790,7 @@ The Vision of the Ram and Goat. (b. c. 553.)
 **Used in Luke:**
 
 - **Luke 1:19** (Dan 9:21-23; Person or event named): Gabriel comes at the time of the evening offering
-- **Luke 19:44** (Dan 9:24-26; Fulfillment, messianic prophecy): The time of your visitation: Daniel's timetable for Messiah (Evidence Unseen: AD 33)
+- **Luke 19:44** (Dan 9:24-26; Allusion, messianic prophecy): The time of your visitation: Daniel's timetable for Messiah (one conservative view; Evidence Unseen: AD 33)
 - **Luke 21:20** (Dan 9:26-27; Fulfillment, messianic prophecy): After Messiah is cut off, the city and sanctuary are destroyed
 
 ### World English Bible

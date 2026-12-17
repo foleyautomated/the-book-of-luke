@@ -20,7 +20,7 @@
 | 31:31-34 | 22:20 | Fulfillment |
 | 32:17 | 18:27 | Allusion |
 | 38:15 | 22:67-68 | Allusion |
-| 46:10 | 21:22 | Allusion |
+| 46:10 | 21:22 | Possible echo |
 
 ## Introductions to the book
 
@@ -758,7 +758,7 @@ The Cup of Wrath; General Desolation. (b. c. 607.)
 
 **Used in Luke:**
 
-- **Luke 21:6** (Jer 26:18; Allusion, judgment prophecy): Micah's prophecy remembered
+- **Luke 21:6** (Jer 26:18; Allusion): Micah's prophecy remembered (the prophecy itself is Mic 3:12)
 
 ### World English Bible
 
@@ -1233,7 +1233,7 @@ Zedekiah's Conference with Jeremiah. (b. c. 589.)
 
 **Used in Luke:**
 
-- **Luke 21:22** (Jer 46:10; Allusion, judgment prophecy): A day of vengeance
+- **Luke 21:22** (Jer 46:10; Possible echo): A day of vengeance, but on Egypt
 
 ### World English Bible
 

@@ -27,14 +27,18 @@ All 94 scenes are written and published. Checks run over the whole book:
 
 ## Index labels settled (17 December 2026)
 
-You asked for the thin connections to be downgraded until what is left can be trusted. 80 labels changed. Each affected scene's research notes list the old and new label. No link was deleted.
+You asked for the thin connections to be downgraded until what is left can be trusted. 80 labels changed in a first pass and 11 in a second. Each affected scene's research notes list the old and new label. No link was deleted.
 
-- **Possible echo** (new, 37 links): no commentator in the archive firmly ties the passage to Luke's verse, or the sources doubt it. These are outside the prophecy tiers. Examples: the ark of the covenant (1:43, 1:56), Mal 4:2 (8:44), Dan 7:18 (12:32), Isa 54:1 (23:29), Gen 3:7 (24:31).
+- **Possible echo** (new; 37 links after the first pass, 42 now): no commentator in the archive firmly ties the passage to Luke's verse, or the sources doubt it. These are outside the prophecy tiers. Examples: the ark of the covenant (1:43, 1:56), Mal 4:2 (8:44), Dan 7:18 (12:32), Isa 54:1 (23:29), Gen 3:7 (24:31).
 - **Explicit fulfillment** went from 37 links to 18. It now needs a passage that can be identified. Where Jesus says "all that is written" without naming a text (18:31–33; 24:25–27, 44–49), the links are messianic prophecy instead.
 - **Fulfillment or quotation lowered to allusion** where the promise is still to come, or Luke does not quote it (for example 3:22, 9:22, 9:51, 10:19, 13:29).
 - **Label kept:** Isa 53:4 (4:40) and Ps 41:9 (22:21). Matthew 8:17 and John 13:18 say outright that these were fulfilled; the notes now say it is not Luke who says so.
 - **Not in the index, so nothing to change:** Isa 66 (12:49), Dan 7 and Zech 12 (18:31–33), Dan 2 and 6 (20:25), Deut 16:17 (21:4), Isa 8:19 (24:5).
-- **Every link left in the prophecy tiers has a named source** in the archive. For some that is only the Treasury's cross-reference, shown in the Support column. None of this is a check against IVP, which is still to be done.
+- **Second pass: the 56 links that rested only on the Treasury's cross-reference.** Each was checked against the commentaries in the archive, on Luke, on the parallel passage, and on the Old Testament verse. 45 have support there and keep their labels; 11 were lowered:
+  - to possible echo: Isa 42:7 (18:43), Ezek 4:2 (19:43), Jer 46:10 (21:22), Dan 8:13 and Isa 63:18 (21:24);
+  - fulfillment to messianic allusion: Dan 9:24–26 (19:44), Ps 22:6–7 (23:11);
+  - kept as a link but taken out of the prophecy tiers: Exod 16:4 (11:3), Exod 12:11 (12:35), 1 Kgs 1:33–40 (19:35–36), Jer 26:18 (21:6).
+- **Every link left in the prophecy tiers (159) now has a source beyond the Treasury**, named in the Support column. The strength varies. Some commentators make the link on the parallel in Matthew or Mark, or on the Old Testament verse. The thinnest that were kept: Num 24:17 (Farrar names it at 1:70, not 1:78), Isa 53:3 (9:22, 17:25), Isa 25:6 (22:16), Ps 22 (18:31) and Dan 9:24–26 (19:44). None of this is a check against IVP, which is still to be done.
 
 ## Predictions to add
 

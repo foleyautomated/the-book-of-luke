@@ -35,7 +35,7 @@
 | 41:8-9 | 1:54 | Allusion |
 | 41:14-16 | 3:17, 24:21 | Possible echo |
 | 42:1 | 3:22, 9:35 | Allusion |
-| 42:6-7 | 1:79, 2:32, 18:43 | Allusion, Fulfillment |
+| 42:6-7 | 1:79, 2:32, 18:43 | Allusion, Fulfillment, Possible echo |
 | 43:25 | 5:21 | Allusion |
 | 46:13 | 2:32 | Allusion |
 | 49:6 | 2:32, 24:47 | Fulfillment |
@@ -55,7 +55,7 @@
 | 61:1-3 | 4:18-19, 6:20-21, 7:22 | Allusion, Fulfillment, Quotation |
 | 62:5 | 5:34-35 | Allusion |
 | 63:16 | 11:2 | Allusion |
-| 63:18 | 21:24 | Allusion |
+| 63:18 | 21:24 | Possible echo |
 | 65:3-4 | 8:27 | Allusion |
 
 ## Introductions to the book
@@ -3101,7 +3101,7 @@ Introduction
 
 - **Luke 2:32** (Isa 42:6; Fulfillment, messianic prophecy): A light to the Gentiles
 - **Luke 1:79** (Isa 42:7; Allusion, messianic prophecy): Those who sit in darkness
-- **Luke 18:43** (Isa 42:7; Fulfillment, messianic prophecy): Opening blind eyes
+- **Luke 18:43** (Isa 42:7; Possible echo): Opening blind eyes (Henry and JFB read it of spiritual blindness; Isa 35:5 is the firmer link)
 
 ### World English Bible
 
@@ -5033,7 +5033,7 @@ Verse 16
 
 **Used in Luke:**
 
-- **Luke 21:24** (Isa 63:18; Allusion, judgment prophecy): Adversaries trampled the sanctuary
+- **Luke 21:24** (Isa 63:18; Possible echo): Adversaries trampled the sanctuary (Henry: only "some" read it of the Romans)
 
 ### World English Bible
 

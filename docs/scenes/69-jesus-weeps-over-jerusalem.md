@@ -130,10 +130,10 @@ Every source name below links to the line in the archive it comes from. Old Test
 
 | Luke | Old Testament | Link | Kind |
 |---|---|---|---|
-| 19:44 | [Daniel 9:24–26](../../archive/old-testament/27-daniel.md#L788 "Daniel 9:21-27") | Gabriel gives a set time to "the Anointed One," who is "cut off"; then "the people of the prince who come will destroy the city and the sanctuary." See below. | Fulfillment, messianic |
+| 19:44 | [Daniel 9:24–26](../../archive/old-testament/27-daniel.md#L788 "Daniel 9:21-27") | Gabriel gives a set time to "the Anointed One," who is "cut off"; then "the people of the prince who come will destroy the city and the sanctuary." See below. | Allusion, messianic |
 | 19:43 | [Isaiah 29:3](../../archive/old-testament/23-isaiah.md#L2220 "Isaiah 29:3") | The closest wording. In the Greek: "I will compass thee about like David, and will raise a mound about thee" ([Greek Isaiah](../../archive/old-testament/23-isaiah.md#L2232 "compass thee about")). Plummer: Jesus may be "freely reproducing" it ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L33810 "freely reproducing Is. xxix. 3")). JFB: "not fully realized under Sennacherib, but in the Roman siege" ([JFB on Isaiah](../../archive/old-testament/23-isaiah.md#L2257 "not fully realized under Sennacherib")). | Allusion, judgment prophecy |
 | 19:43 | [Jeremiah 6:6](../../archive/old-testament/24-jeremiah.md#L231 "Jeremiah 6:6") | "Cast up a mound against Jerusalem. This is the city to be visited." There "visited" means "punished" ([JFB on Jeremiah](../../archive/old-testament/24-jeremiah.md#L272 "that is, punished")); in Luke the visit was mercy, and missing it brings the other kind. (The contrast is my observation.) | Allusion, judgment prophecy |
-| 19:43 | [Ezekiel 4:2](../../archive/old-testament/26-ezekiel.md#L24 "Ezekiel 4:2") | Ezekiel acts out the siege with a drawing on a brick. The Greek has the same noun, *charax* ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L33792 "Ezek. iv. 2")). | Allusion, judgment prophecy |
+| 19:43 | [Ezekiel 4:2](../../archive/old-testament/26-ezekiel.md#L24 "Ezekiel 4:2") | Ezekiel acts out the siege with a drawing on a brick. The Greek has the same noun, *charax* ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L33792 "Ezek. iv. 2")). | Possible echo |
 | 19:44 | [Psalm 137:9](../../archive/old-testament/19-psalms.md#L4393 "Psalm 137:9") | The psalm says it of Babylon's children; the same Greek verb now falls on Jerusalem's ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L33835 "CXXXVil. 9")). Clarke: the psalm declares what would happen and does not invite anyone to cruelty ([Clarke on the Psalm](../../archive/old-testament/19-psalms.md#L4446 "contain no excitement")). | Allusion, judgment prophecy |
 | 19:41 | [Jeremiah 9:1](../../archive/old-testament/24-jeremiah.md#L398 "Jeremiah 9:1") | "Oh that my head were waters, and my eyes a spring of tears." Jeremiah wept over the same people before the city's first fall. Barnes and TSK both cite it ([Barnes](../../archive/luke/commentary/albert-barnes.md#L6539 "Jer 9:1")). | Allusion |
 | 19:42 | [Deuteronomy 32:28–29](../../archive/old-testament/05-deuteronomy.md#L2117 "Deuteronomy 32:28-29") | "Oh that they were wise, that they understood this, that they would consider their latter end!" Plummer compares the wish ([Plummer](../../archive/luke/commentary/plummer-icc-luke.txt#L33724 "Deut. xxxii. 29")). | Allusion |
@@ -157,6 +157,13 @@ Every source name below links to the line in the archive it comes from. Old Test
 | Enemies will throw up a rampart, surround and hem in the city, dash it and its people down, and leave no stone on another (19:43–44) | AD 70: *Jewish War* 5.6.2; 5.11.4–5; 5.12.1–3; 6.5.1; 7.1.1 (see section 3) |
 
 **Links to other scenes:** peace sung at the birth (2:14, Scene 7), promised by Zechariah (1:79, Scene 5) and shouted on this road (19:38, Scene 68); the first lament (13:34–35, Scene 52); the fig tree's last year (Scene 49); "Jerusalem surrounded by armies" ([21:20](../../archive/luke/text/web.md#L1017)); and the women on the way to the cross, whom he tells "don't weep for me, but weep for yourselves and for your children" ([23:28](../../archive/luke/text/web.md#L1140)).
+
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 19:44, Dan 9:24–26: now **allusion, messianic** (was fulfillment, messianic). Only Tregelles (in JFB) ties the date to this day; the others count differently.
+- 19:43, Ezek 4:2: now **possible echo** (was allusion, judgment). Plummer cites it only for the meaning of the word. Isa 29:3 and Jer 6:6 are the firm links.
 
 ## 6. What the player should come away with
 

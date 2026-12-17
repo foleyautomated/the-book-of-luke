@@ -265,6 +265,12 @@ Why water? Plummer: "His passion is a flood in which He must be plunged. The met
 
 None of these is in `data/luke-predictions.tsv`. The 12:50 prediction is the one most worth adding (fulfilled in Luke 22–23).
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 12:35, Exod 12:11: now **allusion** (was allusion, type). Farrar cites it for the girded dress, not as a type.
+
 ## 6. What the player should come away with
 
 1. **Be dressed for work and keep the lamp lit.** Readiness is not nervous waiting but a servant on his feet, robe tucked up, lamp burning, ready to open the door at the first knock.

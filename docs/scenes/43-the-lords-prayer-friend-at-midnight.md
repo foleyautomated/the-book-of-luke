@@ -244,6 +244,12 @@ No prophecy is quoted or fulfilled. The links are allusions, echoes and patterns
 
 None is listed in `data/luke-predictions.tsv`. Verse 13 is a promise rather than a prediction: "your heavenly Father will give the Holy Spirit to those who ask him." Within Luke it points to "the promise of my Father" (24:49, Scene 93), fulfilled at Pentecost (Acts 2), as the index notes for Joel 2:28 at 24:49 ([Joel 2:28–30](../../archive/old-testament/29-joel.md#L75 "Joel 2:28-30")). It could be added to the predictions file as "11:13 → Acts 2"; that is my suggestion.
 
+### Index labels settled (17 December 2026)
+
+Where the text above describes or questions an earlier label, this list replaces it.
+
+- 11:3, Exod 16:4: now **allusion** (was allusion, type). Henry, Clarke and Edersheim compare the daily bread with the manna; none of them makes it a picture of Christ at this verse.
+
 ## 6. What the player should come away with
 
 1. After watching Jesus pray, one of his disciples asked him to teach them to pray, as John the Baptist had taught his followers. Luke, more than any other Gospel, shows Jesus praying at the turning points of his life.
